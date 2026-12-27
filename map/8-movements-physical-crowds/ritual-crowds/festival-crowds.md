@@ -4,12 +4,13 @@ type: model-card
 title: Festival crowds
 branch: 8
 grade: contested
-sources: [durkheim-1912-elementary-forms, neville-2011-experience-collective-participation, yudkin-2022-transformative-mass-gatherings, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, atwood-2022-expectancy-synchrony, drury-2015-averting-disaster-music-event, helbing-2012-love-parade]
+sources: [durkheim-1912-elementary-forms, neville-2011-experience-collective-participation, yudkin-2022-transformative-mass-gatherings, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, atwood-2022-expectancy-synchrony, drury-2015-averting-disaster-music-event, helbing-2012-love-parade, liebst-2019-sources-effervescence, rennung-2016-synchrony-prosociality-meta, hopkins-2015-explaining-effervescence, novelli-2013-crowdedness-identification, tewari-2012-mass-gatherings-wellbeing, sieben-2023-love-parade-eyewitnesses, ma-2013-crowd-quakes, gu-2025-collective-oscillations]
 related: [collective-effervescence, collective-euphoria, shared-fate, social-identity-model-of-crowds, emotional-contagion-mimicry, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, sport-crowds, pilgrimage-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [liebst-2019-sources-effervescence, rennung-2016-synchrony-prosociality-meta, hopkins-2015-explaining-effervescence, novelli-2013-crowdedness-identification, tewari-2012-mass-gatherings-wellbeing, sieben-2023-love-parade-eyewitnesses, ma-2013-crowd-quakes, gu-2025-collective-oscillations], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed. (1) Evidence, Drury bullet; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text: compared with the Method and Key findings of the drury-2015-averting-disaster-music-event note (verified): survey of 48, 20 interviews, people who identified with the crowd felt safer, both directly and through two expectations (help from others, trust in others). The card says part of the link ran through those expectations, which keeps the direct path the triage wording dropped. (2) Real example, the video sentence: compared with the Key findings of the helbing-2012-love-parade note (verified true): one fall causing the next until people lay on top of each other, traced by the authors to crowd turbulence. Counts and attribution unchanged. Ledger label matches (crowd-crushes-come-from-density-not-panic, contested). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   transformative experience: A self-reported sense of having been deeply changed by an event.
@@ -58,18 +59,20 @@ People at music and arts festivals who sense a shared identity with the crowd re
 
 ## Evidence
 - [[durkheim-1912-elementary-forms]] is the origin of the idea that assembly creates emotional energy. It is history, not evidence.
-- [[neville-2011-experience-collective-participation]]: interviews with football fans and student demonstrators, then a questionnaire at a music festival. Shared identity went with closer relations among strangers and a more intense positive experience. Sample sizes were not read.
+- [[neville-2011-experience-collective-participation]]: interviews with football fans and student demonstrators, then a questionnaire at a music festival. Shared identity went with closer relations among strangers and a more intense positive experience. Sample sizes were not read. Related authors later found the same path in a survey at a Hindu pilgrimage [[hopkins-2015-explaining-effervescence]].
+- [[liebst-2019-sources-effervescence]]: visitors to one large music festival, by a sociologist outside both the identity group and the effervescence group. Reported effervescence was clustered by place on the site, and its clearest correlate was simply being among a crowd. That points to the crowd's physical presence as a source, beside or instead of shared identity. The abstract does not set the two against each other. Excited people may also seek out the dense spots.
 - [[yudkin-2022-transformative-mass-gatherings]]: field surveys at secular multi-day gatherings in the United States and United Kingdom over 5 years. Samples were 1,217 during events, 1,866 within four weeks after and 710 at six months. Transformative experiences were common and rose with time on site. Moral regard widened day by day.
 - [[pizarro-2022-collective-effervescence-meta]]: meta-analysis of 50 studies with 182,738 participants across many kinds of gathering. Effervescence goes with group identity, positive emotion and well-being. The pooled figures are correlations between self-reports.
-- [[paez-2015-perceived-emotional-synchrony]]: four studies of marches and demonstrations. Felt synchrony carried the gains in identity and positive affect.
-- [[drury-2015-averting-disaster-music-event]]: a survey of 48 attendees and 20 interviews at one overcrowded music event. Attendees who identified more with the crowd felt safer; part of that link ran through expecting help from others and trusting them.
+- [[paez-2015-perceived-emotional-synchrony]]: four studies of marches and demonstrations. Felt synchrony carried the gains in identity and positive affect. Its authors also wrote much of the 2022 meta-analysis, so the two are not independent.
+- [[rennung-2016-synchrony-prosociality-meta]]: 60 experiments, pairs and small groups in laboratories. Moving in time had a medium effect on prosocial attitudes and behaviour, and experimenter effects changed its size. This is the nearest causal evidence for step 4. It is not about festivals.
+- [[drury-2015-averting-disaster-music-event]]: a survey of 48 attendees and 20 interviews at one overcrowded music event. Attendees who identified more with the crowd felt safer; part of that link ran through expecting help from others and trusting them. In another paper from this team, 48 people recalled a free beach music event more than eight years later. Stronger identification went with feeling less crowded, and through that with more positive emotion [[novelli-2013-crowdedness-identification]]. It is not confirmed whether the two groups of 48 are the same people. The papers count once.
 - The ledger grades [[collective-effervescence-bonds-ritual-crowds]] as contested. This card cannot grade higher.
 
 ## Best counter-evidence
 - In [[yudkin-2022-transformative-mass-gatherings]] generosity was high at every site but did not rise with time on site. The one behaviour-like measure stayed flat.
-- No festival study read here has a stay-at-home comparison group. Attendance is self-selected.
-- [[atwood-2022-expectancy-synchrony]] shows that people expect synchrony to bond them without doing any. Most synchrony experiments lack controls for experimenter bias.
-- [[helbing-2012-love-parade]] documents a festival where crowd turbulence killed people. Goodwill in the crowd does not protect against density.
+- No study of a music or arts festival in the library has a stay-at-home comparison group (searched: library notes for festival, concert and music event, 2026-12-27). The nearest is religious. At a month-long Hindu festival, well-being rose among 416 pilgrims relative to 127 people who did not go [[tewari-2012-mass-gatherings-wellbeing]]. Attendance was self-selected there too.
+- [[atwood-2022-expectancy-synchrony]] shows that people expect synchrony to bond them without doing any. Most synchrony experiments lack controls for experimenter bias, and several repeats that added such controls did not find the effect.
+- [[helbing-2012-love-parade]] documents a festival where crowd turbulence killed people. Goodwill in the crowd does not protect against density: in 136 police witness statements from that day, helping was the behaviour named most often, and 21 people died [[sieben-2023-love-parade-eyewitnesses]].
 
 ## Rival explanations
 - Selection, not influence. Open, sociable people buy the ticket. Their warmth on site may be what they brought.
@@ -78,7 +81,7 @@ People at music and arts festivals who sense a shared identity with the crowd re
 - Substances and time away from work. Each can lift mood without any crowd process.
 
 ## Real example
-The Love Parade in Duisburg on 24 July 2010 was a music festival. On the video recordings people trip and fall onto one another in a chain reaction, which the authors trace to crowd turbulence. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
+The Love Parade in Duisburg on 24 July 2010 was a music festival. On the video recordings people trip and fall onto one another in a chain reaction, which the authors trace to crowd turbulence. A second team measured the same footage and also found turbulent features [[ma-2013-crowd-quakes]]. A third calls the motion periodic, not turbulent, and saw the same kind of motion at the San Fermín festival with no disaster [[gu-2025-collective-oscillations]]. The dispute is about the label. All three describe a packed crowd that moves without anyone meaning it to. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
 
 ## How to use it
 - Marketing: the documented product is felt connection among people who share an identity. Design for a common theme and shared moments. Promise only what attendees report.

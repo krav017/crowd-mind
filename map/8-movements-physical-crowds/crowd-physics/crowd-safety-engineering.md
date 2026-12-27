@@ -4,12 +4,13 @@ type: model-card
 title: Crowd safety engineering
 branch: 8
 grade: contested
-sources: [helbing-2005-self-organized-pedestrian, haghani-2023-swiss-cheese-crowd-safety, shiwakoti-2019-obstacle-near-exit, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, feliciani-2023-crowd-accident-trends, chattaraj-2009-fundamental-diagram-cultures, helbing-2007-crowd-disasters]
+sources: [helbing-2005-self-organized-pedestrian, haghani-2023-swiss-cheese-crowd-safety, shiwakoti-2019-obstacle-near-exit, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, feliciani-2023-crowd-accident-trends, chattaraj-2009-fundamental-diagram-cultures, helbing-2007-crowd-disasters, chowhan-2026-stampede-prevention-review, pretorius-2013-love-parade-modelling, zhao-2020-love-parade-simulation, gerlach-2021-loveparade-ursachen, ma-2013-crowd-quakes, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families]
 related: [crowd-density-and-flow, crowd-crush, panic-myth, collective-resilience, policing-legitimacy, agent-based-models, elaborated-social-identity-model, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [chowhan-2026-stampede-prevention-review, pretorius-2013-love-parade-modelling, zhao-2020-love-parade-simulation, gerlach-2021-loveparade-ursachen, ma-2013-crowd-quakes, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families], thin_lines_changed: 1, note: "the Feliciani line narrowed to gatherings that ended in an accident, as the note says"}
 glossary:
   Swiss cheese model: Safety as several imperfect layers, where an accident needs the holes in all layers to line up.
   egress route: The path people take to leave a space.
@@ -44,24 +45,28 @@ Crowd deaths can be reduced by changing venues, schedules and management instead
 ## Evidence
 - [[helbing-2005-self-organized-pedestrian]]: video experiments in corridors, at bottlenecks and at intersections, used to calibrate simulations. The paper proposes wider egress routes, obstacles to steady flow, zigzag layouts and use of the stripes that crossing streams form. Much of this rests on simulation.
 - [[helbing-2007-crowd-disasters]]: the Mina analysis fed changes to the organisation of the next Hajj, which the authors report passed safely. One season, reported by the advisers themselves, is not an outcome evaluation.
-- [[haghani-2023-swiss-cheese-crowd-safety]]: twenty researchers and practitioners set out five layers and a Vision Zero target. They state there is "no panacea solution to the crowd safety problem". No new data, no test of the model.
+- [[haghani-2023-swiss-cheese-crowd-safety]]: twenty researchers and practitioners set out five layers and a Vision Zero target. They state there is "no panacea solution to the crowd safety problem". No new data, no test of the model. No later test is in the library (searched: every note that links it, 2026-12-27).
+- [[chowhan-2026-stampede-prevention-review]]: the newest systematic review of prevention measures, searched to 2025. Only 13 studies qualified, none a randomized trial, and most outcomes were proxies such as density or evacuation time. Optimized management cut peak density by 30% to 40%, but only in simulations. Most of the reports it sought (366 of 391) could not be retrieved.
+- Replays of Duisburg 2010. Two modelling teams found management strategies that prevented the crush or cut casualties in the model ([[pretorius-2013-love-parade-modelling]], [[zhao-2020-love-parade-simulation]]). The second removed the police cordons and opened one more exit. The court expert's own simulation still formed a dangerous compression with the cordons gone ([[gerlach-2021-loveparade-ursachen]]).
+- [[ma-2013-crowd-quakes]]: crowd pressure worked as a warning sign in Duisburg video examined afterwards. No prospective test is in the library. See [[hypothesis-oscillation-onset-warning]].
 - [[hillsborough-independent-panel-2012-report]]: the archival record of 1989 lists failures at every level, from turnstiles to pens to the perimeter fence. Earlier crushing at the ground had shown the risk.
-- [[feliciani-2023-crowd-accident-trends]]: a press-based database for 1900 to 2019. Low- and middle-income countries are over-represented, and larger crowds did not carry higher risk per person. Both fit a design account. Both are correlations.
+- [[feliciani-2023-crowd-accident-trends]]: a press-based database for 1900 to 2019. Low- and middle-income countries are over-represented. Among gatherings that ended in an accident, larger crowds did not lose a larger share of people. Both fit a design account. Both are correlations, and the list says nothing about how often gatherings go wrong.
 - The ledger claim [[crowd-crushes-come-from-density-not-panic]] is graded contested. This card cannot grade higher.
 
 ## Best counter-evidence
-- [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications found that prevention rests on crowd management and venue design, and that the effectiveness of these has not been studied.
+- [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications found that prevention rests on crowd management and venue design, and that the effectiveness of these has not been studied. The 2026 review above found a few studies since, most of low quality.
 - [[shiwakoti-2019-obstacle-near-exit]]: the obstacle-before-exit idea began as a simulation prediction. The review finds large uncertainty about when it helps and little testing on people. Treat that fix as a hypothesis. A fair test would run matched groups through the same door with and without the obstacle, across several widths and levels of urgency, with outflow and contact pressure as preregistered outcomes.
 - [[chattaraj-2009-fundamental-diagram-cultures]]: speed and density curves differ between countries, and handbook values differ from measurements.
+- [[edelmann-2026-stadium-crushes]]: across 67 fatal stadium crushes, operational factors such as blocked exits predicted severity in some models and not in others. One author, low power.
 
 ## Rival explanations
-- Selection, not influence. Organisers who invest in engineering are also richer, better staffed and better regulated. Their safer record may come from those traits and not from any specific design.
+- Selection, not influence. Organisers who invest in engineering are also richer, better staffed and better regulated. Their safer record may come from those traits and not from any specific design. National income did not predict how deadly a stadium crush was in [[edelmann-2026-stadium-crushes]], but that sample holds only crushes that killed.
 - Independent people responding to the same signal. Calm crowds may be calm because the event, the weather and the schedule gave no reason to surge.
 - Regression to the mean. Measures are adopted after a disaster. The next years would likely look better with or without them.
 - Relationship, not hardware. Crowds that see staff and police as legitimate comply with direction. See [[policing-legitimacy]] and [[elaborated-social-identity-model]].
 
 ## Real example
-At Hillsborough stadium in 1989, fans entered through a tunnel into two central pens that were already full. There were too few turnstiles, no count of people per pen, and a fence at the front. 96 people died. Early accounts blamed the fans. The 2012 panel traced the deaths to the ground and its management. See [[sport-crowds]].
+At Hillsborough stadium in 1989, fans entered through a tunnel into two central pens that were already full. There were too few turnstiles, no count of people per pen, and a fence at the front. 96 people died. Early accounts blamed the fans. The 2012 panel traced the deaths to the ground and its management. Fresh inquests reached a finding of unlawful killing in 2016 ([[jones-2017-hillsborough-families]]). See [[sport-crowds]].
 
 ## How to use it
 - Events and retail launches: plan the queue before the promotion. Name the person who can stop entry. Rehearse the stop.
@@ -69,6 +74,7 @@ At Hillsborough stadium in 1989, fans entered through a tunnel into two central 
 - Trading: no direct use. Layered defence transfers to risk controls as analogy only.
 
 ## How it fails or backfires
+- A stop order nobody can hold is no stop. At Duisburg both entries were ordered shut at 15:53 and 15:55. They were reopened after 4 and 7 minutes under pressure from the waiting crowd. The fatal pile formed at 16:45 to 16:49 ([[gerlach-2021-loveparade-ursachen]]).
 - A barrier that orders a queue on a normal day becomes a trap on a bad one. The perimeter fence at Hillsborough is the case.
 - An obstacle near an exit may narrow it and add risk.
 - Stressing public preparedness can move blame from organisers to the crowd.

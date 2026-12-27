@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -92,6 +92,8 @@ review_r6sign_l5:
   - 'Key findings, Table 1 Panel B bullet heading: "Size of the average signal" narrowed to "Average stock return after a statement". The figures are unsigned stock-level returns, not a signed signal; numbers unchanged.'
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+librarian_twin_r1: {date: 2026-12-27, changed: "Map line: skill is now given as held by a majority of authors (56%), with the high-skill 13% as the minority that specialises and earns 61 basis points in a week against 6; written from the OpenAlex abstract opened today; deps line lists citing files"}
+skeptic_twin_r1: {date: 2026-12-27, checked: "git diff HEAD read, map line against the OpenAlex abstract and the open Cambridge PDF, both opened today: 56% skilled, 13% high-skill, 61 against 6 basis points as a one-week three-factor alpha. Mostly specialised holds: Table 4 Panel A, p. 3094, high-type share 0.41 above the median for industry specialisation and 0.006 below it. Deps line matches a grep. Fixed in place: the 61 and 6 basis points are now called an abnormal return, as in Key findings.", verdict: minor}
 ---
 ## Thesis
 Amateur stock writers on social media are not all noise. Just over half have real skill, a small top group earns sizable short-run returns, and skill goes with specialising in a firm or an industry.
@@ -137,7 +139,7 @@ Added 2026-12-20 from the full text (Table 1, p. 3089; pp. 3090, 3093-3095; Tabl
 - Fits the older finding in [[chen-2014-stock-opinions-social-media]], also on Seeking Alpha. Contrasts with [[kakhbod-2023-finfluencers]], where most influencer advice lost money.
 
 ## What it changes in the map
-Retail commentary holds skill, concentrated in a minority of specialists, on an edited platform before the meme era. Herding exists but does not make the crowd's expectations systematically wrong. Describes evidence; not advice.
+Retail commentary holds some skill, on one edited platform before the meme era. A majority of the authors (56%) show it. The minority is the high-skill type: 13% of authors, mostly specialised by firm and industry, whose calls earn an abnormal return of 61 basis points in a week against 6 for the other 87%. Herding exists but does not make the crowd's expectations systematically wrong. Describes evidence; not advice.
 
 ## Cards that depend on it
-None yet. Relevant to finfluencers, wisdom of crowds in markets, and the forum-fame frontier file.
+As of 2026-12-27 these files cite the note: card [[finfluencers]]; frontier files [[frontier-retail-investors-and-social-finance]], [[review]], [[hypothesis-finfluencer-audience-ignores-accuracy]], [[hypothesis-forum-fame-dilutes-signal]].

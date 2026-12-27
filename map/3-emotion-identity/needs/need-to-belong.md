@@ -9,8 +9,8 @@ related: [status-seeking, uncertainty-identity, significance-quest, arendt-mass-
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
-carryback_p8: {date: 2026-12-26, added: [sun-2023-mental-health-134-cohorts, mcadam-1993-social-ties-activism], thin_lines_changed: 0}
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-26, added: [sun-2023-mental-health-134-cohorts, mcadam-1993-social-ties-activism], thin_lines_changed: 0, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 2, changed: "McAdam 1986: accepted, the voter-registration purpose and shared values cut, none is in the abstract"}}
 glossary:
   ostracism: Being ignored or left out by others, with or without explanation.
   Cyberball: An online ball-tossing game in which programmed players stop throwing to the participant.
@@ -85,7 +85,7 @@ Grade: contested. Two independent meta-analyses exist, so the base is strong for
 
 ## Best counter-evidence
 - A meta-analysis of 192 exclusion studies found that rejected people end up emotionally flat, not distressed, and that their self-esteem equals that of neutral controls. Baumeister co-wrote it, so the limit comes from inside the camp. An independent meta-analysis of 88 experiments from the same year found the opposite, moderately lower mood and self-esteem after rejection; the dispute is recorded in the source note and is not settled. [[blackhart-2009-rejection-meta]]
-- Real joiners were not the lonely. Among accepted Freedom Summer applicants, those who went had more memberships and stronger ties to other volunteers than those who withdrew. [[mcadam-1986-high-risk-activism]] The author's later paper on the same applicant files calls earlier tie research imprecise and models a tie as something that supports or opposes the decision, not as mere contact. Its specific results were not read, and it shares the applicant pool, so the two count as one source. [[mcadam-1993-social-ties-activism]]
+- Real joiners were not the lonely. Among Freedom Summer applicants, those who went had more memberships and stronger ties to other volunteers than those who withdrew. [[mcadam-1986-high-risk-activism]] The author's later paper on the same applicant files calls earlier tie research imprecise and models a tie as something that supports or opposes the decision, not as mere contact. Its specific results were not read, and it shares the applicant pool, so the two count as one source. [[mcadam-1993-social-ties-activism]]
 - Mass isolation produced a small average rise in loneliness, and that result held across bias ratings, designs and the timing of the baseline. [[ernst-2022-loneliness-meta-analysis]] An earlier review found rises mainly where the baseline lay months or years before the pandemic, and stable or falling loneliness where it lay only days or weeks before. [[buecker-2021-loneliness-covid-review]]
 - The large Cyberball effect is measured mostly by self-report within minutes of the game. That leaves room for demand effects; the caution is the source note's, and the paper does not raise it. [[hartgerink-2015-cyberball-meta]]
 
@@ -97,7 +97,7 @@ Grade: contested. Two independent meta-analyses exist, so the base is strong for
 - Information. Friends carry news of the event. Ties predict joining because they inform, not because they comfort. See [[clustering-and-weak-ties]].
 
 ## Real example
-Freedom Summer, Mississippi, 1964. The project sent volunteers to register Black voters. Project files held applications from 720 people who went and 241 accepted applicants who withdrew. Both groups shared the movement's values. Those who went belonged to more organizations, had more past civil rights activity, and had stronger ties to other volunteers. Belonging worked as a pull through existing bonds, not as a push from isolation. [[mcadam-1986-high-risk-activism]]
+Freedom Summer, Mississippi, 1964. The project sent volunteers to Mississippi. The study compared the applications of 720 people who went with those of 241 who withdrew. Strong identification with the movement's values disposed people to take part, but the abstract names structure as what mainly separated the two groups. Those who went belonged to more organizations, had more past civil rights activity, and had stronger ties to other volunteers. Belonging worked as a pull through existing bonds, not as a push from isolation. [[mcadam-1986-high-risk-activism]]
 
 ## How to use it
 - Marketing: a community forms when members meet repeatedly and recognise each other. One launch event gives contact only. Build the repeat, and use real members, never invented ones.

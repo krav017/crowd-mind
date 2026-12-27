@@ -4,12 +4,12 @@ type: model-card
 title: Framing
 branch: 7
 grade: solid
-sources: [tversky-1981-framing-decisions, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, kahneman-1979-prospect-theory, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising]
+sources: [tversky-1981-framing-decisions, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, kahneman-1979-prospect-theory, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, ruggeri-2020-prospect-theory-replication, klein-2014-many-labs, wulff-2018-description-experience-meta, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, gal-2018-loss-of-loss-aversion]
 related: [prospect-theory, loss-aversion-model, heuristics-and-biases, agenda-setting, propaganda, collective-action-framing, source-credibility, inoculation-theory]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   equivalence framing: two wordings of logically identical outcomes, such as lives saved versus lives lost
   emphasis framing: two messages that stress different considerations about the same issue, such as free speech versus public safety
@@ -38,6 +38,7 @@ skeptic_cut_2026_12_19h:
     - "Evidence, meta-analysis bullet (138 experiments; medium, negligible, small) and Best counter-evidence, behaviour and publication-bias bullets: match the Amsalem note."
     - "Diagnostic question 4 and the rival explanation on demand effects are a question and a rival account, not statements about a source."
   grade_effect: "none. Status stays verified."
+carryback_p8: {date: 2026-12-27, added: [ruggeri-2020-prospect-theory-replication, klein-2014-many-labs, wulff-2018-description-experience-meta, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, gal-2018-loss-of-loss-aversion], thin_lines_changed: 0}
 ---
 ## Claim
 How an option or issue is described shifts stated preferences and attitudes, but the shift shrinks under competing frames and barely reaches behaviour.
@@ -61,15 +62,16 @@ Emphasis framing:
 - Small when opposing frames are both present, which is the normal state of a public debate.
 - Negligible for behaviour, as opposed to stated attitudes and emotions.
 - Quality of the frame matters more than repetition.
-- The classic choice problems are mostly hypothetical and chosen from description.
+- The classic choice problems are mostly hypothetical and chosen from description. People who learn the odds by trying choose differently from people who read them, across a large pool of studies ([[wulff-2018-description-experience-meta]]).
 
 ## Evidence
 - Founding experiments. Tversky and Kahneman gave respondents choice problems in two wordings with identical outcomes. Preferences shifted in a predictable direction and reversed for money and for lives lost ([[tversky-1981-framing-decisions]]). Sample sizes and percentages: not verified.
-- Underlying theory and replication. Prospect theory explains the shifts by reference dependence, and it reports that people answer the same choice differently when it is presented differently ([[kahneman-1979-prospect-theory]]). That note records a 2020 rerun of the original prospect theory items with 4,098 participants in 19 countries; 94% of the items replicated, though effects were somewhat weaker. That is not a direct rerun of the 1981 framing problems.
+- Underlying theory and replication. Prospect theory explains the shifts by reference dependence, and it reports that people answer the same choice differently when it is presented differently ([[kahneman-1979-prospect-theory]]). A 2020 rerun of the original prospect theory items with 4,098 participants in 19 countries replicated 94% of them, though effects were somewhat weaker ([[ruggeri-2020-prospect-theory-replication]]). That is not a direct rerun of the 1981 framing problems.
+- Multi-lab test. Gain and loss wording was one of 13 effects tested by the first Many Labs project. Ten replicated consistently, and the three that were weak or failed were other effects ([[klein-2014-many-labs]]). A later paper gives the framing result there as d = 0.60 (Steiger and Kühberger 2018, recorded in the tversky-1981 note; no source note of its own).
 - Meta-analysis of emphasis framing. A pooling of 138 political framing experiments found medium effects on attitudes and emotions, negligible effects on behaviour, and small effects in designs with competing frames ([[amsalem-2020-framing-meta-analysis]]). Numeric effect sizes: not verified.
 - Competition. Experiments on urban growth and on an extremist group's right to rally found that frame quality counts for more than repetition, and that competition changes a frame's influence without removing it ([[chong-2007-framing-competitive-democracies]]).
-- Persuasion bound. These two studies test persuasion in general, not framing. In United States general elections, real campaign contact moved candidate choice by about zero on average in a meta-analysis of 40 field experiments plus 9 new ones ([[kalla-2018-minimal-persuasive-effects]]). That result does not cover other kinds of contest. Across 59 survey experiments with 49 real advertisements from the 2016 United States presidential campaign and about 34,000 people, effects were small and did not vary much by message content ([[coppock-2020-political-advertising]]).
-- Grade. The first part of the claim, that description shifts stated preferences and attitudes, has three independent author teams behind it, one of them a meta-analysis, plus the bias-corrected reappraisal recorded in the Tversky note. That meets the rule for solid. The two limits are less secure. The competition limit rests on the Chong and Druckman experiments and on the meta-analysis, which probably pools them. The behaviour limit rests on the meta-analysis alone. The 1981 paper tests neither limit. The grade covers the claim as worded. "Framing controls public opinion" is not supported. No ledger claim exists yet.
+- Persuasion bound. These two studies test persuasion in general, not framing. In United States general elections, real campaign contact moved candidate choice by about zero on average in a meta-analysis of 40 field experiments plus 9 new ones ([[kalla-2018-minimal-persuasive-effects]]). That result does not cover other kinds of contest. Across 59 survey experiments with 49 real advertisements from the 2016 United States presidential campaign and about 34,000 people, effects were small and did not vary much by message content ([[coppock-2020-political-advertising]]). A 2026 test of 15 advertisements in a Canadian election agrees (Déry and colleagues, recorded in that note; no source note of its own).
+- Grade. The first part of the claim, that description shifts stated preferences and attitudes, has three independent author teams behind it, one of them a meta-analysis, plus the Many Labs replication of the wording effect and the bias-corrected reappraisal recorded in the Tversky note. That meets the rule for solid. The two limits are less secure. The competition limit rests on the Chong and Druckman experiments and on the meta-analysis, which probably pools them. The behaviour limit rests on the meta-analysis alone. The 1981 paper tests neither limit. The grade covers the claim as worded. "Framing controls public opinion" is not supported. No ledger claim exists yet.
 
 ## Best counter-evidence
 - Behaviour. The same meta-analysis that supports the card finds negligible effects on what people do.
@@ -77,6 +79,7 @@ Emphasis framing:
 - Circularity. Frame strength is set by pretest ratings, so "strong frames persuade" risks circularity.
 - Timing. The opened abstracts do not report how long framing effects last.
 - Heterogeneity. A bias-corrected reappraisal of risky-choice framing found a reliable effect (d = 0.52) whose size varies with the version of the task, so there is no single framing effect. See the replication section of [[tversky-1981-framing-decisions]].
+- Loss aversion, one common account of step 2, is disputed in size. One meta-analysis puts the mean coefficient at 1.955 ([[brown-2024-loss-aversion-meta-analysis]]); another, which refitted choice data, gives 1.31 ([[walasek-2024-loss-aversion-meta]]). A critique argues that losses do not outweigh gains as a general rule ([[gal-2018-loss-of-loss-aversion]]). The wording effect has been replicated directly, so it does not wait on that dispute. The explanation for it does.
 
 ## Rival explanations
 - Information, not framing. Emphasis frames often add facts or arguments. The audience may be updating on content.

@@ -4,12 +4,13 @@ type: model-card
 title: Crowd density and flow
 branch: 8
 grade: contested
-sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together, ma-2013-crowd-quakes]
+sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together, ma-2013-crowd-quakes, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, helbing-2000-escape-panic]
 related: [crowd-crush, crowd-safety-engineering, panic-myth, collective-resilience, agent-based-models, feedback-loops, pilgrimage-crowds, festival-crowds, sport-crowds, social-identity-model-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, helbing-2000-escape-panic], thin_lines_changed: 0, note: "red-team C2 minor finding fixed from the ma-2013 and chattaraj-2009 notes: luggage dropped, the counterflow sentence marked as an inference"}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the Mina bullet in Evidence changed, one source added. Compared with the ma-2013-crowd-quakes note (verified, typed replication; Thesis, Key findings, Replication and critique): video from just before the 2010 Love Parade disaster, a congested counterflow, turbulent features in velocities and flow field, crowd pressure as a warning indicator, a team with no author in common with the Mina study, and the dispute recorded from gu-2025 over periodic or turbulent motion. Two events and two teams is what the note supports; the dispute is stated. Grade contested unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   density: Number of people per square metre of floor.
@@ -51,21 +52,21 @@ As a crowd gets denser, each person walks slower, so the number of people a rout
 6. The loop feeds itself: less speed, less outflow, more density. See [[feedback-loops]].
 
 ## Boundary conditions
-- The relation is cleanest for one-way flow on a simple path. Counterflow, crossings and standing people change the curve.
-- The curve is not universal. Culture, body size, age, luggage and instructions all may shift it.
+- The relation is cleanest for one-way flow on a simple path. That counterflow, crossings and standing people change the curve is an inference. The nearest evidence is one event: a jammed counterflow with people standing still came just before the Duisburg crush ([[ma-2013-crowd-quakes]]).
+- The curve is not universal. Culture, body size, age and instructions may all shift it. The two-country comparison could not tell these apart ([[chattaraj-2009-fundamental-diagram-cultures]]).
 - At the highest densities contact forces move people, and the walking model stops applying.
 
 ## Evidence
 - History: [[fruin-1971-pedestrian-planning]] is the founding handbook of capacity design. Only its catalogue record was checked, so no figure from it is used.
 - [[seyfried-2005-fundamental-diagram]]: a laboratory experiment with people walking in single file. Speed was linear in the inverse of density. The single-file curve matched earlier curves for movement in a plane between 1 and 5 persons per square metre.
-- [[helbing-2007-crowd-disasters]]: video of the 2006 Mina disaster showed two sudden transitions, from smooth to stop-and-go flow and then to turbulent flow. A second team measured a second event: video taken just before the 2010 Love Parade disaster showed turbulent features in a jammed counterflow, and crowd pressure worked as a warning indicator ([[ma-2013-crowd-quakes]]). So the pattern rests on two events and two teams. Whether the Love Parade motion was turbulent or periodic is disputed (same note, Replication and critique).
+- [[helbing-2007-crowd-disasters]]: video of the 2006 Mina disaster showed two sudden transitions, from smooth to stop-and-go flow and then to turbulent flow. A second team measured a second event: video taken just before the 2010 Love Parade disaster showed turbulent features in a jammed counterflow, and crowd pressure worked as a warning indicator ([[ma-2013-crowd-quakes]]). The Mina team read Duisburg the same way ([[helbing-2012-love-parade]]), and witnesses there described falls and sideways waves ([[sieben-2023-love-parade-eyewitnesses]]). So the pattern rests on two events and two measuring teams. Whether the Love Parade motion was turbulent or periodic is disputed: [[gu-2025-collective-oscillations]] calls it periodic.
 - [[gu-2025-collective-oscillations]]: thousands of packed people at the San Fermin festival began to swing in large slow orbits with no leader. A different lab, and no emergency.
 - [[templeton-2018-walking-together]]: 280 tracked trajectories. A group primed to share an identity walked slower and closer together than an ordinary crowd.
 - No meta-analysis or large preregistered study is in the library. The related ledger claim, [[crowd-crushes-come-from-density-not-panic]], is graded contested. This card takes the same grade.
 
 ## Best counter-evidence
 - [[chattaraj-2009-fundamental-diagram-cultures]] repeated the single-file design in India. Speed there depended less on density than in the German data, and a statistical test confirmed the difference. Textbook and measured values also disagreed. The study shares an author with the original: the method replicated, the curve did not transfer.
-- [[haghani-2019-push-shove]]: 114 people left a room through doors 60 to 120 cm wide. Density behind the door reached 8 to 9 persons per square metre for short periods, and more rush still gave faster exit. This conflicts with [[garcimartin-2014-faster-is-slower]], where harder pushing by students slowed the exit, as the same group found again in [[pastor-2015-faster-is-slower]]. So no single density number marks the point where flow breaks down.
+- [[haghani-2019-push-shove]]: 114 people left a room through doors 60 to 120 cm wide. Density behind the door reached 8 to 9 persons per square metre for short periods, and more rush still gave faster exit. This conflicts with [[garcimartin-2014-faster-is-slower]], where harder pushing by students slowed the exit, as the same group found again in [[pastor-2015-faster-is-slower]]. The idea began as a simulation, [[helbing-2000-escape-panic]]. A Chinese team's test with mice at a corner exit found no clear slowing (recorded in the Pastor note; no source note). So no single density number marks the point where flow breaks down.
 
 ## Rival explanations
 - Independent people responding to the same signal. A slow crowd may be slow because everyone is watching the same stage, sign or closed gate. Density is then a result, not a cause.

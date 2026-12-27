@@ -9,8 +9,8 @@ related: [collective-resilience, panic-myth, collective-fear, self-categorizatio
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
-carryback_p8: {date: 2026-12-26, added: [elinder-2012-maritime-disasters], thin_lines_changed: 0}
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-26, added: [elinder-2012-maritime-disasters], thin_lines_changed: 0, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "seeing help is a predictor in a cross-sectional survey, not a driver; two phrases copied from abstracts reworded"}}
 glossary:
   common fate: The perception that the same outside event is happening to everyone present.
   emergent group: A group with no prior existence that forms during an event among people who were strangers.
@@ -32,7 +32,7 @@ When strangers see that the same threat or outcome is falling on all of them, th
 1. An outside event hits many people at once: a quake, a flood, an attack, a stalled train.
 2. People notice that it is happening to everyone present, not only to them. This is the sense of common fate.
 3. "Me" and "others" become "us" against the event. Strangers become a new group. [[drury-2018-emergency-identity]]
-4. Members expect support and give it. Seeing others help is a second driver. [[drury-2015-chile-earthquake]]
+4. Members expect support and give it. Seeing others help is a second predictor of helping, in a survey taken at one time point. [[drury-2015-chile-earthquake]]
 5. Expected support raises the sense that the group can act together.
 6. When the threat ends, or is no longer felt as common, the group weakens unless something renews it. [[ntontis-2020-emergent-groups]]
 
@@ -44,8 +44,8 @@ When strangers see that the same threat or outcome is falling on all of them, th
 - The evidence is from emergencies. Extending it to markets, brands or workplaces is an extrapolation.
 
 ## Evidence
-- Interviews with 21 survivors of 11 emergencies. Strong identifiers reported more solidarity and less selfish behaviour, and described the identity as arising from the threat. Qualitative. [[drury-2009-everyone-for-themselves]]
-- Survey of 1240 adults affected by the 2010 Chile earthquake. Disaster exposure predicted identification with other survivors, and that path ran through common fate. Identification was linked to giving emotional support. One time point, self-report. No effect sizes in the abstract. [[drury-2015-chile-earthquake]] The source note records an outside team's study of 1,006 people over 14 time points from March to August 2020: those who perceived more interdependence with others kept their stated willingness to cooperate steadier, while stated willingness fell overall. That is perceived shared fate and stated intent in a pandemic, not a new identity in a sudden disaster, and it has no source note.
+- Interviews: 21 people, drawn from 11 emergencies in all. Strong identifiers reported more solidarity and less selfish behaviour, and described the identity as arising from the threat. Qualitative. [[drury-2009-everyone-for-themselves]]
+- Survey after the 2010 earthquake in Chile: 1240 adults whom it had touched. Disaster exposure predicted identification with other survivors, and that path ran through common fate. Identification was linked to giving emotional support. One time point, self-report. No effect sizes in the abstract. [[drury-2015-chile-earthquake]] The source note records an outside team's study of 1,006 people over 14 time points from March to August 2020: those who perceived more interdependence with others kept their stated willingness to cooperate steadier, while stated willingness fell overall. That is perceived shared fate and stated intent in a pandemic, not a new identity in a sudden disaster, and it has no source note.
 - Interviews with 19 flooded residents of York, 15 months after the 2015 floods. Emergent groups declined when common fate was no longer felt. [[ntontis-2020-emergent-groups]]
 - Narrative review of the research programme, written by its lead author. [[drury-2018-emergency-identity]]
 - Independent support for cooperation under threat, not for the common-fate chain: a census of 179 groups in a fire that killed 100 people, and interviews with 32 survivors of the Bataclan attack. [[aguirre-2011-station-fire]] [[dezecache-2021-mass-shooting]]

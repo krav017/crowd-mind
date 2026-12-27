@@ -4,12 +4,13 @@ type: model-card
 title: Political opportunity
 branch: 8
 grade: contested
-sources: [eisinger-1973-conditions-protest, chenoweth-2017-structural-conditions, meyer-2004-protest-opportunities, chenoweth-2011-why-civil-resistance-works, kuran-1991-now-out-of-never]
+sources: [eisinger-1973-conditions-protest, chenoweth-2017-structural-conditions, meyer-2004-protest-opportunities, chenoweth-2011-why-civil-resistance-works, kuran-1991-now-out-of-never, anisin-2020-debunking-nonviolent-myths, lehoucq-2016-does-nonviolence-work, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, onursal-2026-arrests-delay-protest, kadivar-2018-unarmed-collective-violence, onken-2021-criticisms-civil-resistance]
 related: [resource-mobilization, collective-action-framing, networked-protest, preference-falsification, threshold-models, informational-cascades, policing-legitimacy, riot-escalation, forecasting-and-calibration]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [anisin-2020-debunking-nonviolent-myths, lehoucq-2016-does-nonviolence-work, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, onursal-2026-arrests-delay-protest, kadivar-2018-unarmed-collective-violence, onken-2021-criticisms-civil-resistance], thin_lines_changed: 0}
 glossary:
   political opportunity structure: The features of a political system that make protest more or less likely to be tolerated and to succeed.
   inverted-U relation: A pattern in which protest is highest at middle levels of openness and lower at both extremes.
@@ -45,12 +46,13 @@ Protest rises when the political system looks partly open to challenge, and it i
 - The same opening can raise turnout and lower policy gains, or the reverse. Outcome and actor must be named in advance.
 - People act on perceived openings. Perception can be wrong in both directions.
 - The modern test covers major national nonviolent uprisings only, not local protest.
+- Step 7 is not a rule. What repression does to the next protest differs by study: more protest after police violence in Chile in 2019 [[castro-2022-deterrence-or-defiance]]; more after mild force and less after severe force in five countries [[steinert-threlkeld-2021-state-protester-violence]]; a longer wait after arrests across 149 countries [[onursal-2026-arrests-delay-protest]]. All are observational. See [[policing-legitimacy]].
 
 ## Evidence
 
 - [[eisinger-1973-conditions-protest]]: 43 U.S. cities, 120 protest incidents coded from newspapers over six months in 1968. Number and intensity of protests fit a curvilinear model better than a linear one. One country, one period, a thin count.
 - [[chenoweth-2017-structural-conditions]]: four structural theories compared on the onset of major nonviolent uprisings, scored in and out of sample. The political opportunity model did best. Scores were not on the opened page.
-- [[chenoweth-2011-why-civil-resistance-works]]: campaigns from 1900 to 2006. The book argues that broad participation pulls officials and security forces away from a regime. This fits step 5 as a process inside a campaign. It is observational, and its coding is disputed.
+- [[chenoweth-2011-why-civil-resistance-works]]: campaigns from 1900 to 2006. The book argues that broad participation pulls officials and security forces away from a regime. This fits step 5 as a process inside a campaign. It is observational, and its coding is disputed. One recount that adds older and left-out cases gives 48% success to nonviolent campaigns, 61% to those with unarmed violence and 30% to fully violent ones [[anisin-2020-debunking-nonviolent-myths]]. A reply grants that the dataset may fairly be questioned and adds no new count [[onken-2021-criticisms-civil-resistance]]. A review essay adds that a regime's own choices push an opposition toward or away from arms, so the method is partly an effect of the setting [[lehoucq-2016-does-nonviolence-work]].
 
 No replication, meta-analysis or preregistered study is in the library. No ledger claim covers this model. Contested is the ceiling.
 
@@ -59,6 +61,8 @@ No replication, meta-analysis or preregistered study is in the library. No ledge
 - [[meyer-2004-protest-opportunities]]: a review from inside the tradition. Definitions of opportunity vary from study to study. Few studies tested the idea against rivals. Those tests gave mixed results.
 - [[chenoweth-2017-structural-conditions]]: forecasts for 2011 and 2012 were mixed for every model, including the best one. The authors conclude that agency deserves more weight than structure.
 - [[kuran-1991-now-out-of-never]]: the 1989 revolutions surprised everyone, dissidents included. If openings were visible in advance, they should not have.
+- [[opp-1993-dissident-groups-networks]]: in a survey of Leipzig residents about 1989, expected repression made no difference to who marched. Discontent weighted by a person's sense of political influence did. That goes against the cost half of step 1. The survey came a year later, after the regime had fallen.
+- [[cheng-2022-total-mobilization-from-below]]: Hong Kong, 2019. Turnout was massive although the authors saw no visible opening and few organizational resources. They analyse threat and emotion as the drivers. A threat can do the work the model gives to an opening. One case, studied through people who turned up.
 - The concept stretches. Almost any event can be called an opening after a protest succeeds. A claim that cannot fail explains little.
 
 ## Rival explanations
@@ -66,8 +70,8 @@ No replication, meta-analysis or preregistered study is in the library. No ledge
 1. **Independent people responding to the same signal.** A stolen election or a price rise angers many people at once. They protest for that reason, not because the system opened.
 2. **Selection, not influence.** Cities and countries with partly open systems differ in other ways: wealth, education, free press. Those traits may produce protest. Eisinger's design cannot separate them.
 3. **Resources.** Organizations and money grew at the same time as the opening. See [[resource-mobilization]].
-4. **Hidden preferences.** Opposition was already wide but concealed. A small event revealed it. Nothing in the structure changed. See [[preference-falsification]].
-5. **Reverse causation.** Protest forces the opening. Eisinger himself reads protest as a sign that a system is becoming more responsive.
+4. **Hidden preferences.** Opposition was already wide but concealed. A small event revealed it. Nothing in the structure changed. Direct measures of such hiding are mixed. See [[preference-falsification]].
+5. **Reverse causation.** Protest forces the opening. Eisinger himself reads protest as a sign that a system is becoming more responsive. In 103 non-democracies from 1990 to 2004, riots went with political liberalisation [[kadivar-2018-unarmed-collective-violence]]. The design is observational, so the order of cause stays open there too.
 
 ## Real example
 

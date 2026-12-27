@@ -13,17 +13,19 @@ unverified_reason:
 access: paywalled
 tier: bench
 evidence_type: primary-study
-independence_group: 
+independence_group: sias-institutional-demand
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
+librarian_twin_r1: {date: 2026-12-27, changed: "independence_group set to sias-institutional-demand, the label choi-2009 already carries, so the two count as one unit (Sias is an author of both; OpenAlex author lists opened today); the tie is stated in Replication and critique; deps line lists citing files"}
+skeptic_twin_r1: {date: 2026-12-27, checked: "git diff HEAD read. OpenAlex author lists of 10.1093/rfs/hhg035 (Sias) and 10.1016/j.jfineco.2008.12.009 (Choi, Sias) opened: one shared author, so the shared group label is right. The cross-quarter, whole-industry description matches the signed choi-2009 note. Unit counts run with the validator's functions on HEAD and on the working tree: card institutional-herding 14 to 13; claim institutional-herding-is-modest unchanged; no solid grade involved. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Institutions tend to buy the stocks that other institutions bought the quarter before, and to sell what they sold. The likeliest reason is that they read information from each other's trades.
@@ -43,9 +45,10 @@ The author measures the link between institutional demand for a stock in one qua
 - The result contrasts with the weak herding in [[lakonishok-1992-institutional-trading]] and [[wermers-1999-mutual-fund-herding]]. The difference is the measure: same-quarter clustering there, cross-quarter following here.
 - Correlated demand over time can also come from slow reaction to the same news or from similar mandates. The paper favours inference from trades; it cannot observe intent.
 - [[dasgupta-2011-trade-persistence]] builds on the persistence found here and links it to later return reversal.
+- [[choi-2009-industry-herding]] carries the cross-quarter method to whole industries. Sias is an author of both papers, so it is not a separate check. The two notes share one independence group and count as one unit.
 
 ## What it changes in the map
 How large institutional herding looks depends on how it is measured. With a dynamic measure it is clearly present. So a fair statement of the claim says the same-quarter effect is modest and the persistence is real.
 
 ## Cards that depend on it
-Institutional herding; herding measurement; momentum trading; informational cascades among professionals.
+As of 2026-12-27 these files cite the note: cards [[institutional-herding]], [[positioning-and-crowding]]; claim [[institutional-herding-is-modest]].

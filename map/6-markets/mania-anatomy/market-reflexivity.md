@@ -4,12 +4,13 @@ type: model-card
 title: Reflexivity in markets
 branch: 6
 grade: contested
-sources: [soros-1987-alchemy-finance, hommes-2013-reflexivity-expectations-feedback, heemeijer-2009-expectations-feedback, bond-2012-real-effects-financial-markets, delong-1990-positive-feedback-trading, brunnermeier-2004-hedge-funds-bubble, notturno-2013-soros-popper, fama-2014-two-pillars]
+sources: [soros-1987-alchemy-finance, hommes-2013-reflexivity-expectations-feedback, heemeijer-2009-expectations-feedback, bond-2012-real-effects-financial-markets, delong-1990-positive-feedback-trading, brunnermeier-2004-hedge-funds-bubble, notturno-2013-soros-popper, fama-2014-two-pillars, cross-2013-reflections-soros, griffin-2011-tech-bubble, greenwood-2019-bubbles-for-fama]
 related: [reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, noise-traders, limits-to-arbitrage, informational-cascades, threshold-models, positioning-and-crowding, forced-selling, meme-stocks]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [cross-2013-reflections-soros, griffin-2011-tech-bubble, greenwood-2019-bubbles-for-fama], thin_lines_changed: 1}
 glossary:
   expectations feedback: A market where the realised price depends on what participants forecast the price to be.
   positive feedback: A loop in which a higher expected price produces a higher realised price.
@@ -49,14 +50,15 @@ This card applies the general [[reflexivity]] loop to prices. Steps 1 to 4 are t
 - [[soros-1987-alchemy-finance]]: the founding statement. A practitioner's book with cases and a trading diary. No formal model, no statistics.
 - [[heemeijer-2009-expectations-feedback]]: laboratory markets where the price is computed from participants' forecasts. Positive feedback made large fluctuations likely. Negative feedback did not. Effect sizes not verified.
 - [[hommes-2013-reflexivity-expectations-feedback]]: a review that restates reflexivity as expectations feedback. Its source note records a later experiment from the same laboratory (Bao and colleagues, 2019) with markets of 21 to 32 people, where large bubbles formed in six of seven markets.
+- [[cross-2013-reflections-soros]]: a friendly critique from the same journal issue. It restates the loop as learning by agents with limited information. In simulations that learning drives prices far from equilibrium. No field data.
 - [[bond-2012-real-effects-financial-markets]]: a mainstream review. Prices feed back into real decisions because decision makers learn from them. This supports the two-way link, through rational learning and not bias.
 - [[delong-1990-positive-feedback-trading]]: a model, not data. Rational speculators can profit by buying ahead of trend-followers, which destabilises prices.
-- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the technology bubble and cut positions before the falls. One episode.
+- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the technology bubble and cut positions before the falls. A separate team with separate data agrees that hedge funds were the most aggressive buyers and that broad institutional selling came with the turn ([[griffin-2011-tech-bubble]]). Two teams, one episode.
 
-Grade: contested. The two-way link has mainstream support: a review in academic finance treats feedback from prices to real decisions as established theory with some empirical backing ([[bond-2012-real-effects-financial-markets]]). Only its abstract was read. The boom-bust claim rests on one laboratory group, one model and one field episode. The library holds no independent replication and no meta-analysis. No ledger claim covers reflexivity itself; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
+Grade: contested. The two-way link has mainstream support: a review in academic finance treats feedback from prices to real decisions as established theory with some empirical backing ([[bond-2012-real-effects-financial-markets]]). Only its abstract was read. The boom-bust claim rests on one laboratory group, one model and one field episode. The library holds no independent replication and no meta-analysis. The nearest outside support is a price-setting experiment from another laboratory, logged in the heemeijer-2009 note (Fehr and Tyran 2008, no note of its own): prices adjusted slowly when actions reinforced each other and fast when they offset each other. It is a different task, not a repeat. No ledger claim covers reflexivity itself; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
 
 ## Best counter-evidence
-- [[fama-2014-two-pillars]]: no reliable evidence that large price declines can be predicted.
+- [[fama-2014-two-pillars]]: Fama's position in 2014 was that nobody had shown large price declines to be predictable. [[greenwood-2019-bubbles-for-fama]] tested it and split the verdict. After sharp industry run-ups average returns are not low, but a crash is substantially more likely. A 2026 working paper logged in that note (abstract opened 2026-12-27) says it repeats those findings on older data, yet it concludes that booms do not reliably predict crashes, only higher volatility. The question is open.
 - Feedback does not imply mispricing. In the models reviewed by [[bond-2012-real-effects-financial-markets]], prices can move fundamentals and still be efficient.
 - Laboratory stakes are small, horizons are short, and participants forecast without trading. Field relevance is argued, not shown.
 - [[notturno-2013-soros-popper]]: a sympathetic Popper scholar accepts that reflexivity matters but rejects the claim that it is special to social science or needs its own method. This attacks the philosophy and leaves the loop standing.

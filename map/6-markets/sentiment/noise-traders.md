@@ -4,12 +4,12 @@ type: model-card
 title: Noise traders
 branch: 6
 grade: contested
-sources: [black-1986-noise, delong-1990-noise-trader-risk, lee-1991-closed-end-fund-puzzle, tetlock-2007-media-sentiment, barber-2009-retail-trades-move-markets, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, ardia-2025-revisiting-retail-order-imbalance]
+sources: [black-1986-noise, delong-1990-noise-trader-risk, lee-1991-closed-end-fund-puzzle, tetlock-2007-media-sentiment, barber-2009-retail-trades-move-markets, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, ardia-2025-revisiting-retail-order-imbalance, baker-2006-investor-sentiment, leong-2025-sentiment-replication, gric-2023-sentiment-meta-analysis, barber-2022-attention-induced-trading, sibley-2016-information-content-sentiment, jones-2025-retail-trading-china]
 related: [limits-to-arbitrage, sentiment-measures, retail-herding, attention-driven-trading, institutional-herding, market-reflexivity, feedback-loops, wisdom-of-crowds, meme-stocks, heuristics-and-biases]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two Evidence and counter-evidence bullets changed, one source added. Barber 2009 bullet compared with the Key findings of the barber-2009-retail-trades-move-markets note (verified): stocks heavily bought in small trades did 4.4 percentage points worse over the following year than stocks heavily sold; figure, horizon and direction unchanged. Boehmer bullet compared with the Key findings of the ardia-2025-revisiting-retail-order-imbalance note (verified, typed replication, abstracts only): 2016 to 2021 rerun, much weaker signal under the original method, none for weekly large-cap returns, long-short sort no longer profitable, quote-midpoint method backing the original results more strongly, gap traced mostly to wider bid-ask spreads. Same sentences as the twin in retail-herding; no size stated. Grade labels beside links equal the linked grades (validate.py: no label warning). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   noise: Small events and beliefs that people trade on as if they were information about value.
@@ -43,6 +43,7 @@ theorist_fix_p8:
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - ardia-2025-revisiting-retail-order-imbalance
+carryback_p8: {date: 2026-12-27, added: [baker-2006-investor-sentiment, leong-2025-sentiment-replication, gric-2023-sentiment-meta-analysis, barber-2022-attention-induced-trading, sibley-2016-information-content-sentiment, jones-2025-retail-trading-china], thin_lines_changed: 2, note: "Red-team round 1 (C2 item 3) applied from the source notes: the absence of pooled or repeated evidence is corrected, and step 7 is softened."}
 ---
 ## Claim
 Traders who act on beliefs that are not information move prices, and because nobody can predict how their beliefs will shift, they create a risk that keeps informed traders from fully correcting the error.
@@ -66,18 +67,21 @@ Traders who act on beliefs that are not information move prices, and because nob
 - [[black-1986-noise]]: an essay with no data and no formal model. It argues that noise makes trading possible and makes prices somewhat wrong. Black's summary of the testing problem: "We are forced to act largely in the dark."
 - [[delong-1990-noise-trader-risk]]: the formal model. One risky asset, noise traders with random wrong beliefs, informed traders with short horizons. Prices can sit far from value even when fundamentals are certain. Model outcomes, not measurements.
 - [[lee-1991-closed-end-fund-puzzle]]: the first data test. Three predictions hold: fund discounts move together, new funds start when discounts are small, and discounts narrow when small stocks do well. The paper shares an author with the model, so it is not an independent test.
-- [[tetlock-2007-media-sentiment]]: high pessimism in one newspaper column predicts a market price drop that then reverses. Unusually high or unusually low pessimism predicts heavy trading. One column, the whole market, effects over days.
+- [[tetlock-2007-media-sentiment]]: high pessimism in one newspaper column predicts a market price drop that then reverses. Unusually high or unusually low pessimism predicts heavy trading. One column, the whole market, effects over days. The note records an independent extension without a source note (Garcia, Journal of Finance, 2013): two New York Times columns, 1905 to 2005, where the tone predicts returns mainly in recessions.
+- [[baker-2006-investor-sentiment]]: after high market-wide sentiment, stocks that are hard to value and hard to arbitrage go on to lag; after low sentiment they lead. An outside team repeated the result in the original years and in 2002 to 2023, with signs that drift over time ([[leong-2025-sentiment-replication]]).
+- [[gric-2023-sentiment-meta-analysis]]: 30 studies of survey sentiment, 1,311 estimates. After correction for publication bias, higher sentiment is still followed by lower returns, but by less than the typical paper reports. The effect is stronger for individual investors than for large institutions.
 - [[barber-2009-retail-trades-move-markets]]: over the next year, the stocks individuals bought heavily earned 4.4 percentage points less than the stocks they sold heavily.
-- [[barber-2024-resolving-paradox]]: among stocks with heavy retail trading, a long-short strategy on retail order imbalance earned -14.8% a year. Same lab as the 2009 paper.
+- [[barber-2024-resolving-paradox]]: among stocks with heavy retail trading, a long-short strategy on retail order imbalance earned -14.8% a year. Same lab as the 2009 paper. In another study by that lab, each day's most-bought Robinhood stocks had an average abnormal return of -4.7% over 20 days ([[barber-2022-attention-induced-trading]]).
 
-Grade: contested. The founding sources are an essay and a model. The data tests are primary studies, several from connected teams. The library holds no replication or meta-analysis of the model. The ledger claims [[limits-to-arbitrage-let-mispricing-persist]] and [[investor-sentiment-predicts-returns]] are both graded contested.
+Grade: contested. The founding sources are an essay and a model. Many of the data tests come from connected teams. The library holds one meta-analysis and one replication of the return pattern the model leads one to expect, and one replication of a retail-flow result, which weakened it ([[ardia-2025-revisiting-retail-order-imbalance]]). None of them tests the model's own mechanism, the risk that keeps informed traders out. The ledger claims [[limits-to-arbitrage-let-mispricing-persist]] and [[investor-sentiment-predicts-returns]] are both graded contested.
 
 ## Best counter-evidence
+- [[sibley-2016-information-content-sentiment]]: about 63% of the variation in the best-known sentiment index follows business-cycle and risk variables, and that part does the predicting. On this reading the pattern shows economic conditions, not mistaken beliefs. No held study settles it.
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news. That is information, not noise.
 - [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only). The later period brought two more results. A long-short portfolio built on past imbalance stopped paying. And the two flagging methods disagreed: the quote-midpoint method backed the original results more strongly than the original rule did, a gap the authors trace mostly to wider bid-ask spreads in those years (same note; published abstract).
 - [[barber-2024-resolving-paradox]] cuts both ways. In stocks without heavy retail trading the same strategy earned 6.6% a year. Retail flow is noise in some stocks and signal in others.
 - [[barber-2009-retail-trades-move-markets]] cuts both ways too. Over one week the sign flips: stocks heavily bought earn strong returns the next week.
-- Mechanism step 7 is a model result with no data test in the library. [[delong-1990-noise-trader-risk]] records the older objection that mistaken traders lose money and drop out. A later model, described in that note, separates the two questions: such traders can still move prices after losing almost all their wealth.
+- Mechanism step 7 is a model result with no direct data test in the library, and the nearest data point against it. In complete Chinese account records, small retail accounts lose through poor stock picks and costs ([[jones-2025-retail-trading-china]]). The Barber studies above find low returns on the stocks individuals crowd into. [[delong-1990-noise-trader-risk]] records the older objection that mistaken traders lose money and drop out. A later model, described in that note, separates the two questions: such traders can still move prices after losing almost all their wealth.
 - A direct challenge to the closed-end fund test exists (Chen, Kan and Miller 1993). Its argument could not be read, so it is not summarised. A second critique, recorded in [[lee-1991-closed-end-fund-puzzle]], found no evidence that changes in the discount are an important factor in stock returns.
 
 ## Rival explanations
@@ -94,7 +98,7 @@ Closed-end funds in the United States, as studied in [[lee-1991-closed-end-fund-
 
 ## How it fails or backfires
 - Calling every trader you disagree with a noise trader. The label explains any price after the fact.
-- Assuming retail equals noise. The pooled evidence says otherwise.
+- Assuming retail equals noise. The pooled evidence says otherwise, and in China large retail accounts trade in the right direction while small ones do not ([[jones-2025-retail-trading-china]]).
 - Betting against noise with a short horizon. The model's own result is that noise can deepen first.
 
 ## Diagnostic questions

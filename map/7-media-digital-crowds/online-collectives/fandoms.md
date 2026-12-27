@@ -4,12 +4,12 @@ type: model-card
 title: Fandoms
 branch: 7
 grade: contested
-sources: [cialdini-1976-basking-reflected-glory, kwon-2022-team-identification-meta-analysis, sigelman-1986-birg-replication, tajfel-1979-intergroup-conflict, tukachinsky-2020-parasocial-meta-analysis, swann-2009-identity-fusion]
+sources: [cialdini-1976-basking-reflected-glory, kwon-2022-team-identification-meta-analysis, sigelman-1986-birg-replication, tajfel-1979-intergroup-conflict, tukachinsky-2020-parasocial-meta-analysis, swann-2009-identity-fusion, balliet-2014-ingroup-favoritism-meta, varmann-2023-fusion-meta, newson-2018-football-warriors, klein-2024-fusion-outgroup-trust]
 related: [social-identity-theory, ingroup-and-outgroup, parasocial-bonds, identity-fusion, sport-crowds, need-to-belong, status-seeking, collective-effervescence, pile-ons, meme-stocks]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   fandom: a standing group of people who define part of themselves by shared attachment to a team, artist, show or brand
   basking in reflected glory: showing one's tie to a group more after the group wins
@@ -23,6 +23,8 @@ review:
     - "Fix: the weak-bias-under-mere-labels point was attributed to the 1979 theory chapter; it comes from the later meta-analysis recorded in that note. Attribution corrected."
     - "Fix: removed 'the students were the same people each week', which no opened page supports."
     - "OpenAlex search found no direct or preregistered replication of the football studies. The Kwon note now records an independent 2023 meta-analysis with larger estimates; it has no source note, so the card does not cite it."
+redteam_fix_r1: {date: 2026-12-27, changed: "Fusion in football fans added from newson-2018; the political sign tests restated from the sigelman-1986 note as it stands today (one null, later positive studies by two teams); fusion meta-analysis added (work/redteam-r1-C2.md, unit 6; work/r1-resign-results.md, A4)."}
+carryback_p8: {date: 2026-12-27, added: [balliet-2014-ingroup-favoritism-meta, varmann-2023-fusion-meta, newson-2018-football-warriors, klein-2024-fusion-outgroup-trust], thin_lines_changed: 1}
 ---
 ## Claim
 A fandom is a social identity built around a shared object, and the strength of that identity predicts how much fans display membership and how much time and money they say they will spend.
@@ -34,27 +36,27 @@ A fandom is a social identity built around a shared object, and the strength of 
 4. Fans show membership with shirts, colours, slang and purchases. Display rises after wins, when membership pays most in status ([[status-seeking]]).
 5. Fans compare their group with rival groups and look for a favourable difference ([[ingroup-and-outgroup]]).
 6. A bond with the central figure ([[parasocial-bonds]]) and with other fans ([[need-to-belong]]) holds the group together between events.
-7. A small share may feel fused with the group ([[identity-fusion]]). This step is an extension and is untested in fandoms.
+7. Some fans feel fused with the group ([[identity-fusion]]). This has been measured in football fans only. Outside sport the step is an extension.
 
 ## Boundary conditions
 - The verified evidence is sport only. Music, gaming, celebrity and brand fandoms are not covered by any verified note in the library.
-- Display after wins was seen for cheap, reversible signals such as clothing and pronouns. It did not appear for political yard signs.
+- Display after wins was seen for cheap, reversible signals such as clothing and pronouns. Outside sport it has been tested on political signs, with one null and later positive results. See Best counter-evidence.
 - The pooled link is to stated intentions. Intentions overstate behaviour.
-- Mere labels produce weak bias. In-group favouritism is larger when members depend on each other (a later meta-analysis recorded in the note for [[tajfel-1979-intergroup-conflict]]; it is not about fans).
+- Mere labels produce weak bias. In-group favouritism in cooperation is larger when members depend on each other (d = 0.42) than when they do not (d = 0.19) ([[balliet-2014-ingroup-favoritism-meta]]; not about fans).
 
 ## Evidence
 - Founding field studies. Three field experiments with university students and their school's football team. More students wore school clothing after a win than after a non-win. Students said "we" more when describing a win. The effect was strongest after a threat to the student's public image ([[cialdini-1976-basking-reflected-glory]]). Sample sizes and effect sizes: not verified.
-- Pooled modern evidence. A random-effects meta-analysis found a pooled effect of team identification of 0.39 on intention to attend games (13 studies) and 0.42 on intention to buy licensed goods (9 studies) ([[kwon-2022-team-identification-meta-analysis]]). The underlying studies are mostly cross-sectional surveys.
+- Pooled modern evidence. A random-effects meta-analysis found a pooled effect of team identification of 0.39 on intention to attend games (13 studies) and 0.42 on intention to buy licensed goods (9 studies) ([[kwon-2022-team-identification-meta-analysis]]). The underlying studies are mostly cross-sectional surveys. An outside team later pooled 52 studies with 43,608 participants and reported r = .47 for attendance and r = .49 for merchandise (Lee, Lee and Kang 2023, recorded in the same note; no source note of its own). The direction holds. The size moves between pools.
 - Theory. Part of self-image comes from group membership, and people seek a positive comparison for their group ([[tajfel-1979-intergroup-conflict]]).
 - The bond with the figure. A meta-analysis of 120 studies found that parasocial bonds go with identification and persuasion ([[tukachinsky-2020-parasocial-meta-analysis]]).
-- Fusion. Fused people state more willingness for extreme acts for their group ([[swann-2009-identity-fusion]]). The samples were not fans and the outcome was a questionnaire.
+- Fusion. Fused people state more willingness for extreme acts for their group ([[swann-2009-identity-fusion]], a questionnaire outcome). Across 90 studies the link is strong but varies widely, and its edge over plain identification shows up mainly in published work ([[varmann-2023-fusion-meta]]). In fans: among 465 Brazilian football supporters, fusion with the fan group together with a standing threat from rivals went with self-reported violence ([[newson-2018-football-warriors]]). Another set of five studies, football teams among the groups measured, tied fusion to more trust in outsiders ([[klein-2024-fusion-outgroup-trust]]). All of this is correlational.
 
 ## Best counter-evidence
-- A conceptual replication outside sport failed. Supporters of winning candidates did not keep yard signs up longer than supporters of losers ([[sigelman-1986-birg-replication]]). Display after wins is not automatic across domains.
+- The first test outside sport failed. Supporters of winning candidates did not keep yard signs up longer than supporters of losers ([[sigelman-1986-birg-replication]]). Later political tests, recorded in that note, found the effect: two field studies in Flanders by one team, and one of home signs after the 2008 United States presidential election by another. None has a source note yet. A 2014 paper suggests the null arose because the contests were for low-profile offices, which is an explanation after the fact. Display after wins needs a result the public cares about; it is not shown to be automatic.
 - No large preregistered direct replication of the football studies was found by the librarian.
-- The meta-analysis pools are small and measure intentions, with shared method variance. Cause cannot be read off.
+- The meta-analysis cited here has small pools and measures intentions, with shared method variance. Cause cannot be read off.
 - The ledger grades [[parasocial-crowds-synchronize-like-physical-ones]] as hypothesis. Claims that online fandoms act like stadium crowds have no direct support.
-- Grade: contested. One founding study, one failed conceptual replication, one meta-analysis of intentions in one domain.
+- Grade: contested. One founding study, political tests that mostly support it but rest on abstracts without source notes, and one noted meta-analysis of intentions in one domain.
 
 ## Rival explanations
 - Selection, not influence. People who already spend heavily on a team call themselves strong fans. Identity may follow spending.

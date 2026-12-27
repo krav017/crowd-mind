@@ -4,12 +4,13 @@ type: model-card
 title: Analyst herding
 branch: 6
 grade: contested
-sources: [trueman-1994-analyst-forecasts-herding, hong-2000-analysts-career-concerns, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, clement-2005-analyst-herding, bernhardt-2006-who-herds, chen-2006-analysts-weighting, kim-2023-do-analysts-herd]
+sources: [trueman-1994-analyst-forecasts-herding, hong-2000-analysts-career-concerns, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, clement-2005-analyst-herding, bernhardt-2006-who-herds, chen-2006-analysts-weighting, kim-2023-do-analysts-herd, roider-2016-reputational-herding-lab, scharfstein-1990-herd-behavior-investment, chevalier-1999-career-concerns-fund-managers, sec-2003-global-research-settlement]
 related: [reputational-herding, informational-cascades, institutional-herding, source-credibility, informational-conformity, wisdom-of-crowds, forecasting-and-calibration, status-seeking, prestige-bias]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [roider-2016-reputational-herding-lab, scharfstein-1990-herd-behavior-investment, chevalier-1999-career-concerns-fund-managers, sec-2003-global-research-settlement], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Clement bullet, the accuracy sentence). Compared with the Key findings of the clement-2005-analyst-herding note (verified): bold forecasts land closer to actual earnings than herding forecasts; the card says herding forecasts are less accurate than bold ones, the same comparison, with no size (the note holds none). Grade labels beside links equal the linked grades (validate.py: no label warning). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   consensus forecast: The average of the outstanding analyst forecasts for a firm.
@@ -54,20 +55,20 @@ Sell-side analysts pull their stock recommendations toward what other analysts h
 - Does not hold on average for earnings forecasts, where the measured bias runs away from consensus, at least on the favourable side.
 - In recommendations it is stronger at larger brokerages, on stocks where recommendations are less dispersed, and among analysts who revise rarely.
 - In earnings forecasts, less experienced analysts sit closer to the consensus.
-- The motive is not identified. Career risk and ability predict the same tenure pattern.
+- The motive is not identified. Career risk and ability predict the same tenure pattern. The one laboratory market that compared settings with and without a reputational motive found that the motive added little herding ([[roider-2016-reputational-herding-lab]]; one unreplicated study). A 2025 field comparison logged in that note, award-winning analysts against runners-up, points the other way. Its author reads it as fitting a reputational motive, because higher reputation went with less herding.
 
 ## Evidence
-- [[trueman-1994-analyst-forecasts-herding]]: theory, no data. Analysts publish forecasts closer to prior expectations and to earlier forecasts than their information warrants.
+- [[trueman-1994-analyst-forecasts-herding]]: theory, no data. Analysts publish forecasts closer to prior expectations and to earlier forecasts than their information warrants. It applies to analysts the reputation model of [[scharfstein-1990-herd-behavior-investment]], also theory only.
 - [[welch-2000-herding-security-analysts]]: sequences of recommendations. One analyst's call pulls the next two the same way. The consensus pulls no harder when it later proves right, which points to imitation on thin information.
 - [[jegadeesh-2010-do-analysts-herd]]: a different team and method. Prices react more to recommendations that move away from the consensus than toward it.
-- [[hong-2000-analysts-career-concerns]]: analysts with longer tenure forecast earlier and deviate more from the consensus.
+- [[hong-2000-analysts-career-concerns]]: analysts with longer tenure forecast earlier and deviate more from the consensus. Mutual fund managers show a like pattern by age: younger ones lose the job more readily after poor results and hold more conventional portfolios ([[chevalier-1999-career-concerns-fund-managers]]). That is a parallel from another profession, not a replication.
 - [[clement-2005-analyst-herding]]: bold forecasts are more likely from analysts with experience, good past accuracy and large employers. Forecasts that herd are less accurate than bold ones.
-- [[kim-2023-do-analysts-herd]]: brokerage mergers change how many analysts cover a firm. The change in dispersion fits a strategic incentive to herd in earnings forecasts. A recent, little-cited paper with no replication. Hold loosely.
+- [[kim-2023-do-analysts-herd]]: brokerage mergers change how many analysts cover a firm. The change in dispersion fits a strategic incentive to herd in earnings forecasts. This opposes the two anti-herding tests below, on the same task and with another method. It identifies an incentive to herd, not a career motive. A recent, little-cited paper with no replication. Hold loosely.
 
 No effect sizes were read in any of these notes, so none is given. Grade: contested. Recommendation herding has two independent supports but no replication or meta-analysis, and the two tasks point in opposite directions. The ledger claim [[analysts-herd-for-career-reasons]] is contested.
 
 ## Best counter-evidence
-- [[bernhardt-2006-who-herds]]: a test built to allow for shared information and common earnings shocks. Analysts overshoot the consensus in the direction of their private information. The authors call the bias large and strategic. The note rests on the 2002 working paper abstract, not the journal text.
+- [[bernhardt-2006-who-herds]]: a test built to allow for shared information and common earnings shocks. Analysts overshoot the consensus in the direction of their private information. The authors call the bias large and strategic. The note rests on the 2002 working paper abstract, not the journal text. It also logs two later papers that apply the test to exchange-rate and housing-starts forecasts; both report anti-herding.
 - [[chen-2006-analysts-weighting]]: a different team. Analysts overweight private information on average. The pattern is one-sided: when the forecast is less favourable than consensus they overweight less and may underweight.
 - Brokerage size goes with more herding in recommendations and with more boldness in earnings forecasts. A single career story does not predict both.
 
@@ -75,7 +76,7 @@ No effect sizes were read in any of these notes, so none is given. Grade: contes
 - Independent people responding to the same signal. Analysts covering one firm read the same filings, attend the same calls and hear the same management guidance. Clustered forecasts follow without any imitation. The Bernhardt test exists because simple distance-from-consensus measures cannot rule this out.
 - Selection, not influence. Analysts who deviate and fail may leave the profession. Survivors with long tenure then look bolder, and juniors look timid, with no change in any individual's behaviour.
 - Ability. Experienced, accurate analysts have better information, so they move first and further.
-- Optimism incentives. Holding back unfavourable forecasts protects access to management and banking business. That looks like herding on the downside only.
+- Optimism incentives. Holding back unfavourable forecasts protects access to management and banking business. That looks like herding on the downside only. In 2003 ten large firms settled charges that banking interests had swayed their stock research, without admitting or denying them ([[sec-2003-global-research-settlement]]).
 
 ## Real example
 The brokerage-merger setting in [[kim-2023-do-analysts-herd]]. When two brokerage houses merge, firms covered by both lose a forecaster for reasons unrelated to the firm. The authors track how the spread of I/B/E/S earnings forecasts shifts afterwards and read the shift as evidence of an incentive to herd.
@@ -88,7 +89,7 @@ The brokerage-merger setting in [[kim-2023-do-analysts-herd]]. When two brokerag
 ## How it fails or backfires
 - Applying the recommendation result to earnings forecasts gets the sign wrong.
 - Treating every bold call as informed. Some overshooting is strategic attention-seeking.
-- Assuming the career motive. No study here observes it directly.
+- Assuming the career motive. No field study with a note here observes it directly, and the laboratory test above saw little of it.
 
 ## Diagnostic questions
 1. Is the output a recommendation or an earnings number?

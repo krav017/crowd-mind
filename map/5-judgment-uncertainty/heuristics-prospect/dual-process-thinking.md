@@ -4,11 +4,11 @@ type: model-card
 title: "Dual-process thinking"
 branch: 5
 grade: contested
-sources: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow, melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation]
+sources: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow, melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation, kahneman-2017-priming-comment, carpenter-2014-elm-argument-quality-meta]
 related: [heuristics-and-biases, affect-heuristic, prospect-theory, elaboration-likelihood-model, epistemic-vigilance, misinformation-spread, attention-economy, emotional-contagion-appraisal, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed. (1) Evidence, grade paragraph: the stale no-ledger-claim line now links two-systems-fast-and-slow; that claim read today: grade contested, supporting evans-2013 and kahneman-2011, opposing melnikoff-2018 and bouwmeester-2017, the same four sources as this card. (2) Best counter-evidence, Bouwmeester bullet: compared with the Key findings of the bouwmeester-2017 note (verified): 21 preregistered replications, -0.37 against 8.6 percentage points, the authors read the results as time pressure not causing a change in cooperation; numbers and hedge unchanged. Fixed in place, wording only: the clause saying the claim file is a draft awaiting its countersign was cut, because the librarian countersigned the claim today (status verified); the grade label beside the link is unchanged. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 review:
   verdict: pass
@@ -18,7 +18,8 @@ review:
     - "re-fetched abstracts of evans-2013 and bouwmeester-2017 on Crossref and melnikoff-2018 on PubMed; 21 replications, -0.37, 8.6, 65.9%, 10.37 and 15.31 match"
     - "fix: the flat sentence that time pressure had no causal effect now carries the authors' own wording, and the Rand 2016 meta-analysis (opened by the skeptic) is stated as the counter-weight"
     - "request to the ledger: open a claim for dual-process theory"
-last_checked: 2026-12-26
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [kahneman-2017-priming-comment, carpenter-2014-elm-argument-quality-meta], thin_lines_changed: 2}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist
@@ -57,14 +58,15 @@ Only steps 1 to 3 belong to the defended academic form in [[evans-2013-dual-proc
 
 ## Evidence
 - [[evans-2013-dual-process-theories]]: a theoretical review that sorts criticisms into five lines and answers each. It claims support from cognitive science for the two-type distinction. No new data; no numbers in the record.
-- [[kahneman-2011-thinking-fast-slow]]: the popular statement. A book, not opened in full; its priming chapter rests on studies the author later conceded were underpowered.
+- [[kahneman-2011-thinking-fast-slow]]: the popular statement. A book, not opened in full. Its priming chapter rests on studies the author later conceded were underpowered ([[kahneman-2017-priming-comment]]).
 - [[bouwmeester-2017-rrr-time-pressure-cooperation]]: the only strong-design source here, and it is counter-evidence. See below.
 
-No replication or meta-analysis in the library supports the theory as a whole. The ledger claim is [[two-systems-fast-and-slow]] (contested, like this card). The grade is contested: a serious theoretical defence, a serious theoretical attack, and one failed prediction under strict test.
+No replication or meta-analysis in the library supports the theory as a whole. The nearest pooled test is of a relative, the two-route model of persuasion. A meta-analysis of 134 cases found the gap between strong and weak arguments wider under effortful processing, as that model predicts, but how strongly processing was induced did not track the size of the effect ([[carpenter-2014-elm-argument-quality-meta]]; card [[elaboration-likelihood-model]]). It does not test a fast default being overridden. The ledger claim is [[two-systems-fast-and-slow]] (contested, like this card). The grade is contested: a serious theoretical defence, a serious theoretical attack, and one failed prediction under strict test.
 
 ## Best counter-evidence
-- [[melnikoff-2018-mythical-number-two]] argues that the usual features (intentional, controllable, conscious, efficient) are separate dimensions that do not travel together. A process can be unintentional yet controllable. Sorting processes into two bins has never been tested directly. The authors call the typology a "convenient and seductive myth". This hits the popular trait-bundle form hard and the slim Evans and Stanovich form less.
-- [[bouwmeester-2017-rrr-time-pressure-cooperation]]: 21 preregistered replications of a study that had reported more cooperation under time pressure. The planned intent-to-treat difference was -0.37 percentage points, against 8.6 points for the same calculation on the original data. The authors read the results as consistent with time pressure having no causal effect on how much people cooperate. A 2016 meta-analysis by the original author, described in that note, had reported more pure cooperation when intuition was promoted; it predates the report and is not independent of the original study.
+- [[melnikoff-2018-mythical-number-two]] argues that the usual features (intentional, controllable, conscious, efficient) are separate dimensions that do not travel together. A process can be unintentional yet controllable. On the authors' account, nobody has directly tested whether processes sort into two bins. Four published comments on the article were not opened, so the replies are not on record here. The authors call the typology a "convenient and seductive myth". This hits the popular trait-bundle form hard and the slim Evans and Stanovich form less.
+- A 2023 critique by De Neys, logged in the [[evans-2013-dual-process-theories]] note and without a note of its own, does reach the slim form. It argues that fast processes can also deliver the answers credited to slow reasoning, and that the switch between the two is poorly specified.
+- [[bouwmeester-2017-rrr-time-pressure-cooperation]]: 21 preregistered replications of a study that had reported more cooperation under time pressure. The planned intent-to-treat difference was -0.37 percentage points, against 8.6 points for the same calculation on the original data. The authors read the results as consistent with time pressure having no causal effect on how much people cooperate. A 2016 meta-analysis by the original author, described in that note, had pooled 67 studies and reported 17.3% more pure cooperation when intuition was promoted; it predates the report and is not independent of the original study.
 - The same report shows a design problem: 65.9% of participants under time pressure missed the limit. Results among compliers alone reflect who complies.
 
 ## Rival explanations

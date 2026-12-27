@@ -4,11 +4,11 @@ type: model-card
 title: "Heuristics and biases"
 branch: 5
 grade: contested
-sources: [tversky-1974-heuristics-biases, schley-2026-anchoring-meta-analysis, gigerenzer-1996-narrow-norms, kahneman-2011-thinking-fast-slow, klein-2014-many-labs]
+sources: [tversky-1974-heuristics-biases, schley-2026-anchoring-meta-analysis, gigerenzer-1996-narrow-norms, kahneman-2011-thinking-fast-slow, klein-2014-many-labs, kahneman-2017-priming-comment]
 related: [prospect-theory, loss-aversion-model, dual-process-thinking, affect-heuristic, wisdom-of-crowds, forecasting-and-calibration, informational-cascades, framing-effects, social-proof, attention-driven-trading, epistemic-vigilance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -18,7 +18,8 @@ review:
     - "counter-evidence is fair: Gigerenzer's two charges, the null for incidental anchors and the publication-bias finding are all stated; klein-2014 is correctly labelled background"
     - "fix: added that a preprint meta-analysis (Röseler and Schütz 2022, opened by the skeptic) disputes the incentive moderator"
     - "request to the ledger: open a claim for anchoring"
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [kahneman-2017-priming-comment], thin_lines_changed: 1}
 glossary:
   heuristic: "A mental shortcut that replaces a hard judgment with an easier one."
   representativeness: "Judging the chance that a case belongs to a class by how much it resembles the class."
@@ -40,12 +41,12 @@ People judge chances and quantities with a few shortcuts that usually work and t
 - Anchoring is strong when the anchor is a direct comparison on the same dimension as the judgment.
 - It is reduced or null for incidental numbers, numbers from another dimension, random numbers, incentivised judgments, debiasing interventions, and anchors that carry no directional information ([[schley-2026-anchoring-meta-analysis]]). A 2022 preprint meta-analysis described in that note found that incentives made no difference, so that one moderator is disputed.
 - The label "bias" needs a norm. If the statistical norm does not fit the question as the person understood it, the answer may not be an error.
-- No pooled or replication source in this library covers representativeness or availability. Treat them as unconfirmed here.
+- The library holds no pooled source on representativeness or availability. For representativeness it has one preregistered repeat, of the conjunction problem, logged in [[gigerenzer-1996-narrow-norms]] without a note of its own; the effect held for one profile and not for a second (see Real example). For availability it has nothing beyond the founding review. Treat both as weakly supported here.
 
 ## Evidence
 - [[tversky-1974-heuristics-biases]]: a review article that organises the authors' earlier experiments under the three shortcuts. Evidence type: theory. No effect sizes in the record.
-- [[schley-2026-anchoring-meta-analysis]]: meta-analysis of 2,601 effect sizes, 1,280 of them high-anchor against low-anchor comparisons. The interval for Hedges' g is 0.765 to 0.884, and the effect stays large after a correction for publication bias. This covers anchoring only.
-- [[klein-2014-many-labs]]: 36 samples, 6,344 participants, 10 of 13 classic effects replicated. The note does not name which judgment effects were tested. It is background, not support for this card.
+- [[schley-2026-anchoring-meta-analysis]]: meta-analysis of 2,601 effect sizes, 1,280 of them high-anchor against low-anchor comparisons. The interval for Hedges' g is 0.765 to 0.884, and the effect stays large after a correction for publication bias. This covers anchoring only. The preprint meta-analysis logged in the same note (Röseler and Schütz 2022, no journal version on its Crossref record on 2026-12-27) agrees on a large effect: g = 0.689, interval 0.589 to 0.789, from 393 effects in open datasets.
+- [[klein-2014-many-labs]]: 36 samples, 6,344 participants, 10 of 13 classic effects replicated. The note does not name which judgment effects were tested. The follow-up logged there, by the same lead author, repeated 28 effects in 125 samples: 15 came out significant in the original direction, and the median effect was d = 0.15 against 0.60 in the originals. Both are background, not support for this card.
 - [[kahneman-2011-thinking-fast-slow]]: the popular summary; a guide, not evidence.
 
 The grade is contested. One heuristic of three has a meta-analysis. No ledger claim exists.
@@ -53,7 +54,7 @@ The grade is contested. One heuristic of three has a meta-analysis. No ledger cl
 ## Best counter-evidence
 - [[gigerenzer-1996-narrow-norms]] makes two charges. The norms used to call an answer wrong are too narrow. The heuristics are so loosely defined that they fit any result after the fact; the reply says they explain "everything and nothing". Neither charge is answered by counting replications.
 - The anchoring meta-analysis itself removes the popular strong form. A stray number does not reliably move judgment.
-- The priming chapter of the popular book rests on studies its author later conceded were underpowered ([[kahneman-2011-thinking-fast-slow]]; ledger claim [[behavioural-priming]], dead).
+- The priming chapter of the popular book rests on studies its author later conceded were underpowered ([[kahneman-2017-priming-comment]]; ledger claim [[behavioural-priming]], dead).
 
 ## Rival explanations
 - Independent people responding to the same signal. A crowd clustered near one number may all have seen the same informative figure. That is shared information, and moving toward an informative number is sound inference.

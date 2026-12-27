@@ -4,12 +4,12 @@ type: model-card
 title: Misinformation
 branch: 7
 grade: contested
-sources: [vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, drolsbach-2023-community-fact-checked, pfander-2025-news-judgements-meta, grinberg-2019-fake-news-twitter, baribi-bartov-2024-supersharers, allen-2020-fake-news-ecosystem, altay-2023-misinformation-on-misinformation]
+sources: [vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, drolsbach-2023-community-fact-checked, pfander-2025-news-judgements-meta, grinberg-2019-fake-news-twitter, baribi-bartov-2024-supersharers, allen-2020-fake-news-ecosystem, altay-2023-misinformation-on-misinformation, altay-2026-misinformation-prevalence-review, deverna-2024-superspreaders-low-credibility, bergeron-boutin-2026-untrustworthy-sources-meta, altay-2022-quantifying-infodemic, cinelli-2020-covid-infodemic, tay-2026-short-format-claims, aslett-2023-online-search-misinformation, allen-2024-vaccine-skeptical-facebook]
 related: [conspiracy-belief, prebunking, debunking, epistemic-vigilance, virality-drivers, structural-virality, echo-chambers, engagement-ranking, informational-cascades, propaganda, moral-outrage]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter record only (theorist_fix_r6, base-rate entry, the old value): stored source wording replaced by a pointer. No body line is in the diff. The new and note values of the entry keep the facts (0.15% of all daily media consumption; 14.2% of daily media time). Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 86, the share 5.2% with its object, classed fact-string in work/cross-triage-rest.md; a figure, not a restated finding.", verdict: pass}
 glossary:
   misinformation: false or misleading content, whatever the intent of the person who passes it on
@@ -55,6 +55,7 @@ theorist_fix_p8:
   - 'Frontmatter only: the stored old wording in theorist_fix_r6 (changed, base-rate bullet, old) replaced by a pointer. The rest of the record is kept. Body unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [altay-2026-misinformation-prevalence-review, deverna-2024-superspreaders-low-credibility, bergeron-boutin-2026-untrustworthy-sources-meta, altay-2022-quantifying-infodemic, cinelli-2020-covid-infodemic, tay-2026-short-format-claims, aslett-2023-online-search-misinformation, allen-2024-vaccine-skeptical-facebook], thin_lines_changed: 1}
 ---
 ## Claim
 False content can out-travel true content among fact-checked rumors, but most of it is made, shared and seen by a small, motivated minority, and most readers can tell it from true news.
@@ -70,22 +71,24 @@ False content can out-travel true content among fact-checked rumors, but most of
 ## Boundary conditions
 - The reach advantage is shown for Twitter, 2006 to 2017, and only for stories that professional fact-checkers chose to check.
 - The sign flips under a different selection of posts on the same platform.
-- Concentration figures come from United States elections and from lists of fake news sources. Misleading content from mainstream outlets is not counted.
+- Most concentration figures come from United States elections, from Twitter and from lists of fake news sources. The skew was weaker on Facebook. For TikTok, YouTube, WhatsApp and Telegram, behavioural exposure is close to unmeasured ([[altay-2026-misinformation-prevalence-review]], Key findings). Misleading content from mainstream outlets is not counted.
 - Low average exposure does not mean low harm. Harm may sit in the tail.
 
 ## Evidence
 - Reach. An observational study of about 126,000 fact-checked stories on Twitter found false stories beat true ones on every diffusion measure, most of all in politics, and that bots did not explain the gap ([[vosoughi-2018-true-false-news]]). The ledger grades [[false-news-spreads-faster-than-true]] as contested.
-- Concentration. In a 2016 panel of registered voters, 1% of individuals received 80% of fake news exposures and 0.1% produced nearly 80% of shares ([[grinberg-2019-fake-news-twitter]]). In 2020, 2,107 voters out of 664,391 produced 80% of fake news shares ([[baribi-bartov-2024-supersharers]]). Both come from one research line. The ledger grades [[fake-news-exposure-is-concentrated]] as contested.
-- Base rate. In US data, fake news was 0.15% of all daily media consumption, and news of any kind at most 14.2% ([[allen-2020-fake-news-ecosystem]]).
+- Concentration. In a 2016 panel of registered voters, 1% of individuals received 80% of fake news exposures and 0.1% produced nearly 80% of shares ([[grinberg-2019-fake-news-twitter]]). In 2020, 2,107 voters out of 664,391 produced 80% of fake news shares ([[baribi-bartov-2024-supersharers]]). Both come from one research line. Other teams agree in part. On Twitter in 2020, removing the 1,000 top-ranked accounts removed 73 to 78% of retweeted low-credibility content ([[deverna-2024-superspreaders-low-credibility]]). On Facebook the skew was milder: 23% of users took 80% of exposure to untrustworthy sources, and on Instagram 11% did ([[bergeron-boutin-2026-untrustworthy-sources-meta]]; one of its 30 authors also worked on the 2016 panel). The ledger grades [[fake-news-exposure-is-concentrated]] as contested.
+- Base rate. In US data, fake news was 0.15% of all daily media consumption, and news of any kind at most 14.2% ([[allen-2020-fake-news-ecosystem]]). In four countries in 2020, untrustworthy outlets took 2.3% of web visits but 14.0% of Facebook engagement ([[altay-2022-quantifying-infodemic]]). A 2026 systematic review puts the median at 1.3% of the online diet in behavioural studies, while 57.7% of survey respondents say they have seen misinformation ([[altay-2026-misinformation-prevalence-review]]).
 - Discernment. A preregistered meta-analysis of 67 articles and 194,438 participants found true news rated more accurate than false news, d = 1.12. Readers erred toward doubt: they were better at rejecting false news than accepting true news, d = 0.32 ([[pfander-2025-news-judgements-meta]]).
-- Grade. The one meta-analysis covers judgment, not spread. The spread finding lacks an independent replication. The concentration finding has support from other teams and platforms in the ledger claim, but the two sources cited here are one research line. The card cannot out-grade the ledger, so it is contested.
+- Grade. The one meta-analysis covers judgment, not spread. The spread finding lacks an independent replication. The concentration finding has support from other teams, but the size of the skew differs by platform and by measure. The card cannot out-grade the ledger, so it is contested.
 
 ## Best counter-evidence
 - A reanalysis of the same Twitter data compared cascades of equal size. The gaps in depth, breadth and speed almost vanished. What remains is that false checked stories reached more people ([[juul-2021-cascade-size-matching]]).
 - On posts checked by Twitter's community fact-checkers, misleading posts got an estimated 36.62% fewer retweets than others ([[drolsbach-2023-community-fact-checked]]). Same platform, opposite sign.
-- Against the minimal view: supersharers still reached 5.2% of registered voters on the platform ([[baribi-bartov-2024-supersharers]]). A small supply can meet a large audience.
-- The discernment studies use survey ratings of already checked items. Fresh falsehoods met while scrolling may be harder to spot.
-- A critique argues that results hinge on how misinformation is defined ([[altay-2023-misinformation-on-misinformation]]). It is an argument, not new data.
+- Across five platforms early in the COVID-19 pandemic, reliable and questionable sources spread in the same pattern ([[cinelli-2020-covid-infodemic]]). That study classed sources, not single stories.
+- Against the minimal view: supersharers still reached 5.2% of registered voters using Twitter ([[baribi-bartov-2024-supersharers]]). A small supply can meet a large audience.
+- The discernment studies use survey ratings of already checked items. Fresh falsehoods met while scrolling may be harder to spot. A 2026 critique says the headline-rating design supports conclusions about judging a short claim and little beyond that ([[tay-2026-short-format-claims]]). In four experiments, being told to search online before judging a news story raised belief in false ones; in the first, the chance of rating it true rose by 0.057 ([[aslett-2023-online-search-misinformation]]).
+- Counting only flagged falsehoods can miss most of the harm. A study of Facebook in early 2021 estimated that unflagged, mostly mainstream, vaccine-skeptical stories lowered vaccination intentions 46 times as much in total as flagged misinformation did ([[allen-2024-vaccine-skeptical-facebook]]).
+- A critique argues that results hinge on how misinformation is defined ([[altay-2023-misinformation-on-misinformation]]). It is an argument, not new data. Its lead author also co-wrote the discernment meta-analysis above and wrote the 2026 prevalence review, so the three are one line of work. A published reply to the minimal view exists (Ecker and colleagues 2024, recorded in the altay-2023 note); its text was not read.
 
 ## Rival explanations
 - Selection, not influence. People who already hold the view seek out false content that fits it. Exposure then marks belief and does not cause it.

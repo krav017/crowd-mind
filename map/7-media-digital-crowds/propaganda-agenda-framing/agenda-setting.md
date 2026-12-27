@@ -4,12 +4,12 @@ type: model-card
 title: Agenda setting
 branch: 7
 grade: contested
-sources: [mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, lippmann-1922-public-opinion, guess-2023-feed-algorithms]
+sources: [mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, lippmann-1922-public-opinion, guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention]
 related: [lippmann-pseudo-environment, framing-effects, propaganda, attention-economy, engagement-ranking, attention-driven-trading, narrative-economics]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   agenda setting: the transfer of issue prominence from news coverage to what the public treats as important
   salience: how readily an issue comes to mind and how much weight a person gives it
@@ -24,6 +24,7 @@ review:
     - "Fix: the line that attention decays within days had no source. Softened to say no note gives a decay rate."
     - "The boundary condition on unobservable issues is flagged in the card as unsourced; it stays as a stated inference, not as evidence."
     - "Caution for the orchestrator: mccombs-1972-agenda-setting and luo-2018-agenda-setting-meta are verified: true but still status: draft. Their records match what the card says; they need a skeptic signature."
+carryback_p8: {date: 2026-12-27, added: [gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention], thin_lines_changed: 2}
 ---
 ## Claim
 News coverage raises how much the public attends to an issue, without reliably changing what the public thinks about it.
@@ -45,15 +46,16 @@ News coverage raises how much the public attends to an issue, without reliably c
 ## Evidence
 - History of the idea. Lippmann argued in an essay that people act on pictures of the world supplied by reports ([[lippmann-1922-public-opinion]]). He reported no data.
 - First test. McCombs and Shaw compared what news outlets stressed in an election campaign with the issues voters ranked as important, and found them linked ([[mccombs-1972-agenda-setting]]). The design is a correlation at one point in time. Sample size and correlations: not verified.
-- Meta-analysis. A pooling of 67 studies published from 1972 to 2015 found a grand mean effect size of 0.487. Studies that used content categories as the unit had a mean of 0.51 ([[luo-2018-agenda-setting-meta]]). Most pooled studies are cross-sectional.
+- Meta-analysis. A pooling of 67 studies published from 1972 to 2015 put the average effect size at 0.487. Studies that used content categories as the unit had a mean of 0.51 ([[luo-2018-agenda-setting-meta]]). Studies of this kind are often cross-sectional, which leaves the direction open. The abstract does not say how many of the 67 are.
 - Causal test. A randomized field experiment had 48 United States news outlets publish articles on assigned subjects on randomly assigned dates. Twitter discussion in the broad policy area rose by about 62.7% of one day's volume, or 13,166 extra posts over the treatment week ([[king-2017-news-media-public-expression]]).
-- Feeds. A field experiment on Facebook and Instagram in 2020 swapped the ranked feed for a newest-first feed for 3 months. Exposure and time on the platform changed. Measured attitudes did not ([[guess-2023-feed-algorithms]]).
-- Grade. The correlation between media and public agendas is well replicated. The causal direction rests on one experiment with no independent replication, and its outcome is posting, not survey importance. A meta-analysis plus independent studies meets the formal bar for solid, but the causal claim is the one that matters, so the card takes the lower grade: contested. No ledger claim exists yet.
+- Feeds. A field experiment on Facebook and Instagram in 2020 swapped the ranked feed for a newest-first feed for 3 months. Exposure and time on the platform changed. Measured attitudes did not ([[guess-2023-feed-algorithms]]; two errata unread). A second team moved X users onto the ranked feed for about 7 weeks. Their policy priorities shifted toward the conservative agenda by 0.11 standard deviations; moving users off the ranked feed had no comparable effect ([[gauthier-2026-x-feed-algorithm]]). So ranking can shift what people put first, at least in one direction on one platform. It is not news volume that did it: posts from news outlets appeared less often in the ranked feed.
+- Grade. The correlation between media and public agendas is well replicated. The causal effect of news coverage rests on one experiment with no independent replication, and its outcome is posting, not survey importance. The X experiment measures priorities, but it varied ranking, not coverage. A meta-analysis plus independent studies meets the formal bar for solid, but the causal claim is the one that matters, so the card takes the lower grade: contested. No ledger claim exists yet.
 
 ## Best counter-evidence
-- Direction. A time-series study of tweets by United States legislators and citizens in the 113th Congress found that legislators followed public attention more often than they led it, with media coverage controlled ([[barbera-2019-who-leads-who-follows]]). It tests politicians, not newsrooms, but it shows the agenda can run from the crowd upward.
+- Direction. A time-series study of tweets by United States legislators and citizens in the 113th Congress found that legislators followed public attention more often than they led it, with media coverage controlled ([[barbera-2019-who-leads-who-follows]]). It tests politicians, not newsrooms, but it shows the agenda can run from the crowd upward. A study of 29 political issues in 2012 also found attention running both ways between traditional and social media (Neuman and colleagues 2014, recorded in the luo-2018 note; no source note of its own).
 - Aggregation. The meta-analysis itself found that the unit of analysis was the main moderator. High correlations over a handful of issues say little about individuals.
 - Narrow outcome. The experiment measured Twitter posts for one week.
+- Salience and opinion are not cleanly separate. In the X experiment the same switch also moved views on two current events by about 0.1 standard deviations, while affective polarization did not move ([[gauthier-2026-x-feed-algorithm]]).
 
 ## Rival explanations
 - Independent people responding to the same signal. A real event, such as a price spike or an attack, raises both coverage and public concern. Neither causes the other.
@@ -65,14 +67,14 @@ News coverage raises how much the public attends to an issue, without reliably c
 The King experiment is itself a documented event. Small outlets ran stories on subjects the researchers approved, on dates fixed by random draw. Public discussion of those policy areas rose that week across subgroups ([[king-2017-news-media-public-expression]]). Because the dates were random, real-world events cannot explain the rise.
 
 ## How to use it
-- Marketing: earned coverage puts a category or problem on the buyer's mind. It does not win the preference. Pair it with real proof at the point of choice.
+- Marketing: earned coverage puts a category or problem on the buyer's mind. It does not win the preference. In United States general elections, campaign contact changed candidate choice by zero on average ([[kalla-2018-minimal-persuasive-effects]]). Pair it with real proof at the point of choice.
 - Sales: ask what the prospect has been reading. Their trade press sets which objections come first.
 - Trading: coverage volume shows where attention is concentrating. See [[attention-driven-trading]] and [[narrative-economics]]. This describes a mechanism, not a signal to act on.
 - Forecasting: predict what people will talk about next week from coverage. Do not predict which side they take.
 
 ## How it fails or backfires
 - Salience without persuasion. Raising an issue can help the rival who is trusted more on it.
-- Short life. Attention to a story fades. The experiment measured one week only, and no source note here gives a decay rate. See [[attention-economy]].
+- Short life. Attention to a story fades. The experiment measured one week only. Studies of online attention give the shape and some sizes, though not for the news agenda in surveys. Interest in new stories falls along a regular curve ([[wu-2007-novelty-collective-attention]]). The average hashtag stayed in Twitter's hourly top 50 for 17.5 hours in 2013 and 11.9 hours in 2016 ([[lorenz-spreen-2019-accelerating-attention]]). See [[attention-economy]].
 - Misattribution. Analysts credit the media for a shift that an event produced.
 
 ## Diagnostic questions

@@ -4,11 +4,11 @@ type: model-card
 title: "Prospect theory"
 branch: 5
 grade: solid
-sources: [kahneman-1979-prospect-theory, ruggeri-2020-prospect-theory-replication, wulff-2018-description-experience-meta, hertwig-2004-decisions-from-experience, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, card-2011-family-violence-football]
+sources: [kahneman-1979-prospect-theory, ruggeri-2020-prospect-theory-replication, wulff-2018-description-experience-meta, hertwig-2004-decisions-from-experience, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, card-2011-family-violence-football, ivandic-2024-football-alcohol-domestic-abuse, gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses]
 related: [loss-aversion-model, heuristics-and-biases, affect-heuristic, dual-process-thinking, framing-effects, noise-traders, retail-herding, forced-selling, collective-fear, sport-crowds, forecasting-and-calibration]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body passage changed (Evidence, grade paragraph): the ledger claim loss-aversion and the card loss-aversion-model are now both labelled contested, with the date of the claim's downgrade. Both files read today: grade contested in each; grade_history entry of 2026-12-20 in the claim. Grade rule for this card re-applied: solid is scoped to the choice patterns under description and rests on kahneman-1979 (primary study) and ruggeri-2020 (typed replication, no shared independence group), two independent units, one a replication; the loss-weighting step is excluded in the text. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
@@ -22,7 +22,8 @@ review:
     - "fix: two unsourced comparative sentences softened (framing on behaviour; loss framing and experts)"
     - "fix: added the 2025 preprint that did not replicate the reflection effect, already recorded in the Kahneman note"
     - "caution: card-2011-family-violence-football is verified: true but its note is still status: draft"
-last_checked: 2026-12-26
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [ivandic-2024-football-alcohol-domestic-abuse, gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses], thin_lines_changed: 1}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist
@@ -69,8 +70,8 @@ The grade is solid for the choice patterns under description: an original study,
 ## Best counter-evidence
 - The description-experience gap. Many real crowds learn risks by living through outcomes, not by reading odds. For them the theory's overweighting of rare events is the wrong prediction until the rare event occurs.
 - The replication used the same described, hypothetical items as the original. It confirms the answers, not their meaning in the field.
-- Critics accept that the choices replicate and dispute that they show losses weighing more than gains. See [[loss-aversion-model]].
-- A 2025 preprint described in the Kahneman note replicated most effects with territorial stakes but not the reflection effect. It is not peer reviewed.
+- Critics accept that the choices replicate and dispute that they show losses weighing more than gains. One review finds no general tendency for losses to outweigh gains ([[gal-2018-loss-of-loss-aversion]]). Another re-reads the early utility studies and finds extra weight on very large losses but often not on small ones ([[yechiam-2019-acceptable-losses]]). Neither has new data. See [[loss-aversion-model]].
+- A 2025 preprint described in the Kahneman note replicated most effects with territorial stakes but not the reflection effect. It was not peer reviewed: its Crossref record showed no journal version on 2026-12-27.
 
 ## Rival explanations
 - Expected utility with ordinary risk aversion explains caution in gains. It does not explain risk seeking in losses.
@@ -79,7 +80,7 @@ The grade is solid for the choice patterns under description: an original study,
 - Selection, not influence. People who end up holding lottery-type bets or insurance chose those products; their tastes may differ from the population's.
 
 ## Real example
-Card and Dahl matched police reports to professional American football results ([[card-2011-family-violence-football]]). The betting spread measured what fans expected. A defeat when the home team was favoured by four or more points raised at-home violence by men against partners by about 10%. A loss in a game expected to be close had a small, non-significant effect. An upset win did little. The reaction to a loss depended on the reference point. A later study from Greater Manchester, described in that note, found no effect of surprise results and pointed to alcohol and kick-off time, so the reading is disputed.
+Card and Dahl matched police reports to professional American football results ([[card-2011-family-violence-football]]). The betting spread measured what fans expected. A defeat when the home team was favoured by four or more points raised at-home violence by men against partners by about 10%. A loss in a game expected to be close had a small, non-significant effect. An upset win did little. The reaction to a loss depended on the reference point. Eight years of police calls from Greater Manchester showed no effect of surprise results; drinking and kick-off time did the work ([[ivandic-2024-football-alcohol-domestic-abuse]]). An English study of three World Cups, logged in the Card note, found reports up after wins and draws as well as losses. So the reading is disputed.
 
 ## How to use it
 - First find the audience's reference point: the price they paid, the price they expected, what they had last year.

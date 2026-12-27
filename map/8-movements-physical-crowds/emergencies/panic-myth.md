@@ -4,12 +4,13 @@ type: model-card
 title: The panic myth
 branch: 8
 grade: contested
-sources: [quarantelli-1954-panic, dezecache-2021-mass-shooting, fahy-2012-panic-fire, aguirre-2011-station-fire, drury-2013-disaster-myths, alkalai-tavori-2026-disaster-myths-responders, haghani-2019-panic-irrationality-herding, fletcher-2024-understanding-mass-panic]
+sources: [quarantelli-1954-panic, dezecache-2021-mass-shooting, fahy-2012-panic-fire, aguirre-2011-station-fire, drury-2013-disaster-myths, alkalai-tavori-2026-disaster-myths-responders, haghani-2019-panic-irrationality-herding, fletcher-2024-understanding-mass-panic, cocking-2013-talking-hillsborough, proulx-1991-underground-evacuation-messages, johnson-1987-who-concert, averill-2005-wtc-occupant-behavior, sheppard-2006-panic-prone-public, drury-2009-everyone-for-themselves, drury-2018-emergency-identity, grimm-2013-european-disasters, van-der-wal-2021-incident-videos, dezecache-2015-contagion-limits, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, helbing-2000-escape-panic]
 related: [collective-resilience, le-bon-group-mind, what-died-and-why, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, threshold-models, collective-fear, emotional-contagion-mimicry]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [cocking-2013-talking-hillsborough, proulx-1991-underground-evacuation-messages, johnson-1987-who-concert, averill-2005-wtc-occupant-behavior, sheppard-2006-panic-prone-public, drury-2009-everyone-for-themselves, drury-2018-emergency-identity, grimm-2013-european-disasters, van-der-wal-2021-incident-videos, dezecache-2015-contagion-limits, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, helbing-2000-escape-panic], thin_lines_changed: 1}
 glossary:
   panic flight: Flight driven by sharp fear and loss of self-control that ignores other people and reason.
   disaster myths: Expectations of mass panic, civil disorder and helplessness that incident evidence does not support.
@@ -34,33 +35,37 @@ In physical emergencies, blind selfish flight is uncommon and people mostly stay
 2. Conduct follows ties, norms and roles. Staff keep acting as staff. Families regroup before leaving.
 3. Narrow panic flight needs three perceptions at once: escape is closing, the group is powerless, and the person is alone [[quarantelli-1954-panic]].
 4. Fear, haste and screaming are visible. Observers label them panic, though the behaviour stays coordinated.
-5. Survivors and reporters use the same word loosely. The label then passes as evidence [[fahy-2012-panic-fire]].
+5. Survivors and reporters use the same word loosely. The label then passes as evidence [[fahy-2012-panic-fire]]. Four Hillsborough survivors used the word often while describing orderly, cooperative conduct [[cocking-2013-talking-hillsborough]].
 6. Managers who expect panic hold back warnings and favour control over information.
-7. Late or partial information can delay evacuation. The harm that follows may then be blamed on panic, which would renew the belief. This last step is an inference; no cited source tests it.
+7. Late or partial information delays evacuation. In five unannounced drills at one metro station, waiting crowds stood for over eight minutes when only a bell rang. Announcements that said what to do got them moving within 60 to 90 seconds, and the one that named the fire caused no rush [[proulx-1991-underground-evacuation-messages]]. Each condition ran once.
+8. The harm that follows a delay may then be blamed on panic, which would renew the belief. This last step is an inference; no cited source tests it.
 
 ## Boundary conditions
 
 - The claim is strongest for fires, attacks and sudden physical threats.
 - It is weaker for bank runs and panic buying. There, copying others under uncertainty can be a sensible move, and [[threshold-models]] fit [[fletcher-2024-understanding-mass-panic]].
-- Quarantelli concedes that flight occurs when escape routes seem to be closing.
+- Quarantelli concedes that flight occurs when escape routes seem to be closing. The Bataclan interviews complicate this: trapped people reported more mutual support, not less.
 - The claim is about conduct, not outcomes. Absence of panic does not mean people survive.
 
 ## Evidence
 
 - [[quarantelli-1954-panic]]: founding comparative analysis of field data from disaster teams. It defines panic narrowly and names its three conditions.
 - [[aguirre-2011-station-fire]]: census of one nightclub fire that killed 100 people. Negative binomial regression across 179 groups. Casualties were predicted by group ties, distance between members, familiarity with the club and route length. Employees extended their work roles.
-- [[fahy-2012-panic-fire]]: narrative review by fire-safety researchers. Incident data show panic to be very rare in fires.
+- [[johnson-1987-who-concert]]: interviews with patrons and police about the 1979 Cincinnati crush. The press called it a stampede. The transcripts show no trampling rush, and people trying to help.
+- [[fahy-2012-panic-fire]]: narrative review by fire-safety researchers. Incident data show panic to be very rare in fires. Guylène Proulx is an author of this review, of the metro drills above and of the World Trade Center report below, so the three are not fully separate voices.
+- [[averill-2005-wtc-occupant-behavior]]: the federal inquiry into the World Trade Center evacuation, with 803 random telephone interviews. The problem in the towers was delay while people sought information, not flight.
+- [[sheppard-2006-panic-prone-public]]: a viewpoint on five terrorist incidents. The public changed its habits roughly in proportion to the risk. The cases were hand-picked.
 - [[dezecache-2021-mass-shooting]]: interviews with 32 Bataclan survivors. Supportive acts were frequently reported, even among people who were trapped.
 - [[drury-2013-disaster-myths]]: survey of police, safety professionals and stewards. They endorsed the mass panic myth, and that belief went with coercive management styles.
 - [[alkalai-tavori-2026-disaster-myths-responders]]: scoping review, 21 sources kept of 859 identified. Myth beliefs push responders toward command and control, with information held back and civic help suppressed.
 
-These lines come from separate fields. None is a replication, a meta-analysis or a large preregistered study, and none reports a frequency of panic across many incidents. The ledger claim [[mass-panic-in-disasters-is-rare]] is graded contested. [[crowd-crushes-come-from-density-not-panic]] is also contested. The related claim [[war-of-the-worlds-mass-panic]] is dead. Grade: contested.
+These lines come from separate fields. Survivor studies by a Sussex group ([[drury-2009-everyone-for-themselves]], [[drury-2018-emergency-identity]]) and by a European team in seven countries ([[grimm-2013-european-disasters]]) agree. None is a replication, a meta-analysis or a large preregistered study, and none reports a frequency of panic across many incidents. The nearest dataset codes 126 videos of 107 incidents: someone runs in 48%, and most people in view are slow to leave in 35% ([[van-der-wal-2021-incident-videos]]). It has no code for panic or for helping. The ledger claim [[mass-panic-in-disasters-is-rare]] is graded contested. [[crowd-crushes-come-from-density-not-panic]] is also contested. The related claim [[war-of-the-worlds-mass-panic]] is dead. Grade: contested.
 
 ## Best counter-evidence
 
 - [[haghani-2019-panic-irrationality-herding]]: a systematic review of how the terms are used. Panic has no agreed definition. A statement that an undefined thing is rare is hard to test, and Quarantelli's strict definition makes rarity close to true by construction.
-- [[fletcher-2024-understanding-mass-panic]]: a conceptual paper that defends mass panic as real and modellable for runs, hoarding and avoidance.
-- Survival records from shipwrecks show gaps by sex and crew status that sit badly with general cooperation. That evidence is weighed in [[collective-resilience]].
+- [[fletcher-2024-understanding-mass-panic]]: a conceptual paper that defends mass panic as real and modellable for runs, hoarding and avoidance. Its premise that behaviour spreads by contagion is itself disputed ([[dezecache-2015-contagion-limits]], an opinion paper).
+- Survival records sit badly with general cooperation. Crew outlived passengers and men outlived women across 18 shipwrecks ([[elinder-2012-maritime-disasters]]). On the Lusitania, which sank in 18 minutes, survival fits people saving themselves ([[frey-2010-titanic-lusitania]]). Both count who lived, not what people did. See [[collective-resilience]].
 - Most supporting data are survivor accounts collected after the event.
 
 ## Rival explanations
@@ -68,7 +73,7 @@ These lines come from separate fields. None is a replication, a meta-analysis or
 - **Independent people responding to the same signal.** Many people run for the same exit because each sees the same smoke. No contagion and no loss of reason is needed.
 - **Selection, not influence.** Case studies are picked because someone called the event a panic, or because the authors doubted that label. Neither sample gives a base rate.
 - **Definition, not behaviour.** The dispute may be about words. Define panic as fear and it is common. Define it as blind antisocial flight and it is rare.
-- **Physics, not psychology.** Crush deaths come from density and layout. See [[crowd-crush]] and [[crowd-density-and-flow]].
+- **Physics, not psychology.** Crush deaths come from density and layout. The best-known escape model builds panic in as an assumption and has no human data ([[helbing-2000-escape-panic]]). See [[crowd-crush]] and [[crowd-density-and-flow]].
 
 ## Real example
 

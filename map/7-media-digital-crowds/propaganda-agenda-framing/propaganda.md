@@ -4,12 +4,12 @@ type: model-card
 title: Propaganda
 branch: 7
 grade: contested
-sources: [bernays-1928-propaganda, ellul-1965-propaganda, adena-2015-radio-nazis, peisakhin-2018-russian-television-ukraine, yanagizawa-drott-2014-propaganda-rwanda, straus-2007-hate-radio, kalla-2018-minimal-persuasive-effects, mercier-2017-how-gullible]
+sources: [bernays-1928-propaganda, ellul-1965-propaganda, adena-2015-radio-nazis, peisakhin-2018-russian-television-ukraine, yanagizawa-drott-2014-propaganda-rwanda, straus-2007-hate-radio, kalla-2018-minimal-persuasive-effects, mercier-2017-how-gullible, selb-2018-hitler-speeches, cantoni-2017-curriculum-ideology, voigtlander-2015-nazi-indoctrination, huang-2018-hard-propaganda, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, coppock-2020-political-advertising, shen-2025-forced-selective-propaganda, goldstein-2024-ai-generated-propaganda, dechene-2010-truth-effect-meta, dellavigna-2007-fox-news, shapiro-2021-tv-advertising]
 related: [bernays-engineering-consent, ellul-total-propaganda, lippmann-pseudo-environment, agenda-setting, framing-effects, epistemic-vigilance, preference-falsification, affective-polarization]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   propaganda: organised, one-sided mass communication by a state, party or sponsor that aims at action or conformity
   hypodermic model: the old picture in which a message enters a passive audience and takes effect directly
@@ -24,6 +24,7 @@ review:
     - "No fix needed. No buy or sell instruction; the marketing line requires real proof and a named sponsor."
     - "Red-team re-audit 2026-12-13, verdict minor. Abstracts of Adena 2015, Yanagizawa-Drott 2014, Peisakhin 2018, Kalla 2018 and Straus 2007 re-fetched on OpenAlex; numbers and directions match. Fixed: the boundary line stated channel monopoly and enforcer backing as measured moderators; no cited source compares them, so they are now marked as proposed. Open point for the librarian: the Ellul note summarises the book from a Wikipedia article, not from the text."
     - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of Adena 2015, Peisakhin 2018, Yanagizawa-Drott 2014, Straus 2007, Kalla 2018 and Mercier 2017 re-fetched on OpenAlex; 51,000, 10%, 40 plus 9 and the directions match. Fixed: mechanism step 7 asserted an untested counterfactual, now marked untested; the Real example said both Rwanda studies agree radio was secondary, which only Straus states, so it is now the card's reading of the two; 'local authorities and militias' as campaign runners was not in either abstract and was cut to 'state-sponsored violence'."
+carryback_p8: {date: 2026-12-27, added: [selb-2018-hitler-speeches, cantoni-2017-curriculum-ideology, voigtlander-2015-nazi-indoctrination, huang-2018-hard-propaganda, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, coppock-2020-political-advertising, shen-2025-forced-selective-propaganda, goldstein-2024-ai-generated-propaganda, dechene-2010-truth-effect-meta, dellavigna-2007-fox-news, shapiro-2021-tv-advertising], thin_lines_changed: 1}
 ---
 ## Claim
 Propaganda amplifies and coordinates people who already lean its way, and it rarely converts those who lean against it.
@@ -38,7 +39,7 @@ Propaganda amplifies and coordinates people who already lean its way, and it rar
 7. Local organisation turns that signal into action: party cells, militias, officials. The sources here do not test a broadcast without such organisation.
 
 ## Boundary conditions
-- Effects are larger where prior leanings fit the message. Two further conditions are proposed and not tested in these sources: a near monopoly on the channel, and backing from the state or local enforcers.
+- Effects are larger where prior leanings fit the message. A near monopoly on the channel is a proposed second condition. No source here isolates it, but the cases that come close point that way. Years of state schooling shifted attitudes in China and in Nazi Germany (see Evidence). Hitler's speeches had a negligible effect on the Nazi vote, except in the short, intense, one-sided runoff campaign of 1932 ([[selb-2018-hitler-speeches]]). Backing from the state or local enforcers is proposed and not tested.
 - Effects are near zero on choices with strong prior cues, such as candidate choice in United States general elections.
 - Mixed audiences polarize: one side moves toward the message, the other away.
 - Outward conformity is not proof of belief. See [[preference-falsification]].
@@ -48,13 +49,18 @@ Propaganda amplifies and coordinates people who already lean its way, and it rar
 - Germany, 1920s and 1930s. An observational study related local radio access to Nazi support. Pro-government radio under Weimar slowed Nazi growth. Nazi-controlled radio later helped the party. It moved people most where anti-Semitism had a long local record and pushed the other way where it did not ([[adena-2015-radio-nazis]]). Effect sizes: not verified.
 - Ukraine, 2014. A natural experiment used variation in Russian television reception. Reception raised support for pro-Russian parties. The effect was largest among voters with pro-Russian priors and partly reversed among pro-Western voters ([[peisakhin-2018-russian-television-ukraine]]). Effect sizes: not verified.
 - Rwanda, 1994. A village-level study attributes about 51,000 perpetrators, roughly 10% of the violence, to one radio station, with more of the militia effect in spillovers between villages than in direct reception ([[yanagizawa-drott-2014-propaganda-rwanda]]).
-- Size of ordinary persuasion. A meta-analysis of 40 field experiments plus 9 new ones found an average effect of campaign contact on candidate choice of zero in United States general elections ([[kalla-2018-minimal-persuasive-effects]]). A narrative review agrees ([[mercier-2017-how-gullible]]).
-- Grade. The ledger grades [[mass-persuasion-is-easy]] as dead. The conditional claim here rests on three field studies by different first authors. None is a replication, and the one meta-analysis measures campaign contact, not state propaganda. So the card is contested.
+- Schooling under a state monopoly. China brought in a new school curriculum province by province between 2004 and 2010. Students taught from it viewed the country's governance more positively; evidence on behaviour was mixed ([[cantoni-2017-curriculum-ideology]]). Germans who were children under the Nazi regime were later much more anti-Semitic than earlier or later cohorts, most of all in districts that had backed anti-Semitic parties before 1914 ([[voigtlander-2015-nazi-indoctrination]]). Both exposures were years of schooling, not broadcasts.
+- Crude propaganda as a show of strength. In a survey experiment in China with 598 volunteers, hard propaganda lowered opinion of the regime and also lowered stated willingness to protest, by 0.069 on a 0 to 1 scale ([[huang-2018-hard-propaganda]]). That fits step 6: the message told people about power without winning them. An outside team reports a similar pattern in Venezuela (Lutscher and Donnay 2024, recorded in that note; no source note of its own).
+- Foreign troll accounts. In 2016, 70% of exposure to Russian troll posts on Twitter fell on 1% of users, mostly strong Republicans, with no meaningful link to change in attitudes or vote ([[eady-2023-ira-exposure-2016]]). A second team found no substantial change among users who interacted with such accounts in late 2017 ([[bail-2020-ira-twitter-attitudes]]). Both are observational.
+- Size of ordinary persuasion. A meta-analysis of 40 field experiments plus 9 new ones found an average effect of campaign contact on candidate choice of zero in United States general elections ([[kalla-2018-minimal-persuasive-effects]]). Fifty-nine survey experiments on presidential advertisements, by another team, found small effects for every kind of sender and audience tested ([[coppock-2020-political-advertising]]). A narrative review agrees ([[mercier-2017-how-gullible]]).
+- Grade. The ledger grades [[mass-persuasion-is-easy]] as dead. The conditional claim here rests on three field studies of broadcasts by different first authors, and one of the two schooling studies shows the same dependence on prior leaning. None is a replication, and the one meta-analysis measures campaign contact, not state propaganda. So the card is contested.
 
 ## Best counter-evidence
 - Against "propaganda matters". Straus compared reception, timing, content and perpetrator interviews in Rwanda and rejected radio as a primary cause of the genocide ([[straus-2007-hate-radio]]). Even at face value, the 10% estimate leaves about nine tenths of the violence to other causes.
-- Against the measurement. All three field studies use signal availability, not actual listening or viewing.
-- Against "propaganda is weak". The minimal-effects evidence comes from competitive elections. It does not test a channel monopoly sustained for years.
+- Against "rarely converts". Six survey experiments in China, 5,165 people pooled, found the reverse pattern. Being made to read a state-media article raised pro-regime attitudes. The gain came from people who would not have picked it, and those who chose it did not move ([[shen-2025-forced-selective-propaganda]]). One author ran all six, the outcome was taken in the same session, and the forced groups also faced a warning and a summary task. In another experiment, agreement with propaganda theses was 24.4% with no article and 47.4% right after reading the original propaganda ([[goldstein-2024-ai-generated-propaganda]]). So the claim fits audiences who can look away. A captive reader may be moved, at least for a while.
+- Repetition has a pull of its own. A meta-analysis found that repeating a statement raises how true it seems ([[dechene-2010-truth-effect-meta]]; size not verified). That does not depend on leaning.
+- Against the measurement. All three broadcast studies use signal availability, not actual listening or viewing. A 2018 critique makes this point with Rwanda as its example (Danning, recorded in the yanagizawa-drott-2014 note; no source note of its own).
+- Against "propaganda is weak". The minimal-effects evidence comes from competitive elections. It does not test a channel monopoly sustained for years. Long exposure can move votes a little: United States towns that got Fox News between 1996 and 2000 shifted 0.4 to 0.7 percentage points toward the Republicans ([[dellavigna-2007-fox-news]]).
 
 ## Rival explanations
 - Selection, not influence. People who already hold the view seek out the channel, and places with reception may differ from places without it before any broadcast.
@@ -66,8 +72,8 @@ Propaganda amplifies and coordinates people who already lean its way, and it rar
 In Rwanda in 1994 the station RTLM urged violence against the Tutsi minority. The two best studies disagree on emphasis. One rejects radio as a primary cause and finds conditional effects. The other attributes roughly 10% of the violence to the station. Read together, they bound radio as a secondary, conditional factor inside state-sponsored violence ([[straus-2007-hate-radio]], [[yanagizawa-drott-2014-propaganda-rwanda]]).
 
 ## How to use it
-- Analysis: when a regime floods a channel, forecast reinforcement of its base and polarization of mixed audiences. Not conversion of opponents.
-- Marketing and sales: messages work on prospects who already lean toward them. Budget for small average effects. Use real proof and a named sponsor only.
+- Analysis: when a regime floods a channel, forecast reinforcement of its base and polarization of mixed audiences. Not conversion of opponents, unless the audience is captive, as in a school.
+- Marketing and sales: messages work on prospects who already lean toward them. Budget for small average effects: for more than 80% of 288 consumer brands, extra television advertising cost more than it returned ([[shapiro-2021-tv-advertising]]). Use real proof and a named sponsor only.
 - Trading: promoter messaging shows what the sponsor wants believed, not what holders believe. This describes a mechanism, not a signal to act on.
 - Defence: name the sponsor, restore rival sources, and watch the local organisers.
 

@@ -4,12 +4,12 @@ type: model-card
 title: "Ellul: propaganda as total environment"
 branch: 1
 grade: contested
-sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects, straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta]
+sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects, straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta, dechene-2010-truth-effect-meta]
 related: [lippmann-pseudo-environment, bernays-engineering-consent, arendt-mass-atomization, hoffer-true-believer, propaganda, preference-falsification, spiral-of-silence-model, pluralistic-ignorance, descriptive-and-injunctive-norms, epistemic-vigilance, obedience-to-authority, what-died-and-why]
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
   agitation propaganda: "Ellul's term for short, intense messaging that pushes people toward revolt or attack."
@@ -27,7 +27,7 @@ review:
     - "Real example: \"no clear shift\" changed to \"mixed\", the abstract's word."
     - "Red-team re-audit 2026-12-13, verdict minor: abstracts of Voigtlander 2015, Cantoni 2017, Huang 2018, Yanagizawa-Drott 2014, Adena 2015 and Kalla 2018 re-fetched on OpenAlex; all numbers match. Ellul's steps re-checked against the Wikipedia article text. Two loose phrases fixed: the glossary said few believe hard propaganda, which no source states; the real example said students were compared just before and just after the change, a design detail not in the abstract."
 redteam_fix_r1: {date: 2026-12-26, changed: "Voigtlander sentence reworded in own words; the Huang bullet now carries the held China study that bounds it."}
-carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta], thin_lines_changed: 0, twins_14: {date: 2026-12-27, added: [dechene-2010-truth-effect-meta], thin_lines_changed: 2, changed: "Huang bullet given its design and its later extensions; the repetition line set against the held meta-analysis; Pfander authors close to Mercier"}}
 ---
 ## Claim
 Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling shift attitudes, and crude propaganda can deter dissent without persuading.
@@ -62,10 +62,10 @@ Outside those conditions, the adult studies cited below, from United States elec
 These are single primary studies. None is a replication or meta-analysis, and none tests the total-environment idea itself. The grade is `contested`.
 
 ## Best counter-evidence
-- [[huang-2018-hard-propaganda]]: a survey experiment in China. Crude state messages lowered opinion of the regime. They also lowered stated willingness to protest, because they signalled state strength. This counts against belief control and fits Ellul's point that the target is conduct. One experiment in one country. The source note records a 2024 choice experiment in Venezuela by a different team with a similar pattern; it is an extension, not a direct replication. A later study in China bounds the result: in six survey experiments with 5,165 respondents, an ordinary state-media article raised pro-regime attitudes when people were made to read it and did not move those who chose it ([[shen-2025-forced-selective-propaganda]]). The outcome was measured in the same session, the articles were not crude, and the result reverses the author's registered prediction.
+- [[huang-2018-hard-propaganda]]: a survey experiment in China with 598 volunteers from a crowdsourcing site. Pooled over three real messages, crude state propaganda lowered opinion of the regime; the mildest message did not do so significantly. It also lowered stated willingness to protest, by 0.069 on a 0-to-1 scale, because it signalled state strength. This counts against belief control and fits Ellul's point that the target is conduct. One experiment in one country. The source note records extensions by overlapping outside teams in Venezuela, the United States and Turkey, none with a note of its own and none a direct replication: the pattern is similar in Venezuela, and in Turkey the put-off effect on protest was weaker during an election campaign. A later study in China bounds the result: in six survey experiments with 5,165 respondents, an ordinary state-media article raised pro-regime attitudes when people were made to read it and did not move those who chose it ([[shen-2025-forced-selective-propaganda]]). The outcome was measured in the same session, the articles were not crude, and the result reverses the author's registered prediction.
 - [[adena-2015-radio-nazis]]: Nazi radio moved people most where anti-Semitism was long established and pushed the other way where it was not.
 - [[kalla-2018-minimal-persuasive-effects]]: 40 pooled field experiments plus 9 new ones, average persuasion effect zero in United States general elections. A different team reached the same result for advertising: 59 randomized experiments with 49 real advertisements on about 34,000 people, with small effects for every sender, receiver and context tested ([[coppock-2020-political-advertising]]).
-- [[mercier-2020-not-born-yesterday]]: people filter messages by source and prior belief. Volume and repetition are weak. A preregistered meta-analysis of 194,438 participants found people rate true headlines well above false ones and err more by doubting true news ([[pfander-2025-news-judgements-meta]]).
+- [[mercier-2020-not-born-yesterday]]: people filter messages by source and prior belief. Accounts of the book add that volume and repetition are weak; on repetition a held meta-analysis of 51 studies points the other way, since repeated trivia statements were rated truer ([[dechene-2010-truth-effect-meta]]). A preregistered meta-analysis of 194,438 participants found people rate true headlines well above false ones and err more by doubting true news ([[pfander-2025-news-judgements-meta]]); its second author has published with Mercier, so it is not an arm's-length test.
 - The ledger grades [[mass-persuasion-is-easy]] `dead`.
 
 ## Rival explanations

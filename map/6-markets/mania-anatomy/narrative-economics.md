@@ -4,12 +4,13 @@ type: model-card
 title: Narrative economics
 branch: 6
 grade: contested
-sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news, juul-2021-cascade-size-matching]
+sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, tetlock-2007-media-sentiment, desiderio-2025-gamestop-collective-action, cookson-2026-social-media-bank-run, cinelli-2020-covid-infodemic, drolsbach-2023-community-fact-checked]
 related: [market-reflexivity, minsky-kindleberger-anatomy, sentiment-measures, attention-driven-trading, virality-drivers, structural-virality, simple-versus-complex-contagion, framing-effects, agenda-setting, collective-action-framing, finfluencers, meme-stocks, crypto-cycles, misinformation-spread]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [tetlock-2007-media-sentiment, desiderio-2025-gamestop-collective-action, cookson-2026-social-media-bank-run, cinelli-2020-covid-infodemic, drolsbach-2023-community-fact-checked], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three body passages changed, one source added. (1) Vosoughi bullet: compared with the juul-2021-cascade-size-matching note (verified; Key findings, Replication and critique): structural differences almost entirely explained by false cascades being larger, the size result left standing. (2) Grade paragraph: the untested line is scoped to the library and points to the bybee-2023 note, Replication and critique, which says the result is about priced risk and does not show epidemic spread or price causation; no library note found that tests it (absence_check candidates read: the Shiller book note and one riot-contagion note, neither a test). (3) Real example, experiments sentence; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text: compared with the andre-2026 note, Key findings: the experiments bear on the way households arrive at their expectations and on how they read new information, not on the level expected; the card's wording is the faithful one. Ledger label matches (bubbles-are-identifiable-in-advance, contested). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   economic narrative: A shared story that explains an economic situation and suggests what a group should do about it.
@@ -58,7 +59,7 @@ Popular stories spread from person to person like infections and change what peo
 5. The combined choices move prices or activity. The move looks like proof of the story (see [[market-reflexivity]]).
 6. The story fades as people tire of it, as events contradict it, or as a rival story replaces it.
 
-Evidence exists for step 4. Steps 3 and 5, contagion and causation, have no direct test in the library.
+Evidence exists for step 4. Steps 3 and 5, contagion and causation, have no direct test in the library. The nearest work follows talk or tone, not stories with a cause: see the last two Evidence bullets.
 
 ## Boundary conditions
 - Holds best where facts are ambiguous and feedback is slow: valuation of new technology, causes of inflation.
@@ -69,17 +70,19 @@ Evidence exists for step 4. Steps 3 and 5, contagion and causation, have no dire
 ## Evidence
 - [[shiller-2019-narrative-economics]]: the founding book, grown from a 2017 presidential address. Argument by historical cases, with epidemic models as the frame. No effect sizes. Shiller concedes that narratives are hard to study scientifically.
 - [[shiller-2015-irrational-exuberance]]: the earlier price-story-price loop, with new-era stories as the amplifier. The book text was not opened; this is the note's summary, not Shiller's own wording. The loop is not tested directly.
-- [[andre-2026-narratives-macroeconomy]]: surveys of more than 10,000 United States households and 100 experts during the recent inflation surge. Open answers were coded as causal graphs. Experiments show that narratives shape inflation expectations and how people read new information. Effect sizes not verified. Outcomes are stated expectations, not spending or prices.
+- [[andre-2026-narratives-macroeconomy]]: surveys of more than 10,000 United States households and 100 experts during the recent inflation surge. Open answers were coded as causal graphs. Experiments show that narratives shape inflation expectations and how people read new information. Effect sizes not verified. Outcomes are stated expectations, not spending or prices. The working paper adds that news media are an important source of the narratives.
 - [[bybee-2023-narrative-asset-pricing]]: topics extracted from Wall Street Journal text, used as risk factors. They beat standard characteristic-based factor models out of sample. Size of the gain not verified.
+- [[tetlock-2007-media-sentiment]]: the daily gloom of one Wall Street Journal column. Very gloomy days were followed by a market fall that then reversed. That fits a passing mood, not new facts. It scores tone, not a story.
+- Talk before trading: Reddit discussion of GameStop led trading volume for about two weeks in January 2021 ([[desiderio-2025-gamestop-collective-action]]), and heavy Twitter attention to a bank preceded losses in its share price in the March 2023 runs ([[cookson-2026-social-media-bank-run]]). Both are correlational.
 
 Grade: contested. The evidence supports two weaker links: a story, once held, moves stated expectations, and news themes relate to priced risk. Each rests on one primary study with no independent replication. The strong claim, that stories spread like epidemics and cause price moves, is not tested by any note in the library; the news-theme study does not show it ([[bybee-2023-narrative-asset-pricing]], Replication and critique). No ledger claim covers narratives; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
 
 ## Best counter-evidence
-- [[roos-2024-narratives-economics]]: a survey of the field. It finds no theory and no agreed definition of an economic narrative. Only part of the literature treats stories as causes. Topic models measure topics, not narratives.
+- [[roos-2024-narratives-economics]]: a survey of the field. It finds no theory and no agreed definition of an economic narrative. Only part of the literature treats stories as causes. Topic models measure topics, not narratives. The household surveys above meet part of this objection, because they coded causal accounts.
 - Reverse causality. A story may spread because prices moved. The historical cases are chosen after the fact, when the winning story is known.
 - The news-topic result is about priced risk. News may report risks investors already price. That is information, not contagion.
-- [[goel-2016-structural-virality]]: across a billion diffusion events on Twitter, structural virality was typically low. Popularity came mostly from the largest broadcast. That undercuts the person-to-person epidemic picture. The related ledger claims [[influencers-start-cascades]] and [[false-news-spreads-faster-than-true]] are both graded contested.
-- [[vosoughi-2018-true-false-news]]: false stories out-travelled true ones on Twitter, so reach does not track truth. A reanalysis found that the structural differences between false and true cascades are almost wholly accounted for by false cascades being larger; the size gap itself stands ([[juul-2021-cascade-size-matching]], Key findings; Replication and critique).
+- [[goel-2016-structural-virality]]: across a billion diffusion events on Twitter, structural virality was typically low. Popularity came mostly from the largest broadcast. That undercuts the person-to-person epidemic picture. Epidemic models have been fitted to social media posts, on COVID-19 topics and with no economic outcome ([[cinelli-2020-covid-infodemic]]). The related ledger claims [[influencers-start-cascades]] and [[false-news-spreads-faster-than-true]] are both graded contested.
+- [[vosoughi-2018-true-false-news]]: among fact-checked stories on Twitter, false ones out-travelled true ones, so reach does not track truth. The sign depends on which posts are checked: among posts checked by the platform's own users, misleading ones drew fewer retweets ([[drolsbach-2023-community-fact-checked]]). A reanalysis found that the structural differences between false and true cascades are almost wholly accounted for by false cascades being larger; the size gap itself stands ([[juul-2021-cascade-size-matching]], Key findings; Replication and critique).
 
 ## Rival explanations
 - Independent people responding to the same signal. Prices at the shop rise. Each household sees it and expects more inflation. The shared story is a by-product.

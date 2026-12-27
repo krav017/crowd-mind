@@ -4,12 +4,12 @@ type: model-card
 title: Conspiracy belief
 branch: 7
 grade: contested
-sources: [douglas-2017-psychology-conspiracy-theories, bowes-2023-conspiratorial-mind-meta, uscinski-2022-conspiracy-beliefs-over-time, costello-2024-ai-conspiracy-dialogues, costello-2025-just-the-facts, costello-2026-llm-bunking-conspiracies, meyer-2024-street-epistemologist-chatbot, ballot-2026-chatbots-conspiracy-ai-label]
+sources: [douglas-2017-psychology-conspiracy-theories, bowes-2023-conspiratorial-mind-meta, uscinski-2022-conspiracy-beliefs-over-time, costello-2024-ai-conspiracy-dialogues, costello-2025-just-the-facts, costello-2026-llm-bunking-conspiracies, meyer-2024-street-epistemologist-chatbot, ballot-2026-chatbots-conspiracy-ai-label, costello-2026-unfolding-conspiracies, boissin-2025-ai-perceived-human, prri-2022-persistence-of-qanon, enders-2021-who-supports-qanon]
 related: [misinformation-spread, debunking, prebunking, epistemic-vigilance, uncertainty-identity, collective-narcissism, ingroup-and-outgroup, significance-quest, ai-persuasion, dual-process-thinking, collective-fear]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three sentences added to the Change bullet in Evidence, one source added. Compared with the ballot-2026-chatbots-conspiracy-ai-label note (verified; Method, Key findings, Replication and critique): 554 in the final sample, COVID-19 claims, AI-labelled debate 7.88 points more than control (d = 0.63), human-labelled 13.76 points more (d = 0.87), outcome right after the chat, 87 people who doubted the human label excluded, team independent of the Costello, Pennycook and Rand group. Every figure and both limits match. Grade contested unchanged: the added study is one related test, not a replication of the two-month result. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   conspiracy theory: an account of an important event as a secret plot by a powerful, hostile group
@@ -40,6 +40,7 @@ theorist_fix_p8:
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - ballot-2026-chatbots-conspiracy-ai-label
+carryback_p8: {date: 2026-12-27, added: [costello-2026-unfolding-conspiracies, boissin-2025-ai-perceived-human, prri-2022-persistence-of-qanon, enders-2021-who-supports-qanon], thin_lines_changed: 1}
 ---
 ## Claim
 Conspiracy belief is a stable lean tied to felt threat, intuitive thinking and antagonism, and it shifts more with strong tailored evidence than the needs-based account predicts.
@@ -56,20 +57,20 @@ Conspiracy belief is a stable lean tied to felt threat, intuitive thinking and a
 - The correlates are cross-sectional self-reports. They do not show cause.
 - Links vary with the kind of theory measured.
 - Trend data cover the United States and six European countries. New theories have no baseline.
-- The belief-change experiments use online United States samples and self-reported belief, not behaviour.
+- The belief-change experiments use online samples, mostly from the United States (one also recruited in the United Kingdom), and self-reported belief, not behaviour.
 
 ## Evidence
 - Framework. A narrative review sorted the literature under epistemic, existential and social motives and noted that belief did not appear to satisfy those needs ([[douglas-2017-psychology-conspiracy-theories]]). Treat it as theory.
-- Correlates. A meta-analysis of 170 studies and 158,473 participants found the strongest correlates to be perceived danger and threat, reliance on intuition with odd beliefs, and antagonism with superiority. Heterogeneity was considerable ([[bowes-2023-conspiratorial-mind-meta]]). Pooled coefficients: not verified.
+- Correlates. A meta-analysis of 170 studies and 158,473 participants found the strongest correlates to be perceived danger and threat, reliance on intuition with odd beliefs, and antagonism with superiority. Heterogeneity was considerable ([[bowes-2023-conspiratorial-mind-meta]]). Pooled coefficients: not verified. A 2025 meta-analysis of 279 studies from the group behind the motive framework found small links for all three kinds of motive (r = .14 to .16), weaker in experiments than in correlational work. It has no source note; the douglas-2017 note records it from the abstract, so it is not counted here.
 - Trend. Four survey studies tracked 46 theories in the United States, six theories in six European countries, and a general measure from 2012 to 2021. None showed a systematic rise ([[uscinski-2022-conspiracy-beliefs-over-time]]).
-- Change. About 2,000 believers held a tailored, evidence-based dialogue with a language model. Belief fell by roughly 20% and was still lower 2 months later ([[costello-2024-ai-conspiracy-dialogues]]). The paper received an expression of concern, later rescinded, and an erratum in 2026. It is not retracted. A same-lab preprint with N = 2,193 found the effect shrank sharply when facts and arguments were removed ([[costello-2025-just-the-facts]]). An independent team ran a related test on COVID-19 conspiracy claims with 554 people. A debate with a model labelled as an AI lowered confidence 7.88 percentage points more than a control chat (d = 0.63); the same model labelled as a human lowered it 13.76 points more (d = 0.87). Confidence was measured right after the chat, and 87 people who doubted the human label were excluded ([[ballot-2026-chatbots-conspiracy-ai-label]], Key findings; Replication and critique).
-- Grade. The correlate profile rests on one meta-analysis of correlational data plus a narrative review. One author of that meta-analysis also runs the dialogue experiments. The ledger grades [[ai-dialogue-reduces-conspiracy-belief]] as contested. No ledger claim covers correlates or prevalence. The card is contested.
+- Change. About 2,000 believers held a tailored, evidence-based dialogue with a language model. Belief fell by roughly 20% and was still lower 2 months later ([[costello-2024-ai-conspiracy-dialogues]]). The paper received an expression of concern, later rescinded, and an erratum in 2026. It is not retracted. The same lab has since repeated the immediate drop three times. A preprint with N = 2,193 found the effect shrank sharply when facts and arguments were removed ([[costello-2025-just-the-facts]]). A preregistered experiment with N = 955, of whom 506 named a conspiracy belief, found the fall held whether the partner was presented as an AI or as an expert ([[boissin-2025-ai-perceived-human]]). Two experiments on fresh events (N = 472 and N = 1,042) beat both an unrelated chat and a static fact sheet ([[costello-2026-unfolding-conspiracies]]). That last paper never asked again about the treated belief, so it does not test whether the drop lasts. An independent team ran a related test on COVID-19 conspiracy claims with 554 people. A debate with a model labelled as an AI lowered confidence 7.88 percentage points more than a control chat (d = 0.63); the same model labelled as a human lowered it 13.76 points more (d = 0.87). Confidence was measured right after the chat, and 87 people who doubted the human label were excluded ([[ballot-2026-chatbots-conspiracy-ai-label]], Key findings; Replication and critique).
+- Grade. The correlate profile rests on one noted meta-analysis of correlational data, a second known here only through other notes, and a narrative review. One author of that meta-analysis also runs the dialogue experiments. The ledger grades [[ai-dialogue-reduces-conspiracy-belief]] as contested. No ledger claim covers correlates or prevalence. The card is contested.
 
 ## Best counter-evidence
 - Against the trait-and-motive account: if belief served deep needs, tailored facts should not move it. They did.
 - Against the evidence account: a different team found that plain reflection, with no AI and no counter-evidence, also weakened conviction ([[meyer-2024-street-epistemologist-chatbot]]). Restating a belief may lower stated confidence by itself.
 - Against reading the dialogue result as truth winning: a model told to argue for a conspiracy raised belief about as readily, in four experiments with N = 3,996 ([[costello-2026-llm-bunking-conspiracies]]). Those participants were unsure about the theory, not committed believers. Debunking still produced more large changes, and an accuracy-only prompt sharply cut the misleading effect. See [[ai-persuasion]].
-- Against "no rise": repeated polls depend on question wording and on which theories were asked about decades ago.
+- Against "no rise": repeated polls depend on question wording and on which theories were asked about decades ago. One poll series did move. The share of Americans agreeing with core QAnon claims went from 14% in March 2021 to 17% in October 2021 ([[prri-2022-persistence-of-qanon]]). The rise is small and the report gives no test of it. Support for the QAnon label had been low and flat from 2018 to 2020 ([[enders-2021-who-supports-qanon]], which shares authors with the trend study above).
 
 ## Rival explanations
 - Selection, not influence. People with the prior lean seek out conspiracy content and communities. Exposure marks the lean and does not create it.

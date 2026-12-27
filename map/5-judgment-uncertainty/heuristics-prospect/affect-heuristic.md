@@ -4,11 +4,11 @@ type: model-card
 title: "Affect heuristic"
 branch: 5
 grade: contested
-sources: [finucane-2000-affect-heuristic, efendic-2022-affect-heuristic-replication, sjoberg-2006-meaning-of-affect, slovic-1987-perception-of-risk, gigerenzer-2004-dread-risk]
+sources: [finucane-2000-affect-heuristic, efendic-2022-affect-heuristic-replication, sjoberg-2006-meaning-of-affect, slovic-1987-perception-of-risk, gigerenzer-2004-dread-risk, bouwmeester-2017-rrr-time-pressure-cooperation]
 related: [heuristics-and-biases, dual-process-thinking, prospect-theory, loss-aversion-model, collective-fear, collective-euphoria, emotional-contagion-appraisal, panic-myth, framing-effects, moral-outrage, narrative-economics]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,7 +19,8 @@ review:
     - "fix: the Slovic sentence claimed a result that the opened abstract does not state; relabelled as background"
     - "fix: 'raising perceived risk moves more than lowering it' is not in the Efendic abstract; replaced with what it says"
     - "request to the ledger: open a claim for the affect heuristic"
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [bouwmeester-2017-rrr-time-pressure-cooperation], thin_lines_changed: 0}
 glossary:
   affect: "A quick good-or-bad feeling attached to a thing; in this literature often no more than an evaluation."
   risk-benefit inverse relation: "People who judge a thing as high in risk tend to judge it as low in benefit, and the reverse."
@@ -40,18 +41,18 @@ People judge both the risk and the benefit of a thing partly from one overall go
 - The link is not symmetric. In the replication, stressing low benefits did not change judged risk, and risk judgments moved more than benefit judgments.
 - The relation can depend on incidental mood.
 - The studies use ratings of named technologies. They do not measure behaviour, and they do not measure emotion directly.
-- The time-pressure part of the original evidence relies on a design with known compliance problems; see [[dual-process-thinking]].
+- The time-pressure part of the original evidence rests on a kind of design with known compliance problems. In a 21-lab repeat of a different time-pressure study, 65.9% of the people put under pressure missed the limit ([[bouwmeester-2017-rrr-time-pressure-cooperation]]; see [[dual-process-thinking]]). The 2022 replication below re-ran the information experiment only.
 
 ## Evidence
 - [[finucane-2000-affect-heuristic]]: two experiments. Under time pressure the inverse relation between judged risk and judged benefit grew stronger. Information that changed how favourable an item felt, with nuclear power as the named example, changed both judgments.
 - [[efendic-2022-affect-heuristic-replication]]: two well-powered studies by an independent team, three technologies, open materials. A strong negative relation between risk and benefit judgments appeared again. The original effect is cited there as r = -.74, interval -0.92 to -0.30. One cell failed, as noted above.
-- [[slovic-1987-perception-of-risk]]: review of the survey tradition in which people rate hazards on a set of qualities. The abstract states aims and gives no results, so it is background, not support.
+- [[slovic-1987-perception-of-risk]]: review of the survey tradition in which people rate hazards on a set of qualities, by an author of the 2000 paper. A typescript copy, not checked against the printed article, calls dread the most important factor: the more dread a hazard evokes, the higher lay people rate its risk. The note records nothing on judged benefit, so this is background, not support.
 
 Two independent teams and one replication would meet the count for solid on the narrow rating pattern. The card is graded contested because its claim includes a mechanism, the replication is partial, the cause is disputed, no meta-analysis was found, and no ledger claim exists. When unsure, the lower grade stands.
 
 ## Best counter-evidence
 - [[sjoberg-2006-meaning-of-affect]] argues that "affect" is used so loosely that it means any evaluation. If the word means emotion, the evidence for its role is weak. What drives perceived risk is how severe people judge the consequences to be. Judging severity is thinking, not feeling. This is one author's essay with no new data, but the designs above cannot rule it out.
-- The replication authors themselves say only that the pattern is consistent with an affective account.
+- The replication authors themselves say only that the pattern is consistent with an affective account. Their mood result is some evidence on the other side: if unrelated mood can alter the link, feeling states may play a part.
 
 ## Rival explanations
 - Severity of consequences. People reason that a thing with terrible outcomes is not worth having. No feeling is needed.
@@ -60,7 +61,7 @@ Two independent teams and one replication would meet the count for solid on the 
 - Selection, not influence. People who already dislike a technology attend to its risks and avoid benefit information.
 
 ## Real example
-After the attacks of 11 September 2001, air travel in the United States fell. Gigerenzer analysed transport data for the next 3 months and estimated that extra road deaths exceeded the number of passengers killed on the four hijacked flights ([[gigerenzer-2004-dread-risk]]). A re-analysis described in that note found no significant national rise in driving or road deaths, only a rise in the Northeast, and blamed stress near the attack sites. Gigerenzer and a co-author replied with regional data. The size and cause of the effect are disputed. The data are aggregate; no individual was observed switching from plane to car.
+After the attacks of 11 September 2001, air travel in the United States fell. Gigerenzer analysed transport data for the next 3 months and estimated that the extra road deaths outnumbered the passengers lost on the hijacked planes ([[gigerenzer-2004-dread-risk]]). A re-analysis described in that note found no significant national rise in driving or road deaths, only a rise in the Northeast, and blamed stress near the attack sites. Gigerenzer and a co-author replied with regional data. The size and cause of the effect are disputed. The data are aggregate; no individual was observed switching from plane to car.
 
 ## How to use it
 - Risk communication: expect a crowd to underrate the benefits of what it fears and the risks of what it likes. State both sides separately, with numbers.

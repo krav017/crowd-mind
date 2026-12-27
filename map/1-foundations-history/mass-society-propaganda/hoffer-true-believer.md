@@ -9,7 +9,7 @@ related: [arendt-mass-atomization, ellul-total-propaganda, canetti-crowd-types, 
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 glossary:
   true believer: "Hoffer's name for the convert who joins a mass movement to escape a self he finds spoiled."
   interchangeability: "Hoffer's claim that opposite movements compete for the same recruits because the motive, not the doctrine, drives joining."
@@ -70,7 +70,7 @@ recheck_r5f:
     - "Grade. Contested stands: the motive half rests on a theory paper and a narrative review, the recruitment half is contradicted by a meta-analysis and two primary studies, and no source is a replication or meta-analysis of Hoffer's claim. Template sections are all present."
     - "Copying: no 7-word run shared with the full text (script check). Frontmatter parses with a loader that rejects duplicate keys."
   fixes: []
-carryback_p8: {date: 2026-12-26, added: [da-silva-2023-significance-quest-meta, mcadam-1993-social-ties-activism], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-26, added: [da-silva-2023-significance-quest-meta, mcadam-1993-social-ties-activism], thin_lines_changed: 0, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "McAdam 1986: accepted applicants who stayed home is now applicants who withdrew"}}
 ---
 ## Claim
 Hoffer claimed in 1951 that mass movements of every kind recruit the same frustrated person who wants to escape a spoiled self; the misfit portrait fares badly against recruitment data, while a narrower motive, the wish to matter combined with a network that offers a route, keeps partial support.
@@ -112,7 +112,7 @@ No ledger claim covers "movements recruit frustrated misfits". The nearest are [
 - Group identity. People join to act for a group they value, not to escape themselves. See [[social-identity-theory]].
 
 ## Real example
-Freedom Summer, Mississippi, 1964. Volunteers went to Mississippi for a civil rights project that the study classes as high-risk. [[mcadam-1986-high-risk-activism]] used the original applications of 720 participants and 241 accepted applicants who stayed home. Identification with the movement's values disposed people to take part. What mainly separated the two groups was structure: participants belonged to more organizations, had done more civil rights work and knew more people who were also going. One campaign in one movement; it may not transfer to extremist movements.
+Freedom Summer, Mississippi, 1964. Volunteers went to Mississippi for a civil rights project that the study classes as high-risk. [[mcadam-1986-high-risk-activism]] used the original applications of 720 participants and 241 applicants who withdrew. Identification with the movement's values disposed people to take part. What mainly separated the two groups was structure: participants belonged to more organizations, had done more civil rights work and knew more people who were also going. One campaign in one movement; it may not transfer to extremist movements.
 
 ## How to use it
 - Trading: a committed holder community is better predicted by its internal ties and shared identity than by members' hardship. Mechanism only. See [[meme-stocks]].

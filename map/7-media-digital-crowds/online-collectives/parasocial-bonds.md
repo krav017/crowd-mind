@@ -4,12 +4,12 @@ type: model-card
 title: Parasocial bonds
 branch: 7
 grade: contested
-sources: [horton-1956-para-social-interaction, tukachinsky-2020-parasocial-meta-analysis, dibble-2016-parasocial-measures, wolf-2025-online-experience-sharing, goldenberg-2020-digital-emotion-contagion, garcia-2019-collective-emotions-paris, mueller-vahl-2022-social-media-illness]
+sources: [horton-1956-para-social-interaction, tukachinsky-2020-parasocial-meta-analysis, dibble-2016-parasocial-measures, wolf-2025-online-experience-sharing, goldenberg-2020-digital-emotion-contagion, garcia-2019-collective-emotions-paris, mueller-vahl-2022-social-media-illness, kross-2019-counting-emotion-words, rosenbusch-2019-emotion-transfer-youtube, conelea-2022-call-for-caution, hartung-2025-msmi-tic-followup]
 related: [fandoms, source-credibility, prestige-bias, need-to-belong, digital-emotion-contagion, collective-effervescence, finfluencers, companion-bots, social-media-induced-illness, charisma]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   parasocial relationship: a lasting one-sided bond that an audience member feels with a media figure
   parasocial interaction: the felt back-and-forth with a media figure during viewing
@@ -24,6 +24,7 @@ review:
     - "Red-team re-audit 2026-12-13: abstracts of Tukachinsky 2020, Dibble 2016, Wolf 2025, Garcia 2019 and Mueller-Vahl 2022 re-fetched on OpenAlex. Fix: the boundary line called the pooled studies mostly cross-sectional surveys; the abstract does not state the design mix, so the line now says only what was read."
     - "Red-team re-audit 2026-12-13, second fix: the real example said the patients' movements and phrases matched the creator's and that patients shared no school or town. The abstract says the behaviours were similar or identical, names the creator as index case, and says spread is not restricted to places. Reworded to that."
     - "The card does not out-grade the ledger hypothesis parasocial-crowds-synchronize-like-physical-ones and says so."
+carryback_p8: {date: 2026-12-27, added: [kross-2019-counting-emotion-words, rosenbusch-2019-emotion-transfer-youtube, conelea-2022-call-for-caution, hartung-2025-msmi-tic-followup], thin_lines_changed: 0}
 ---
 ## Claim
 Audience members form one-sided bonds with media figures by the same routes that build friendships, and these bonds go with persuasion by that figure.
@@ -49,7 +50,8 @@ Audience members form one-sided bonds with media figures by the same routes that
 - Pooled evidence. A meta-analysis of 120 studies over four decades ([[tukachinsky-2020-parasocial-meta-analysis]]). Factors that build real friendships, such as perceived similarity, correlated strongly with parasocial bonds. Bonds correlated strongly with identification, transportation and persuasive outcomes. Social deficits such as loneliness showed no significant pooled link. Pooled coefficients: not verified.
 - Measurement. An experiment with 383 participants varied whether a woman on video addressed the viewer. A newer scale tracked the manipulation. The long-used scale appeared to capture liking ([[dibble-2016-parasocial-measures]]).
 - Two constructs. Interaction and relationship measures correlated only moderately, and both predicted persuasion about equally (same meta-analysis).
-- Scale. A study of 62,114 Twitter users after the Paris attacks of November 2015 found a shared emotional response and lasting solidarity language ([[garcia-2019-collective-emotions-paris]]). Dispersed publics can express emotion together. No media figure was involved.
+- Scale. A study of tweets by 62,114 people after the November 2015 attacks in Paris found a shared emotional response and lasting solidarity language ([[garcia-2019-collective-emotions-paris]]). Dispersed publics can express emotion together. No media figure was involved, and the measure was words in posts. On Facebook, how many emotion words people used did not track how they said they felt ([[kross-2019-counting-emotion-words]]).
+- Figure and audience. On YouTube, the emotion in a video predicted the emotion in its comments, and so did the usual tone of the channel. The first fits a mood passed on by the figure; the second fits viewers choosing figures who match them ([[rosenbusch-2019-emotion-transfer-youtube]]). It is correlational, and a creator's subscriber count did not change the link.
 
 ## Best counter-evidence
 - Direction of cause is open. Agreement with a figure may produce liking, not the reverse.
@@ -66,7 +68,7 @@ Audience members form one-sided bonds with media figures by the same routes that
 - Compensation for loneliness. This popular rival is not supported by the pooled evidence.
 
 ## Real example
-In Germany, clinicians reported teenagers with similar or identical Tourette-like behaviours and traced the outbreak to one very popular YouTube creator as the index case ([[mueller-vahl-2022-social-media-illness]]). The spread was not tied to one school or town. The authors name the creator as the common link. The case shows the hub-and-audience shape of a parasocial crowd. It is disputed as proof of cause; see [[social-media-induced-illness]].
+In Germany, clinicians reported teenagers with similar or identical Tourette-like behaviours and traced the outbreak to one very popular YouTube creator as the index case ([[mueller-vahl-2022-social-media-illness]]). The spread was not tied to one school or town. The authors name the creator as the common link. The case shows the hub-and-audience shape of a parasocial crowd. Every patient said they had watched his videos, none had direct contact with him, and the authors describe the tie as strong identification. The case is disputed as proof of cause. A reply letter says the claim outran the evidence ([[conelea-2022-call-for-caution]]). By the clinic's own unpublished count, 47% of its patients also had Tourette syndrome (same note as above, Replication and critique). When 30 patients were seen again about 26 months later, a change in daily social media time made no difference to recovery ([[hartung-2025-msmi-tic-followup]]). See [[social-media-induced-illness]].
 
 ## How to use it
 - Marketing: a figure with a long-standing audience can carry a message further than reach numbers suggest. The link is correlational. Disclose paid ties and use real claims. A faked intimacy or a hidden sponsorship is out of scope.

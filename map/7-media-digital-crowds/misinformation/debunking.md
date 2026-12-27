@@ -6,10 +6,10 @@ branch: 7
 grade: solid
 sources: [johnson-1994-continued-influence, chan-2017-debunking-meta, walter-2019-continued-influence-meta, nyhan-2010-when-corrections-fail, wood-2019-elusive-backfire-effect, guess-2020-counter-attitudinal-backlash, swire-thompson-2020-backfire-review, nyhan-2021-backfire-durability]
 related: [prebunking, misinformation-spread, conspiracy-belief, inoculation-theory, epistemic-vigilance, source-credibility, ai-persuasion, affective-polarization, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   debunking: correcting a false claim after people have already met it
   continued influence effect: a corrected falsehood keeps shaping what people infer about an event
@@ -70,6 +70,7 @@ skeptic_cut_2026_12_19h:
     - "'They disagree sharply on the size of the trace' matches the Walter note, which says the sizes differ sharply. The card gives no cause for the difference, and the Chan note now gives none either."
     - "No sentence in the body says the effects are large because the studies are laboratory tasks. The older review blocks above still quote the withdrawn wording; they are history and were left."
   grade_effect: "none. Status stays verified."
+carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 0}
 ---
 ## Claim
 A correction moves belief toward the facts and seldom backfires, but it does not fully erase the false claim, and its gain often fades.
@@ -90,15 +91,15 @@ A correction moves belief toward the facts and seldom backfires, but it does not
 
 ## Evidence
 - Origin. Laboratory experiments showed that a retracted detail kept driving inferences when it explained the event, and that an alternative cause reduced this better than a plain negation ([[johnson-1994-continued-influence]]). Sample sizes: not verified.
-- First pool. A meta-analysis of 52 independent samples and 6,878 participants put the debunking effect at d between 1.14 and 1.33, and the persistence of misinformation after debunking at d between 0.75 and 1.06 ([[chan-2017-debunking-meta]]).
+- First pool. A meta-analysis of 52 independent samples and 6,878 participants put the debunking effect at d between 1.14 and 1.33. Belief in the false claim that survived debunking was put at d between 0.75 and 1.06 ([[chan-2017-debunking-meta]]).
 - Second pool. An independent meta-analysis pooled 32 studies and 6,527 participants. Average continued influence was r = -.05, small and only just significant ([[walter-2019-continued-influence-meta]]).
 - The two agree on direction: corrections work and a trace remains. They disagree sharply on the size of the trace. Do not quote one figure without the other.
-- Backfire tests. Three survey experiments, one on a nationally representative sample, found no backlash even under conditions meant to favour it ([[guess-2020-counter-attitudinal-backlash]]). A second team reports the same direction ([[wood-2019-elusive-backfire-effect]]). A review judged backfire not robust and pointed to unreliable measures ([[swire-thompson-2020-backfire-review]]).
+- Backfire tests. Three survey experiments, one on a nationally representative sample, found no backlash even under conditions meant to favour it ([[guess-2020-counter-attitudinal-backlash]]). A second team reports the same direction ([[wood-2019-elusive-backfire-effect]]). A review judged backfire not robust and pointed to unreliable measures ([[swire-thompson-2020-backfire-review]]). Its authors then tested that account. In two experiments with 388 and 532 participants, none of 21 items backfired against a test-retest control, and items measured less reliably showed more apparent backfire (Swire-Thompson and colleagues 2022, recorded in the same note; no source note of its own).
 - Grade. Two verified meta-analyses with different authors support the direction. That meets the rule for solid. The ledger has no claim for "corrections work but leave a residue". The opposite claim, [[backfire-effect]], is graded dead.
 
 ## Best counter-evidence
 - The origin of the backfire idea is a real study with archived data. It reported that corrections could sometimes strengthen a misperception among people whose views were challenged ([[nyhan-2010-when-corrections-fail]]). Its design was not read at source. No meta-analysis of backfire was opened, so the rate is not known to be zero.
-- Durability. The original author now writes that corrections usually improve accuracy somewhat, and that the gains often decay or are swamped by elite and media cues. Misperceptions can last for years after debunking ([[nyhan-2021-backfire-durability]]).
+- Durability. The original author now writes that corrections usually improve accuracy somewhat, and that the gains often decay or are swamped by elite and media cues. Misperceptions can last for years after debunking ([[nyhan-2021-backfire-durability]]). A three-country panel study of fact-checks on COVID-19 calls their effects ephemeral in its title (Carey and colleagues 2022, recorded in the walter-2019 note; only the record was opened, so no result is given here).
 - In the first pool, more detailed debunking went with a larger correction and also larger persistence.
 
 ## Rival explanations

@@ -9,7 +9,7 @@ related: [prebunking, debunking, misinformation-spread, epistemic-vigilance, ela
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 glossary:
   inoculation: A warning of a coming persuasive attack plus a weak version of it with a rebuttal.
   refutational preemption: The part of an inoculation message that raises counterarguments and answers them in advance.
@@ -33,7 +33,7 @@ critscan_fix:
     changed: "Lu 2023 discernment d = 0.20 named as a disputed difference score with CIs and the full scope of the Loughnan letter; Roozenbeek 2022 sharing gains limited to study tasks, with the 2025 field test; 'immediate effect is well supported' narrowed to the developers' trials. Grade stays contested."
     why: "lu-2023-inoculation-meta corrected after red-team round 3; roozenbeek-2022 critique scan."
     resolved: "2026-12-14, skeptic, verdict minor. Same checks as prebunking: lu-2023, higham-2024 and roozenbeek-2022 notes re-read; Lu, Higham, Roozenbeek 2022 and RSOS 2025 abstracts re-fetched at OpenAlex. Numbers match (6,464; 22,632; 967,640; 7.5%; 42 studies; 42,530; d = -0.36, 0.20, -0.35 with their CIs). Grade contested equals the ledger claim prebunking-durability. No 7-word run with any abstract except statistics. Frontmatter parses. Fixed in place: Grade paragraph 'four of the eight sources' corrected to nine, since higham-2024 was added; 'no change' in posting or retweeting corrected to 'no meaningful change' twice (Evidence, Real example); 'has not been re-checked with a criterion-free measure' narrowed to the cited reanalyses."
-carryback_p8: {date: 2026-12-26, added: [maertens-2021-long-term-inoculation, tay-2026-short-format-claims], thin_lines_changed: 1}
+carryback_p8: {date: 2026-12-26, added: [maertens-2021-long-term-inoculation, tay-2026-short-format-claims], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "count of same-group sources brought up to date (five of eleven)"}}
 ---
 ## Claim
 Warning people about a persuasive attack and letting them rebut a weak version of it makes them harder to persuade soon afterwards, and the protection fades within days to weeks unless refreshed.
@@ -62,7 +62,7 @@ The classic theory said that felt threat drives step 3. The pooled record did no
 - Meta-analysis by an outside team, 42 studies, 42,530 participants: misinformation credibility d = -0.36 (95% CI -0.50 to -0.23), credibility discernment d = 0.20 (95% CI 0.13 to 0.28), both from the abstract. [[lu-2023-inoculation-meta]] The discernment figure is a difference score, real-item ratings minus false-item ratings, and such scores can show a gain when people merely call more items false. [[higham-2024-difference-scores-discernment]] Its meaning is therefore disputed and none of the cited reanalyses re-checks it with a criterion-free measure. A 2025 letter reports inclusion, extraction and coding errors that reach five of the six pooled outcomes and the active-versus-passive moderator, with no author reply found. Treat all its numbers as provisional.
 - Five preregistered longitudinal experiments, 11,759 participants: memory boosters strengthen fading effects. [[maertens-2025-booster-shots]]
 
-Grade: contested. The immediate gain in technique recognition is well supported in the developers' own trials. Outside support is thinner: the one outside meta-analysis has a disputed study set and a disputed discernment measure. The matching ledger claim, [[prebunking-durability]], is contested, and a card may not out-grade the ledger. Four of the nine sources come from one research group.
+Grade: contested. The immediate gain in technique recognition is well supported in the developers' own trials. Outside support is thinner: the one outside meta-analysis has a disputed study set and a disputed discernment measure. The matching ledger claim, [[prebunking-durability]], is contested, and a card may not out-grade the ledger. Five of the eleven sources come from one research group.
 
 ## Best counter-evidence
 - Decay is fast. In two preregistered studies (503 and 673 participants), viewers tested only at 48 hours did not differ from controls: d = 0.010. Viewers who also took a test right after the video still showed an effect at 48 hours: d = 0.416. [[capewell-2024-decay-without-posttest]]

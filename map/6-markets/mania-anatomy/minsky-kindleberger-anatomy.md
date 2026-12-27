@@ -4,12 +4,13 @@ type: model-card
 title: Minsky-Kindleberger anatomy of a mania
 branch: 6
 grade: contested
-sources: [minsky-1986-stabilizing-unstable-economy, aliber-2023-manias-panics-crashes, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, goetzmann-2015-bubble-investing, garber-2000-famous-first-bubbles, fama-2014-two-pillars]
+sources: [minsky-1986-stabilizing-unstable-economy, aliber-2023-manias-panics-crashes, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, goetzmann-2015-bubble-investing, garber-2000-famous-first-bubbles, fama-2014-two-pillars, greenwood-2019-bubbles-for-fama, goldgar-2007-tulipmania]
 related: [market-reflexivity, narrative-economics, collective-euphoria, collective-fear, feedback-loops, informational-cascades, limits-to-arbitrage, noise-traders, forced-selling, liquidity-cascades, crypto-cycles, forecasting-and-calibration]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [greenwood-2019-bubbles-for-fama, goldgar-2007-tulipmania], thin_lines_changed: 1}
 glossary:
   displacement: An outside event, such as a new technology or a policy change, that opens a new profit opportunity and starts a boom.
   hedge finance: Borrowing where income covers both interest and principal.
@@ -39,15 +40,15 @@ Manias follow a recurring sequence in which a new opportunity and easy credit fe
 The stages come from Kindleberger's history. Step 3 is Minsky's addition: stability breeds fragility.
 
 ## Boundary conditions
-- Needs credit. A price boom paid for with cash can fall without a banking crisis.
+- Needs credit. A price boom paid for with cash could fall without a banking crisis; this is an inference from the model, not a tested result.
 - Holds as a statement about risk, not about dates. No source in the library gives a timing rule.
 - Fails as a universal law. Many credit booms end quietly, and most price booms do not crash.
 - The stage labels are applied after the event. No source in the library tests the sequence itself.
 
 ## Evidence
-- [[minsky-1986-stabilizing-unstable-economy]]: theory and policy argument from balance sheets. No formal test.
+- [[minsky-1986-stabilizing-unstable-economy]]: theory and policy argument from balance sheets. No formal test was read. A later author built a formal model of the idea, logged in that note; a model is not a test.
 - [[aliber-2023-manias-panics-crashes]]: narrative history across four centuries, fitted to one stage pattern. No statistics. Cases are chosen because they ended in a crash.
-- [[schularick-2012-credit-booms-gone-bust]]: a panel of 14 countries from 1870 to 2008. Credit growth is a strong predictor of financial crises. Effect size not verified.
+- [[schularick-2012-credit-booms-gone-bust]]: a panel of 14 countries from 1870 to 2008. Credit growth is a strong predictor of financial crises. Effect size not verified. Crisis dates are disputed: a separate chronology logged in that note, from bank share prices in 46 countries, puts large bank losses before the panic.
 - [[greenwood-2022-predictable-financial-crises]]: post-war crises across countries. After three years of fast growth in both credit and asset prices, a crisis follows within three years with about 40% probability, against roughly 7% in normal times.
 
 Grade: contested. Two large panels from different first authors agree on one link: credit boom, then higher crisis risk. Neither is a replication, a meta-analysis or a preregistered study. The stages, and the claim that euphoria does the causal work, rest on case histories. The nearest ledger claim, [[bubbles-are-identifiable-in-advance]], is graded contested.
@@ -55,7 +56,7 @@ Grade: contested. Two large panels from different first authors agree on one lin
 ## Best counter-evidence
 - [[gorton-2020-good-booms-bad-booms]]: credit booms are common and only some end in crisis. Booms start with a rise in productivity growth. The bad ones are those where productivity then falls faster. The trigger is lenders starting to inspect collateral. No euphoria is needed.
 - [[goetzmann-2015-bubble-investing]]: across world equity markets, a boom raises crash risk only a little. After a market doubled, the chance it gave back the gain was about 10%.
-- [[fama-2014-two-pillars]]: nobody has shown that large price declines are predictable. Judging warnings by those that came true is selection after the fact.
+- [[fama-2014-two-pillars]]: Fama's position in 2014 was that nobody had shown large price declines to be predictable, and that judging warnings by those that came true is selection after the fact. [[greenwood-2019-bubbles-for-fama]] tested this on industry run-ups. It agrees that average returns afterwards are not low, but finds a substantially higher chance of a crash. A 2026 working paper recorded in that note (Goetzmann, Manninen and Tyler, no source note yet; abstract opened 2026-12-27) says it repeats those findings on older data, yet it concludes that booms do not reliably predict crashes. They predict higher volatility, so large gains and large losses both become more likely. The question is open.
 - [[garber-2000-famous-first-bubbles]]: the three most famous early manias have explanations based on fundamentals.
 - Even on the favourable number, most high-risk three-year windows end without a crisis.
 
@@ -65,7 +66,7 @@ Grade: contested. Two large panels from different first authors agree on one lin
 - Rational repricing. Prices fall because expected returns or real prospects change.
 
 ## Real example
-The Dutch tulip episode of 1634 to 1637 is the textbook mania, and it shows the limits of the model. Prices did rise and crash. Yet the ledger claim [[tulip-mania-as-economic-catastrophe]] is graded dead: archival work found a small circle of traders and limited damage. [[garber-2000-famous-first-bubbles]] argues that steep falls in the price of rare new varieties were normal for the bulb market. So the founding case shows a boom and a crash without wide ruin. The modern evidence for the model comes from credit data, and no source in the library measures credit in the tulip trade.
+The Dutch tulip episode of 1634 to 1637 is the textbook mania, and it shows the limits of the model. Prices did rise and crash. Yet the ledger claim [[tulip-mania-as-economic-catastrophe]] is graded dead: archival work found a small circle of traders and limited damage ([[goldgar-2007-tulipmania]]). That historian still accepts that prices were a speculative bubble. [[garber-2000-famous-first-bubbles]] argues that steep falls in the price of rare new varieties were normal for the bulb market. So the founding case shows a boom and a crash without wide ruin. The modern evidence for the model comes from credit data, and no source in the library measures credit in the tulip trade.
 
 ## How to use it
 - Trading analysis: use the stages as a checklist for where an episode stands, then state the base rate first. Joint credit and price booms raise crisis risk sharply over three years. They do not date the crisis.

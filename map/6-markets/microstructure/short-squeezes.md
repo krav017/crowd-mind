@@ -4,12 +4,12 @@ type: model-card
 title: Short squeezes
 branch: 6
 grade: contested
-sources: [brunnermeier-2005-predatory-trading, allen-2021-volkswagen-short-squeeze, schultz-2024-short-squeezes, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, lamont-2003-carve-outs, battalio-2006-options-bubble]
+sources: [brunnermeier-2005-predatory-trading, allen-2021-volkswagen-short-squeeze, schultz-2024-short-squeezes, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, lamont-2003-carve-outs, battalio-2006-options-bubble, muravyev-2025-anomalies-short-sale-costs, sec-2021-gamestop-staff-report]
 related: [forced-selling, liquidity-cascades, positioning-and-crowding, limits-to-arbitrage, meme-stocks, retail-herding, trading-apps, noise-traders, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, base-rate bullet). Compared with the Thesis and Key findings of the schultz-2024-short-squeezes note (verified, abstract only): a squeeze in the strict sense starts with a lender's recall and is very unlikely for most stocks; no percentage in the note and none in the card. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that the card gives no instruction to buy or sell. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   short sale: Selling a borrowed share in order to buy it back later at a lower price.
@@ -34,9 +34,10 @@ theorist_fix_p8:
   - 'Best counter-evidence, base-rate bullet: one sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [muravyev-2025-anomalies-short-sale-costs, sec-2021-gamestop-staff-report], thin_lines_changed: 1}
 ---
 ## Claim
-When short sellers are forced to buy back shares at the same time, their buying lifts the price and forces more of them out, but the one base-rate study, which covers recall-driven squeezes only, finds this very unlikely outside the hardest-to-borrow stocks.
+When short sellers are forced to buy back shares at the same time, their buying lifts the price and forces more of them out, but the base-rate study held here, which covers recall-driven squeezes only, finds this very unlikely outside the hardest-to-borrow stocks.
 
 ## Mechanism
 1. Short sellers borrow shares and sell them. Their loss grows as the price rises and has no ceiling.
@@ -60,13 +61,17 @@ When short sellers are forced to buy back shares at the same time, their buying 
 - [[schultz-2024-short-squeezes]]: share recalls and forced closures in the stock lending market. In the hardest-to-borrow stocks squeezes are not rare. Their costs cut the returns to shorting significantly. Squeezed shorts are forced out before the price falls and miss those gains. The abstract gives no percentages.
 - [[shleifer-1997-limits-of-arbitrage]] and [[gromb-2010-limits-of-arbitrage]]: squeeze risk is one cost that keeps traders from correcting overpricing.
 - [[lamont-2003-carve-outs]]: technology carve-outs, 1998 to 2000, where shorting the overpriced share was costly or impossible.
+- [[muravyev-2025-anomalies-short-sale-costs]]: how concentrated the hazard's home is. High borrow fees cover 12% of stock-dates across 162 anomalies. Average anomaly returns of 0.14% a month before fees become -0.01% after them. It studies borrow costs, not squeezes.
+- [[sec-2021-gamestop-staff-report]]: the best-known modern episode, GameStop in January 2021. Short interest reached 122.97% of the float. Covering by short sellers coincided with the run from 22 January but was a small share of all buying. Staff found no evidence of a gamma squeeze. A staff report on one event.
 
-The base is one case study, one lending-market study and theory. There is no replication or meta-analysis. The grade is contested. No ledger claim covers squeezes directly. The related claim [[limits-to-arbitrage-let-mispricing-persist]] is graded contested.
+The base on squeezes themselves is one case study, one lending-market study, one official report on a second event, and theory. There is no replication or meta-analysis. The grade is contested. No ledger claim covers squeezes directly. The related claim [[limits-to-arbitrage-let-mispricing-persist]] is graded contested.
 
 ## Best counter-evidence
+- The most famous squeeze was mostly something else. SEC staff conclude that sustained buying by people with a positive view, not covering, kept GameStop's price high for weeks ([[sec-2021-gamestop-staff-report]]). The forced buying was an episode inside a larger buying wave.
 - [[schultz-2024-short-squeezes]] is also the base-rate check. Most stocks face a very low chance of a recall-driven squeeze. The hazard is concentrated, not general. The definition is narrow: squeezes that begin with a lender's recall, not with a price rise.
 - [[battalio-2006-options-bubble]]: at the height of the internet boom, option-implied prices matched stock prices and shorting through options was cheap. This conflicts with the shorting costs inferred in the carve-out study.
 - The base rate depends on the definition. Allen, Haas, Pirovano and Tengulov (Journal of Banking & Finance, 2025, DOI 10.1016/j.jbankfin.2025.107436; abstract opened at OpenAlex, no note yet) measure squeezes set off by sharp price rises as well as by recalls. Single stock-day squeezes are rare and short. Yet 9.9% of United States stocks have a price-driven squeeze in a quarter and 8.7% a recall-driven one. That paper has no note in the library yet and shares three authors with the Volkswagen study.
+- The base rate also depends on the population. The [[schultz-2024-short-squeezes]] note records a 2025 study (Stice-Lawrence, Wong and Zhao, Journal of Accounting Research; abstract only, no source note) that estimates a squeeze after 15% of public short-selling attacks.
 - The Volkswagen case is a single extreme event. The manipulation reading is the authors' argument and not a court finding.
 
 ## Rival explanations

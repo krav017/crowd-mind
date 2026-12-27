@@ -6,9 +6,9 @@ branch: 5
 grade: contested
 sources: [kahneman-1979-prospect-theory, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, mrkva-2020-moderating-loss-aversion, gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses, zeif-2022-loss-aversion-small-losses, ruggeri-2020-prospect-theory-replication]
 related: [prospect-theory, heuristics-and-biases, affect-heuristic, framing-effects, cialdini-principles, collective-fear, forced-selling, retail-herding, noise-traders, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three body passages and one review-note line changed. (1) Evidence, grade paragraph: the ledger claim loss-aversion read today: grade contested, grade_history entry of 2026-12-20 (solid to contested), direction only; the card's label and date agree. (2) Yechiam and Zeif 2025 bullet: compared with the walasek-2024 note, Replication and critique (verified): 84 papers, 163 estimates, n = 149,218, about 1.07 for equal-sized unordered items; the note says not significantly above 1 and the card says not reliably above 1, the wording the ledger claim also uses; same meaning. (3) Real example, car-buyer sentence: compared with the mrkva-2020 note, Key findings: more knowledge of one attribute went with lower loss aversion for that attribute only; still correlational in the card. Grade rule: contested stands on counter-evidence, not on the count. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
@@ -19,7 +19,8 @@ review:
     - "re-fetched abstracts of brown-2024, walasek-2024 and mrkva-2020; 607, 150, 1.955, 1.820 to 2.102, 1.31, 1.10 to 1.53 and 17,720 match; zeif-2022 and Bleichrodt numbers match the verified note"
     - "fix: added the Yechiam and Zeif 2025 result to the counter-evidence and rewrote the grade sentences; claim sentence given one hedging clause"
     - "request to the orchestrator: add the changelog row for this downgrade; request to the ledger: re-check the claim loss-aversion against its own downgrade test; request to the librarian: write a source note for Yechiam and Zeif 2025"
-last_checked: 2026-12-26
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 0}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist
@@ -67,7 +68,7 @@ On average a loss moves choices more than an equal gain, by a factor that pooled
 Grade: contested, set by the skeptic on 2026-12-13. The ledger claim [[loss-aversion]] covers the direction only. It was re-checked on 2026-12-20 and lowered from solid to contested, so claim and card now agree. Three teams with separate data support the direction and two are meta-analyses; the Brown and Walasek intervals sit above 1. But a re-analysis of the Brown dataset finds a coefficient near 1 in balanced designs (see below). The count of sources would allow solid. Real pooled evidence on both sides does not. "Losses hurt twice as much" is contested as well: the two meta-analyses give 1.955 and 1.31.
 
 ## Best counter-evidence
-- [[gal-2018-loss-of-loss-aversion]] argues that the evidence shows no general tendency for losses to outweigh gains, and that classic demonstrations have other explanations. It is a review with no new data.
+- [[gal-2018-loss-of-loss-aversion]] argues that the evidence shows no general tendency for losses to outweigh gains, and that classic demonstrations have other explanations. It is a review with no new data. Two commentaries printed beside it, logged in that note without notes of their own, do not defend a general law either. Higgins and Liberman put the weight on reference points. Simonson and Kivetz call the conclusion overstated but accept a weaker, less universal effect than the field had assumed.
 - [[yechiam-2019-acceptable-losses]] re-reads the early utility studies: very large losses were overweighted, smaller ones often were not.
 - [[zeif-2022-loss-aversion-small-losses]]: five studies, n = 2,001, with symmetric and randomly ordered items. No loss aversion for small amounts; 1.16 at average losses of 40 dollars; 1.54 at 100 dollars. Yechiam and Zeif are one lab and count as one voice.
 - Yechiam and Zeif (2025, Journal of Economic Psychology, doi 10.1016/j.joep.2025.102801, described in [[walasek-2024-loss-aversion-meta]], no note yet) re-analysed the Brown dataset: 84 papers, 163 estimates, n = 149,218. Strong loss aversion appeared where losses were smaller than gains or items were ordered by size. Where gains and losses were equal in size and unordered, the coefficient was about 1.07, not reliably above 1. Same lab as the two notes above, but the data come from many labs.

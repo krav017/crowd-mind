@@ -4,12 +4,12 @@ type: model-card
 title: Mass social-media-induced illness
 branch: 7
 grade: contested
-sources: [mueller-vahl-2022-social-media-illness, martino-2022-functional-tic-registry, conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, bartholomew-2012-mpi-social-network, arbuckle-2022-functional-tic-vs-provisional]
+sources: [mueller-vahl-2022-social-media-illness, martino-2022-functional-tic-registry, conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, bartholomew-2012-mpi-social-network, arbuckle-2022-functional-tic-vs-provisional, jack-2023-tic-incidence-covid, hartung-2025-msmi-tic-followup]
 related: [parasocial-bonds, emotional-contagion-mimicry, prestige-bias, social-proof, simple-versus-complex-contagion, collective-fear, fandoms, engagement-ranking, panic-myth, homophily]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the first counter-evidence bullet changed, one source added. The old universal about comparison groups is now an absence line scoped to viewing, with its search (the library notes that mention tics or Tourette syndrome). Compared with the arbuckle-2022-functional-tic-vs-provisional note (verified; Method, Key findings, Replication and critique): 89 children with early ordinary tics seen a median of 3.6 months after the first tic, obscene words or gestures in 1 of 89 against over half of reported functional cases, functional side pooled from published case reports that favour striking cases. The card says the comparison is clinical, says nothing about viewing, and supports a distinct presentation, not a cause; that is the note's reach. Grade contested unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   mass sociogenic illness: real symptoms with no organic cause that spread through a group by social means
@@ -38,9 +38,10 @@ theorist_fix_p8:
   - 'arbuckle-2022-functional-tic-vs-provisional'
   run_check: 'Copied-run check, new sentences, 7 words, against the Arbuckle abstract: no shared run.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [jack-2023-tic-incidence-covid, hartung-2025-msmi-tic-followup], thin_lines_changed: 0}
 ---
 ## Claim
-From late 2019, specialist clinics in several countries saw a real wave of functional tic-like behaviour in young people, and the proposal that it spread through social media content is plausible but not shown.
+From 2019, specialist clinics in several countries saw a real wave of functional tic-like behaviour in young people, and the proposal that it spread through social media content is plausible but not shown.
 
 ## Mechanism
 The proposed chain. Steps 1 and 5 are documented. Steps 2 to 4 are inferred.
@@ -54,26 +55,27 @@ The proposed chain. Steps 1 and 5 are documented. Steps 2 to 4 are inferred.
 Classic outbreaks shared a school or factory. Here the shared place is an audience.
 
 ## Boundary conditions
-- The reported cases are mostly adolescent and young adult females seen at specialist tic centres between late 2019 and mid 2022.
+- The reported cases are mostly adolescent and young adult females seen at specialist tic centres between late 2019 and mid 2022. The German clinic is an exception on both counts: its first patient came in May 2019, and about half of its patients were male ([[mueller-vahl-2022-social-media-illness]], Key findings).
 - The wave overlapped with the COVID-19 pandemic. Exposure and lockdown stress cannot be separated in these data.
 - Exposure is not necessary: a large minority of patients reported none.
 - Exposure is not sufficient: no source reports how many unaffected teenagers watched the same content.
 
 ## Evidence
 - Precursor. An essay on the 2011 school outbreak in Le Roy, New York, asked whether social networks were changing such outbreaks. Fifteen students were diagnosed with conversion disorder. They shared a school ([[bartholomew-2012-mpi-social-network]]).
-- The label. Clinicians at a German Tourette clinic described teenagers whose movements and phrases matched one very popular YouTube creator. They named it mass social media-induced illness ([[mueller-vahl-2022-social-media-illness]]). Patient count: not verified.
+- The label. Clinicians at a German Tourette clinic described teenagers whose movements and phrases matched one very popular YouTube creator. They named it mass social media-induced illness ([[mueller-vahl-2022-social-media-illness]]). A later reply by the authors counts 32 patients analysed so far, half of them male, with Tourette syndrome also diagnosed in 47%. The reply marks these as unpublished figures (same note, Replication and critique).
 - Case series. Six girls, mean age of onset 14.2 years, with explosive onset. All six reported exposure to one social media personality before symptoms ([[hull-2021-tics-tiktok]]).
 - The content. An analysis of the most-viewed TikTok tic creators found a mean age of 18.8 years, mostly arm movements, and an average of 29 tics per minute. The pattern looked functional ([[olvera-2021-tiktok-tics]]). It studied videos, not patients.
 - Cross-country picture. Clinicians from eight clinics in five countries reported the same presentation in patients aged 12 to 25 ([[pringsheim-2021-functional-tic-like-behaviors]]).
 - Registry. Ten centres pooled 294 patients. 87% were female. Severity peaked within 1 month in 70%. Anxiety was present in 66%. Almost 60% reported exposure to tic-related content. The authors name social modelling as the main contributing factor ([[martino-2022-functional-tic-registry]]).
+- Population check. Primary care records of 3,867,709 children and young people show the rise outside specialist clinics. First tic records in girls aged 12 to 18 went from 2.5 per 10,000 person-years in 2015 to 2019 to 10.3 in 2020 and 13.1 in 2021. Boys of that age did not change in 2020 ([[jack-2023-tic-incidence-covid]], Key findings). The monthly rate peaked in March 2021 and then fell. The study measured no social media exposure and could not separate functional tics from others, so it shows timing, not cause.
 
 ## Best counter-evidence
 - No note in the library compares viewing among affected and unaffected teenagers, so the exposure figure cannot become a risk (searched: the 11 library notes that mention tics or Tourette syndrome, 2026-12-20). The one comparison group held is clinical and says nothing about viewing. It sets published functional cases beside 89 children with ordinary early tics, seen a median of 3.6 months after their first tic: obscene words or gestures had occurred in 1 of the 89, against over half of the functional cases ([[arbuckle-2022-functional-tic-vs-provisional]], Method and Key findings). That supports a distinct presentation, not a cause. Its functional side is drawn from published reports, which favour striking cases (same note, Replication and critique).
 - About 40% of registry patients reported no exposure to tic content.
 - Exposure was self-reported after onset.
 - A letter from Tourette researchers, clinicians and people with tics accepts the wave and rejects the mass-illness label. It says the label went beyond the data and that the wording implies attention seeking ([[conelea-2022-call-for-caution]]).
-- The registry shares authors with the German report and the viewpoint.
-- A later follow-up from the German clinic, recorded in the note for [[mueller-vahl-2022-social-media-illness]], found that change in daily social media time did not predict outcome.
+- The registry shares authors with the German report and the viewpoint. A 2026 systematic review of 39 studies warns that many draw on the same data repositories (Gary and colleagues, recorded in the martino-2022 note; no source note of its own).
+- The German clinic saw 30 patients again a mean of 26.3 months later. Of these, 19 reported improvement and 7 full remission. A change in daily social media time made no difference to outcome, which weakens a simple dose account ([[hartung-2025-msmi-tic-followup]]). There was no control group.
 - The ledger grades [[mass-social-media-induced-illness]] as contested. The wave is well documented. The cause is not.
 
 ## Rival explanations

@@ -4,12 +4,13 @@ type: model-card
 title: Pilgrimage crowds
 branch: 8
 grade: contested
-sources: [clingingsmith-2009-impact-hajj, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, hopkins-2015-explaining-effervescence, alnabulsi-2014-hajj-density-safety, eade-1991-contesting-the-sacred, helbing-2007-crowd-disasters, durkheim-1912-elementary-forms]
+sources: [clingingsmith-2009-impact-hajj, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, hopkins-2015-explaining-effervescence, alnabulsi-2014-hajj-density-safety, eade-1991-contesting-the-sacred, helbing-2007-crowd-disasters, durkheim-1912-elementary-forms, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, rennung-2016-synchrony-prosociality-meta, atwood-2022-expectancy-synchrony, ma-2013-crowd-quakes, gu-2025-collective-oscillations, saudi-moh-2015-mina-statements, mehrvarz-2021-mina-trauma-management, salamati-2016-mina-stampede-intervention]
 related: [collective-effervescence, social-identity-theory, self-categorization-theory, ingroup-and-outgroup, shared-fate, identity-fusion, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, festival-crowds, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, rennung-2016-synchrony-prosociality-meta, atwood-2022-expectancy-synchrony, ma-2013-crowd-quakes, gu-2025-collective-oscillations, saudi-moh-2015-mina-statements, mehrvarz-2021-mina-trauma-management, salamati-2016-mina-stampede-intervention], thin_lines_changed: 0}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence): the universal about a second lottery study is scoped to the library and carries its search. Search rerun today: library grep for lottery gives 10 notes; only clingingsmith-2009-impact-hajj concerns a pilgrimage. Count and result equal the line. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 63, a plain description of the Magh Mela shared with a sister study of the same event, classed generic in work/cross-triage-rest.md.", verdict: pass}
 glossary:
   pilgrimage crowd: A mass gathering of people who travel to a sacred site for a shared rite.
@@ -60,25 +61,28 @@ Taking part in a mass pilgrimage tends to strengthen the pilgrim's religious ide
 ## Evidence
 - [[durkheim-1912-elementary-forms]] proposed that religious assembly renews attachment to the group. Victor Turner later described pilgrim unity as communitas. Both are history. Turner is known here only through his critics.
 - [[clingingsmith-2009-impact-hajj]]: Pakistan allocated Hajj visas by lottery. Winners, compared with losers, followed global Islamic practice more and local customs less. Belief in harmony among ethnic groups, sects and religions rose. Views on women's education and work became more favourable. Effect sizes were not read.
-- [[tewari-2012-mass-gatherings-wellbeing]]: 416 pilgrims at a month-long Hindu festival in north India and 127 non-attending controls, measured one month before and one month after. Pilgrims reported a rise in well-being relative to controls.
+- [[tewari-2012-mass-gatherings-wellbeing]]: 416 pilgrims at the Magh Mela, a Hindu gathering that runs for a month, and 127 non-attending controls, measured one month before and one month after. Pilgrims reported a rise in well-being relative to controls.
 - [[khan-2016-collective-participation-identity]]: the same project. One month later pilgrims identified more strongly as Hindu and prayed more. Controls did not change.
 - [[hopkins-2015-explaining-effervescence]]: survey of the 416 pilgrims. Perceived shared identity predicted positive experience through enacting the identity and intimacy with others.
 - [[alnabulsi-2014-hajj-density-safety]]: survey of 1,194 pilgrims in Mecca in 2012. High identifiers reported more safety at higher density. Low identifiers reported less.
+- Other gatherings point the same way. A meta-analysis of 50 studies links felt effervescence to group identity and well-being [[pizarro-2022-collective-effervescence-meta]]; four studies of folk marches and demonstrations agree [[paez-2015-perceived-emotional-synchrony]]. Both rest mostly on correlations between self-reports, and the author teams overlap.
+- Step 2, doing the rites together, has laboratory support only. Across 60 experiments, moving in time had a medium effect on prosociality [[rennung-2016-synchrony-prosociality-meta]]. These were pairs and small groups, and experimenter effects changed the result.
 - The three Indian papers are one project and count once. The ledger grades [[collective-effervescence-bonds-ritual-crowds]] as contested.
 
 ## Best counter-evidence
-- [[eade-1991-contesting-the-sacred]] collects ethnographies of Christian shrines, including Lourdes and Jerusalem. Pilgrims, clergy and townspeople bring competing meanings to one site. Unity is not the default. The book was not opened; the note rests on the publisher's description.
-- [[helbing-2007-crowd-disasters]] reads the Mina disaster of 12 January 2006 from video. Flow turned stop-and-go and then turbulent, and people fell. Shared devotion gave no protection.
+- [[eade-1991-contesting-the-sacred]] collects ethnographies of Christian shrines, including Lourdes and Jerusalem. Pilgrims, clergy and townspeople bring competing meanings to one site. Unity is not the default. The book was not opened; the note rests on the publisher's description. Two later papers soften the split: one argues that the unity account and the contest account overlap (Coleman 2002), the other that the answer depends on how one views the event's social structure (Di Giovine 2011). Both are recorded in the same note; neither has a source note.
+- [[helbing-2007-crowd-disasters]] reads the Mina disaster of 12 January 2006 from video. Flow turned stop-and-go and then turbulent, and people fell. Shared devotion gave no protection. A second team found the same signature in footage of a 2010 festival disaster [[ma-2013-crowd-quakes]]. A third disputes the word turbulent for that festival [[gu-2025-collective-oscillations]].
+- Mina, 24 September 2015, was deadlier and is less well documented. On the day the health ministry gave 700 deaths and named pilgrims who did not follow movement plans as a possible cause, before any inquiry [[saudi-moh-2015-mina-statements]]. A later clinical paper cites at least 2,431 deaths [[mehrvarz-2021-mina-trauma-management]], and a letter by two Tehran researchers says more than two thousand [[salamati-2016-mina-stampede-intervention]]. Both later sources come from Iran, whose pilgrims were the largest group of victims, so the count itself is disputed.
 - No second lottery study of a pilgrimage is in the library (searched: library notes that mention a lottery, 2026-12-20, 10 notes; [[clingingsmith-2009-impact-hajj]] is the only one on a pilgrimage). The Hajj result is one country and one cohort.
 - In the Indian project pilgrims chose to attend, so pilgrims and controls may differ in ways the design cannot remove.
-- Hajj pilgrims from different regions reported different safety levels.
+- Hajj pilgrims from different regions reported different safety levels. Identification and perceived support accounted for the gap, by the authors' analysis [[alnabulsi-2014-hajj-density-safety]].
 
 ## Rival explanations
 - Selection, not influence. Devout and healthy people go on pilgrimage. Only the lottery design answers this, and only for attitudes.
 - Independent people responding to the same signal. Each pilgrim responds to the same rites, sermons and sacred place. The change may come from the religious content, not from the crowd.
 - Effort justification. A costly journey gets rated as worthwhile.
 - Intergroup contact. The lottery authors credit mixing with pilgrims from around the world. That is contact between groups, not crowd emotion. See [[ingroup-and-outgroup]].
-- Expectancy. Pilgrims expect to return changed and say so.
+- Expectancy. Pilgrims expect to return changed and say so. In a preregistered experiment, people who never moved together still predicted the published bonding results [[atwood-2022-expectancy-synchrony]].
 
 ## Real example
 The Magh Mela in north India is a month-long Hindu gathering. Conditions are crowded and hard. Researchers measured pilgrims and people who did not attend, before and after one festival. Pilgrims came back reporting better well-being and stronger Hindu identity. The comparison group did not.

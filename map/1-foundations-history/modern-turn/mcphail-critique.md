@@ -9,7 +9,7 @@ related: [le-bon-group-mind, what-died-and-why, social-identity-model-of-crowds,
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 glossary:
   gathering: "Two or more people in one place at one time; McPhail's neutral replacement for 'the crowd'."
   perception control theory: "McPhail's account of the purposive actor: people act to bring what they perceive into line with goals they hold."
@@ -20,7 +20,7 @@ review:
   fixes:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
     - "removed 'moved as a unit' from the Templeton result; the abstract reports slower, further and closer walking only"
-carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, allport-1924-social-psychology, tiratelli-2021-riot-patterns], thin_lines_changed: 1}
+carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, allport-1924-social-psychology, tiratelli-2021-riot-patterns], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "absence line now allows for the Postmes meta-analysis cited just above it"}}
 ---
 ## Claim
 Classic crowd theories explained a uniform, irrational mass that careful observation does not find: people in gatherings act with purpose, in varied and shifting combinations, so behaviour must be described and counted before it is explained.
@@ -49,7 +49,7 @@ Negative half: the mindless crowd is a myth. Positive half: individual purpose e
 - [[postmes-1998-deindividuation]]: the quantitative check on the negative half. A meta-analysis of 60 laboratory studies found little support for the view that being anonymous and absorbed in a group produces norm-breaking; people moved toward the norm of the situation. Its authors belong to the identity school, and its studies are not field gatherings.
 - [[allport-1924-social-psychology]]: the older individualist critique. Only individuals have minds, and a crowd strengthens responses its members already had. That is argument with small co-working experiments, not crowd data, and its replacement account is contested too.
 
-No source here is a replication, meta-analysis or preregistered test. The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested and makes the same split.
+Apart from that laboratory meta-analysis, no source here is a replication, meta-analysis or preregistered test. The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested and makes the same split.
 
 ## Best counter-evidence
 - [[templeton-2018-walking-together]] tracked 280 walking trajectories. A group primed with a shared identity walked slower, further and closer together than ordinary pedestrians. That is hard to derive from individual purposes alone. Limits: one study, no random assignment, authors from the rival school.

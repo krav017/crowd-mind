@@ -4,12 +4,13 @@ type: model-card
 title: Attention-driven trading
 branch: 6
 grade: contested
-sources: [barber-2008-all-that-glitters, da-2011-in-search-of-attention, barber-2022-attention-induced-trading, hsieh-2020-attention-herding, ben-rephael-2017-institutional-attention, gargano-2018-pay-attention, welch-2022-robinhood-crowd, eaton-2022-brokerage-outages]
+sources: [barber-2008-all-that-glitters, da-2011-in-search-of-attention, barber-2022-attention-induced-trading, hsieh-2020-attention-herding, ben-rephael-2017-institutional-attention, gargano-2018-pay-attention, welch-2022-robinhood-crowd, eaton-2022-brokerage-outages, cookson-2024-social-signal, barber-2024-resolving-paradox, hvidkjaer-2008-small-trades, han-2013-speculative-retail-trading, leung-2014-systematic-trading-omxh, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, ardia-2025-revisiting-retail-order-imbalance]
 related: [retail-herding, trading-apps, meme-stocks, finfluencers, attention-economy, noise-traders, limits-to-arbitrage, sentiment-measures, heuristics-and-biases, feedback-loops, narrative-economics]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [cookson-2024-social-signal, barber-2024-resolving-paradox, hvidkjaer-2008-small-trades, han-2013-speculative-retail-trading, leung-2014-systematic-trading-omxh, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, ardia-2025-revisiting-retail-order-imbalance], thin_lines_changed: 1}
 glossary:
   attention-grabbing stock: A stock in the news, with unusual volume, or with an extreme one-day return.
   search volume index: Google's scaled count of searches for a term, used as a measure of retail attention.
@@ -45,19 +46,21 @@ Individual investors buy the stocks that catch their attention, so an attention 
 ## Evidence
 - [[barber-2008-all-that-glitters]]: trading records. Individuals are net buyers of stocks in the news, with high abnormal volume, or with extreme one-day returns. The abstract reports no return result.
 - [[da-2011-in-search-of-attention]]: Google searches for Russell 3000 stocks, 2004 to 2008. A rise in searches is followed by higher prices over 2 weeks and a reversal within the year. A different team and measure. It measures attention, not purchases.
-- [[barber-2022-attention-induced-trading]]: Robinhood holdings. Users trade on attention more than other retail investors. For each day's most-bought stocks, the abnormal return over the next 20 days averaged -4.7%.
+- [[barber-2022-attention-induced-trading]]: Robinhood holdings. Users trade on attention more than other retail investors. For each day's most-bought stocks, the abnormal return over the next 20 days averaged -4.7%. When the app failed, trading fell most in high-attention stocks. A 2026 working paper logged in that note, with 57 stocks and the same kind of holdings counts, finds the loss only in the top 5% of daily popularity jumps (about 0.95 percentage points over the next week). It is not peer reviewed.
 - [[hsieh-2020-attention-herding]]: higher search volume goes with more herding by individual investors, more in small firms. It supplies the attention-to-herding step and tests no returns.
 - [[eaton-2022-brokerage-outages]]: when Robinhood was down, order imbalances shrank and liquidity rose in high-retail-interest stocks. The closest thing to a causal test, on market quality only.
 - [[ben-rephael-2017-institutional-attention]]: institutional attention, from Bloomberg terminal use, leads retail attention and goes with lasting price moves. Shares an author with the 2011 search study.
+- [[cookson-2024-social-signal]]: message counts on Twitter, StockTwits and Seeking Alpha, 2012 to 2021. More attention to a stock goes with lower returns the next day, while more positive tone goes with higher ones. Another team and another attention measure; one day ahead only.
+- [[barber-2024-resolving-paradox]], from the Barber and Odean team: a long-short strategy on retail order imbalance earned -14.8% a year among heavily retail-traded stocks and 6.6% among the others. The authors tie the losses to retail money crowding into attention-grabbing names.
 
-Grade: contested. The buying half has several teams behind it. The return half leans on one research team plus one independent search study, with no replication, meta-analysis or preregistered test. The ledger grades [[retail-attention-herds-predict-poor-returns]] contested. The idea that attention waves are getting shorter is a separate claim, [[shorter-attention-wave-half-life]], graded hypothesis.
+Grade: contested. The buying half has several teams behind it. The return half leans on one research team, the independent search study and the message-count study, which looks one day ahead. No replication, meta-analysis or preregistered test of it is held. Three other teams find the neighbouring pattern, low later returns in stocks that small investors favour, without measuring attention ([[hvidkjaer-2008-small-trades]] and [[han-2013-speculative-retail-trading]] in the United States, [[leung-2014-systematic-trading-omxh]] in Finland). The ledger grades [[retail-attention-herds-predict-poor-returns]] contested. The idea that attention waves are getting shorter is a separate claim, [[shorter-attention-wave-half-life]], graded hypothesis.
 
 ## Best counter-evidence
 - [[gargano-2018-pay-attention]]: brokerage account data with a direct measure of investor attention. More attentive investors do better, and the edge comes from buying attention-grabbing stocks whose gains last up to six months. This is the direct opposite of the loss story, for a different kind of attention.
 - [[welch-2022-robinhood-crowd]]: the pooled Robinhood portfolio from mid-2018 to mid-2020 had good timing and good risk-adjusted returns. Users tilted mostly toward large, high-volume stocks.
-- Studies of all retail order flow find positive short-horizon returns after net buying (see [[retail-herding]]).
+- Studies of all retail order flow find positive short-horizon returns after net buying: over a month in [[kelley-2013-how-wise-are-crowds]], over a week in [[boehmer-2021-tracking-retail]]. The weekly result weakened when rerun on 2016 to 2021 ([[ardia-2025-revisiting-retail-order-imbalance]]). See [[retail-herding]].
 
-The fair reading: the average attention-led purchase is not shown to lose. The extreme crowded ones are, in one team's data.
+The fair reading: the average attention-led purchase is not shown to lose. The extreme crowded ones are, mostly in one team's data.
 
 ## Rival explanations
 - Independent people responding to the same signal. News moves both attention and fundamentals. Buyers may be reacting to the news itself, each alone. Search volume and buying can both follow the same event.

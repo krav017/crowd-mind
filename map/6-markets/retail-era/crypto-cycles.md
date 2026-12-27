@@ -4,12 +4,12 @@ type: model-card
 title: Crypto cycles
 branch: 6
 grade: contested
-sources: [liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, griffin-2020-bitcoin-untethered, aliber-2023-manias-panics-crashes, shiller-2019-narrative-economics, greenwood-2019-bubbles-for-fama, da-2011-in-search-of-attention]
+sources: [liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, griffin-2020-bitcoin-untethered, aliber-2023-manias-panics-crashes, shiller-2019-narrative-economics, greenwood-2019-bubbles-for-fama, da-2011-in-search-of-attention, cornelli-2023-crypto-shocks-retail-losses, benedetti-2021-digital-tulips, goetzmann-2015-bubble-investing, cftc-2021-tether-bitfinex-order, liu-2026-terra-luna-run, roos-2024-narratives-economics, hale-2018-futures-bitcoin-prices]
 related: [market-reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, attention-driven-trading, retail-herding, noise-traders, limits-to-arbitrage, trading-apps, finfluencers, meme-stocks, diffusion-of-innovations, sentiment-measures, collective-euphoria]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Kogan bullet). Compared with the Method and Key findings of the kogan-2024-cryptos-different note (verified): eToro account data, the same traders contrarian in stocks and gold and momentum-like in cryptocurrencies. The card now says momentum-like, the note's word; no number is involved. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that no instruction to buy or sell follows. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   time-series momentum: The tendency of an asset's own past return to predict its next return with the same sign.
@@ -39,6 +39,7 @@ theorist_fix_p8:
   - 'Evidence, Kogan bullet: one sentence reworded in my own words. The note says momentum-like, and the card now uses that word. No other change of meaning.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [cornelli-2023-crypto-shocks-retail-losses, benedetti-2021-digital-tulips, goetzmann-2015-bubble-investing, cftc-2021-tether-bitfinex-order, liu-2026-terra-luna-run, roos-2024-narratives-economics, hale-2018-futures-bitcoin-prices], thin_lines_changed: 2}
 ---
 ## Claim
 Cryptocurrency prices move in strong boom and bust cycles because retail traders treat a rising price as proof of future adoption, so attention, adoption and past returns feed each other until new buyers run out.
@@ -51,35 +52,40 @@ Cryptocurrency prices move in strong boom and bust cycles because retail traders
 5. Buying lifts the price again. This is a loop from price to belief to price (see [[market-reflexivity]], [[feedback-loops]]).
 6. A new-era story spreads with the price (see [[narrative-economics]]).
 7. Few traders can bet against the rise at low cost (see [[limits-to-arbitrage]]).
-8. The inflow of new buyers slows. The same rule now runs in reverse: falls lower expected adoption, and holders sell.
+8. The inflow of new buyers slows. The same rule now runs in reverse: falls lower expected adoption, and holders sell. The held data on 2022 do not show small holders doing this (see Best counter-evidence).
 
 ## Boundary conditions
 - Applies to assets valued on expected adoption, with no earnings anchor.
 - Needs a large share of retail, momentum-style traders.
-- The evidence comes from a period when crypto prices mostly rose.
+- The two core studies cover a period when crypto prices mostly rose. The falls of 2022 are covered by a central-bank bulletin and one study of a single collapse.
 - It gives no date for a top or a bottom.
 - Concentrated holders or issuers can move prices without any crowd. Check supply before reading a rally as herding.
 
 ## Evidence
 - [[liu-2021-risks-returns-cryptocurrency]]: asset-pricing study. Crypto returns load on measures of user adoption and not on production cost. Returns show strong time-series momentum. Proxies for investor attention forecast future returns. The abstract gives no coefficients.
 - [[kogan-2024-cryptos-different]]: account data from the retail platform eToro. In stocks and gold these retail traders act as contrarians; in cryptocurrencies the same people follow a momentum-like strategy. Trader traits, fees and a taste for lottery-like assets do not explain the gap. The adoption-belief reading is the authors' conjecture. Beliefs were not measured.
+- [[cornelli-2023-crypto-shocks-retail-losses]]: app and ledger data, not peer reviewed. Across 95 countries, growth in users of crypto exchange apps lagged rises in the bitcoin price by about two months on average. Almost three quarters of users downloaded an app when bitcoin was above $20,000. This supports entry after rises, from a second team and other data.
+- [[benedetti-2021-digital-tulips]]: 2,390 token sales. Buyers earned 179% on average from sale price to first market price, and token prices were related to Twitter activity. Averages from a 2018 working paper that hide the spread and predate the later fall.
 - [[da-2011-in-search-of-attention]]: in stocks, a search spike is followed by a 2-week price rise and a reversal within the year. Not a crypto result.
-- [[greenwood-2019-bubbles-for-fama]]: in stock industries, a sharp run-up raises crash probability while average returns stay ordinary. A later working paper disputes the crash result. Not a crypto study.
+- [[greenwood-2019-bubbles-for-fama]]: in stock industries, a sharp run-up raises crash probability while average returns stay ordinary. A later working paper disputes the crash result. [[goetzmann-2015-bubble-investing]] counts booms in national stock markets: after a doubling, the chance of giving back the gain was about 10%. Neither is a crypto study.
 - [[aliber-2023-manias-panics-crashes]]: the eighth edition gives Bitcoin its own chapter within the mania stage pattern. Only chapter titles were read.
 
-The two crypto-specific studies have different teams and data. Neither is a replication, a meta-analysis or a large preregistered study. The ledger grades [[bubbles-are-identifiable-in-advance]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
+The crypto-specific studies have different teams and data. None is a replication, a meta-analysis or a large preregistered study. The ledger grades [[bubbles-are-identifiable-in-advance]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
 
 ## Best counter-evidence
-[[griffin-2020-bitcoin-untethered]] traced blockchain flows in the 2017 boom. Purchases with the stablecoin Tether came after price falls and were followed by sizable rises in Bitcoin. The flow traced to one entity. Buying clustered just below round-number prices. The authors conclude that supply-side support fits better than demand from cash investors. If so, part of that boom was pushed by one actor. The finding is itself disputed. Entity labels rest on clustering rules, and a large real customer buying dips could leave a similar trace. One aggregate time-series study summarised in that note found that Tether issuance did not move later Bitcoin returns.
+[[griffin-2020-bitcoin-untethered]] traced blockchain flows in the 2017 boom. Purchases with the stablecoin Tether came after price falls and were followed by sizable rises in Bitcoin. The flow traced to one entity. Buying clustered just below round-number prices. The authors conclude that supply-side support fits better than demand from cash investors. If so, part of that boom was pushed by one actor. The finding is itself disputed. Entity labels rest on clustering rules, and a large real customer buying dips could leave a similar trace. One aggregate time-series study summarised in that note found that Tether issuance did not move later Bitcoin returns. A regulator later found that fiat reserves covered the tokens on only 27.6% of days in a 26-month sample from 2016 through 2018 ([[cftc-2021-tether-bitfinex-order]]). That bears on the backing, not on whether issuance moved the price.
 
-The momentum result is disputed too. A study of 143 coins over 2014 to 2018, summarised in [[liu-2021-risks-returns-cryptocurrency]], found no significant momentum payoffs when coins are ranked against each other. That test differs from the one in the supporting study, which compares each coin with its own past. The two results do not contradict each other directly, but they show the momentum finding is not general.
+The bust half of the loop fits the 2022 data poorly. In the days after the Terra and FTX shocks, bitcoin held in the largest wallets fell while holdings in small wallets rose ([[cornelli-2023-crypto-shocks-retail-losses]]). In the Terra collapse the largest holders ran first; small ones started almost two days later, and most of what they held was still there days into the run ([[liu-2026-terra-luna-run]]). Small holders were left behind or bought the fall. The run was set off by weak design and visible exits, not by a fading adoption story.
 
-On the story step, [[shiller-2019-narrative-economics]] concedes that narratives are hard to study scientifically. A story may spread because the price moved.
+The momentum result is disputed too. A study of 143 coins over 2014 to 2018, summarised in [[liu-2021-risks-returns-cryptocurrency]], found no significant momentum payoffs. Its abstract does not state the design. If it ranked coins against each other, the usual test, it differs from the supporting study, which compares each coin with its own past, and the two results do not contradict each other directly. A 2025 paper recorded in the same note argues that crypto momentum returns vary so wildly that the measured premium may not be realisable. The momentum finding is not general.
+
+On the story step, [[shiller-2019-narrative-economics]] concedes that narratives are hard to study scientifically. A story may spread because the price moved. A survey of the field adds that counting words finds topics, not stories ([[roos-2024-narratives-economics]]).
 
 ## Rival explanations
 - Independent people responding to the same signal. Real adoption news, such as new users or new uses, reaches everyone at once. Traders may each update on it without copying anyone.
 - Selection, not influence. People who open crypto accounts may be trend-followers by temperament. Comparing the same person across assets weakens this, but eToro users are one self-selected group, and the platform promotes copying.
 - Supply-side price support, as above.
+- One-sided markets. Bitcoin was easy to buy and hard to bet against until futures opened. The 2017 peak fell on 17 December, the day futures began on the larger exchange ([[hale-2018-futures-bitcoin-prices]]). That is one coincidence in time. Two later tests recorded in the note disagree on whether the futures played a part.
 - Rational trend-following. If adoption has network effects, a price rise can carry real information. Momentum buying need not be an error.
 
 ## Real example
@@ -92,7 +98,7 @@ The 2017 Bitcoin boom. Prices rose steeply through the year. The Griffin and Sha
 - No instruction to buy or sell follows from this card.
 
 ## How it fails or backfires
-- The loop has no brake on the way down. The belief that built the boom drives the bust.
+- In this account the loop has no brake on the way down: the belief that built the boom drives the bust. The 2022 data show small holders buying into falls instead.
 - Past predictors were fitted to a short, rising sample. They may not survive later cycles or trading costs.
 
 ## Diagnostic questions

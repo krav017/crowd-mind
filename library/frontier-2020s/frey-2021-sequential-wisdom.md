@@ -13,11 +13,11 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group:
+independence_group: van-de-rijt-lab
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -52,6 +52,8 @@ review_r6sign:
   fixes:
     - "Method, laboratory bullet: locator (p. 4277) became (pp. 4277-4278); the pay scheme and the session counts are on p. 4278."
     - "librarian_fix_l5 opened item: 'text layer on all but the last (empty)' corrected; the last PDF page (p. 4286, references) has text."
+librarian_twin_r1: {date: 2026-12-27, changed: "independence_group set to van-de-rijt-lab (van de Rijt is second of the two authors on the OpenAlex record opened today) and the notes that share the label named; deps line lists citing files"}
+skeptic_twin_r1: {date: 2026-12-27, checked: "git diff HEAD read. OpenAlex author lists of all five papers opened: van de Rijt is on each, Frey also on the 2023 rating study. All five notes carry the label. Unit counts run on HEAD and on the working tree: no card or claim changes. Side effect, for the better: the note no longer joins frey-2010 and frey-2014, whose first authors only share the surname. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Social information helps crowds when people first vote independently and then revise. It hurts when people vote one after another with earlier votes visible, because early mistakes cascade.
@@ -73,10 +75,10 @@ A replication package is listed on the Open Science Framework (doi 10.17605/osf.
 - For difficult tasks, a wrong majority, once formed, stayed wrong to the end of the sequence.
 
 ## Replication and critique
-No retraction (OpenAlex). This is the strongest recent experimental support for the claim, from a team separate from [[lorenz-2011-social-influence-wisdom]]. It also explains the opposing results: [[becker-2017-network-dynamics-wisdom]] and [[navajas-2018-debates]] collected independent first judgments before any influence, and found gains. The mechanism is the information cascade of [[bikhchandani-1992-informational-cascades]]. One of the authors has also published on cascades that self-correct, [[van-de-rijt-2019-self-correcting]], so task difficulty is a known moderator within this literature.
+No retraction (OpenAlex). This is the strongest recent experimental support for the claim, from a team separate from [[lorenz-2011-social-influence-wisdom]]. It also explains the opposing results: [[becker-2017-network-dynamics-wisdom]] and [[navajas-2018-debates]] collected independent first judgments before any influence, and found gains. The mechanism is the information cascade of [[bikhchandani-1992-informational-cascades]]. One of the authors has also published on cascades that self-correct, [[van-de-rijt-2019-self-correcting]], so task difficulty is a known moderator within this literature. Arnout van de Rijt is an author here and of that paper, of [[van-de-rijt-2014-success-breeds-success]], of [[bol-2018-matthew-effect-funding]] and, with Frey, of [[stein-2023-realtime-user-ratings]] (OpenAlex author lists of all five, opened on 2026-12-27). The five notes carry one group label and count as one independent unit.
 
 ## What it changes in the map
 Pins the damage on sequence and visibility, not on influence as such. Independent first judgments protect the crowd; public running tallies on hard questions do not.
 
 ## Cards that depend on it
-Wisdom of crowds. Information cascades. Sequential voting and public tallies. Task difficulty as a moderator.
+As of 2026-12-27 these files cite the note: card [[wisdom-of-crowds]]; claim [[crowd-wisdom-needs-independence]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[hypothesis-blind-first-forecast-gain]], [[hypothesis-exchange-helps-mean-hurts-vote]], [[review]]; methods guide [[forecasting]].

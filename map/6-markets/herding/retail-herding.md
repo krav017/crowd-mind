@@ -4,12 +4,13 @@ type: model-card
 title: Retail herding
 branch: 6
 grade: contested
-sources: [kumar-2006-retail-sentiment-comovement, barber-2009-retail-trades-move-markets, dorn-2008-correlated-trading, eaton-2022-brokerage-outages, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, welch-2022-robinhood-crowd, ardia-2025-revisiting-retail-order-imbalance]
+sources: [kumar-2006-retail-sentiment-comovement, barber-2009-retail-trades-move-markets, dorn-2008-correlated-trading, eaton-2022-brokerage-outages, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, welch-2022-robinhood-crowd, ardia-2025-revisiting-retail-order-imbalance, leung-2014-systematic-trading-omxh, barber-2022-attention-induced-trading, hvidkjaer-2008-small-trades, han-2013-speculative-retail-trading, jones-2025-retail-trading-china]
 related: [attention-driven-trading, institutional-herding, noise-traders, limits-to-arbitrage, sentiment-measures, trading-apps, meme-stocks, informational-cascades, social-proof, wisdom-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [leung-2014-systematic-trading-omxh, barber-2022-attention-induced-trading, hvidkjaer-2008-small-trades, han-2013-speculative-retail-trading, jones-2025-retail-trading-china], thin_lines_changed: 0}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the grade paragraph, the Boehmer bullet and one glossary line changed, one source added. Compared with the Method and Key findings of the ardia-2025-revisiting-retail-order-imbalance note (verified, typed replication, abstracts only): rerun on 2016 to 2021, much weaker prediction under the original method, none for weekly returns of large-cap stocks, the long-short sort no longer profitable, the two flagging methods disagree in the later period with the quote-midpoint method backing the original results more strongly, most of the gap traced to wider bid-ask spreads (published abstract). Direction and attribution match; no size is stated, as none is in the note. Absence line scoped to the clustering and rechecked against the library notes typed replication, meta-analysis or large-preregistered that mention herding: none repeats the clustering. Ledger labels match (both contested). Glossary rewording keeps the meaning. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   order imbalance: Buy volume minus sell volume in a stock, scaled by total volume.
@@ -60,7 +61,7 @@ Small investors buy and sell the same stocks at the same time more often than ch
 ## Boundary conditions
 - Holds best in small, low-priced stocks with little institutional ownership and costly arbitrage.
 - Holds best for inexperienced app users. Clients of traditional brokers show a different pattern.
-- The price effect has a horizon. The same data set can show gains over a week and losses over a year.
+- The price effect has a horizon. The same data set can show gains over a week and losses over a year. In Finland, where the data name the type of trader, stocks that small trades pushed up did well for 1 to 3 months, and individuals' buying pressure went with lower returns after that ([[leung-2014-systematic-trading-omxh]]).
 - "Herding" here means correlated trading. No study below observes one investor copying another.
 
 ## Evidence
@@ -69,6 +70,8 @@ Small investors buy and sell the same stocks at the same time more often than ch
 - [[dorn-2008-correlated-trading]]: clients of a German broker cluster on one side of a stock at horizons from one day to one quarter. A different team and country, but not designed as a replication.
 - [[eaton-2022-brokerage-outages]]: platform outages as natural experiments. When Robinhood was down, high-retail-interest stocks had smaller order imbalances, more liquidity and lower volatility. Outages at traditional brokers gave the opposite signs. This is the nearest thing to causal evidence, and it concerns market quality, not returns.
 - [[barber-2024-resolving-paradox]]: a long-short strategy on retail order imbalance earned -14.8% a year among heavily retail-traded stocks and 6.6% among other stocks. Same team as the 2009 paper.
+- [[barber-2022-attention-induced-trading]], again the same team: each day's most-bought stocks on Robinhood had an average abnormal return of -4.7% over the next 20 days.
+- Two teams outside that group find low later returns in stocks that small investors favour: [[hvidkjaer-2008-small-trades]], where the gap builds for up to two years, and [[han-2013-speculative-retail-trading]], -0.60% a month between the top and bottom fifths by retail share of trading. Neither shows copying.
 
 Grade: contested. The clustering itself has three teams and two countries behind it. No replication, meta-analysis or preregistered study of the clustering is in the library. The one replication held is of a return-prediction result, not of the clustering, and it weakened that result: rerun on 2016 to 2021, retail order imbalance predicted much less, and nothing for the weekly returns of large-cap stocks ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only). The price consequence is disputed. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested; [[investor-sentiment-predicts-returns]], also contested, covers the wider sentiment version.
 
@@ -76,6 +79,7 @@ Grade: contested. The clustering itself has three teams and two countries behind
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news.
 - [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. Its method for flagging retail trades was later shown to mis-sign many of them. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only). The later period brought two more results. A long-short portfolio built on past imbalance stopped paying. And the two flagging methods disagreed: the quote-midpoint method backed the original results more strongly than the original rule did, a gap the authors trace mostly to wider bid-ask spreads in those years (same note; published abstract).
 - [[welch-2022-robinhood-crowd]]: the pooled Robinhood portfolio from mid-2018 to mid-2020 was well timed. Users added to holdings in the March 2020 fall.
+- [[jones-2025-retail-trading-china]]: complete account data from China. Small accounts trade in the wrong direction and large retail accounts in the right one. Pooled "retail" hides two groups with opposite signs.
 
 These sources do not deny the clustering. They deny that the cluster is uninformed or self-harming on average.
 
@@ -93,7 +97,7 @@ Robinhood outages, as studied in [[eaton-2022-brokerage-outages]]. When the app 
 - Marketing and sales: products reach small investors through the same narrow channels. Honest disclosure of how many clients hold a product is real [[social-proof]]. Invented popularity figures are out of scope.
 
 ## How it fails or backfires
-- Treating all retail flow as "dumb money" fails. The average sign at short horizons is positive.
+- Treating all retail flow as "dumb money" fails. The average sign at short horizons is positive in most sources here, though weaker after 2015, and it depends on account size.
 - Equal-weighted tests and money-weighted outcomes can disagree. A signal can predict returns while the people behind it lose money.
 
 ## Diagnostic questions

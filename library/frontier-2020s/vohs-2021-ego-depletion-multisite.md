@@ -13,11 +13,12 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: large-preregistered
-independence_group: 
+independence_group:
+shares_authors_with: [hagger-2016-ego-depletion-rrr, hagger-2010-ego-depletion-meta-analysis]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +26,8 @@ review:
     - "none; record re-fetched and abstract compared with the note"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+librarian_twin_r1: {date: 2026-12-27, changed: "shares_authors_with set for hagger-2016 and hagger-2010 (Hagger and Chatzisarantis are among the 128 authors; Crossref and OpenAlex lists opened today); the range statement limited to the estimates of 2016 and 2021; Dang and colleagues 2025 added from its abstract and open full text; map line and deps line follow"}
+skeptic_twin_r1: {date: 2026-12-27, checked: "git diff HEAD read, each changed sentence against a source opened today. Crossref author lists compared by script: 128 and 64 names, ten on both, the eight named ones right; Hagger and Chatzisarantis on the 2010 paper; Muraven on the 1998 paper; no Carter 2015 author here. Range 0.04 to 0.16 matches the 2016 and 2021 papers. Dang 2025 full text at HAL: first tasks mostly under ten minutes in the three earlier projects (p. 2), five of 14 samples preregistered (pp. 3, 5), d 0.35 and 0.31 (p. 6), measures are errors, reaction times and self-ratings. Unit counts run on HEAD and on the working tree: claim ego-depletion, opposing 3 to 2. Fixed in place: 'both authors of' the 2010 paper read as if it had two authors; now 'two of the four authors of'.", verdict: minor}
 ---
 ## Thesis
 A large preregistered test, built around procedures chosen to be fair to the theory, did not find the effect in its confirmatory analyses.
@@ -40,10 +43,10 @@ A preregistered multi-lab project, abstract read via OpenAlex. Crossref lists 12
 - Trait self-control, willpower beliefs and action orientation did not moderate it.
 
 ## Replication and critique
-This agrees with [[hagger-2016-ego-depletion-rrr]] and [[carter-2015-depletion-meta-analysis]]. It matters more than most replications because the team picked two procedures that it judged to be proper manipulations of self-control, so the usual objection about unsuitable tasks has less force. The origin study is [[baumeister-1998-ego-depletion]]. The partial counterweight is [[dang-2021-ego-depletion-multilab]], with d = 0.10. All three multi-lab estimates sit between 0.04 and 0.16. OpenAlex does not flag a retraction.
+This agrees with [[hagger-2016-ego-depletion-rrr]] and [[carter-2015-depletion-meta-analysis]]. Only the second is a separate team. Hagger and Chatzisarantis, the first two authors of the 2016 report and two of the four authors of [[hagger-2010-ego-depletion-meta-analysis]], are among the 128 authors here. Eight more names are on both multi-lab papers: Schmeichel (second author here), Fennis, Finley, Inzlicht, Koole, Miyake, Schütz and vanDellen (Crossref and OpenAlex author lists, opened on 2026-12-27). The data are separate, but the two projects count as one independent unit. It matters more than most replications because the team picked two procedures that it judged to be proper manipulations of self-control, so the usual objection about unsuitable tasks has less force. The origin study is [[baumeister-1998-ego-depletion]]; one of its four authors, Muraven, is also an author here. The partial counterweight is [[dang-2021-ego-depletion-multilab]], with d = 0.10. The three multi-lab estimates of 2016 and 2021 sit between 0.04 and 0.16. A later study falls outside that range. Dang and colleagues (2025, Journal of Pacific Rim Psychology 19, DOI 10.1177/18344909251386084; abstract on OpenAlex and full text in the author copy at https://hal.science/hal-05355563, both opened on 2026-12-27; no note here) argue that most first tasks in those three projects, this one included, ran under ten minutes and were too mild (p. 2). With a first task of 30 to 40 minutes they found d = 0.31 to 0.35 in 14 samples with 2,078 participants. Five of the 14 samples were preregistered, and the first author also led the 2021 Dang study. If they are right, the null here speaks to short first tasks only. OpenAlex does not flag a retraction.
 
 ## What it changes in the map
-It narrows the main escape route, the argument that earlier replications used the wrong tasks. The map should state the effect as near zero to very small, and treat the fuel-tank model as unsupported.
+It narrows one escape route, the argument that earlier replications used the wrong tasks. It leaves another open, that the first task was too short and too mild. The map should state the effect as near zero to very small with short first tasks, and as about a third of a standard deviation in one later study with a long, hard one. The fuel-tank model stays unsupported: that later study recorded errors, reaction times and self-rated effort and tiredness, not a resource.
 
 ## Cards that depend on it
-Planned ledger claim on ego depletion.
+As of 2026-12-27 one file cites the note: claim [[ego-depletion]]. No card cites it.

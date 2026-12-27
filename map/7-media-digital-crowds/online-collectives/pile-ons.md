@@ -4,12 +4,12 @@ type: model-card
 title: Pile-ons
 branch: 7
 grade: contested
-sources: [rost-2016-online-firestorms, sawaoka-2018-paradox-viral-outrage, marwick-2021-networked-harassment, johnen-2018-digital-outcry, brady-2021-social-learning-outrage, postmes-1998-deindividuation, brady-2023-overperception-outrage]
+sources: [rost-2016-online-firestorms, sawaoka-2018-paradox-viral-outrage, marwick-2021-networked-harassment, johnen-2018-digital-outcry, brady-2021-social-learning-outrage, postmes-1998-deindividuation, brady-2023-overperception-outrage, huang-2016-anonymity-conformity-meta, lindstrom-2021-reward-learning-social-media, chu-2026-anonymity-cyber-aggression]
 related: [moral-outrage, deindividuation-and-side, descriptive-and-injunctive-norms, normative-conformity, status-seeking, engagement-ranking, virality-drivers, spiral-of-silence-model, threshold-models, pluralistic-ignorance, fandoms]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   pile-on: a burst of hostile messages from many accounts at one target after a perceived norm violation
   online firestorm: a sudden wave of negative comment against a person or organisation on social media
@@ -23,6 +23,7 @@ review:
     - "Fix: the card said the Johnen study 'found' the two motives. The abstract presents them as the authors' argument; sentence corrected."
     - "Fix: added one line of counter-evidence from an independent experiment on anonymity, now recorded in the Rost note."
     - "Ethics: the card is framed for detection and resistance and gives no guidance on running a pile-on."
+carryback_p8: {date: 2026-12-27, added: [huang-2016-anonymity-conformity-meta, lindstrom-2021-reward-learning-social-media, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 2}
 ---
 ## Claim
 A pile-on is norm enforcement by a visible group: members attack a target to punish a perceived violation and to show membership, and anonymity is not the main driver.
@@ -48,18 +49,19 @@ This card exists so pile-ons can be detected and resisted. Designing one is out 
 
 ## Evidence
 - Named users are harsher. On a petition platform, 532,197 comments on 1,612 petitions over three years were analysed. In firestorm settings, users posting under their names were more aggressive than anonymous users. The gap grew with selective incentives ([[rost-2016-online-firestorms]]). Users chose their own anonymity. Effect size: not verified.
-- Anonymity and norms. A meta-analysis of 60 studies found that anonymity and group immersion move people toward the local norm, not toward lawlessness ([[postmes-1998-deindividuation]]). Its authors favour the model it supports. See [[deindividuation-and-side]].
+- Anonymity and norms. A meta-analysis of 60 studies found that anonymity and group immersion move people toward the local norm, not toward lawlessness ([[postmes-1998-deindividuation]]). Its authors favour the model it supports. An outside team pooled 13 articles on online groups and found the same direction: anonymity went with a little more conformity to the group norm, r = 0.16 (95% interval 0.08 to 0.24), carried by visual anonymity alone ([[huang-2016-anonymity-conformity-meta]]). See [[deindividuation-and-side]].
 - Sequence. A qualitative model from interviews with 28 people who had been harassed and 9 trust and safety workers: accusation, outrage, wave of messages, then self-censorship by the target ([[marwick-2021-networked-harassment]]). It builds a model and does not test it.
-- Why people join. The authors of an experiment and a content analysis argue that moral judgment and a wish for recognition drive participation. Their reported results concern crowd size and moral arousal: higher moral arousal raised perceived similarity with earlier participants, which shaped whether and how people posted ([[johnen-2018-digital-outcry]]). Sample sizes: not verified.
-- Reward. Two preregistered observational studies of 7,331 Twitter users and 12.7 million tweets, plus experiments with 240 people, found that likes and shares on outrage raise later outrage ([[brady-2021-social-learning-outrage]]). It concerns outrage in general, not pile-ons.
+- Why people join. One team ran an experiment and analysed real user comments. Its authors argue that moral judgment and a wish for recognition drive participation. Their reported results concern crowd size and moral arousal: higher moral arousal raised perceived similarity with earlier participants, which shaped whether and how people posted ([[johnen-2018-digital-outcry]]). Sample sizes: not verified.
+- Reward. Two preregistered observational studies of 7,331 Twitter users and 12.7 million tweets, plus experiments with 240 people, found that likes and shares on outrage raise later outrage ([[brady-2021-social-learning-outrage]]). It concerns outrage in general, not pile-ons. A separate lab found that likes shape how often people post, without testing outrage ([[lindstrom-2021-reward-learning-social-media]]).
 
 ## Best counter-evidence
 - The snowball picture is too simple. A larger number of earlier participants lowered willingness to comment ([[johnen-2018-digital-outcry]]).
 - Scale costs legitimacy. In six experiments with 3,377 participants, the same commenter was judged more negatively when many others had posted similar outrage, and sympathy for the offender rose ([[sawaoka-2018-paradox-viral-outrage]]).
 - The crowd may look angrier than it is. Readers infer more outrage than authors report feeling ([[brady-2023-overperception-outrage]]).
 - Users chose whether to sign. People who expect approval may be the ones who do.
-- An independent laboratory experiment, recorded in the note for [[rost-2016-online-firestorms]], found no direct effect of anonymity on aggressive wording. The named-users result rests on one platform.
-- No independent replication of the Rost, Johnen or Sawaoka results is in the library. No meta-analysis of pile-ons exists there.
+- Anonymity may matter more than this card's claim allows. A 2026 meta-analysis of 80 studies and 57,725 participants found that anonymity and cyber aggression go together, r = .463 (95% interval .342 to .568) ([[chu-2026-anonymity-cyber-aggression]]). It is a correlation: aggressive users may seek anonymity. Its abstract does not say whether group norms were coded, and it covers cyber aggression in general, not pile-ons.
+- An independent laboratory experiment, recorded in the note for [[rost-2016-online-firestorms]], found no direct effect of anonymity on aggressive wording, though conformity to an aggressive norm tended to be stronger under anonymity. The finding that named users are harsher rests on one platform and was not reproduced there.
+- No independent replication of the Rost, Johnen or Sawaoka results is in the library, and no meta-analysis of pile-ons as such.
 - The ledger grades [[outrage-is-socially-reinforced-online]] and [[moral-outgroup-content-spreads-further]] as contested. This card is contested too.
 
 ## Rival explanations
@@ -74,7 +76,7 @@ The petition platform studied by Rost and colleagues is the documented case. Ove
 ## How to use it
 - Marketing and communications: before replying to a wave, separate the norm claim from the volume. Count distinct accounts and check how many are customers. A real fault needs a real correction with proof. Volume alone is a poor measure of what bystanders think.
 - Trading: a pile-on against a firm is an attention event. Its link to sales or value is not established by these sources.
-- Community design: removing anonymity is a weak remedy. Slowing spread and hiding counts aim at the mechanism; both are untested here.
+- Community design: removing anonymity is a weak remedy. Slowing spread and hiding counts aim at the mechanism, and no note in the library tests either. The experiments on crowd size suggest hiding counts could cut both ways: a larger visible crowd put new commenters off ([[johnen-2018-digital-outcry]]) and made observers judge each commenter more harshly ([[sawaoka-2018-paradox-viral-outrage]]).
 
 ## How it fails or backfires
 - For participants: observers judge them as bullies once the crowd is large.

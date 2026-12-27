@@ -4,12 +4,13 @@ type: model-card
 title: Resource mobilization
 branch: 8
 grade: contested
-sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass]
+sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass, mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below]
 related: [political-opportunity, collective-action-framing, networked-protest, critical-mass, threshold-models, social-identity-theory, hoffer-true-believer, arendt-mass-atomization, riot-escalation, moral-outrage]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below], thin_lines_changed: 0}
 glossary:
   social movement organization: A formal group that collects and spends money, labour and contacts in pursuit of a movement's goal.
   social movement industry: All the organizations that pursue the same broad goal and compete for the same supporters.
@@ -50,8 +51,9 @@ Movements rise and fall with the supply of money, labour, skills and organizatio
 
 - [[mccarthy-1977-resource-mobilization]]: the founding essay. A vocabulary and a set of propositions. No data.
 - [[cress-1996-mobilization-margins]]: fieldwork on 15 homeless movement organizations in 8 U.S. cities. Three resource configurations marked the survivors. Support from benefactors secured survival. Small-N, one team, not replicated. The outcome is survival, not turnout.
-- [[mcadam-1986-high-risk-activism]]: applications of 720 Freedom Summer volunteers and 241 accepted applicants who withdrew. Those who went had more organizational memberships and more ties to other volunteers. This supports step 6. One campaign.
-- [[oliver-1985-critical-mass]]: formal model and simulations. It shows why a few high-resource contributors can start action. No field data.
+- [[mcadam-1986-high-risk-activism]]: applications of 720 Freedom Summer volunteers and 241 accepted applicants who withdrew. Those who went had more organizational memberships and more ties to other volunteers. This supports step 6. One campaign. A second paper, written with a colleague on the same applicants, argues that ties work by backing or opposing a person's decision, not by contact alone [[mcadam-1993-social-ties-activism]]; it shares the data and counts with the first.
+- [[mateo-2022-belarus-pre-existing-networks]]: Belarus, August 2020. Per the abstract, networks that already existed in a town help explain which towns rose in the first week. A different author, country and decade, and the same direction as step 6. Early towns may differ in other ways too.
+- [[oliver-1985-critical-mass]]: formal model and simulations. It shows why a few high-resource contributors can start action. No field data. A survey experiment put a made-up student protest to 880 undergraduates. On average, each extra participant was seen as adding less than the last, which is the case where the model expects free-riding and no take-off (Robbins, Matsueda and Pfaff 2020, recorded in the Oliver note; no source note). These were stated intentions.
 - [[vanzomeren-2008-simca]] and [[agostini-2021-collective-action-meta]]: meta-analyses of 182 effects and of 1,235 effects. Belief that the group can succeed has a medium-sized effect on collective action. This is a psychological proxy for resources. It is not a test of organizational resources. The two share an author and count as one source.
 
 No replication, meta-analysis or preregistered test of the organizational claim is in the library. No ledger claim covers it. The grade is contested.
@@ -60,6 +62,8 @@ No replication, meta-analysis or preregistered test of the organizational claim 
 
 - [[chenoweth-2017-structural-conditions]]: resource variables gave only some power to predict the onset of major nonviolent uprisings. The political opportunity model did better. Forecasts for 2011 and 2012 were mixed for every model.
 - [[vanzomeren-2008-simca]]: felt injustice has a medium-sized effect on participation. The founding essay set grievance aside. Grievance, as felt, is not a constant.
+- [[opp-1993-dissident-groups-networks]]: Leipzig, 1989, by a later survey of residents. Opposition groups could not shape what moved the population, and their own members had weak incentives to march. Friends, not organizations, were the main setting. This supports the friendship half of step 6 and goes against step 3.
+- [[cheng-2022-total-mobilization-from-below]]: Hong Kong, 2019. Turnout was massive although the movement lacked organizational resources. The same paper finds civil society networks that had gone quiet after the 2014 protests and were woken by a threat. So the case counts against money and formal groups, and for ties built earlier.
 - [[piven-1991-collective-protest]]: the theory, in the authors' word, "normalizes" protest. It plays down rule-breaking, which is what makes protest different from routine politics. Only the opening argument of this essay was verified.
 - The Cress and Snow result cuts both ways: resources mattered, but outside money did not tame tactics, against one prediction in the debate.
 

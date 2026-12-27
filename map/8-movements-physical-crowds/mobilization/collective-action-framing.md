@@ -4,12 +4,13 @@ type: model-card
 title: Collective action frames
 branch: 8
 grade: contested
-sources: [snow-1986-frame-alignment, benford-2000-framing-processes, benford-1997-insiders-critique, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, vanzomeren-2008-simca, bos-2020-populist-identity-framing, mcadam-1986-high-risk-activism]
+sources: [snow-1986-frame-alignment, benford-2000-framing-processes, benford-1997-insiders-critique, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, vanzomeren-2008-simca, bos-2020-populist-identity-framing, mcadam-1986-high-risk-activism, agostini-2021-collective-action-meta, mcadam-1993-social-ties-activism, opp-1993-dissident-groups-networks, kalla-2018-minimal-persuasive-effects]
 related: [framing-effects, resource-mobilization, political-opportunity, networked-protest, moral-outrage, social-identity-theory, ingroup-and-outgroup, demagoguery, narrative-economics, agenda-setting]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [agostini-2021-collective-action-meta, mcadam-1993-social-ties-activism, opp-1993-dissident-groups-networks, kalla-2018-minimal-persuasive-effects], thin_lines_changed: 0}
 glossary:
   collective action frame: A shared reading of a situation that names a wrong, a culprit and a remedy, and calls for joint action.
   frame alignment: The fit between how a person reads a situation and how a movement reads it.
@@ -53,8 +54,8 @@ People join a movement when its account of what is wrong, who is to blame and wh
 
 - [[snow-1986-frame-alignment]]: the founding paper. Four alignment processes, illustrated by fieldwork on religious, peace and neighbourhood movements. The cases illustrate. They do not test.
 - [[benford-2000-framing-processes]]: the standard review, by two founders. It places framing beside resources and opportunity. No pooled effects.
-- [[vanzomeren-2008-simca]]: meta-analysis of 182 effects. Felt injustice has a medium-sized effect on collective action, stronger when it is emotional. This supports step 5. It does not test whether an organizer's frame produced the feeling. Outcomes are mostly intentions.
-- [[bos-2020-populist-identity-framing]]: experiment in 15 countries, N = 7,286. A frame that blames elites persuaded most clearly. People who felt deprived were more open to its mobilising effect. Self-reported readiness, one exposure.
+- [[vanzomeren-2008-simca]]: meta-analysis of 182 effects. Felt injustice has a medium-sized effect on collective action, stronger when it is emotional. This supports step 5. A later synthesis with one shared author repeats the pattern on a wider base: 1,235 effects from 403 samples and 123,707 people, with emotional injustice among the strongest single motives [[agostini-2021-collective-action-meta]]. Neither tests whether an organizer's frame produced the feeling. Outcomes are mostly intentions.
+- [[bos-2020-populist-identity-framing]]: experiment in 15 countries, N = 7,286. A frame that blames elites persuaded most clearly. People who felt deprived were more open to its mobilising effect. Self-reported readiness, one exposure. A companion experiment by two of the same authors found that such messages widened the felt gap between the people and out-groups only in some cases, and by little (Hameleers and Fawzi 2020, recorded in the Bos note; no source note).
 - [[amsalem-2020-framing-meta-analysis]]: 138 political framing experiments. Medium effects on attitudes and emotions.
 
 The three framing papers share authors and count as one source. The independent strong evidence concerns issue frames in political communication, not movement frames and turnout. No direct test of alignment as a cause of joining is in the library. No ledger claim covers it. The grade is contested.
@@ -63,7 +64,9 @@ The three framing papers share authors and count as one source. The independent 
 
 - [[amsalem-2020-framing-meta-analysis]]: effects on behaviour were negligible, and effects under competing frames were small. The framing claim is about participation, which is behaviour.
 - [[chong-2007-framing-competitive-democracies]]: under competition, the quality of a frame matters more than its repetition. Loud framing alone does little.
-- [[mcadam-1986-high-risk-activism]]: agreement with the cause was not what mainly separated Freedom Summer volunteers from accepted applicants who withdrew. Ties, memberships and past activism were.
+- [[mcadam-1986-high-risk-activism]]: agreement with the cause was not what mainly separated Freedom Summer volunteers from accepted applicants who withdrew. Ties, memberships and past activism were. In 1993 the same author and a colleague went back to the same applicants and argued that a tie matters when it backs or opposes the decision, not as mere contact [[mcadam-1993-social-ties-activism]]. That is a refinement, not a second test.
+- [[opp-1993-dissident-groups-networks]]: a survey of Leipzig residents, taken in 1990 about the protests of 1989. Per the abstract, opposition groups could not shape what moved the population to march. Discontent joined to a sense of having political influence predicted taking part, and friends were the main setting. This speaks against the part of the claim that gives organizers the work. Answers were given a year later, after the regime fell.
+- [[kalla-2018-minimal-persuasive-effects]]: a neighbouring field, not a movement test. Across 49 field experiments, campaign contact in U.S. general elections had an average effect of zero on candidate choice. It does not cover turnout or joining.
 - [[benford-1997-insiders-critique]]: a founder lists seven flaws, among them few systematic tests, lists of frames in place of tests, and a focus on leaders. This is self-criticism, not an outside audit.
 
 ## Rival explanations

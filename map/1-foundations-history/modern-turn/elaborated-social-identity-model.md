@@ -9,7 +9,7 @@ related: [social-identity-model-of-crowds, self-categorization-theory, riot-esca
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (grade paragraph, the absence line scoped from exists to the library). Search rerun today: library grep for elaborated social identity and ESIM gives 14 notes (10 primary studies, 2 theory, 1 review, 1 book), none typed replication, meta-analysis or large-preregistered, and none records a preregistered test (drury-2000 says none was found); the three card sources outside that grep (nassauer-2019, tiratelli-2021, gorringe-2012) are a book and two primary studies. No note contradicts the line. Both ledger labels (contested) match today. wording_check --offline --cross --paths: 0 prose hits in this file.", fix: "The absence line did not end with its search; the search bracket was added in the body from my own rerun. No claim changed.", verdict: minor}
 glossary:
   indiscriminate policing: "Treating every member of a crowd as dangerous, whatever each person is doing."
@@ -31,7 +31,7 @@ theorist_fix_p8:
   - 'Grade paragraph: the universal "exists" scoped to the library. Grade unchanged.'
   run_check: 'Wording-only scope change; no sentence taken from a source.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
-carryback_p8: {date: 2026-12-26, added: [stott-2020-patterns-disorder-hong-kong, ipcc-2020-thematic-study-public-order-events, stott-2025-columbus-dialogue-policing, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, adang-2015-project-x-haren], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-26, added: [stott-2020-patterns-disorder-hong-kong, ipcc-2020-thematic-study-public-order-events, stott-2025-columbus-dialogue-policing, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, adang-2015-project-x-haren], thin_lines_changed: 0, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "Gorringe bullet given its size limit and the tie to Stott"}}
 ---
 ## Claim
 Crowd conflict develops through interaction between groups: when a powerful out-group, usually police, treats a mixed crowd as one dangerous mass, crowd members come to see themselves as one group opposed to it, and conflict spreads.
@@ -72,7 +72,7 @@ No replication, meta-analysis or preregistered study is in the library (searched
 ## Best counter-evidence
 - [[nassauer-2019-situational-breakdowns]] says unfolding situations can override the strategies of both sides. That cuts against police strategy as the main lever.
 - [[tiratelli-2021-riot-patterns]] concludes that identity and triggers explain less than assumed. Organised state force often ended riots.
-- [[gorringe-2012-facilitating-ineffective-protest]]: in Edinburgh in 2009, a force committed to facilitation often fell back on containment. The remedy is fragile.
+- [[gorringe-2012-facilitating-ineffective-protest]]: in Edinburgh in 2009, a force committed to facilitation often fell back on containment. The remedy is fragile. It was one operation over several days with small protests, about 40 people at the largest one counted, so it cannot test escalation; two of its authors have also published with Stott.
 - The source note says the Euro 2004 evaluators helped design the policing. The abstract does not confirm this.
 - [[adang-2015-project-x-haren]]: a Dutch riot. Groups formed on the spot, which fits the model. Arrested suspects were not a cross-section: a minority matched a profile that is over-represented in collective violence. Who is in the crowd matters alongside context. The first author has co-written with the network, and arrests over-sample the most visible offenders.
 - Severity may reverse the sign. In the five-country image study above, severe state violence went with smaller next-day protest. The model's own cases are mostly light to moderate force.

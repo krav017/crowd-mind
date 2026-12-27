@@ -14,6 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
+shares_authors_with: [rathje-2021-outgroup-animosity]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
@@ -32,6 +33,8 @@ review:
     - "Behavioural-outcome bullet reworded to remove a 7-word run shared with the text, and the two significant coefficients (0.45 and 0.90) added from the same paragraph; locator given as the full section title."
 redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the feed-reranking note: the duration of that experiment is now given as in its preprint (10-day experiment, 7 days of reranking); nothing else changed."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read: one changed phrase. arXiv 2411.14652 version 2 opened: a 10-day experiment, 3 baseline days without intervention, then 7 days with the reranked feed. Its six authors and the eight authors here have no name in common, so 'from a different team' holds. The rest of the note is unchanged since its signed review and was not re-checked. Open point, not part of this fix: the three cards in the dependents line do not cite this note.", verdict: pass}
+librarian_twin_r1: {date: 2026-12-27, changed: "shares_authors_with set for rathje-2021 (Rathje, Van Bavel and van der Linden are on both Crossref author lists, opened today) and the unit count stated; deps line lists the two cards and seven frontier files that cite the note"}
+skeptic_twin_r1: {date: 2026-12-27, checked: "git diff HEAD read. Crossref author lists of 10.31234/osf.io/acbwg_v2 (8 names) and 10.1073/pnas.2024292118 (3 names) opened: Rathje, Van Bavel and van der Linden on both. The two notes already counted as one unit through the first author, so no count changes (run on HEAD and on the working tree). Deps line matches a grep: moral-outrage does not cite the note; affective-polarization and engagement-ranking do. This closes the open point in the record above.", verdict: pass}
 ---
 ## Thesis
 Paying X (Twitter) users to unfollow a set of hyperpartisan accounts made them feel warmer toward the other party, and the effect lasted at least six months. Removing a few accounts, rather than quitting the platform, was enough.
@@ -57,7 +60,7 @@ From the version 2 full text, with locations.
 ## Replication and critique
 Preprint, not peer reviewed as of 2026-12-13. No retraction. Among 23 citing works in OpenAlex, none has a title marking it as a comment, reply or replication (searched 2026-12-13). Experiment 2 is the preregistered replication of the pilot, by the same team; there is no independent replication.
 
-Limits. Participants were recruited through ads aimed at followers of partisan accounts and skewed Democrat (803 of 1,133); heavy users. Incentives were paid. Outcomes are self-reported feelings over the past month, and the polarization gap did not move significantly. The durable effect fades by 11 months except in a self-selected subset who chose not to re-follow. The study ran during large platform changes after Elon Musk's purchase, which the authors analyse separately. A small inconsistency: the abstract gives the correlational sample as 1,447, while the text gives 1,477. Steve Rathje, Jay Van Bavel and Sander van der Linden also wrote [[rathje-2021-outgroup-animosity]]; the data differ.
+Limits. Participants were recruited through ads aimed at followers of partisan accounts and skewed Democrat (803 of 1,133); heavy users. Incentives were paid. Outcomes are self-reported feelings over the past month, and the polarization gap did not move significantly. The durable effect fades by 11 months except in a self-selected subset who chose not to re-follow. The study ran during large platform changes after Elon Musk's purchase, which the authors analyse separately. A small inconsistency: the abstract gives the correlational sample as 1,447, while the text gives 1,477. Steve Rathje, Jay Van Bavel and Sander van der Linden also wrote [[rathje-2021-outgroup-animosity]]; the data differ, but the two count as one independent unit.
 
 It changes the social graph, not the ranking. It removes whole accounts at one strength, so it is not a test of ranked demotion of hostile posts or of dose.
 
@@ -65,4 +68,4 @@ It changes the social graph, not the ranking. It removes whole accounts at one s
 It is a field experiment, months long, showing that cutting exposure to a small set of hyperpartisan accounts warms feelings toward the other side. That supports the view that specific content sources, not social media as a whole, carry the polarizing load. It sits beside [[piccardi-2025-feed-reranking]] (a 10-day experiment with 7 days of reranking) as a second design pointing the same way, from a different team.
 
 ## Cards that depend on it
-[[affective-polarization]], [[moral-outrage]], [[engagement-ranking]].
+As of 2026-12-27 these files cite the note: cards [[affective-polarization]], [[engagement-ranking]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-network-level-feed-effects]], [[hypothesis-science-trust-fall-is-partisan]], [[hypothesis-superspreader-supply-substitution]], [[review]].

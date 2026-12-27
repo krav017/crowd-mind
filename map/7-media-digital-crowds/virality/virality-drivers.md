@@ -4,12 +4,12 @@ type: model-card
 title: Virality drivers
 branch: 7
 grade: contested
-sources: [berger-2012-viral-content, heath-2001-emotional-selection, brady-2017-moral-contagion, brady-2025-moral-contagion-replication, burton-2021-reconsidering-moral-contagion, rathje-2021-outgroup-animosity, robertson-2023-negativity-news, candia-2026-moral-saturation, martin-2016-limits-prediction]
+sources: [berger-2012-viral-content, heath-2001-emotional-selection, brady-2017-moral-contagion, brady-2025-moral-contagion-replication, burton-2021-reconsidering-moral-contagion, rathje-2021-outgroup-animosity, robertson-2023-negativity-news, candia-2026-moral-saturation, martin-2016-limits-prediction, yu-2024-partisanship-social-media, milli-2025-engagement-divisive-content, marks-2025-ingroup-solidarity-crises, martin-gutierrez-2024-in-party-love, rebasso-2026-moral-content-selection, kasper-2025-ingroup-outgroup-sharing]
 related: [structural-virality, moral-outrage, digital-emotion-contagion, engagement-ranking, attention-economy, ingroup-and-outgroup, cumulative-advantage, misinformation-spread]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   arousal: how activated an emotion makes a person, apart from whether it feels good or bad
   emotional selection: stories survive in circulation because of the feeling they stir, not their truth or use
@@ -23,13 +23,14 @@ review:
     - "how it fails: 'costs trust outside it' and 'reads as preaching' had no source and were softened to what the brady-2017 and candia-2026 notes support"
     - "how it fails: variance statement tied to martin-2016-limits-prediction; slug added to sources"
     - "numbers checked against opened abstracts of brady-2017, brady-2025, rathje-2021, robertson-2023 and berger-2012"
+carryback_p8: {date: 2026-12-27, added: [yu-2024-partisanship-social-media, milli-2025-engagement-divisive-content, marks-2025-ingroup-solidarity-crises, martin-gutierrez-2024-in-party-love, rebasso-2026-moral-content-selection, kasper-2025-ingroup-outgroup-sharing], thin_lines_changed: 1}
 ---
 ## Claim
 Content that stirs activating emotion, moral feeling or hostility to an out-group is shared more on average, but the boost is modest, mostly correlational, and leaves most of an item's reach unexplained.
 
 ## Mechanism
 1. A person meets an item. A click decides whether they read it. A share decides whether it travels. These are two separate acts.
-2. Activating emotions (awe, anger, anxiety, disgust) raise the urge to act. Passing the item on is the cheapest act available.
+2. Activating emotions (awe, anger, anxiety) raise the urge to act. Whether disgust belongs on this list is disputed (see Evidence). Passing the item on is the cheapest act available.
 3. Moral and group language adds a second motive. Sharing signals which side the sharer is on ([[moral-outrage]], [[ingroup-and-outgroup]]).
 4. Each share exposes new people, who face the same choice. A feed that ranks by reactions adds exposure on top ([[engagement-ranking]]).
 5. Small per-item advantages compound across many exposures. Chance and early position compound too ([[cumulative-advantage]]).
@@ -41,17 +42,19 @@ Content that stirs activating emotion, moral feeling or hostility to an out-grou
 - Content traits shift the average. They do not predict which single item will be large.
 
 ## Evidence
-- Pre-internet root. Three studies of urban legends found people more willing to pass along versions that provoked more disgust, and legends with more disgust motifs appeared on more websites. Two studies measured stated willingness, not real sharing ([[heath-2001-emotional-selection]]).
-- Arousal. An observational study of three months of New York Times articles, plus experiments, found high-arousal emotions went with more sharing and sadness with less. Positive articles were shared more than negative ones. The note records no effect sizes ([[berger-2012-viral-content]]).
+- Pre-internet root. Three studies of urban legends found people more willing to pass along versions that provoked more disgust, and legends with more disgust motifs appeared on more websites. Two studies measured stated willingness, not real sharing ([[heath-2001-emotional-selection]]). Later tests by other teams disagree, all recorded in that note and none with a source note of its own. One team found the disgust advantage in the choice to pass a story on, but in a later paper it appeared among Americans and not among Indians (Eriksson and colleagues 2014, 2016). Two preregistered experiments in the United Kingdom, with 1,080 and 1,200 people, found no disgust advantage; negative content did have one (Acerbi 2022). A third team found calm, pleasant vignettes picked more often in two of its studies (van Leeuwen and colleagues 2018).
+- Arousal. An observational study of three months of New York Times articles, plus experiments, found high-arousal emotions went with more sharing and sadness with less. Positive articles were shared more than negative ones. The note records no effect sizes ([[berger-2012-viral-content]]). A direct replication on a German news magazine recovered some of the effects and not all; its authors judge the overall picture in line (Heimbach and Hinz 2016, recorded in that note; no source note of its own). In political news on Facebook in Mexico, sadness went with more sharing, not less (De León and Trilling 2021, same note).
 - Moral-emotional words. In 563,312 tweets on three issues, each extra moral-emotional word went with about 20% more diffusion ([[brady-2017-moral-contagion]]). A preregistered replication with N = 849,266 gave an incidence rate ratio of 1.17. A meta-analysis of 27 studies from 5 labs gave 1.13, 95% interval 1.06 to 1.20 ([[brady-2025-moral-contagion-replication]]). The replication is from the original lab.
-- Out-group language. In 2,730,215 posts from news media and members of Congress, each extra out-group term raised the odds of a share by 67% ([[rathje-2021-outgroup-animosity]]).
-- Clicks, randomized. In 22,743 headline tests at Upworthy, each extra negative word raised the click-through rate by 2.3% for a headline of average length ([[robertson-2023-negativity-news]]). This is attention, one step before sharing.
+- Out-group language. In 2,730,215 posts from news media and members of Congress, each extra out-group term raised the odds of a share by 67% ([[rathje-2021-outgroup-animosity]]). A different team found the same direction in 1,195,844 tweets from 564 US political figures: attacks on the other party drew more likes and shares than praise of one's own ([[yu-2024-partisanship-social-media]]). Part of the gap may come from the feed. In an audit of Twitter, the engagement ranking amplified emotional posts hostile to the out-group, and users did not prefer the political posts it chose ([[milli-2025-engagement-divisive-content]]).
+- Clicks, randomized. In 22,743 headline tests at Upworthy, each extra negative word raised clicks by 2.3% (as a rate) for a headline of average length ([[robertson-2023-negativity-news]]). This is attention, one step before sharing.
 
-The ledger grades [[moral-outgroup-content-spreads-further]] as contested. This card takes the same grade. The only replication-class source shares a lab with the original.
+The ledger grades [[moral-outgroup-content-spreads-further]] as contested. This card takes the same grade. For moral words, the only replication-class source with a note shares a lab with the original. The out-group result has independent confirmation, but only for US political elites.
 
 ## Best counter-evidence
 - A reanalysis using out-of-sample prediction, model comparison and specification curves found the moral contagion model predicted sharing no better than a nonsense model ([[burton-2021-reconsidering-moral-contagion]]). The original lab reports the opposite on the same test. No third party has settled it.
 - Moral relevance went with more engagement across Twitter, Reddit and 8chan, but moral density went with less, holding relevance fixed ([[candia-2026-moral-saturation]]). "More moral words, more spread" is wrong as a rule.
+- The out-group edge has limits. After the July 2024 crises of each US party, in-group solidarity posts led instead ([[marks-2025-ingroup-solidarity-crises]]). On Spanish Twitter, communities sharing in-party content spread it more efficiently than hostile ones ([[martin-gutierrez-2024-in-party-love]]; a community measure, not shares per post).
+- What wins in engagement data is not what the typical user picks. In three preregistered US studies people did not choose moral-emotional content over neutral content ([[rebasso-2026-moral-content-selection]]). In three experiments with 609 US partisans, people preferred to share posts that praised their own party over posts that ran down the other ([[kasper-2025-ingroup-outgroup-sharing]]). Ranking, elites and a loud minority may explain the gap.
 - The valence findings conflict. The sharing study favours positive content; the click study favours negative words.
 - Nearly all sharing evidence is observational. Wording was not randomized against real shares.
 - Ex-ante prediction of cascade size from content and author features stays weak. See [[structural-virality]] and [[social-influence-makes-hits-unpredictable]] (contested).
@@ -72,7 +75,7 @@ Upworthy tested several headlines for each story on random visitors and kept the
 ## How it fails or backfires
 - Outrage wins reach inside one camp and travels weakly outside it.
 - Densely packed moral language goes with lower engagement.
-- Copying a past hit's emotional recipe fails often, because content and author features left more than half of the variance in cascade size unexplained ([[martin-2016-limits-prediction]]).
+- Copying a past hit's emotional recipe fails often, because content and author features explained less than half of the spread in cascade sizes ([[martin-2016-limits-prediction]]).
 
 ## Diagnostic questions
 1. Which outcome was measured: clicks, shares, stated intention or reactions?

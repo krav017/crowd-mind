@@ -4,12 +4,12 @@ type: model-card
 title: Positioning and crowded trades
 branch: 6
 grade: contested
-sources: [stein-2009-sophisticated-investors, brown-2022-crowded-trades, barroso-2022-crowding-momentum, brunnermeier-2004-hedge-funds-bubble, brunnermeier-2005-predatory-trading, coval-2007-asset-fire-sales, sias-2004-institutional-herding, dasgupta-2011-trade-persistence]
+sources: [stein-2009-sophisticated-investors, brown-2022-crowded-trades, barroso-2022-crowding-momentum, brunnermeier-2004-hedge-funds-bubble, brunnermeier-2005-predatory-trading, coval-2007-asset-fire-sales, sias-2004-institutional-herding, dasgupta-2011-trade-persistence, griffin-2011-tech-bubble, wardlaw-2020-flow-pressure]
 related: [forced-selling, liquidity-cascades, short-squeezes, limits-to-arbitrage, institutional-herding, reputational-herding, informational-cascades, sentiment-measures, homophily, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   crowded trade: A position held by many similar investors who would exit under the same conditions.
   positioning: The aggregate holdings of a group of investors in an asset or strategy.
@@ -22,6 +22,7 @@ review:
   fixes:
     - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
     - "added Sias, Turtle and Zykaj 2016 to Best counter-evidence: hedge fund portfolios largely independent, no reversal under stress"
+carryback_p8: {date: 2026-12-27, added: [griffin-2011-tech-bubble, wardlaw-2020-flow-pressure], thin_lines_changed: 0}
 ---
 ## Claim
 A position held by many similar, leveraged investors carries a hidden exit risk, but the evidence that crowding by itself predicts crashes is mixed.
@@ -45,17 +46,19 @@ A position held by many similar, leveraged investors carries a hidden exit risk,
 ## Evidence
 - [[stein-2009-sophisticated-investors]]: the founding statement. Two parts: traders cannot know the size of the crowd, and private leverage creates a fire-sale externality. Theory, no data.
 - [[brown-2022-crowded-trades]]: a crowdedness score for each security from hedge fund holdings. The return gap between high and low crowdedness portfolios is sizable and distinct from standard risk factors. Funds with more exposure have larger drawdowns when the industry is in distress. The abstract gives no magnitudes.
-- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the bubble, rode the rise and cut before the falls. Skilled money joined the crowd.
+- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the bubble, rode the rise and cut before the falls. Skilled money joined the crowd. [[griffin-2011-tech-bubble]], a separate team with separate data, agrees and adds the exit: hedge funds were the most aggressive buyers up to March 2000, and the turn came with a broad sell-off by institutions. The authors read it as rational traders riding a bubble until they sell together. Abstracts only.
 - [[sias-2004-institutional-herding]]: institutions buy what other institutions bought the quarter before. Momentum trading explains little of it.
 - [[dasgupta-2011-trade-persistence]]: stocks bought by institutions for several quarters in a row later underperform stocks sold persistently. The effect is concentrated in smaller stocks.
-- [[coval-2007-asset-fire-sales]]: stocks shared by funds under flow pressure come under price pressure. Later work disputes the size.
+- [[coval-2007-asset-fire-sales]]: stocks shared by funds under flow pressure come under price pressure. [[wardlaw-2020-flow-pressure]] disputes the size: the usual measure contains the stock's own return, and once that is removed the fall is very small and does not reverse.
 
-The two modern studies partly conflict, and none is a replication or meta-analysis. The grade is contested. No ledger claim covers crowded trades. The related claim [[limits-to-arbitrage-let-mispricing-persist]] is graded contested.
+The two modern studies partly conflict. The hedge fund finding on the technology bubble has support from a second team, but that is a different design, not a replication. No meta-analysis is held. The grade is contested. No ledger claim covers crowded trades. The related claim [[limits-to-arbitrage-let-mispricing-persist]] is graded contested.
 
 ## Best counter-evidence
 [[barroso-2022-crowding-momentum]] tests the crowding half on momentum, the best-known crash-prone strategy. Its model produces tail risk only when arbitrageurs ignore the effect of their own demand on prices. In the data, crowding proxies built from institutional holdings relate negatively to expected crash risk. Crowding alone is a doubtful source of tail risk.
 
 Sias, Turtle and Zykaj (Management Science, 2016, 62(3), DOI 10.1287/mnsc.2014.2131; abstract opened at OpenAlex, no note yet) find hedge fund equity portfolios largely independent of each other. When funds do trade the same stocks, later returns are positive on average, and no reversal appears even in periods of extreme market stress. That paper has no note in the library yet.
+
+The measure decides the answer. The [[barroso-2022-crowding-momentum]] note records a study that infers crowding from return correlations instead of holdings (Lou and Polk, Review of Financial Studies, 2022; abstract only, no source note). When that measure is high, momentum returns later revert strongly.
 
 The conflict with Brown and colleagues is partial. One study measures all institutions and one strategy. The other measures hedge funds and fund drawdowns. Both can hold if leverage, not head count, is what matters.
 
@@ -67,7 +70,7 @@ The supporting side has a measurement limit. Crowdedness scores rely on disclose
 - Imitation for career reasons. Managers copy peers to protect reputation (see [[reputational-herding]] and [[institutional-herding]]).
 
 ## Real example
-The technology bubble of 1998 to 2000. [[brunnermeier-2004-hedge-funds-bubble]] examined hedge fund stock holdings in that period. The funds were heavily invested in technology stocks. They captured the rise and cut holdings of individual stocks shortly before those stocks fell. The episode shows crowding among skilled investors and the limit of the crash story: these holders got out. Funds that timed it badly and closed may be missing from the data.
+The technology bubble of 1998 to 2000. [[brunnermeier-2004-hedge-funds-bubble]] examined hedge fund stock holdings in that period. The funds were heavily invested in technology stocks. They captured the rise and cut holdings of individual stocks shortly before those stocks fell. [[griffin-2011-tech-bubble]] finds that individuals, above all discount brokerage clients, bought faster as prices fell. The episode shows crowding among skilled investors and the limit of the crash story: these holders got out, and others took the loss. Funds that timed it badly and closed may be missing from the data.
 
 ## How to use it
 - Trading analysis: treat crowding as a conditional risk. It is quiet in normal times and costly when holders must sell together.

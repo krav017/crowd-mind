@@ -4,12 +4,13 @@ type: model-card
 title: Riot escalation
 branch: 8
 grade: contested
-sources: [stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, drury-2000-new-social-identities, stott-2018-normative-dimensions-riot, tiratelli-2021-riot-patterns, bonnasse-gahot-2018-french-riots-contagion, adang-2015-project-x-haren, nassauer-2019-situational-breakdowns]
+sources: [stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, drury-2000-new-social-identities, stott-2018-normative-dimensions-riot, tiratelli-2021-riot-patterns, bonnasse-gahot-2018-french-riots-contagion, adang-2015-project-x-haren, nassauer-2019-situational-breakdowns, castro-2022-deterrence-or-defiance, siddiqui-2025-bangladesh-repression-backfire, steinert-threlkeld-2021-state-protester-violence, onursal-2026-arrests-delay-protest, newburn-2021-urban-riot, kishi-2020-acled-summer-demonstrations, nyc-doi-2020-nypd-floyd-protests, pinckney-2016-nonviolent-discipline, stott-2020-patterns-disorder-hong-kong, ipcc-2020-thematic-study-public-order-events, stott-2008-tackling-hooliganism, gorringe-2012-facilitating-ineffective-protest, home-office-2011-disorder-overview, baudains-2013-target-choice-london-riots, newson-2018-football-warriors, drury-2020-riot-diffusion, ball-2012-representing-riots]
 related: [policing-legitimacy, elaborated-social-identity-model, social-identity-model-of-crowds, le-bon-group-mind, mcphail-critique, threshold-models, simple-versus-complex-contagion, feedback-loops, moral-outrage, sport-crowds, networked-protest]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [castro-2022-deterrence-or-defiance, siddiqui-2025-bangladesh-repression-backfire, steinert-threlkeld-2021-state-protester-violence, onursal-2026-arrests-delay-protest, newburn-2021-urban-riot, kishi-2020-acled-summer-demonstrations, nyc-doi-2020-nypd-floyd-protests, pinckney-2016-nonviolent-discipline, stott-2020-patterns-disorder-hong-kong, ipcc-2020-thematic-study-public-order-events, stott-2008-tackling-hooliganism, gorringe-2012-facilitating-ineffective-protest, home-office-2011-disorder-overview, baudains-2013-target-choice-london-riots, newson-2018-football-warriors, drury-2020-riot-diffusion, ball-2012-representing-riots], thin_lines_changed: 0}
 glossary:
   indiscriminate policing: Police action that treats every person in a crowd as an equal threat, whatever each person is doing.
   empowerment loop: A cycle in which one successful collective act, met by a weak response, makes the next act seem possible.
@@ -45,6 +46,8 @@ This is the escalation step of the [[elaborated-social-identity-model]]. It repl
 
 - The card covers escalation inside one event. Spread between towns is a different process and may follow other rules.
 - It needs a crowd that is mixed at the start. A crowd assembled to fight needs no police error.
+- What force does to turnout on later days is a separate question, and the evidence is mixed. More protest followed force in Chile and Bangladesh ([[castro-2022-deterrence-or-defiance]], [[siddiqui-2025-bangladesh-repression-backfire]]). Across five countries the sign flipped once state violence was severe ([[steinert-threlkeld-2021-state-protester-violence]]). Across 149 countries the wait before the next protest was longer after arrests ([[onursal-2026-arrests-delay-protest]]).
+- The model says how a riot starts and grows. A 2021 review asks for a model that also covers endings and aftermath [[newburn-2021-urban-riot]].
 
 ## Evidence
 
@@ -54,22 +57,28 @@ This is the escalation step of the [[elaborated-social-identity-model]]. It repl
 - [[stott-2018-normative-dimensions-riot]]: Haringey, London, 2011. Police reports, video and 41 interview accounts. Action moved from attacks on police to looting. The authors describe an empowerment loop.
 - [[tiratelli-2021-riot-patterns]]: an archive of 414 British riots, 1800 to 1939, by an author outside the network. Police intervention was a common starting point. Feedback between action and identity chained some riots together. The nearest thing to an independent large check, not a replication.
 - [[nassauer-2019-situational-breakdowns]]: protests in Germany and the United States, 1960 to 2010, from a separate tradition. Violence is produced inside the event, not carried in by motives.
+- [[stott-2008-tackling-hooliganism]]: the counted study from the founding network. Disorder among England fans at Euro 2004 was largely absent, which the authors put down to low-key policing. No random assignment.
+- [[kishi-2020-acled-summer-demonstrations]]: an event dataset, United States, summer 2020. After federal teams were deployed in Portland, the violent share of its demonstrations went from 53% to nearly 62%. The label counts clashes that police may have begun, there is no comparison city, and the counts behind the shares are not given.
+- [[nyc-doi-2020-nypd-floyd-protests]]: a city inquiry into the same summer in New York. It finds that force was often used without telling lawful protesters from others, and that the scale of the police response raised tension and set off more violence (p. 40). It also puts the looting down to opportunists with no clear link to the protests (p. 39), which goes against the last step of the model.
+- [[pinckney-2016-nonviolent-discipline]]: across thousands of actions in resistance campaigns, repression tended to come before movement violence. So did government concessions. The publisher promotes civil resistance, and no numbers were read.
+- Hong Kong, 2019, is read two ways. A case analysis from the founding network ties the spread of disorder to police dispersal tactics [[stott-2020-patterns-disorder-hong-kong]]. The police watchdog concludes that police were answering rising violence [[ipcc-2020-thematic-study-public-order-events]]. The watchdog had no power to investigate, so it relied on what others chose to supply.
 
 No replication, meta-analysis or preregistered study exists in the library. The ledger claim [[indiscriminate-policing-escalates-crowd-conflict]] is graded contested. This card takes the same grade.
 
 ## Best counter-evidence
 
 - [[tiratelli-2021-riot-patterns]] concludes that triggers and identity each explain less than is usually assumed. Norms that license violence and the state's capacity for force also do work. Organised force often ended riots.
-- [[adang-2015-project-x-haren]] found that arrested suspects were not a cross-section of young people. A minority matched the personality profile of people who are over-represented in collective violence. Who is in the crowd matters.
+- [[adang-2015-project-x-haren]] found that arrested suspects were not a cross-section of young people. A minority matched the personality profile of people who are over-represented in collective violence. Who is in the crowd matters. Arrest data over-count people the police already know, a point pressed for the 2011 riots by members of the founding network [[ball-2012-representing-riots]]. A survey of 465 Brazilian fans points the other way: bonds with the group and a sense of threat went with reported violence, and personal maladjustment did not [[newson-2018-football-warriors]].
 - [[nassauer-2019-situational-breakdowns]] says unfolding situations can override the strategies of both sides. That weakens the idea that police strategy is the main lever.
-- Looting is a hard case: personal gain is a plain motive, untested in the Haringey study.
+- [[gorringe-2012-facilitating-ineffective-protest]]: police in Edinburgh in 2009 opened with negotiators and often slid back to containment. The protests were small, so the case cannot test escalation. It shows that the remedy is hard to keep up.
+- Looting is a hard case: personal gain is a plain motive, untested in the Haringey study. In August 2011, half of the crimes recorded by the ten main forces were acquisitive [[home-office-2011-disorder-overview]]. An outside team found that ordinary crime patterns, such as staying near home and near transport hubs, best explained where London rioters went [[baudains-2013-target-choice-london-riots]]. Interviews by another team stress excitement and a feeling of impunity beside alienation (Newburn and colleagues, recorded in the note for the book Mad Mobs and Englishmen; no source note).
 - No study randomised police tactics. The founding studies share one network.
 
 ## Rival explanations
 
 1. **Selection, not influence.** Violent people choose to attend risky events. Police respond to them. The crowd was never mixed. The Haren arrest data fit part of this.
 2. **Independent people responding to the same signal.** Each person sees the same police charge or the same unguarded shop and reacts alone. No shared identity is required. Compare [[threshold-models]].
-3. **Contagion by proximity.** [[bonnasse-gahot-2018-french-riots-contagion]] fits the 2005 French riots with an epidemic model using geographic closeness and deprivation. It has no police-interaction term. It covers spread between places, not escalation within one event.
+3. **Contagion by proximity.** [[bonnasse-gahot-2018-french-riots-contagion]] fits the 2005 French riots with an epidemic model using geographic closeness and deprivation. It has no police-interaction term. It covers spread between places, not escalation within one event. The founding network answers with interviews from three places in the 2011 riots, 68 people, and says that local interaction still came between the news and the action [[drury-2020-riot-diffusion]].
 4. **Reverse causation.** Police turn to force because the crowd is already turning violent.
 
 ## Real example

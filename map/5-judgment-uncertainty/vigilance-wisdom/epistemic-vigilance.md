@@ -4,12 +4,13 @@ type: model-card
 title: "Epistemic vigilance"
 branch: 5
 grade: contested
-sources: [sperber-2010-epistemic-vigilance, pfander-2025-news-judgements-meta, dechene-2010-truth-effect-meta, mercier-2017-how-gullible, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, adena-2015-radio-nazis]
+sources: [sperber-2010-epistemic-vigilance, pfander-2025-news-judgements-meta, dechene-2010-truth-effect-meta, mercier-2017-how-gullible, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, adena-2015-radio-nazis, mercier-2020-not-born-yesterday, costello-2025-just-the-facts, yanagizawa-drott-2014-propaganda-rwanda, straus-2007-hate-radio, dellavigna-2007-fox-news, kalla-2020-exclusionary-attitudes, amsalem-2020-framing-meta-analysis, lin-2025-ai-voter-persuasion, tay-2026-short-format-claims, godel-2021-crowdsourced-fact-checking, aslett-2023-online-search-misinformation]
 related: [le-bon-group-mind, source-credibility, elaboration-likelihood-model, propaganda, misinformation-spread, informational-conformity, informational-cascades, social-proof, inoculation-theory, debunking, wisdom-of-crowds, ai-persuasion]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [mercier-2020-not-born-yesterday, costello-2025-just-the-facts, yanagizawa-drott-2014-propaganda-rwanda, straus-2007-hate-radio, dellavigna-2007-fox-news, kalla-2020-exclusionary-attitudes, amsalem-2020-framing-meta-analysis, lin-2025-ai-voter-persuasion, tay-2026-short-format-claims, godel-2021-crowdsourced-fact-checking, aslett-2023-online-search-misinformation], thin_lines_changed: 0}
 glossary:
   epistemic vigilance: "The proposed set of mental checks that filter what other people tell us before we believe it."
   truth effect: "A statement seen before is rated as more likely true than a new one; also called illusory truth."
@@ -20,7 +21,7 @@ glossary:
 People filter what they are told by checking the source and the fit with what they already believe, so crowds resist most mass persuasion by default and err toward doubt more than toward belief.
 
 ## Mechanism
-The theory is from [[sperber-2010-epistemic-vigilance]]. Only its abstract was opened, so the step detail follows the review in [[mercier-2017-how-gullible]].
+The theory is from [[sperber-2010-epistemic-vigilance]]. Only its abstract was opened, so the step detail follows the review in [[mercier-2017-how-gullible]]. That review's author co-wrote the 2010 paper, and his book [[mercier-2020-not-born-yesterday]] expands the review. Count the three as one voice.
 
 1. Humans depend on communication. That dependence exposes them to error and deception.
 2. A listener checks the message against prior beliefs. A poor fit is rejected or discounted.
@@ -37,19 +38,22 @@ The theory is from [[sperber-2010-epistemic-vigilance]]. Only its abstract was o
 - Vigilance has a price: people also doubt true information.
 
 ## Evidence
-- [[pfander-2025-news-judgements-meta]]: preregistered meta-analysis, 303 effect sizes, 67 articles, 194,438 participants, 40 countries. True news was rated more accurate than false news, d = 1.12. Readers rejected false news better than they accepted true news, d = 0.32. Politically uncongenial stories drew more scepticism, d = 0.78.
-- [[kalla-2018-minimal-persuasive-effects]]: meta-analysis of 40 field experiments plus nine new ones. Campaign contact moved candidate choice in general elections by about zero on average.
-- [[coppock-2020-political-advertising]]: 59 randomised experiments, 49 real advertisements, about 34,000 people. Effects were small for every sender, audience and context tested.
+- [[pfander-2025-news-judgements-meta]]: preregistered meta-analysis, 303 effect sizes, 67 articles, 194,438 participants, 40 countries. True news was rated more accurate than false news, d = 1.12. Readers rejected false news better than they accepted true news, d = 0.32. Politically uncongenial stories drew more scepticism, d = 0.78. The authors did not write the 2010 paper but are close to its group, so this is not an arm's-length test.
+- [[kalla-2018-minimal-persuasive-effects]]: meta-analysis of 40 field experiments plus nine new ones. Campaign contact moved candidate choice in general elections by about zero on average. Two uncommon cases differed: a candidate with an unusually unpopular position facing heavy spending to find persuadable voters, and contact long before election day, whose effect faded.
+- [[coppock-2020-political-advertising]]: 59 randomised experiments, 49 real advertisements, about 34,000 people. Effects were small for every sender, audience and context tested. A conceptual repeat in the 2025 Canadian election, logged in that note, agrees (15 advertisements, 3,346 respondents).
 - [[shapiro-2021-tv-advertising]]: 288 brands. The marginal return on television advertising was negative for more than 80% of them.
+- Step 4 has a partial test. An AI chat that argues against a conspiracy theory lowers belief in it, and the drop shrinks substantially when the model may not use facts or arguments ([[costello-2025-just-the-facts]], a preprint; two experiments, N = 2,193). The ledger claim [[ai-dialogue-reduces-conspiracy-belief]] is contested.
 - The ledger grades [[mass-persuasion-is-easy]] as dead.
 
-Why the grade is contested, not solid. The behavioural pattern has two independent meta-analyses behind it. The card's claim is larger: that an evolved set of checks causes the pattern. That is theory. The studies above do not test the checks directly, and a meta-analysis opposes the strong form.
+Why the grade is contested, not solid. The behavioural pattern has two independent meta-analyses behind it. The card's claim is larger: that an evolved set of checks causes the pattern. That is theory. Apart from the partial test of step 4, the studies above do not test the checks, and a meta-analysis opposes the strong form.
 
 ## Best counter-evidence
-- [[dechene-2010-truth-effect-meta]]: meta-analysis of 51 studies. Repeating a statement raised its rated truth under both measures used. The authors explain this by processing fluency. No check on source or content is involved. The pooled size is not verified. The materials were trivia statements.
+- [[dechene-2010-truth-effect-meta]]: meta-analysis of 51 studies. Repeating a statement raised its rated truth under both measures used. The authors explain this by processing fluency. No check on source or content is involved. Its pooled size was not read. A larger pool from 2026, logged in that note (182 studies, 31,184 participants), gives a small effect once small-study bias is corrected: g = 0.37, interval 0.30 to 0.44. The 2010 materials were trivia statements. A 2015 study logged there found the effect even for statements that contradicted what people knew.
 - The default itself is disputed. Step 5 says the default is rejection. The critiques recorded in [[sperber-2010-epistemic-vigilance]] argue the reverse: one set of experiments supports acceptance as the starting point when people are distracted or rushed, and one argues that honest speakers, not vigilant listeners, keep communication reliable. Those papers have no source note yet.
-- Sustained propaganda has moved behaviour. [[adena-2015-radio-nazis]] links Nazi radio to party recruitment and to more anti-Semitic acts.
-- The news studies used fact-checked items rated in surveys. Fresh falsehoods met while scrolling may be harder to spot.
+- Sustained propaganda has moved behaviour. [[adena-2015-radio-nazis]] links Nazi radio to party recruitment and to more anti-Semitic acts. [[yanagizawa-drott-2014-propaganda-rwanda]] attributes about 10% of the violence in the Rwandan genocide to one station; [[straus-2007-hate-radio]] had rejected radio as a primary cause there. [[dellavigna-2007-fox-news]] finds that towns that gained a slanted news channel moved 0.4 to 0.7 percentage points toward its party. All are observational.
+- Reasons do not always carry, against step 4. In preregistered field experiments with 6,869 voters, arguments alone left attitudes to unauthorised immigrants unchanged. Adding a non-judgemental exchange of personal stories moved them, and the change lasted at least four months, but the sizes were only d = 0.04 to 0.08 across three experiments ([[kalla-2020-exclusionary-attitudes]]).
+- Stated views move more easily than votes. A meta-analysis of 138 framing experiments finds medium-sized effects on political attitudes and emotions, negligible effects on behaviour, and small effects when frames compete ([[amsalem-2020-framing-meta-analysis]]). One chat with an AI advocate shifted stated candidate preference in three national elections by more than video advertisements usually do ([[lin-2025-ai-voter-persuasion]]; size not read; see [[ai-persuasion]]).
+- The news studies used fact-checked items rated in surveys. Ratings of short claims say little about high-stakes decisions ([[tay-2026-short-format-claims]], an argument with no new data). Fresh falsehoods look harder to spot. On 135 popular articles from low-quality sources, judged within 72 hours, crowds of 25 readers matched the verdict of professional fact-checkers 61.5% of the time, against 72.8% for one fact-checker judged by the others ([[godel-2021-crowdsourced-fact-checking]]). The same team found that being asked to search online raised belief in fresh false articles ([[aslett-2023-online-search-misinformation]]). No held study compares fresh and old items in the same readers; see [[hypothesis-fresh-falsehood-discernment-gap]].
 - A zero average can hide real effects in some campaigns, and small effects can decide close contests.
 
 ## Rival explanations

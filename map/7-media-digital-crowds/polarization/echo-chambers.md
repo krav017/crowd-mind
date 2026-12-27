@@ -4,12 +4,12 @@ type: model-card
 title: Echo chambers and filter bubbles
 branch: 7
 grade: contested
-sources: [pariser-2011-filter-bubble, sunstein-2009-going-to-extremes, terren-2021-echo-chambers-systematic-review, guess-2021-online-media-diets, cinelli-2021-echo-chamber-effect, nyhan-2023-like-minded-sources, ross-arguedas-2022-echo-chambers-review, flaxman-2016-filter-bubbles]
+sources: [pariser-2011-filter-bubble, sunstein-2009-going-to-extremes, terren-2021-echo-chambers-systematic-review, guess-2021-online-media-diets, cinelli-2021-echo-chamber-effect, nyhan-2023-like-minded-sources, ross-arguedas-2022-echo-chambers-review, flaxman-2016-filter-bubbles, cookson-2023-echo-chambers, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news, eady-2019-political-bubbles, dubois-2018-echo-chamber-overstated, liu-2025-youtube-filter-bubble, hobolt-2023-partisan-echo-chambers, gronlund-2015-enclave-deliberation, strandberg-2017-like-minded-deliberation-norms, freiling-2025-industry-control-reply, bail-2018-opposing-views-polarization, levy-2021-social-media-news-polarization]
 related: [homophily, group-polarization, affective-polarization, engagement-ranking, attention-economy, clustering-and-weak-ties, bounded-confidence-models, misinformation-spread, spiral-of-silence-model, pluralistic-ignorance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter record only (theorist_fix_r6, whole-diets entry, the old value): stored source wording replaced by a pointer. No body line is in the diff. The new value of the entry keeps the facts (nearly 65% in 2015, roughly 50% a year later). Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 84, an item count with its object, classed fact-string in work/cross-triage-rest.md; a figure, not a restated finding.", verdict: pass}
 glossary:
   echo chamber: a setting where a person meets mostly like-minded voices, built mainly by the person's own choices
@@ -59,6 +59,7 @@ theorist_fix_p8:
   - 'Frontmatter only: the stored old wording in theorist_fix_r6 (changed, whole-diets bullet, second entry, old) replaced by a pointer. The rest of the record is kept. Body unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [cookson-2023-echo-chambers, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news, eady-2019-political-bubbles, dubois-2018-echo-chamber-overstated, liu-2025-youtube-filter-bubble, hobolt-2023-partisan-echo-chambers, gronlund-2015-enclave-deliberation, strandberg-2017-like-minded-deliberation-norms, freiling-2025-industry-control-reply, bail-2018-opposing-views-polarization, levy-2021-social-media-news-polarization], thin_lines_changed: 1}
 ---
 ## Claim
 A small, highly partisan minority does sort itself into like-minded information clusters online, but the popular claim that most users are sealed in by algorithms, and polarized by it, is not supported.
@@ -72,7 +73,7 @@ The model as proposed:
 5. Like-minded talk pushes views further in the direction they already leaned ([[group-polarization]]).
 6. Camps drift apart and grow hostile ([[affective-polarization]]).
 
-What the evidence supports: steps 1 and 2 for an active minority. Step 3 is weak. Step 4 fails for most people's whole media diet. Steps 5 and 6 fail in the largest direct test.
+What the evidence supports: steps 1 and 2 for an active minority. Step 3 is weak. Step 4 fails for most people's whole media diet. Steps 5 and 6 fail in the largest direct test on a platform, though like-minded talk in small groups can produce both (see Best counter-evidence).
 
 ## Boundary conditions
 - Strongest among heavy partisans and on contested topics such as vaccination or abortion.
@@ -81,14 +82,17 @@ What the evidence supports: steps 1 and 2 for an active minority. Step 3 is weak
 
 ## Evidence
 - Origins. Sunstein argued that like-minded enclaves cut off from outside voices breed extremism ([[sunstein-2009-going-to-extremes]]). Pariser named the filter bubble in 2011 and forecast that personalization would hide opposing views ([[pariser-2011-filter-bubble]]). Both books argue and predict; neither measures an effect. Treat them as history.
-- Support inside platforms. An analysis of more than 100 million pieces of content on controversial topics found like-minded clusters dominating interactions on Facebook and Twitter ([[cinelli-2021-echo-chamber-effect]]).
-- Feeds lean one way. A description of all active adult US Facebook users in 2020 found that like-minded sources supplied the majority of what users saw ([[nyhan-2023-like-minded-sources]]).
-- Whole diets are mixed. Tracked browsing of Americans showed mostly moderate diets. Democrats' and Republicans' diets overlapped by nearly 65% in 2015; a year later the overlap was roughly 50%. A small partisan group drove a disproportionate share of the traffic to slanted sites ([[guess-2021-online-media-diets]]). Browsing histories of 50,000 US news readers showed most reading was direct visits to mainstream outlets ([[flaxman-2016-filter-bubbles]]).
+- Support inside platforms. A study of over 100 million items on controversial topics found like-minded clusters dominating interactions on Facebook and Twitter ([[cinelli-2021-echo-chamber-effect]]). On StockTwits, a self-declared bull was five times more likely than a bear to follow a user bullish on the same stock ([[cookson-2023-echo-chambers]]). Both studies watch people active on a disputed topic.
+- Feeds lean one way. A description of all active adult US Facebook users in 2020 found that like-minded sources supplied the majority of what users saw ([[nyhan-2023-like-minded-sources]]). A companion paper found high segregation in political news on Facebook, with a substantial part of it consumed only by conservatives ([[gonzalez-bailon-2023-ideological-segregation]]). The two count as one source.
+- Choice cuts more than ranking. On Facebook, algorithmic ranking reduced cross-cutting news by less than users' own choices did ([[bakshy-2015-ideologically-diverse-news]]; written by the platform's staff). A test of Google News personalization found almost no effect on diversity (Haim and colleagues, recorded in the pariser-2011 note; no source note of its own).
+- Whole diets are mixed. Tracked browsing of Americans showed mostly moderate diets. Democrats' and Republicans' diets overlapped by nearly 65% in 2015; a year later the overlap was roughly 50%. A small partisan group drove a disproportionate share of the traffic to slanted sites ([[guess-2021-online-media-diets]]). Browsing histories of 50,000 US news readers showed most reading was direct visits to mainstream outlets ([[flaxman-2016-filter-bubbles]]). On Twitter, more than a third of respondents followed no media accounts, and among the rest the two ends of the spectrum overlapped by 51% in what they followed ([[eady-2019-political-bubbles]]; team overlaps with the browsing study). A UK survey found only a small segment likely to be enclosed, fewer still among people with high political interest or varied media use ([[dubois-2018-echo-chamber-overstated]]).
 - Reviews. A narrative review cites UK estimates that 6 to 8% of the public sit in partisan online news echo chambers, and finds search and social media slightly widen news diets ([[ross-arguedas-2022-echo-chambers-review]]). A systematic review of 55 studies found the method predicts the answer: every study with clear evidence of echo chambers used digital trace data, and every study with no evidence used self-reports ([[terren-2021-echo-chambers-systematic-review]]). The browsing study above is trace data and still found mixed diets, so the rule is not absolute.
 
 ## Best counter-evidence
 - Against the popular claim: a preregistered field experiment with 23,377 Facebook users cut like-minded content by about one third around the 2020 US election. Cross-cutting exposure rose. Eight outcomes, including affective polarization and ideological extremity, did not move ([[nyhan-2023-like-minded-sources]]).
-- Against the debunking: that study was a one-third cut, over one campaign, on individuals, run with Meta on data outsiders cannot audit. Browsing studies miss what happens inside feeds. The UK review is not peer reviewed. No meta-analysis of echo-chamber prevalence is in the library.
+- Slanted recommendations did little in the short run. Four experiments on a YouTube-like site, nearly 9,000 participants in all, tilted the suggested videos. Choices shifted; policy attitudes barely moved ([[liu-2025-youtube-filter-bubble]]). Each session was a single sitting.
+- For the popular claim: talk among the like-minded does polarize. In a preregistered experiment in England, 30 minutes of discussion in same-party groups widened the policy gap between the parties by more than 1 point on a 0 to 10 scale, and raised affective polarization, compared with mixed groups ([[hobolt-2023-partisan-echo-chambers]]). Two experiments by one Finnish team suggest that rules for fair discussion remove the effect ([[gronlund-2015-enclave-deliberation]], [[strandberg-2017-like-minded-deliberation-norms]]). So steps 5 and 6 can run once people really are in such a group. The doubt is about how many are.
+- Against the debunking: that Facebook study was a one-third cut, over one campaign, on individuals, run with Meta on data outsiders cannot audit. A 2025 letter objects that Meta changed its ranking on an emergency basis while the studies ran ([[freiling-2025-industry-control-reply]]; argument, not new data). Browsing studies miss what happens inside feeds. The UK review is not peer reviewed; the peer-reviewed review of 55 studies above ended its search before the 2023 Facebook studies. No meta-analysis of echo-chamber prevalence is in the library.
 - The ledger grades [[echo-chambers-enclose-most-users]] as contested, leaning dead, and [[algorithms-drive-polarization]] and [[group-polarization-in-deliberation]] as contested. This card cannot grade higher and does not.
 
 ## Rival explanations
@@ -102,10 +106,10 @@ Facebook during the 2020 US presidential election. Like-minded sources made up t
 ## How to use it
 - Marketing: do not assume a niche community sees only its own media. Most members read mainstream sources too. Check real audience overlap data.
 - Sales and reputation: a storm inside one cluster can look universal from inside it. Measure reach outside the cluster before reacting.
-- Markets: investor forums can be one-sided on a single asset. That shows who posts there, not what the wider market believes. See [[meme-stocks]] and [[retail-herding]]. No trading instruction follows.
+- Markets: investor forums can be one-sided on a single asset. That shows who posts there, not what the wider market believes. On StockTwits the one-sided feeds appeared among self-declared professionals too ([[cookson-2023-echo-chambers]]). See [[meme-stocks]] and [[retail-herding]]. No trading instruction follows.
 
 ## How it fails or backfires
-- The exposure cure. Raising cross-cutting exposure did not lower polarization in the Meta experiment.
+- The exposure cure. Raising cross-cutting exposure did not lower polarization in the Meta experiment. On Twitter it backfired for one side: Republicans who followed a liberal bot became more conservative ([[bail-2018-opposing-views-polarization]]). News from the other side in the Facebook feed did soften feeling toward the opposing party in another field experiment ([[levy-2021-social-media-news-polarization]]).
 - Blaming the algorithm alone. Self-selection by a partisan minority fits the data better than hidden filtering of everyone ([[ross-arguedas-2022-echo-chambers-review]]).
 - Mistaking the loud minority for the crowd; see [[pluralistic-ignorance]].
 

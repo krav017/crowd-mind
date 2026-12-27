@@ -9,8 +9,8 @@ related: [clustering-and-weak-ties, echo-chambers, schelling-tipping, group-pola
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-26
-carryback_p8: {date: 2026-12-26, added: [nyhan-2023-like-minded-sources, freiling-2025-industry-control-reply, lyons-2011-evidence-poor-medicine, cohen-cole-2008-obesity-contagious, christakis-2013-social-contagion-theory], thin_lines_changed: 1}
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-26, added: [nyhan-2023-like-minded-sources, freiling-2025-industry-control-reply, lyons-2011-evidence-poor-medicine, cohen-cole-2008-obesity-contagious, christakis-2013-social-contagion-theory], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "the URL dataset was released to researchers, not public"}}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed and split in two (Evidence, Gonzalez-Bailon bullet). Compared with the Method and Key findings of the gonzalez-bailon-2023-ideological-segregation note (verified true; status draft only because its g-k signature is not yet written): aggregated data on 208 million United States Facebook users in 2020, unchanged; segregation is high and rises at each of three layers, what a user could have seen, what the feed showed, and what the user engaged with. Order of the three steps, the figure and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
@@ -64,7 +64,7 @@ People are tied to similar others far more often than chance would produce, and 
 ## Best counter-evidence
 - Sameness is not preference. In the best decomposition available here, racial preference was one mechanism among several and not the largest ([[wimmer-2010-beyond-racial-homophily]]).
 - Sorted networks do not seal people in. Friends still supplied cross-cutting news, and individual choice of what to click limited exposure more than feed ranking did ([[bakshy-2015-ideologically-diverse-news]]). The ledger claim [[echo-chambers-enclose-most-users]] is graded contested and leans toward dead.
-- The platform studies rest on internal classifiers that outsiders cannot audit ([[gonzalez-bailon-2023-ideological-segregation]]). A published letter adds that the platform ran emergency ranking changes during the study window that the papers did not mention ([[freiling-2025-industry-control-reply]]); the authors' own letter in that exchange was not read. The source note records an independent analysis of Facebook's public URL data for 2017 to 2020 that also finds an ideological gap in news engagement; it has no source note.
+- The platform studies rest on internal classifiers that outsiders cannot audit ([[gonzalez-bailon-2023-ideological-segregation]]). A published letter adds that the platform ran emergency ranking changes during the study window that the papers did not mention ([[freiling-2025-industry-control-reply]]); the authors' own letter in that exchange was not read. The source note records an analysis by a separate team, using URL data that Facebook released to researchers for 2017 to 2020, that also finds an ideological gap in news engagement; it has no source note.
 - Homophily and influence cannot be separated in ordinary observational data, in either direction ([[shalizi-2011-homophily-contagion]]).
 
 ## Rival explanations

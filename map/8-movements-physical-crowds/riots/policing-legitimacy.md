@@ -4,12 +4,13 @@ type: model-card
 title: Policing legitimacy
 branch: 8
 grade: contested
-sources: [sunshine-2003-procedural-justice-legitimacy, mazerolle-2013-procedural-justice-review, nagin-2017-procedural-justice-compliance, stott-2008-tackling-hooliganism, reicher-2004-integrated-approach, reicher-2007-knowledge-based-policing, gorringe-2012-facilitating-ineffective-protest]
+sources: [sunshine-2003-procedural-justice-legitimacy, mazerolle-2013-procedural-justice-review, nagin-2017-procedural-justice-compliance, stott-2008-tackling-hooliganism, reicher-2004-integrated-approach, reicher-2007-knowledge-based-policing, gorringe-2012-facilitating-ineffective-protest, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, stott-2025-columbus-dialogue-policing, stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, nassauer-2019-situational-breakdowns, adang-2015-project-x-haren]
 related: [riot-escalation, elaborated-social-identity-model, social-identity-model-of-crowds, obedience-to-authority, engaged-followership, source-credibility, descriptive-and-injunctive-norms, ingroup-and-outgroup, sport-crowds, crowd-safety-engineering]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, stott-2025-columbus-dialogue-policing, stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, nassauer-2019-situational-breakdowns, adang-2015-project-x-haren], thin_lines_changed: 1}
 glossary:
   legitimacy: The belief that an authority has the right to give orders and deserves to be obeyed.
   procedural justice: Fair process in an encounter, meaning a chance to speak, neutral decisions, trustworthy motives and respect.
@@ -53,20 +54,26 @@ Steps 1 to 4 are the process-based model of policing. Steps 5 to 7 are its crowd
 - [[sunshine-2003-procedural-justice-legitimacy]]: two surveys of New York City residents. Legitimacy predicted self-reported compliance, cooperation and support for police powers. Fair procedure predicted legitimacy better than risk of being caught or police performance. Correlational.
 - [[mazerolle-2013-procedural-justice-review]]: a systematic review with random effects meta-analysis of police interventions using fair dialogue. All pooled effects were positive. They were significant for satisfaction, confidence, compliance, cooperation and perceived procedural justice. The pooled effect on legitimacy itself was not significant.
 - [[stott-2008-tackling-hooliganism]]: structured observation and a fan survey at Euro 2004 in Portugal. Disorder among England fans was largely absent. The authors credit low-profile policing, a non-violent fan identity and the sidelining of fans who wanted violence. Observational, no random assignment, no numbers in the abstract.
-- [[reicher-2004-integrated-approach]] and [[reicher-2007-knowledge-based-policing]]: theory papers that state the crowd steps and the self-policing prediction. No new data.
+- [[reicher-2004-integrated-approach]] and [[reicher-2007-knowledge-based-policing]]: theory papers that state the crowd steps and the self-policing prediction. No new data. They build on two case studies from the same network, a 1988 student march and England fans in 1990 [[reicher-1996-battle-westminster]] [[stott-1998-how-conflict-escalates]].
+- [[castro-2022-deterrence-or-defiance]]: Chile, October to December 2019, 346 municipalities over 74 days, by an author outside that network. In its survey arm, living where police used tear gas or water cannon was the only exposure that moved both perceived police abuse and the view that protest is justified. Beatings and arrests moved neither. Rubber bullets moved the second, and only over seven days. This is a related test of step 5: the tactic that hits everyone is the one that costs legitimacy. It compares towns, not people inside one crowd. (Pages 31 to 33 of the preprint; the paper came out in Mobilization in December 2025.)
+- [[siddiqui-2025-bangladesh-repression-backfire]]: Bangladesh, summer 2024, a preprint. Deaths in a division were followed by more protest events there the next day. It measures protest, not legitimacy, and covers only 8 divisions.
+- [[stott-2025-columbus-dialogue-policing]]: a later account from the social identity network of a dialogue model in a U.S. police department, across more than sixty events. Three of the five authors belong to the department, and the abstract gives no counted outcome. It shows the approach can be run. It does not show its effect.
 
-The survey and the meta-analysis come from different groups, which meets the letter of the solid rule for the link from fair dialogue to satisfaction and cooperation. The card is still graded contested, for three reasons. The meta-analysis did not find a significant effect on legitimacy, the variable in the title. The crowd extension has no independent test. The related ledger claim [[indiscriminate-policing-escalates-crowd-conflict]] is graded contested. No ledger claim yet covers procedural justice and legitimacy directly.
+The survey and the meta-analysis come from different groups, which meets the letter of the solid rule for the link from fair dialogue to satisfaction and cooperation. The card is still graded contested, for three reasons. The meta-analysis found no significant effect on legitimacy, the variable in the title. The self-policing steps, 6 and 7, have no independent test in the library. Step 5 has related tests by outside teams at the level of towns and days, not crowds, and they do not all agree. The related ledger claim [[indiscriminate-policing-escalates-crowd-conflict]] is graded contested. No ledger claim yet covers procedural justice and legitimacy directly.
 
 ## Best counter-evidence
 
 - [[nagin-2017-procedural-justice-compliance]]: a review by outside authors. Perceived fairness, perceived legitimacy and reported compliance go together. No body of evidence shows that changing what officers actually do then changes legitimacy and compliance.
-- [[gorringe-2012-facilitating-ineffective-protest]]: at the 2009 Edinburgh NATO protests, a force that opened with negotiators often returned to containment. Legitimacy-based policing is hard to sustain under pressure.
+- [[gorringe-2012-facilitating-ineffective-protest]]: at the 2009 Edinburgh NATO protests, a force that opened with negotiators often returned to containment. Legitimacy-based policing is hard to sustain under pressure. The protests were small, and the authors doubt the approach would have worked with bigger crowds.
+- [[steinert-threlkeld-2021-state-protester-violence]]: protest images from five countries. Mild state violence was followed by larger protest the next day, severe violence by smaller. So losing legitimacy does not always bring more people out. The horizon is one day, and few of the observed days were severe.
+- [[nassauer-2019-situational-breakdowns]]: a comparison of protests in the United States and Germany, from another tradition. Events on the day can override the plans of both sides, police strategy included.
 - The note [[mazerolle-2013-procedural-justice-review]] records a Scottish randomised trial in which scripted fair treatment lowered trust in the stopping officers and left legitimacy unchanged. That trial has no source note yet.
 - The note [[sunshine-2003-procedural-justice-legitimacy]] records a panel study in which earlier perceived fairness rarely predicted later legitimacy within the same person. That study has no source note yet.
+- The note [[nagin-2017-procedural-justice-compliance]] records a Chicago training study whose first result shrank. In 2020 it reported fewer complaints and less force. After a statistical correction, its authors find suggestive evidence of less force and no significant drop in complaints (Wood, Tyler and Papachristos 2020; no source note).
 
 ## Rival explanations
 
-1. **Selection, not influence.** People who already trust police rate encounters as fair and also obey the law. A third cause, such as prior attitudes, produces both. Peaceful crowds may be peaceful because of who came.
+1. **Selection, not influence.** People who already trust police rate encounters as fair and also obey the law. A third cause, such as prior attitudes, produces both. Peaceful crowds may be peaceful because of who came. In the Haren riot in the Netherlands, arrested suspects were not a cross-section of young people [[adang-2015-project-x-haren]].
 2. **Independent people responding to the same signal.** Each fan at a calm tournament faces the same low threat and the same incentives. Each behaves well alone. No shared judgment of legitimacy is needed.
 3. **Deterrence.** People comply because they expect to be caught, not because they grant the police a right to command.
 4. **Shared-method bias.** Fairness, legitimacy and compliance come from one survey, which inflates their correlation.

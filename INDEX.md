@@ -164,125 +164,125 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **heuristics-prospect**
 
-- [[affect-heuristic]] · Affect heuristic · `contested` · verified
-- [[dual-process-thinking]] · Dual-process thinking · `contested` · verified
-- [[heuristics-and-biases]] · Heuristics and biases · `contested` · verified
-- [[loss-aversion-model]] · Loss aversion · `contested` · verified
-- [[prospect-theory]] · Prospect theory · `solid` · verified
+- [[affect-heuristic]] · Affect heuristic · `contested` · draft
+- [[dual-process-thinking]] · Dual-process thinking · `contested` · draft
+- [[heuristics-and-biases]] · Heuristics and biases · `contested` · draft
+- [[loss-aversion-model]] · Loss aversion · `contested` · draft
+- [[prospect-theory]] · Prospect theory · `solid` · draft
 
 **vigilance-wisdom**
 
-- [[epistemic-vigilance]] · Epistemic vigilance · `contested` · verified
-- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · verified
+- [[epistemic-vigilance]] · Epistemic vigilance · `contested` · draft
+- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · draft
 
 ### 6-markets (18)
 
 **herding**
 
-- [[analyst-herding]] · Analyst herding · `contested` · verified
-- [[attention-driven-trading]] · Attention-driven trading · `contested` · verified
-- [[institutional-herding]] · Institutional herding · `contested` · verified
-- [[retail-herding]] · Retail herding · `contested` · verified
+- [[analyst-herding]] · Analyst herding · `contested` · draft
+- [[attention-driven-trading]] · Attention-driven trading · `contested` · draft
+- [[institutional-herding]] · Institutional herding · `contested` · draft
+- [[retail-herding]] · Retail herding · `contested` · draft
 
 **mania-anatomy**
 
-- [[market-reflexivity]] · Reflexivity in markets · `contested` · verified
-- [[minsky-kindleberger-anatomy]] · Minsky-Kindleberger anatomy of a mania · `contested` · verified
-- [[narrative-economics]] · Narrative economics · `contested` · verified
+- [[market-reflexivity]] · Reflexivity in markets · `contested` · draft
+- [[minsky-kindleberger-anatomy]] · Minsky-Kindleberger anatomy of a mania · `contested` · draft
+- [[narrative-economics]] · Narrative economics · `contested` · draft
 
 **microstructure**
 
-- [[forced-selling]] · Forced selling · `contested` · verified
-- [[liquidity-cascades]] · Liquidity cascades · `contested` · verified
-- [[positioning-and-crowding]] · Positioning and crowded trades · `contested` · verified
-- [[short-squeezes]] · Short squeezes · `contested` · verified
+- [[forced-selling]] · Forced selling · `contested` · draft
+- [[liquidity-cascades]] · Liquidity cascades · `contested` · draft
+- [[positioning-and-crowding]] · Positioning and crowded trades · `contested` · draft
+- [[short-squeezes]] · Short squeezes · `contested` · draft
 
 **retail-era**
 
-- [[crypto-cycles]] · Crypto cycles · `contested` · verified
-- [[finfluencers]] · Finfluencers · `contested` · verified
-- [[meme-stocks]] · Meme stocks · `contested` · verified
-- [[trading-apps]] · Trading apps and gamification · `contested` · verified
+- [[crypto-cycles]] · Crypto cycles · `contested` · draft
+- [[finfluencers]] · Finfluencers · `contested` · draft
+- [[meme-stocks]] · Meme stocks · `contested` · draft
+- [[trading-apps]] · Trading apps and gamification · `contested` · draft
 
 **sentiment**
 
-- [[limits-to-arbitrage]] · Limits to arbitrage · `contested` · verified
-- [[noise-traders]] · Noise traders · `contested` · verified
-- [[sentiment-measures]] · Sentiment measures · `contested` · verified
+- [[limits-to-arbitrage]] · Limits to arbitrage · `contested` · draft
+- [[noise-traders]] · Noise traders · `contested` · draft
+- [[sentiment-measures]] · Sentiment measures · `contested` · draft
 
 ### 7-media-digital-crowds (20)
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · verified
-- [[companion-bots]] · Companion bots · `contested` · verified
-- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
+- [[ai-persuasion]] · AI persuasion · `contested` · draft
+- [[companion-bots]] · Companion bots · `contested` · draft
+- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · draft
 
 **attention-ranking**
 
-- [[attention-economy]] · Attention economy · `contested` · verified
-- [[engagement-ranking]] · Engagement ranking · `contested` · verified
+- [[attention-economy]] · Attention economy · `contested` · draft
+- [[engagement-ranking]] · Engagement ranking · `contested` · draft
 
 **misinformation**
 
-- [[conspiracy-belief]] · Conspiracy belief · `contested` · verified
-- [[debunking]] · Debunking and corrections · `solid` · verified
-- [[misinformation-spread]] · Misinformation · `contested` · verified
-- [[prebunking]] · Prebunking · `contested` · verified
+- [[conspiracy-belief]] · Conspiracy belief · `contested` · draft
+- [[debunking]] · Debunking and corrections · `solid` · draft
+- [[misinformation-spread]] · Misinformation · `contested` · draft
+- [[prebunking]] · Prebunking · `contested` · draft
 
 **online-collectives**
 
-- [[fandoms]] · Fandoms · `contested` · verified
-- [[parasocial-bonds]] · Parasocial bonds · `contested` · verified
-- [[pile-ons]] · Pile-ons · `contested` · verified
-- [[social-media-induced-illness]] · Mass social-media-induced illness · `contested` · verified
+- [[fandoms]] · Fandoms · `contested` · draft
+- [[parasocial-bonds]] · Parasocial bonds · `contested` · draft
+- [[pile-ons]] · Pile-ons · `contested` · draft
+- [[social-media-induced-illness]] · Mass social-media-induced illness · `contested` · draft
 
 **polarization**
 
-- [[affective-polarization]] · Affective polarization · `contested` · verified
-- [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · verified
+- [[affective-polarization]] · Affective polarization · `contested` · draft
+- [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · draft
 
 **propaganda-agenda-framing**
 
-- [[agenda-setting]] · Agenda setting · `contested` · verified
-- [[framing-effects]] · Framing · `solid` · verified
-- [[propaganda]] · Propaganda · `contested` · verified
+- [[agenda-setting]] · Agenda setting · `contested` · draft
+- [[framing-effects]] · Framing · `solid` · draft
+- [[propaganda]] · Propaganda · `contested` · draft
 
 **virality**
 
-- [[structural-virality]] · Structural virality · `contested` · verified
-- [[virality-drivers]] · Virality drivers · `contested` · verified
+- [[structural-virality]] · Structural virality · `contested` · draft
+- [[virality-drivers]] · Virality drivers · `contested` · draft
 
 ### 8-movements-physical-crowds (14)
 
 **crowd-physics**
 
-- [[crowd-crush]] · Crowd crush · `contested` · verified
-- [[crowd-density-and-flow]] · Crowd density and flow · `contested` · verified
-- [[crowd-safety-engineering]] · Crowd safety engineering · `contested` · verified
+- [[crowd-crush]] · Crowd crush · `contested` · draft
+- [[crowd-density-and-flow]] · Crowd density and flow · `contested` · draft
+- [[crowd-safety-engineering]] · Crowd safety engineering · `contested` · draft
 
 **emergencies**
 
-- [[collective-resilience]] · Collective resilience in emergencies · `contested` · verified
-- [[panic-myth]] · The panic myth · `contested` · verified
+- [[collective-resilience]] · Collective resilience in emergencies · `contested` · draft
+- [[panic-myth]] · The panic myth · `contested` · draft
 
 **mobilization**
 
-- [[collective-action-framing]] · Collective action frames · `contested` · verified
-- [[networked-protest]] · Networked protest · `contested` · verified
-- [[political-opportunity]] · Political opportunity · `contested` · verified
-- [[resource-mobilization]] · Resource mobilization · `contested` · verified
+- [[collective-action-framing]] · Collective action frames · `contested` · draft
+- [[networked-protest]] · Networked protest · `contested` · draft
+- [[political-opportunity]] · Political opportunity · `contested` · draft
+- [[resource-mobilization]] · Resource mobilization · `contested` · draft
 
 **riots**
 
-- [[policing-legitimacy]] · Policing legitimacy · `contested` · verified
-- [[riot-escalation]] · Riot escalation · `contested` · verified
+- [[policing-legitimacy]] · Policing legitimacy · `contested` · draft
+- [[riot-escalation]] · Riot escalation · `contested` · draft
 
 **ritual-crowds**
 
-- [[festival-crowds]] · Festival crowds · `contested` · verified
-- [[pilgrimage-crowds]] · Pilgrimage crowds · `contested` · verified
-- [[sport-crowds]] · Sport crowds · `contested` · verified
+- [[festival-crowds]] · Festival crowds · `contested` · draft
+- [[pilgrimage-crowds]] · Pilgrimage crowds · `contested` · draft
+- [[sport-crowds]] · Sport crowds · `contested` · draft
 
 ## By type
 

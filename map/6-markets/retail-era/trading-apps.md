@@ -4,12 +4,12 @@ type: model-card
 title: Trading apps and gamification
 branch: 6
 grade: contested
-sources: [barber-2002-online-investors, kalda-2021-smartphone-investing, chapkovski-2025-gamified-risk-taking, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, welch-2022-robinhood-crowd, barber-2008-all-that-glitters, barber-2024-resolving-paradox]
+sources: [barber-2002-online-investors, kalda-2021-smartphone-investing, chapkovski-2025-gamified-risk-taking, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, welch-2022-robinhood-crowd, barber-2008-all-that-glitters, barber-2024-resolving-paradox, da-2011-in-search-of-attention, cornelli-2023-crypto-shocks-retail-losses, gargano-2018-pay-attention, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, ardia-2025-revisiting-retail-order-imbalance, jones-2025-retail-trading-china]
 related: [attention-driven-trading, retail-herding, meme-stocks, finfluencers, crypto-cycles, noise-traders, attention-economy, engagement-ranking, heuristics-and-biases, dual-process-thinking, feedback-loops, liquidity-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   gamification: Game-style features, such as badges, prompts and animations, added to a product that is not a game.
   digital nudge: A screen element built to push the user toward one action without removing other options.
@@ -28,6 +28,7 @@ review:
     - "Evidence: one sentence added on the independent 401(k) study now summarised in the Barber 2002 note."
     - "Red-team re-audit 2026-12-13, verdict minor. Abstracts of Barber 2002, Kalda 2021, Chapkovski 2025, Barber 2022, Welch 2022 and Choi 2000 re-fetched; 1,607, 2%, 3%, 605, 56% and -4.7% match. The Eaton abstract could be opened only in part. Fixed: the Real example said an outage removes the interface; it removes the users too, so the caveat was added."
     - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of all eight sources and Choi 2000 re-fetched (OpenAlex; Eaton 2022 in full on EconPapers); 1,607, 2%, 3%, 605, 56%, -4.7% and the outage signs match. Fixed: the boundary line on apps that display movers was stated as a measured result; no cited source compares apps, so it is now marked as an expectation."
+carryback_p8: {date: 2026-12-27, added: [da-2011-in-search-of-attention, cornelli-2023-crypto-shocks-retail-losses, gargano-2018-pay-attention, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, ardia-2025-revisiting-retail-order-imbalance, jones-2025-retail-trading-china], thin_lines_changed: 3}
 ---
 ## Claim
 Trading apps that make orders effortless and show users what is moving raise trading and risk-taking, and they point many inexperienced users at the same few stocks at the same time.
@@ -49,16 +50,20 @@ Trading apps that make orders effortless and show users what is moving raise tra
 
 ## Evidence
 - [[barber-2002-online-investors]]: the founding result. 1,607 clients of a United States broker moved from phone to online orders in the 1990s. Before the switch they beat the market by more than 2% a year. After it they traded more and trailed by more than 3% a year. An independent study of 401(k) plans, summarised in that note, confirms the rise in trading but did not measure returns.
-- [[kalda-2021-smartphone-investing]]: records from two German banks. The same investor in the same month buys riskier, more lottery-like and hotter assets on a phone. The shift does not fade. Working paper.
+- [[kalda-2021-smartphone-investing]]: records from two German banks. Each person's phone trades are set against that person's other trades within one month. The phone trades go to riskier, more lottery-like and hotter assets. The shift does not fade. Working paper.
 - [[chapkovski-2025-gamified-risk-taking]]: randomized experiment, 605 participants, virtual asset. Badges and prompts raised risk-taking. One standard deviation more financial literacy cut the effect by 56%.
 - [[barber-2022-attention-induced-trading]]: Robinhood users trade on attention more than other retail investors. Each day's most-bought stocks had an average abnormal return of -4.7% over the next 20 days.
 - [[eaton-2022-brokerage-outages]]: Robinhood outages improved market quality in stocks with high retail interest. Outages at traditional brokers had the opposite sign.
 - [[barber-2008-all-that-glitters]] and [[barber-2024-resolving-paradox]]: the attention mechanism, and the split between crowded and ordinary retail buying.
+- [[da-2011-in-search-of-attention]]: a separate team finds the same shape without app data. A jump in Google searches for a stock is followed by a 2-week price rise and a reversal within the year.
+- [[cornelli-2023-crypto-shocks-retail-losses]]: downloads and use of over 200 crypto exchange apps in 95 countries, August 2015 to December 2022. User growth followed price rises by about two months on average. Almost three quarters of downloads came when bitcoin stood above $20,000. A central-bank bulletin, not peer reviewed; it measures activity, not design.
 
-No replication, meta-analysis or large preregistered study exists in the library. Four notes share one research team. Two share one holdings dataset. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested. This card is graded contested.
+No replication, meta-analysis or large preregistered study of an app effect exists in the library. Four notes share one research team. Two share one holdings dataset. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested. This card is graded contested.
 
 ## Best counter-evidence
 [[welch-2022-robinhood-crowd]] used the same Robinhood holdings from mid-2018 to mid-2020. The pooled portfolio of users had good timing and good risk-adjusted performance. Users added to holdings in the March 2020 fall. Their main tilt was toward large, heavily traded stocks. So app users as a group were not a self-harming herd in that window. The harm shows only in the most crowded buys.
+
+Attention and retail buying are not harmful in themselves. In [[gargano-2018-pay-attention]], brokerage clients who paid more attention earned more. [[kelley-2013-how-wise-are-crowds]] and [[boehmer-2021-tracking-retail]] find that net retail buying goes with higher returns over the next month and the next week. The weekly result is fragile: a re-run on 2016 to 2021 found it much weaker, and dependent on how trades are signed ([[ardia-2025-revisiting-retail-order-imbalance]]). In complete Chinese account data the sign depends on account size: small accounts trade the wrong way, large ones the right way ([[jones-2025-retail-trading-china]]). None of these studies isolates app users.
 
 The supporting studies also disagree. Kalda and colleagues report that nudges do not mechanically explain the phone effect. Chapkovski and colleagues find that nudges cause risk-taking.
 
@@ -74,13 +79,13 @@ Robinhood platform outages, studied in two papers. During outages, trading fell 
 ## How to use it
 - Trading: treat a name at the top of an app's popularity list as a crowded-attention flag. It raises the probability of short-lived price pressure and thin liquidity. It says nothing certain about direction.
 - Marketing and product: displayed lists steer choice. Showing real popularity data concentrates demand on the listed items.
-- Sales and education: financial literacy is the measured buffer. Whether teaching or disclosure at the moment of the order reduces the effect has not been tested in these sources.
+- Sales and education: financial literacy is the measured buffer. Whether teaching or disclosure at the moment of the order reduces the effect is not tested in this library (searched: library notes for financial literacy, financial education, risk disclosure and cooling-off, 2026-12-27).
 - This card describes mechanisms. It gives no instruction to buy or sell.
 
 ## How it fails or backfires
 - Reading every app user as a fool. The pooled crowd did well in the one period measured.
 - Blaming game features alone. The best field study finds the phone matters apart from nudges.
-- Evidence ends in mid-2020 for the main dataset. Later apps and other countries are untested.
+- Evidence ends in mid-2020 for the main dataset, Robinhood holdings. Outside it the library holds German bank records on phone trading and crypto app data for 95 countries to December 2022. No held study tests a popularity list or a game feature on a live app after 2020.
 
 ## Diagnostic questions
 1. Does the platform show a list of popular or fast-moving assets, and is this asset on it?

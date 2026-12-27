@@ -4,12 +4,13 @@ type: model-card
 title: Crowd crush
 branch: 8
 grade: contested
-sources: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations, ma-2013-crowd-quakes, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, haghani-2019-push-shove, liang-2024-seoul-crowd-crush]
+sources: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations, ma-2013-crowd-quakes, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, haghani-2019-push-shove, liang-2024-seoul-crowd-crush, gerlach-2021-loveparade-ursachen, jones-2017-hillsborough-families, johnson-1987-who-concert, barr-2023-bethnal-green, edelmann-2026-stadium-crushes, pastor-2015-faster-is-slower, su-2024-itaewon-preventable, vanumu-2020-human-stampedes-overview, helbing-2000-escape-panic]
 related: [crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, collective-fear, feedback-loops, le-bon-group-mind, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [gerlach-2021-loveparade-ursachen, jones-2017-hillsborough-families, johnson-1987-who-concert, barr-2023-bethnal-green, edelmann-2026-stadium-crushes, pastor-2015-faster-is-slower, su-2024-itaewon-preventable, vanumu-2020-human-stampedes-overview, helbing-2000-escape-panic], thin_lines_changed: 0, note: "claim sentence narrowed: fear or flight is usually, not at most, a late contributor, because the trigger tally in vanumu-2020 gives rumours 21% of deaths"}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, grade bullet): the universal about meta-analyses and large preregistered studies is scoped to the library. Search rerun today: library notes that mention a crowd crush, crowd disaster, crowd quake, crowd turbulence, stampede or pedestrians and are typed meta-analysis, large-preregistered or replication: one note, ma-2013-crowd-quakes (replication), already cited in the same bullet. The line holds. Ledger labels match (dense-crowds-move-collectively-without-intent solid; crowd-crushes-come-from-density-not-panic and mass-panic-in-disasters-is-rare contested). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   crowd crush: Death or injury caused by pressure inside a packed crowd, not by people running over others.
@@ -38,7 +39,7 @@ theorist_fix_p8:
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
-Most deadly crowd disasters are crushes that start when density in a confined space passes the point where people control their own movement, and fear or flight is at most a late contributor.
+Most deadly crowd disasters are crushes that start when density in a confined space passes the point where people control their own movement, and fear or flight is usually a late contributor.
 
 ## Mechanism
 1. More people arrive at a confined space than can leave it. Density rises. See [[crowd-density-and-flow]].
@@ -60,8 +61,11 @@ Most deadly crowd disasters are crushes that start when density in a confined sp
 - [[helbing-2012-love-parade]]: videos and planning documents from Duisburg, 24 July 2010. People fell in a domino effect during crowd turbulence. Same first author as the Mina study, so the two count once.
 - [[ma-2013-crowd-quakes]]: a different lab measured velocities in video from just before the Duisburg crush. It found turbulence in a jammed counterflow and no deliberate pushing at the start.
 - [[sieben-2023-love-parade-eyewitnesses]]: 136 police witness statements sampled from about 900. Witnesses described falls, sideways waves and strong fear, and rejected the idea of mass panic. Helping was named most often.
-- [[gu-2025-collective-oscillations]]: thousands of people at the San Fermin festival began to move in large orbits from density alone, with no emergency. Similar motion appeared at the onset of Duisburg.
-- [[hillsborough-independent-panel-2012-report]]: an archival review traced the 96 deaths of 1989 to overcrowded fenced pens and failed crowd management.
+- [[gu-2025-collective-oscillations]]: thousands of people at the San Fermin festival began to move in large orbits from density alone, with no emergency. Similar motion appeared at the onset of Duisburg. The authors call it periodic, not turbulent, so the label is disputed and the motion is not.
+- [[gerlach-2021-loveparade-ursachen]]: the court expert's reconstruction of Duisburg. He names uncoordinated flow control on an unfit site as the cause. The report was never tested in a judgment.
+- [[hillsborough-independent-panel-2012-report]]: an archival review traced the 96 deaths of 1989 to overcrowded fenced pens and failed crowd management. Fresh inquests ended in 2016 with a majority finding of unlawful killing, and the jury cleared supporters of any part in the danger at the turnstiles ([[jones-2017-hillsborough-families]]).
+- Two cases once called stampedes were re-read from testimony. [[johnson-1987-who-concert]] found no trampling rush in Cincinnati in 1979. [[barr-2023-bethnal-green]] found norm-guided flight toward a shelter in 1943, then density and a blockage people could not see.
+- [[edelmann-2026-stadium-crushes]]: 67 fatal stadium crushes, 1979 to 2025. Poor inflow control was the most common category. One author, fatal events only.
 - [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications reports a shift in the literature from panic to systemic failure.
 - [[ma-2013-crowd-quakes]] is filed as a conceptual replication of the Mina finding. It supports the narrow physical claim [[dense-crowds-move-collectively-without-intent]], graded solid. It does not test what causes deaths. No meta-analysis or large preregistered study is in the library. The ledger claims [[crowd-crushes-come-from-density-not-panic]] and [[mass-panic-in-disasters-is-rare]] are both contested. This card cannot grade higher.
 
@@ -70,16 +74,18 @@ Most deadly crowd disasters are crushes that start when density in a confined sp
 - [[helbing-2012-love-parade]] keeps mass panic as a separate type of disaster.
 - The review warns that the case base is narrow. Love Parade and Hillsborough dominate it.
 - [[haghani-2019-push-shove]]: in an exit experiment density reached 8 to 9 persons per square metre for short periods with no harm. Density alone, without duration and confinement, does not predict a crush.
-- [[liang-2024-seoul-crowd-crush]]: a study of the 2022 Seoul crush lists escalating panic among its causes.
+- [[pastor-2015-faster-is-slower]]: 95 volunteers told to push harder got through a door more slowly. How people behave at a bottleneck matters.
+- [[liang-2024-seoul-crowd-crush]]: a study of the 2022 Seoul crush lists escalating panic among its causes. The authors infer it from calls to the police; they measured no emotion or flight. A commentary on the same event blames complacent officials and weak prevention ([[su-2024-itaewon-preventable]]).
+- [[vanumu-2020-human-stampedes-overview]]: a list of 137 incidents sorted by trigger. Rumours account for 21% of deaths, narrow passages for about 27% and overcrowding for 23%. A perceived threat starts a sizeable share. The list codes what set people moving, not what killed them.
 
 ## Rival explanations
-- Panic stampede. People flee in fear and trample others. This is the popular account, in the line of [[le-bon-group-mind]]. See [[panic-myth]].
+- Panic stampede. People flee in fear and trample others. This is the popular account, in the line of [[le-bon-group-mind]]. The best-known exit model, [[helbing-2000-escape-panic]], builds panic in as an assumption; it is simulation only. See [[panic-myth]].
 - Independent people responding to the same signal. Gates open, a band starts, a rumour spreads, rain begins. Thousands move at once toward one point without influencing each other. This can explain the inflow in step 1.
 - Selection, not influence. Events that draw young, excited or intoxicated crowds may also be the events with poor venues and weak management. The Hillsborough panel rejects that account for its case.
 - Deliberate pushing by a few. The Duisburg video analysis did not find it at the start.
 
 ## Real example
-At the Love Parade in Duisburg on 24 July 2010, streams of visitors moving in opposite directions met in a confined space. Density rose, waves moved through the crowd, and people fell and were wedged. The disaster killed 21 visitors and injured more than 500. See [[festival-crowds]].
+At the Love Parade in Duisburg on 24 July 2010, streams of visitors moving in opposite directions met in a confined space. Density rose, waves moved through the crowd, and people fell and were wedged. The disaster killed 21 visitors and injured more than 500; the court expert counts at least 652 ([[gerlach-2021-loveparade-ursachen]]). See [[festival-crowds]].
 
 ## How to use it
 - Event operations: watch flow, not mood. Stop-and-go waves are the warning. Stop inflow upstream first.

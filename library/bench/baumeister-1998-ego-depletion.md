@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,8 @@ review:
     - "none; record re-fetched and abstract compared with the note"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+librarian_twin_r1: {date: 2026-12-27, changed: "Replication and critique and map line: Dang and colleagues 2025 added from its abstract and open full text; the two near-zero multi-lab projects marked as one unit by shared authors, and the origin author on one of them named; map line gives the effect by length of first task; deps line lists the citing claim"}
+skeptic_twin_r1: {date: 2026-12-27, checked: "git diff HEAD read, each changed sentence against a source opened today. Crossref author lists of the 2016 (64), 2021 (128) and 1998 papers compared by script: ten names on both multi-lab papers, Muraven on the 1998 and 2021 lists. Dang 2025 full text at HAL: 30-40 minute first task, d 0.35 and 0.31, 14 samples, 2,078 people, first sample plus four laboratories preregistered (pp. 3, 5, 6); no resource measured. Same first author as the 2021 paper. Deps line matches a grep. No run of 7 words shared with the opened texts.", verdict: pass}
 ---
 ## Thesis
 Choice, self-control and active effort draw on one shared inner supply. Using it on one task leaves less for the next task.
@@ -40,10 +42,10 @@ Four laboratory experiments, as described in the abstract read via OpenAlex. Eac
 - Effect sizes and sample sizes: not verified.
 
 ## Replication and critique
-An early meta-analysis backed the effect: [[hagger-2010-ego-depletion-meta-analysis]]. A bias-corrected meta-analysis then found very little evidence for it: [[carter-2015-depletion-meta-analysis]]. Two large preregistered multi-lab tests found effects near zero: [[hagger-2016-ego-depletion-rrr]] and [[vohs-2021-ego-depletion-multisite]]. One multi-lab study found a small effect: [[dang-2021-ego-depletion-multilab]]. OpenAlex does not flag a retraction.
+An early meta-analysis backed the effect: [[hagger-2010-ego-depletion-meta-analysis]]. A bias-corrected meta-analysis then found very little evidence for it: [[carter-2015-depletion-meta-analysis]]. Two large preregistered multi-lab tests found effects near zero: [[hagger-2016-ego-depletion-rrr]] and [[vohs-2021-ego-depletion-multisite]]. Those two share ten authors and count as one independent unit; Muraven, an author here, is among the 128 authors of the second. One multi-lab study found a small effect: [[dang-2021-ego-depletion-multilab]]. A later one by the same first author found more. Dang and colleagues (2025, Journal of Pacific Rim Psychology 19, DOI 10.1177/18344909251386084; abstract on OpenAlex and full text in the author copy at https://hal.science/hal-05355563, both opened on 2026-12-27; no note here) used a first task of 30 to 40 minutes and report d = 0.31 to 0.35 in 14 samples with 2,078 participants, five of the samples preregistered. OpenAlex does not flag a retraction.
 
 ## What it changes in the map
-This is the origin study of the willpower-as-fuel model. Treat it as history. The sequential-task effect is, at best, far smaller than the original experiments implied.
+This is the origin study of the willpower-as-fuel model. Treat it as history. In multi-lab tests the sequential-task effect is near zero to very small with short first tasks, and about a third of a standard deviation in one study with a long, hard one. None of these tests shows a stored supply running down.
 
 ## Cards that depend on it
-Planned ledger claim on ego depletion. Any card that explains crowd or consumer behaviour by decision fatigue.
+As of 2026-12-27 one file cites the note: claim [[ego-depletion]]. No card cites it.

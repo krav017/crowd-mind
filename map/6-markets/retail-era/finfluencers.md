@@ -4,12 +4,12 @@ type: model-card
 title: Finfluencers
 branch: 6
 grade: contested
-sources: [kakhbod-2023-finfluencers, cookson-2023-echo-chambers, chen-2014-stock-opinions-social-media, bradley-2024-wallstreetbets-research, pedersen-2022-game-on, bakshy-2011-everyones-influencer, cha-2010-million-follower-fallacy]
+sources: [kakhbod-2023-finfluencers, cookson-2023-echo-chambers, chen-2014-stock-opinions-social-media, bradley-2024-wallstreetbets-research, pedersen-2022-game-on, bakshy-2011-everyones-influencer, cha-2010-million-follower-fallacy, dim-2025-social-media-analysts-skill, cookson-2024-social-signal, goel-2016-structural-virality, aral-2012-influential-susceptible, jin-2026-learning-digital-crowd]
 related: [homophily, echo-chambers, source-credibility, prestige-bias, parasocial-bonds, social-proof, network-degree-and-hubs, epistemic-vigilance, wisdom-of-crowds, retail-herding, attention-driven-trading, meme-stocks, trading-apps, crypto-cycles, engagement-ranking]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Cookson bullet, the 50-day sentence). Compared with the Method and Key findings of the cookson-2023-echo-chambers note (verified): about 400,000 StockTwits users, in a 50-day window a bull's feed carries 62 more bullish and 24 fewer bearish posts than a bear's. Numbers, window and comparison group unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that no instruction to buy or sell follows. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   finfluencer: A person who gives investment opinions to a large social media audience.
@@ -49,9 +49,10 @@ theorist_fix_p8:
   - 'Evidence, Cookson bullet: the 50-day sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [dim-2025-social-media-analysts-skill, cookson-2024-social-signal, goel-2016-structural-virality, aral-2012-influential-susceptible, jin-2026-learning-digital-crowd], thin_lines_changed: 1, note: "Twin from r1-resign-results (kakhbod-2023 and dim-2025): the claim, boundary and counter-evidence now say that popularity went with skill on Seeking Alpha; written from both notes."}
 ---
 ## Claim
-In financial social media, audience size does not track accuracy and may run against it; the central study named homophily, followers drawn to like-minded voices, as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither version's abstract reports a causal test of its cause.
+In financial social media, audience size is an unreliable guide to accuracy: on one stock-tip platform it ran against skill, while on an edited site for long articles popularity went with skill; the study of the first platform named homophily, followers drawn to like-minded voices, as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither version's abstract reports a causal test of its cause.
 
 ## Mechanism
 1. An investor holds a position and wants to feel right about it.
@@ -65,10 +66,10 @@ In financial social media, audience size does not track accuracy and may run aga
 7. Prices move with the flow and later drift back. Followers bear the loss. In the May 2025 revision, the low-skill accounts' tweets are overly optimistic and come before price reversals ([[kakhbod-2023-finfluencers]]). That is an order in time, not proof that the tweets moved the price.
 
 ## Boundary conditions
-- Applies to personality-led advice with large followings. It does not apply to pooled written analysis from many contributors.
+- Applies to personality-led advice with large followings. It does not apply to pooled written analysis from many contributors, and on an edited long-article site the link between popularity and skill reverses ([[dim-2025-social-media-analysts-skill]]).
 - Strongest where followers already hold the asset and trade on their beliefs.
 - Weakens where track records are public and easy to check.
-- Information value can vanish when a community becomes famous.
+- Information value can vanish when a community becomes famous. Two teams on different platforms report this after the GameStop episode ([[bradley-2024-wallstreetbets-research]]; [[cookson-2024-social-signal]], where the loss sat in recent joiners but the formal test of that difference is weak).
 - The central study covers one platform and is a working paper, revised once (2023, 2025).
 
 ## Evidence
@@ -76,14 +77,18 @@ In financial social media, audience size does not track accuracy and may run aga
   - March 2023 version: 28% of influencers were skilled, with monthly abnormal returns of 2.6%. 16% were unskilled. 56% had negative skill, with -2.3% a month. Negatively skilled accounts had more followers and more effect on retail trading than skilled ones. The authors read this as homophily.
   - May 2025 revision: most influencers are unskilled or antiskilled, with negative abnormal returns, and a minority are skilled; no shares are given. The low-skill accounts draw more engagement and larger followings than skilled ones, and their tweets are overly optimistic and come before price reversals. The authors now explain the pattern with a model in which the platform rewards engagement, not skill. Homophily is not mentioned.
   - Neither abstract reports a causal test of its stated mechanism, and neither full text was read. The shares depend on the statistical model. The abstracts do not say whether returns are net of costs.
-- [[cookson-2023-echo-chambers]]: about 400,000 StockTwits users. A bull is five times more likely than a bear to follow a user bullish on the same stock. Over 50 days, a bull's feed carries 62 more bullish messages than a bear's, and 24 fewer bearish ones. Beliefs formed this way go with lower later returns.
+- [[cookson-2023-echo-chambers]]: about 400,000 StockTwits users. A bull is five times more likely than a bear to follow a user bullish on the same stock. Over 50 days, a bull's feed carries 62 more bullish messages than a bear's, and 24 fewer bearish ones. Beliefs formed this way go with lower later returns. In the February 2022 working paper, a bullish declaration was followed by abnormal returns 1.88 percentage points lower than a bearish one across five trading days. The authors read this as opinions being wrong on average there.
 - [[pedersen-2022-game-on]]: theory. In a network of naive learners, the views of stubborn nodes come to dominate.
-- [[bakshy-2011-everyones-influencer]] and [[cha-2010-million-follower-fallacy]]: outside finance, large accounts produce large cascades on average, but follower count alone says little about who moves others, and no single account is a reliable trigger.
+- [[bakshy-2011-everyones-influencer]] and [[cha-2010-million-follower-fallacy]]: outside finance, large accounts produce large cascades on average, but follower count alone says little about who moves others, and no single account is a reliable trigger. [[goel-2016-structural-virality]], from the same group as the first, adds that popular content mostly spreads through one large broadcast, not long chains. A randomized Facebook experiment shows that influence does differ between people, but it measured personal traits, not audience size ([[aral-2012-influential-susceptible]]).
 
-Each finance study stands alone. The central study was revised once and changed its stated cause; the association between low skill and large audiences is in both versions. None is a replication, a meta-analysis or a large preregistered study. The ledger grades [[influencers-start-cascades]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
+The central study stands alone on follower counts. It was revised once and changed its stated cause; the association between low skill and large audiences is in both versions. The two studies that find skill on Seeking Alpha come from different teams and agree, but neither repeats the other's test. No held finance study is a replication, a meta-analysis or a large preregistered study. The ledger grades [[influencers-start-cascades]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
 
 ## Best counter-evidence
-[[chen-2014-stock-opinions-social-media]] measured the tone of articles and reader comments on a large United States investor platform. Both predicted later stock returns and earnings surprises. Predicting earnings points to real information, not only price pressure. [[bradley-2024-wallstreetbets-research]] found that research posts on Wallstreetbets predicted returns and cash-flow news before the GameStop squeeze. Kakhbod and colleagues also find that 28% are skilled (March 2023 version; the 2025 revision says a minority). The fair reading: skill exists online, and popularity is a poor guide to where it sits.
+[[chen-2014-stock-opinions-social-media]] measured the tone of articles and reader comments on a large United States investor platform. Both predicted later stock returns and earnings surprises. Predicting earnings points to real information, not only price pressure.
+
+[[dim-2025-social-media-analysts-skill]] is the strongest single study against the claim. It is peer-reviewed and scores about 280,000 Seeking Alpha articles, 2005 to 2019. It rates 56% of the writers as skilled. A high-skill 13% earned 61 basis points in the week after a call, against 6 for the rest. Popularity went with skill: writers above the median for comments received were more often high-skill, 15.4% against 9.7%. Limits: popularity there means comments within two days, not followers; the link is an association over the whole sample; articles are edited; most beliefs were inferred by a model.
+
+[[bradley-2024-wallstreetbets-research]] found that research posts on Wallstreetbets predicted returns and cash-flow news before the GameStop squeeze. Kakhbod and colleagues also find that 28% are skilled (March 2023 version; the 2025 revision says a minority). Length of service is no better a guide: on Seeking Alpha, comments grew less informative as users stayed engaged ([[jin-2026-learning-digital-crowd]], working paper, abstract only). The fair reading: skill exists online, and whether popularity points to it depends on the platform.
 
 ## Rival explanations
 - Selection, not influence. Followers were already optimistic and would have bought anyway. The influencer is a mirror. The echo-chamber study shows selective following but cannot show that exposure caused the losses.
@@ -103,7 +108,7 @@ Reddit's Wallstreetbets around January 2021. Before the GameStop squeeze, resear
 
 ## How it fails or backfires
 - Dismissing all online analysis throws away the skilled minority and the informative forums.
-- Betting against popular accounts as a rule. The result is one working paper, revised once, on one platform, with costs not stated in its abstracts.
+- Betting against popular accounts as a rule. The result is one working paper, revised once, on one platform, with costs not stated in its abstracts. On another platform the popular writers were the better ones.
 - Brands that hire reach without checking record inherit the influencer's failures.
 
 ## Diagnostic questions

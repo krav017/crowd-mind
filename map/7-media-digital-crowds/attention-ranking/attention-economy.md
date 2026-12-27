@@ -4,12 +4,12 @@ type: model-card
 title: Attention economy
 branch: 7
 grade: contested
-sources: [simon-1971-information-rich-world, goldhaber-1997-attention-economy-net, weng-2012-competition-memes-attention, lorenz-spreen-2019-accelerating-attention, wu-2007-novelty-collective-attention, candia-2019-decay-collective-memory, andrzejewski-2024-flynn-effect-attention, barber-2008-all-that-glitters]
+sources: [simon-1971-information-rich-world, goldhaber-1997-attention-economy-net, weng-2012-competition-memes-attention, lorenz-spreen-2019-accelerating-attention, wu-2007-novelty-collective-attention, candia-2019-decay-collective-memory, andrzejewski-2024-flynn-effect-attention, barber-2008-all-that-glitters, salganik-2006-music-lab]
 related: [engagement-ranking, cumulative-advantage, virality-drivers, agenda-setting, attention-driven-trading, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, acceleration bullet, the hashtag sentence). Compared with the Key findings of the lorenz-spreen-2019-accelerating-attention note (verified): the average hashtag spent 17.5 hours in the hourly top 50 in 2013 and 11.9 hours in 2016. Both figures, both years, the unit and the mean unchanged; the card's sentence equals the twin in the ledger claim shorter-attention-wave-half-life as listed in work/fix-theorist-4-handoffs.md. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   attention scarcity: more items arrive than a person or a public can process, so items compete for a fixed budget
@@ -26,6 +26,7 @@ theorist_fix_p8:
   - 'Evidence, acceleration bullet: the hashtag sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-27, added: [salganik-2006-music-lab], thin_lines_changed: 0}
 ---
 ## Claim
 When information is abundant, the attention of the audience is the scarce resource, so items compete for a fixed budget, a few win most of it, and each win fades on a regular curve.
@@ -53,9 +54,9 @@ When information is abundant, the attention of the audience is the scarce resour
 - All supporting studies are primary and observational or model-based. None is a replication, a meta-analysis or a preregistered test. That fixes the grade at contested.
 
 ## Best counter-evidence
-- Individual attention has not collapsed. A cross-temporal meta-analysis of 287 samples and 21,291 people in 32 countries found moderate gains in adult concentration test scores from 1990 to 2021 ([[andrzejewski-2024-flynn-effect-attention]]). The claim [[the-8-second-attention-span]] is graded dead.
+- Individual attention has not collapsed. A cross-temporal meta-analysis of 287 samples and 21,291 people in 32 countries found moderate gains in adult concentration test scores from 1990 to 2021 ([[andrzejewski-2024-flynn-effect-attention]]). Children did not gain, and the study rests on one test of instructed focus over minutes. The claim [[the-8-second-attention-span]] is graded dead.
 - The acceleration result is one team and one paper. Its data end by 2018, and the trend is much weaker for paper citations and Wikipedia. The ledger grades [[shorter-attention-wave-half-life]] as hypothesis, and [[short-form-video-shortens-attention]] as hypothesis.
-- A model that fits shows that limited attention is enough to produce the pattern. It does not show that quality plays no part.
+- A model that fits shows that limited attention is enough to produce the pattern. It does not show that quality plays no part. In a music-download experiment both counted. Social influence widened the gaps between songs and made hits hard to call in advance, yet top-rated songs seldom flopped and bottom-rated ones seldom took off ([[salganik-2006-music-lab]]).
 
 ## Rival explanations
 - Independent people responding to the same signal. A real event, such as an earnings surprise or a disaster, draws many people at once without any competition between items.

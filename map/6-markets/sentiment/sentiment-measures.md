@@ -4,12 +4,12 @@ type: model-card
 title: Sentiment measures
 branch: 6
 grade: contested
-sources: [baker-2006-investor-sentiment, baker-2007-investor-sentiment-stock-market, leong-2025-sentiment-replication, gric-2023-sentiment-meta-analysis, sibley-2016-information-content-sentiment, huang-2015-sentiment-aligned, tetlock-2007-media-sentiment, lee-1991-closed-end-fund-puzzle]
+sources: [baker-2006-investor-sentiment, baker-2007-investor-sentiment-stock-market, leong-2025-sentiment-replication, gric-2023-sentiment-meta-analysis, sibley-2016-information-content-sentiment, huang-2015-sentiment-aligned, tetlock-2007-media-sentiment, lee-1991-closed-end-fund-puzzle, baker-2012-global-local-sentiment, stambaugh-2012-short-of-it]
 related: [noise-traders, limits-to-arbitrage, retail-herding, attention-driven-trading, narrative-economics, collective-euphoria, collective-fear, positioning-and-crowding, forecasting-and-calibration, affect-heuristic]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 glossary:
   investor sentiment: Beliefs about future cash flows and risk that the available facts do not justify.
   sentiment index: One number built from several market proxies that are assumed to share a mood component.
@@ -22,6 +22,7 @@ review:
     - "abstracts re-fetched at OpenAlex for baker-2006, leong-2025, tetlock-2007, huang-2015 and lee-1991; gric-2023 and sibley-2016 have no OpenAlex abstract, so 1311, 30 and 63% were traced to their verified notes (RePEc pages)"
     - "grade contested stands: a replication and a meta-analysis exist, but the meta-analysis covers surveys only, the construct is disputed, and the ledger claim is contested"
     - "fix: added the Elton, Gruber and Busse 1998 critique of the discount proxy, via the lee-1991 note"
+carryback_p8: {date: 2026-12-27, added: [baker-2012-global-local-sentiment, stambaugh-2012-short-of-it], thin_lines_changed: 0}
 ---
 ## Claim
 The mood of investors can be measured with market proxies, surveys or news text, and high readings tend to be followed by low returns, most of all in stocks that are hard to value and hard to arbitrage.
@@ -42,11 +43,12 @@ The mood of investors can be measured with market proxies, surveys or news text,
 
 ## Evidence
 - [[lee-1991-closed-end-fund-puzzle]]: the origin of the discount proxy. Discounts on different funds move together and narrow when small stocks do well. Both assets are held mostly by individuals.
-- [[baker-2006-investor-sentiment]]: a market-based index and sorted stock portfolios. After low sentiment, speculative stocks beat others. After high sentiment they lag. [[baker-2007-investor-sentiment-stock-market]] is the same authors' summary.
+- [[baker-2006-investor-sentiment]]: a market-based index and sorted stock portfolios. After low sentiment, speculative stocks beat others. After high sentiment they lag. [[baker-2007-investor-sentiment-stock-market]] is the same authors' summary. [[baker-2012-global-local-sentiment]], two of the same authors with a third, extends the pattern to six major stock markets. As a check on the measure, twin shares of one company tend to be priced higher where local sentiment is higher. Count the three as one source.
+- [[stambaugh-2012-short-of-it]]: uses the same index. A broad set of return anomalies is stronger after high sentiment, and the gain sits in the stocks being shorted. That fits a mood that shorting cannot easily correct. One author is shared with the six-market study.
 - [[leong-2025-sentiment-replication]]: an independent team reruns the 2006 tests. The effect is significant in the original sample, 1963 to 2002, and in new data, 2002 to 2023.
-- [[huang-2015-sentiment-aligned]]: a rebuilt index from the same proxy family. It forecasts the whole market in and out of sample.
+- [[huang-2015-sentiment-aligned]]: a rebuilt index from the same proxy family. It forecasts the whole market in and out of sample. No independent re-test is held. The note records a 2024 re-test of 29 later predictors of the equity premium, in which more than a third lost significance even in sample; whether this index was among them was not read.
 - [[gric-2023-sentiment-meta-analysis]]: 1311 estimates from 30 studies of survey measures. The link between sentiment and later returns stays negative after correction for publication bias. It is smaller than the typical paper reports.
-- [[tetlock-2007-media-sentiment]]: daily pessimism in one newspaper column. High pessimism goes with a short price drop that then reverses.
+- [[tetlock-2007-media-sentiment]]: daily pessimism in one newspaper column. High pessimism goes with a short price drop that then reverses. An independent extension, recorded in the note without one of its own, scores two New York Times columns over 1905 to 2005 and finds the predictive power concentrated in recessions.
 
 Effect sizes were not verified. Only directions are reported.
 
@@ -57,6 +59,7 @@ Grade: contested. The return pattern has an independent replication and a meta-a
 - The replication confirms the pattern and does not answer this critique.
 - The meta-analysis finds published effects inflated. It covers surveys only and says nothing about hard-to-value stocks.
 - Most market-based tests share one proxy family, so they are not independent samples.
+- A slow-moving series can look predictive by chance. A critique recorded in [[stambaugh-2012-short-of-it]] shows that sunspots, Manhattan weather and the president's party also predict anomaly returns in such tests. The authors' reply, a simulation of 200 million artificial series, found none that supported the conclusions as strongly as sentiment. That is a self-check.
 - The closed-end fund discount is itself disputed as a mood proxy. A critique recorded in [[lee-1991-closed-end-fund-puzzle]] found no evidence that changes in the discount are an important factor in stock returns.
 
 ## Rival explanations
