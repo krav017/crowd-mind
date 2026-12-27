@@ -13,11 +13,11 @@ unverified_reason:
 access: paywalled
 tier: bench
 evidence_type: primary-study
-independence_group: helbing-lab
+independence_group: helbing-crowd-physics
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,8 @@ librarian_fix_p8:
   changed:
   - 'Key findings: "suitably placed" is cut; the abstract says only that obstacles can help.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; OpenAlex abstract: obstacles can help; nothing on placement.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): independence_group set to the label of the other three Helbing papers and stated in the text; author lists and author IDs opened today at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "OpenAlex author lists opened for this note and the notes it is joined to: same first author, link right under the author rule; joined unit recomputed with the validator's functions, no solid grade touched, and no citing card or claim states a count that turns false. Dependents list checked. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The shape of a walkway changes how a crowd organises itself, so geometry is a safety tool. Experiments plus calibrated simulation can tell designers which shapes keep flow smooth and pressure low.
@@ -49,10 +51,10 @@ Video-recorded experiments on pedestrian flow in corridors, at bottlenecks and a
 - Applications named: passenger ship evacuation and pilgrim flows on the Jamarat bridge.
 
 ## Replication and critique
-No retraction (OpenAlex record). The obstacle proposal has weak empirical backing. The review [[shiwakoti-2019-obstacle-near-exit]] finds large uncertainty about when an obstacle helps and little verification with people. The panic framing is rejected by [[haghani-2019-panic-irrationality-herding]]. Many design claims rest on simulation, in the line of [[helbing-2000-escape-panic]].
+No retraction (OpenAlex record). The obstacle proposal has weak empirical backing. The review [[shiwakoti-2019-obstacle-near-exit]] finds large uncertainty about when an obstacle helps and little verification with people. The panic framing is rejected by [[haghani-2019-panic-irrationality-herding]]. Many design claims rest on simulation, in the line of [[helbing-2000-escape-panic]]. Helbing is first author of that paper, of [[helbing-2007-crowd-disasters]] (with Johansson, as here) and of [[helbing-2012-love-parade]]; these notes carry one group label and count as one independent unit.
 
 ## What it changes in the map
 It is the founding statement of design-led crowd safety: change the venue, not the people. Treat widening of egress routes as well supported in spirit and the obstacle and zigzag ideas as proposals.
 
 ## Cards that depend on it
-Crowd safety engineering (founding source). Crowd density and flow (self-organisation at bottlenecks). Crowd crush.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[crowd-safety-engineering]].

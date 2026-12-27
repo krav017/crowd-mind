@@ -14,6 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
+shares_authors_with: [allcott-2024-deactivation-2020-election]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
@@ -73,6 +74,8 @@ review:
 redteam_fix_r1: {date: 2026-12-26, changed: "The well-being dispute now carries both sides held in the library: the exploratory reanalysis by abstinence length and the 2020 trial's own well-being result, each written from its held note with its limit; dependents line regenerated."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line; only the well-being sentences and the dependents line changed. Abstracts opened at OpenAlex and Crossref: Thrul 2025 (10.1037/ppm0000574: d = -0.175 under 1 week, 0.156 for 1 week or longer), the 2020 trial's well-being paper (10.1257/pol.20240806: AEJ Policy 18(4) 188-207, 0.060 SD on a combined index of happiness, depression and anxiety, control group off for the first week only), Lemahieu 2025 and Ferguson 2025. All match. No library note exists for 10.1257/pol.20240806 (grep). Full text of this paper not re-read today; its figures were checked on 2026-12-26 and are unchanged. Dependents line compared with grep. No shared run of 7 words with the abstracts opened.", verdict: pass}
 librarian_twin_r5: {date: 2026-12-27, changed: "one sentence added on the author shared with braghieri-2022; no link set; deps line lists the citing files"}
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): link set to the 2020 deactivation study, which the text already counts as the same line of evidence; body unchanged; author lists and author IDs opened today at OpenAlex"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "Author lists opened at OpenAlex: Allcott first and Gentzkow on both; same question. Joined to the Meta group; affective-polarization, algorithms-drive-polarization and the Meta case already call the two one line. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Leaving Facebook for a month changes how people spend time, what they know and how divided they are. The platform as a whole, not one ranking rule, is the treatment.

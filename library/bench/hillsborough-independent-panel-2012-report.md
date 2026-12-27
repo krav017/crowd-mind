@@ -26,6 +26,8 @@ review:
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "GOV.UK record and first 40 PDF pages checked: page count, ISBN, death toll and alcohol finding match"
+librarian_twin_r8: {date: 2026-12-27, changed: "Key findings, cause of death: para 61 on the Coroner's prior assumption added and the line on the 28 people made clear, both from the report PDF, p. 14, opened today"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "Report PDF text, p. 14, paras 61 to 63 read: the Coroner's assumption before the post mortems, 28 without blocked circulation and possibly slower death, 31 and 16 with overlap. Dependents list checked by script. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The 1989 crush at Hillsborough stadium was foreseeable. It followed from known defects in the ground and failures of crowd management, not from drunken, late or violent fans.
@@ -39,7 +41,7 @@ An official panel reviewed documents disclosed by public bodies and others about
 - The panel lists failures at every level: approach to the turnstiles, too few turnstiles, no control of numbers per pen, crush barriers, the tunnel, the perimeter fence.
 - Crushing at earlier semi-finals had shown the risk.
 - The panel found no evidence that alcohol played any part, nor evidence of exceptional drunkenness, ticketlessness or violence.
-- Cause of death (p. 14, paras 61 to 63). Most deaths were recorded as traumatic or crush asphyxia. The panel doubts that all followed one quick course. In 28 people the blood flow had not been blocked in that way, and in 31 the heart and lungs went on working after the crush, in 16 of them for a long time. The two groups overlap.
+- Cause of death (p. 14, paras 61 to 63). After the post mortems, most deaths were recorded as traumatic or crush asphyxia. The disclosed papers show that this matched a view the Coroner already held before any post mortem was done (para 61). The panel doubts that all followed one quick course. In 28 people the circulation had not been blocked, so asphyxia may have taken much longer to kill them (para 63). In 31 the heart and lungs went on working after the crush, in 16 of them for a long time. The two groups overlap.
 - The crush (p. 38, paras 1.82 to 1.89). More than 2,000 people went down the tunnel into pens that were already full, and the pens soon held twice their capacity. Fans called to police to open the gates to the pitch. The commander took the climbing for a pitch invasion, and that message went out to his officers. Survivors recalled people gasping in panic, unable to move.
 - The control room (pp. 95 to 97). After 2:35 p.m. it was chaotic, and extra officers were sent out in the belief that they faced disorder (para 2.2.62). The commander's deputy said that moving fans between pens, or closing the tunnel, never entered his mind (para 2.2.72). By 2:45 p.m. the tunnel was three-quarters full (para 2.2.77).
 - The first false story began that same afternoon in the control room, where football officials were told that fans had forced a gate (p. 99, para 2.2.91).

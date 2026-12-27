@@ -14,6 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
+shares_authors_with: [cipriani-2005-herd-behavior-laboratory-market]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
@@ -97,6 +98,8 @@ librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared 
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: the Table 5 figure for 13 March (4.67 points, not significant, p. 25) now stands beside the one for 10 March; deps line lists the citing files"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "Staff report PDF opened: Table 5, 4.67 with standard error 3.62, not significant; match. wording_check offline: 0 prose hits", verdict: pass}
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): link set to the two Cipriani laboratory studies and stated in the text; author lists and author IDs opened today at OpenAlex"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "OpenAlex author lists opened for this note and the notes it is joined to: same first author, link right under the author rule; joined unit recomputed with the validator's functions, no solid grade touched, and no citing card or claim states a count that turns false. Dependents list checked. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The March 2023 bank runs were wider than the two failures suggest and narrower than stock prices suggest. Large institutional depositors drove them.
@@ -167,6 +170,7 @@ From the Staff Report 1104 abstract (May 2024):
 - No retraction for either version (searched: OpenAlex `is_retracted` field and Crossref update relations for both DOIs, 2026-12-14). A September 2024 revision and a June 2026 revision exist (see Method). No journal version was found (searched: OpenAlex works by the second author since June 2024 and OpenAlex title search, 2026-12-14); the June 2026 PDF names no journal.
 - How well the model predicts is a matter of reading. Adjusted R-squared is below 0.07 for the run dummy, which is low. The authors stress the area under the ROC curve of about 0.8, which they call relatively high (Section 5.4, p. 33), and read the unexplained part as consistent with a global-game model in which observables are noisy proxies (Section 5, p. 26). With 22 run banks among 624, the run-dummy regressions rest on few events, and an area under the curve computed in-sample on so few events can flatter a model.
 - No independent replication was found; the payments data are confidential, so outside checks are hard (searched: OpenAlex works citing the staff report, 70 records, titles scanned on 2026-12-19; 69 on 2026-12-14).
+- Cipriani is also first author of two laboratory studies of herding, [[cipriani-2005-herd-behavior-laboratory-market]] and [[cipriani-2009-herding-professionals]]. Data and question differ, but the notes are linked and count as one independent unit.
 - It contests the popular account of a mass retail panic, on proxy evidence (FedACH flows and payment sizes), not on a count of depositors.
 - It qualifies [[cookson-2026-social-media-bank-run]]: if a few large depositors moved the money, social media is at most a coordination signal among professionals.
 - It agrees with [[jiang-2024-bank-fragility-2023]] that fundamentals set the risk, and adds that they pick the victims only in part.

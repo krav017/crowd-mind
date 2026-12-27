@@ -13,11 +13,12 @@ unverified_reason:
 access: paywalled
 tier: frontier
 evidence_type: primary-study
-independence_group:
+independence_group: allen-watts-misinformation
+shares_authors_with: [allen-2020-fake-news-ecosystem]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,6 +32,8 @@ review:
     - "Added the time gap the authors list as their first limitation: view data from early 2021, experiments in mid-2022."
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. The two reworded section labels were checked against the cached OSF working paper: both sections sit under its heading Method and Results.", verdict: pass}
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): link set to allen-2020 (Allen and Watts on both), stated in the text; own group label added, because the bare surname tied this note to a paper by Franklin Allen; author lists and author IDs opened today at OpenAlex"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "Author lists opened at OpenAlex: Jennifer Allen first and Watts on both; the join to Franklin Allen's paper is gone. Citing files name no wrong count. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 During the 2021 COVID-19 vaccine rollout, content flagged by fact-checkers did less total harm to vaccination intentions on Facebook than unflagged, mostly mainstream stories that raised doubts about vaccines. Flagged items were more persuasive per view but were seen far less.
@@ -53,7 +56,7 @@ From the OSF working paper (not the published version):
 - Total impact (Discussion): all vaccine-skeptical and flagged content together is estimated to have lowered intentions, per US Facebook user, by 2.3 percentage points. The authors translate this into roughly 3 million fewer vaccinated people, under an assumption that real uptake moves at 60% of the change in stated intention.
 
 ## Replication and critique
-OpenAlex is_retracted false. No formal comment or reanalysis was found (OpenAlex search of citing works, queries "comment", "critique", "reanalysis", 2026-12-13). No replication found.
+OpenAlex is_retracted false. No formal comment or reanalysis was found (OpenAlex search of citing works, queries "comment", "critique", "reanalysis", 2026-12-13). No replication found. Allen and Watts also wrote [[allen-2020-fake-news-ecosystem]], so the two notes are linked and count as one independent unit.
 
 Limits. The impact estimate is a model chain: lab effects on stated intention, generalised to unseen URLs by crowd ratings and machine learning, then multiplied by view counts that carry differential-privacy noise. Each link adds error. Intentions are not vaccinations. The exposure data count URL views only, not posts, videos or groups without links. The 3 million figure depends on an assumed 60% pass-through. The per-view effects come from randomly assigned exposure in the lab, while real viewers chose what they saw; if real viewers differed from lab participants, the effect per real view could differ. The working paper reports that the Study 1 effect did not vary significantly by prior intention, party, age, gender or vaccine status (persuasive effects section). The authors also note a time gap: view data are from the first quarter of 2021, the experiments from mid-2022 (Limitations, in the Discussion).
 

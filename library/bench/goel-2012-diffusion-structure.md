@@ -13,17 +13,19 @@ unverified_reason:
 access: paywalled
 tier: bench
 evidence_type: primary-study
-independence_group:
+independence_group: watts-diffusion-group
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
     - "shared-author statement checked: Watts is on this paper, goel-2016 and bakshy-2011"
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): independence_group set to the label of goel-2016 and bakshy-2011, which the text already counts with this paper as one line of evidence (Goel and Watts on goel-2016, Watts on bakshy-2011); body unchanged but for the deps line, which lists the citing files; author lists and author IDs opened today at OpenAlex"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "Author lists opened at OpenAlex: Goel and Watts on goel-2016, Watts on bakshy-2011; the group label now matches the text. structural-virality falls from 11 to 10 units and its text already counts the three as one line. Dependents list checked by script. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Disease-style models predict long chains of person-to-person spread. Real online diffusion rarely looks like that. Almost all adoption happens one step from a seed.
@@ -44,4 +46,4 @@ No retraction flag on OpenAlex. The same group later built a formal measure and 
 It is the founding evidence that popular online content is usually broadcast, not passed along in long chains. The word viral misdescribes most large events.
 
 ## Cards that depend on it
-Structural virality. Influencer and seeding cards.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[structural-virality]]; claim [[influencers-start-cascades]]; case [[justine-sacco-2013]].

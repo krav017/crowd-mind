@@ -14,10 +14,11 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
+shares_authors_with: [milgram-1963-behavioral-study]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -27,6 +28,8 @@ librarian_fix_p8:
   changed:
   - 'Studies named by DOI or record address are now links to their notes: milgram-1963-behavioral-study, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, haslam-2014-nothing-by-mere-authority, perry-2019-credibility-incredulity. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1037/h0040525, 10.1037/a0010932, 10.1177/1948550617693060, 10.1111/josi.12072 and 10.1177/0190272519861952. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): link set to milgram-1963, which reports part of the same Yale series, and stated in the text; the 1963 and 1969 author records opened today at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "1963 and 1969 author lists opened at OpenAlex; the book itself was not opened. Same first author, and book and 1963 paper share the Yale series. automatic-obedience already counts the two as one source. Dependents list checked by script. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Ordinary adults will harm a stranger when a legitimate-looking authority tells them to. Milgram explains this with the agentic state: the person comes to see himself as a tool of the authority and hands over responsibility.
@@ -45,10 +48,11 @@ The book reports the full Yale series from the early 1960s, first published in p
 - The explanation is contested. [[haslam-2012-contesting-conformity]] argues that people followed because they identified with the science, not because they obeyed orders. The prod most like an order worked worst (Haslam, Reicher and Birney, 2014, [[haslam-2014-nothing-by-mere-authority]]).
 - Archival work challenges validity. Perry et al. (2019, [[perry-2019-credibility-incredulity]]) reanalysed an unpublished test and found that in 18 of 23 variations, participants who fully believed the shocks were real gave lower shocks.
 - Ethics: Baumrind (1964, 10.1037/h0040128; record read on OpenAlex) argued that the procedure cost participants dignity and trust. Her critique is a standard reference in later debates on research ethics.
+- The book and [[milgram-1963-behavioral-study]] come from the same Yale series, and [[milgram-1969-drawing-power-crowds]] has the same first author. The three notes are linked and count as one independent unit.
 - The link to the Holocaust is disputed. Perry et al. and Haslam and Reicher both reject the step from this laboratory to state atrocity.
 
 ## What it changes in the map
 Treat it as history with a split grade. That many people continue in this paradigm is well supported. That they do so from blind obedience in an agentic state is contested at best.
 
 ## Cards that depend on it
-Obedience to authority. Agentic state (historical). Engaged followership. Authority as a persuasion cue. Situational variation in compliance.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[obedience-to-authority]]; claim [[automatic-obedience]].

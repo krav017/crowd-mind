@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: efferson-vogt-lab
+shares_authors_with: [efferson-2008-conformists-mavericks]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-27
 librarian_fix:
   - date: 2026-12-14
     changes:
@@ -31,6 +32,8 @@ review:
     - "record re-fetched at https://api.crossref.org/works/10.1038/s41562-019-0768-2; abstract opened at https://www.nature.com/articles/s41562-019-0768-2 and the Semantic Scholar record; metadata and findings match; no retraction flag"
     - "one Key findings sentence sat close to the abstract's wording and was reworded"
     - "year 2019 is the online date (2019-12-02); the print issue 4(1) is dated 2020, so citations elsewhere may show 2020"
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): link set to the earlier Efferson papers and stated in the text; author lists and author IDs opened today at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "Author lists opened at OpenAlex: Efferson first on two, on mcelreath-2008 and ehret-2022 as well; four notes, one unit. Citing files name no wrong count. Dependents list checked by script. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Converting a seed group does not reliably tip a population out of a harmful tradition. Even when conformity drives every choice, the spillover from an intervention can be anything from negligible to decisive. Who gets converted matters as much as how many.
@@ -45,10 +48,10 @@ Analytical and simulation models, described by the authors as empirically inform
 - The abstract gives no tipping share, so no number is recorded here.
 
 ## Replication and critique
-No retraction is flagged in Crossref. This is a model, so it cannot confirm or refute an experiment. It challenges the reading of [[centola-2018-tipping-points]] as a fixed share that flips any convention, and it agrees with the payoff-dependent thresholds in [[andreoni-2021-social-tipping]]. It extends [[granovetter-1978-threshold]]: the shape of the threshold distribution decides the outcome. No field test of its specific claim, a representative seed sample against one biased toward easy converts, is recorded in this library. Adjacent field evidence exists: Cassidy and colleagues 2024 (IFS working paper, doi 10.1920/wp.ifs.2024.2324; abstract read on OpenAlex W4399105855, no note yet) ran a cluster-randomized trial in Pakistan and report that which spouse was targeted changed whether reductions in child marriage spread to the village level. The closest experiment, [[ehret-2022-group-identities-tipping]], comes from the same lab (Efferson and Vogt are authors of both), so it does not count as independent support for the identity point.
+No retraction is flagged in Crossref. This is a model, so it cannot confirm or refute an experiment. It challenges the reading of [[centola-2018-tipping-points]] as a fixed share that flips any convention, and it agrees with the payoff-dependent thresholds in [[andreoni-2021-social-tipping]]. It extends [[granovetter-1978-threshold]]: the shape of the threshold distribution decides the outcome. No field test of its specific claim, a representative seed sample against one biased toward easy converts, is recorded in this library. Adjacent field evidence exists: Cassidy and colleagues 2024 (IFS working paper, doi 10.1920/wp.ifs.2024.2324; abstract read on OpenAlex W4399105855, no note yet) ran a cluster-randomized trial in Pakistan and report that which spouse was targeted changed whether reductions in child marriage spread to the village level. The closest experiment, [[ehret-2022-group-identities-tipping]], comes from the same lab (Efferson and Vogt are authors of both), so it does not count as independent support for the identity point. Efferson is also first author of [[efferson-2008-conformists-mavericks]] and an author of [[mcelreath-2008-payoff-frequency-strategies]]; the four notes are linked and count as one unit.
 
 ## What it changes in the map
 It adds a selection warning to the committed-minority card. A minority recruited from the easiest converts can leave the resistant majority untouched. Count the committed share, then ask who they are and whether the practice marks identity.
 
 ## Cards that depend on it
-Committed minorities and tipping of conventions. Threshold models. Norm persistence.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[committed-minorities]], [[critical-mass]]; claim [[committed-minorities-flip-conventions]]; frontier files [[frontier-movements-and-mobilization]], [[hypothesis-identity-tags-block-tipping]].

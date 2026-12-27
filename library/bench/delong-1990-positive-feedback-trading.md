@@ -14,12 +14,15 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: dssw-noise-trader
+shares_authors_with: [delong-1990-noise-trader-risk]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-27
 librarian_twin_r7: {date: 2026-12-27, changed: "Replication: the greenwood-2019 sentence was the wrong way round and now follows that note; abstract re-read at OpenAlex; deps line lists the citing files"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract opened at OpenAlex, and the greenwood-2019 note for the turned sentence: a sharp rise raises the chance of a later crash; match. Group label unchanged. wording_check offline: 0 prose hits", verdict: pass}
+librarian_twin_r8: {date: 2026-12-27, changed: "author rule of 2026-12-27 (DECISIONS.md): link set to delong-1990-noise-trader-risk, which the text already calls not independent; body unchanged; author lists and author IDs opened today at OpenAlex"}
+skeptic_twin_r8: {date: 2026-12-27, checked: "OpenAlex author lists opened for this note and the notes it is joined to: same first author, link right under the author rule; joined unit recomputed with the validator's functions, no solid grade touched, and no citing card or claim states a count that turns false. Dependents list checked. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Informed speculators do not always calm prices. If some traders buy after rises and sell after falls, informed traders can profit by buying ahead of them. That early buying sets off the trend-followers, and prices move further from fundamentals.
