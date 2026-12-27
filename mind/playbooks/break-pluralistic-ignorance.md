@@ -5,7 +5,9 @@ title: "Break pluralistic ignorance"
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+r6_p8: {date: 2026-12-27, changed: "When to use: the correction half now follows the card and the synthesis, with the two tests in which correction clearly worked, the 11-country test that was largely ineffective and the repeated-habit result; Common errors, Assuming the gap: the small-gap line carries its scope (list experiments pooled across survey topics, not specific to autocracies) and the held survey study with the null recorded in its note"}
+skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7, both changed places. When to use against the pluralistic-ignorance card (Boundary conditions; Best counter-evidence), the claim pluralistic-ignorance-is-common-and-correctable and the andre-2024 note: two clear successes (one-off sign-up; stated willingness to act on climate, same team as the note), the 11-country test largely ineffective, drinking as the repeated habit, neither unnoted test moving the grade. Assuming the gap against the preference-falsification card (How it fails; Best counter-evidence) and the blair-2020 and tannenberg-2021 notes: pooled list experiments across topics, not specific to autocracies, one held observational study with no size in percentage points, the eight-country null recorded in its note. Leads r6-o3 lines 31, 128, 129 cured; no M1 finding names the file. Whole file: 9 grade labels equal today's grades; kept thinness lines (small spiral-of-silence effect, drift to the middle, behaviour only right after treatment) tried against the cards. Agrees with synthesis link 2 and section 7 row 2. carryback at min-score 3: no held item missing. wording_check offline cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -20,7 +22,7 @@ review:
 
 Use this when you suspect that most members of a group privately reject a norm, each believes the others accept it, and so everyone complies in public.
 
-The card [[pluralistic-ignorance]] is `contested`. So is the ledger claim [[pluralistic-ignorance-is-common-and-correctable]]. The two halves differ. That people misjudge their peers is well supported. That correcting the misjudgement changes behaviour is the weak half. In the card, correction has worked poorly for a repeated habit. Plan for beliefs to move more than behaviour.
+The card [[pluralistic-ignorance]] is `contested`. So is the ledger claim [[pluralistic-ignorance-is-common-and-correctable]]. The two halves differ. That people misjudge their peers is well supported. That correcting the misjudgement changes behaviour is the weak half. In the card's sources, correction clearly worked twice: once for a one-off sign-up, and once for stated willingness to act on climate. A test of the same step in 11 countries was largely ineffective for climate action, and correction has worked poorly for a repeated habit such as drinking. The two climate tests have no notes of their own. The [[andre-2024-climate-action-support]] note records both, the positive one comes from that note's own team, and neither moves the grade. Plan for beliefs to move more than behaviour.
 
 Do not use it when the group really does hold the norm. Then the only honest tools are argument and evidence.
 
@@ -57,7 +59,7 @@ Do not use it when the group really does hold the norm. Then the only honest too
 
 ## Common errors
 
-- **Assuming the gap.** Projecting your own view onto a silent majority. Measure first. Per [[preference-falsification]], most measured gaps are small.
+- **Assuming the gap.** Projecting your own view onto a silent majority. Measure first. Per [[preference-falsification]], most measured gaps are small in list experiments pooled across survey topics. The card adds that this pooled figure is not specific to autocracies. There, one held observational study finds a bias in answers among people who think the government ordered the survey, with no size in percentage points, and a study recorded in its note found no systematic difference of that kind in eight countries. Neither result is a measurement of your group.
 - **Mistaking preference falsification for ignorance.** If people know what others think but fear a punisher, information alone changes nothing.
 - **Overstating the result.** A narrow split sold as consensus is fabrication. See [[08-ethics-line]].
 - **Publishing a bad number.** If the unwanted norm is truly popular, publishing it normalises it. See [[descriptive-and-injunctive-norms]] (`contested`).

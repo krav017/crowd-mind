@@ -5,13 +5,15 @@ title: "Networks: the concepts, the measures and the usual errors"
 status: verified
 author_agent: modeler
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "the sentence 'most large events grow by broadcast' stated a contested card as a general fact; it now names the dataset and the grade"
     - "all stated grades and numbers traced to the linked claim, card or source note; no other change"
+r6_p8: {date: 2026-12-27, changed: "Degree and hubs: the village trial is described as registered after treatment, with the held seeding trial that points the other way. Small worlds and sampling bias: the e-mail repeat of the chain experiment is carried, and the attrition point is worded as an inference. Weak ties: the causal test is scoped to job moves with its two strength measures, the randomized link-sharing experiment and the long-range-tie study are linked. Contagion: reinforcement is scoped to cheap one-off acts, the runners study, the carrier experiment, the farm-technique field experiment, the second model and the cluster-count finding are carried. Sampling bias: the false-news line now gives the authors' own check on stories no fact-checker had covered. Homophily against influence: the four held assigned-roommate studies of the worked case are stated. Reach against influence: the average result for large accounts and the superspreader study are added. Shape from counts: reworded to the source note's finding. No grade label changed."}
+skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7: every changed or added sentence compared with its note (kim-2015, beaman-2021, dodds-2003, park-2018, bakshy-2012, rajkumar-2022, ugander-2012, aral-2017, centola-2010, monsted-2017, lee-2025, eckles-2024, wan-2025, vosoughi-2018, drolsbach-2023, travers-1969, goel-2016, bakshy-2011, deverna-2024 and the four roommate notes) and with the five ledger claims it links, read in full, and the evidence and counter-evidence lines of six of the eight linked cards; threshold-models and agent-based-models were checked for grade only. Twelve abstracts re-fetched at OpenAlex, none flagged retracted; the 10% sample, the two-month ranking and the 73 to 78% figure read in the open full text of deverna-2024 (Europe PMC, PMC11111090). Unchanged lines read against their notes as well. All 12 grade labels equal the grade fields. Leads L31, L94 and L107 cured, not over-corrected. Absence and thinness lines tried by grep over library: no second randomized indegree-seeding trial, no second causal test of job moves, no human repeat of clustered against random networks, four roommate notes, one of them on happiness, no outside repeat of the unchecked-cascades check. carryback.py at score 3 and the critique sections of the cited notes read: no held study contradicts a sentence. wording_check offline cross: 0 prose hits. Fixed in place, wording only: the sentence on the second model now states its finding, from the wan-2025 note.", verdict: minor}
 ---
 # Networks: the concepts, the measures and the usual errors
 
@@ -28,7 +30,7 @@ A **node** is a person or account. A **tie** (or edge) is a link between two nod
 - **Definition.** Degree is the number of ties a node has. A hub has far more than the typical node. Indegree counts ties pointing at a node, such as followers.
 - **Measure.** Count ties per node. Plot the whole distribution, not only the mean.
 - **Data.** A full edge list, or a sample of nodes with all their ties.
-- **What the evidence says.** Degree is very unequal in most large networks studied. Strict power laws are uncommon ([[broido-2019-scale-free-rare]]). Reach is not influence. In one registered trial in 32 villages, seeding the highest-indegree villagers did no better than random seeding ([[kim-2015-network-targeting-trial]]). Card: [[network-degree-and-hubs]], contested. Claim: [[influencers-start-cascades]], contested.
+- **What the evidence says.** Degree is very unequal in most large networks studied. Strict power laws are uncommon ([[broido-2019-scale-free-rare]]). Reach is not influence, and the seeding trials are mixed. In one cluster randomised trial in 32 Honduran villages, seeding the highest-indegree villagers did no better than random seeding ([[kim-2015-network-targeting-trial]]). The trial was registered six days after the last village was treated, so it does not count as preregistered. The library holds no repeat of that null by another team (searched: library grep for indegree and seeding, 2026-12-27). The nearest outside trial in the library points the other way for a different rule. In 200 Malawian villages, choosing network-central farmers as the first to be told about a new farming technique mattered for getting its spread started ([[beaman-2021-network-targeting]]; abstract only, no effect size, and no comparison with random seeds is stated). Card: [[network-degree-and-hubs]], contested. Claim: [[influencers-start-cascades]], contested.
 - **Useful trick.** The friendship paradox: a random person's named friend tends to be better connected than the person.
 
 ### Clustering
@@ -49,14 +51,14 @@ A **node** is a person or account. A **tie** (or edge) is a link between two nod
 
 - **Definition.** A network with high clustering and short paths at once.
 - **Measure.** Compare clustering and average path length with a random graph of the same size and degree.
-- **What the evidence says.** A few long-range ties cut path length sharply while clustering barely changes ([[watts-1998-small-world-networks]]). Card: [[small-world-networks]], solid for the short-path claim only. Finding a short path is a separate matter. In the 1969 chain experiment 64 chains arrived from 296 starters ([[travers-1969-small-world-experiment]]).
+- **What the evidence says.** A few long-range ties cut path length sharply while clustering barely changes ([[watts-1998-small-world-networks]]). Card: [[small-world-networks]], solid for the short-path claim only. Finding a short path is a separate matter. In the 1969 chain experiment 64 chains arrived from 296 starters ([[travers-1969-small-world-experiment]]). An e-mail repeat with more than 60,000 participants and 18 targets in 13 countries found that small changes in willingness to forward made large changes in whether a target was reached ([[dodds-2003-global-social-search]]).
 
 ### Weak ties and bridges
 
-- **Definition.** A weak tie has little contact, intimacy or overlap of friends. A bridge links groups that otherwise share few ties. The two are not the same thing.
+- **Definition.** A weak tie has little contact, intimacy or overlap of friends. A bridge links groups that otherwise share few ties. The two are not the same thing. In 11 phone and Twitter networks, ties that spanned large network distances were nearly as strong as ties among mutual friends ([[park-2018-long-range-ties]]; abstract only).
 - **Measure.** Tie strength: contact frequency, or the share of friends two people have in common. Bridging: how much path lengths would grow if the tie were removed.
 - **Data.** Interaction logs or survey reports of closeness, plus the surrounding ties.
-- **What the evidence says.** As a group weak ties carry most novel information, because there are far more of them. Tie for tie, strong ties win. The one causal test found an inverted U ([[rajkumar-2022-weak-ties-causal]]). Claim: [[weak-ties-carry-novel-opportunities]], contested.
+- **What the evidence says.** As a group weak ties carry most novel information, because there are far more of them. Tie for tie, strong ties win. Both halves showed up in one randomized experiment on link sharing with 253 million Facebook subjects ([[bakshy-2012-social-networks-diffusion]]). The one causal test of job moves found an inverted U: weaker ties raised job moves up to a point, then returns fell. Which ties did best depended on the measure. By shared contacts it was the moderately weak. By how often people interact it was the weakest ([[rajkumar-2022-weak-ties-causal]]). Each experiment ran on one platform, and the library holds no outside repeat of either (searched: library grep for weak tie and tie strength, 2026-12-27). Claim: [[weak-ties-carry-novel-opportunities]], contested.
 
 ### Homophily
 
@@ -68,9 +70,9 @@ A **node** is a person or account. A **tie** (or edge) is a link between two nod
 ### Simple versus complex contagion
 
 - **Definition.** Simple: one exposure from one source can be enough. Complex: a person adopts only after exposure to several sources.
-- **Measure.** The exposure-response curve. Plot the chance of adoption against the number of distinct adopting contacts. A jump at two or more sources suggests reinforcement.
-- **Data.** Time-stamped adoptions and time-stamped exposures. Best: an experiment that sets how many sources reach each person, as in [[monsted-2017-twitter-bots]].
-- **What the evidence says.** Reinforcement has support from several teams. The network half, that clustered networks spread such behaviour better, rests on one experiment ([[centola-2010-online-network-experiment]]). A model shows that a small chance of adopting below threshold lets long ties win again ([[eckles-2024-long-ties]]). Card: [[simple-versus-complex-contagion]], contested. Claim: [[complex-contagion]], contested. The underlying rule is in [[threshold-models]], contested.
+- **Measure.** The exposure-response curve. Plot the chance of adoption against the number of distinct adopting contacts. A jump at two or more sources suggests reinforcement. Count the separate clusters those contacts form as well as the contacts. In two studies the number of clusters predicted joining or influence, and with clusters held fixed a higher count of contacts did not help ([[ugander-2012-structural-diversity]], [[aral-2017-exercise-contagion]]). Neither study randomized the number of exposures.
+- **Data.** Time-stamped adoptions and time-stamped exposures. Best: an experiment that sets how many sources reach each person, as in [[monsted-2017-twitter-bots]] and [[lee-2025-complex-contagion-field-experiment]].
+- **What the evidence says.** Reinforcement has support from several teams for cheap, one-off acts. Three unrelated teams controlled exposure and found it: in built online communities, with coordinated bots on Twitter, and with a free data coupon among about 4 million focal people at a mobile carrier ([[centola-2010-online-network-experiment]], [[monsted-2017-twitter-bots]], [[lee-2025-complex-contagion-field-experiment]]). For a costly, repeated behaviour the one large natural experiment did not bear the count of sources out. Among about 1.1 million runners, the link between the number of running friends and influence vanished and turned negative once structural diversity was controlled ([[aral-2017-exercise-contagion]]). A field experiment on a costly farming technique fits reinforcement, but only indirectly: nobody randomized how many people each farmer heard from ([[beaman-2021-network-targeting]]). The network half, that clustered networks spread such behaviour better, has been tested on people in one experiment, by the lab that wrote the theory ([[centola-2010-online-network-experiment]]). The library holds no repeat of it (searched: library grep for clustered and random networks, 2026-12-27). A model shows that a small chance of adopting below threshold lets long ties win again ([[eckles-2024-long-ties]]). A second model reaches a like verdict: once adoption is a matter of chance, random networks spread a behaviour as far as clustered ones, or farther, in most of the conditions modelled ([[wan-2025-reach-reinforcement]]). Card: [[simple-versus-complex-contagion]], contested. Claim: [[complex-contagion]], contested. The underlying rule is in [[threshold-models]], contested.
 - **Warning.** Observational exposure curves can make a simple contagion look complex ([[st-onge-2023-nonlinear-bias]]).
 
 ### Structural virality
@@ -91,8 +93,8 @@ Only [[small-world-networks]] is solid, and only for short paths. The cards [[ne
 
 - A sample of nodes loses most ties between sampled and unsampled people. Clustering and path length cannot be read from it.
 - Sampling by following ties over-selects hubs. That is the friendship paradox working against you.
-- Samples of items are biased too. The false-news result used only stories that fact-checkers chose to check. A different sample on the same platform gave the opposite sign ([[drolsbach-2023-community-fact-checked]]). See [[false-news-spreads-faster-than-true]], contested.
-- Completed chains understate true distance, because long chains break more often ([[travers-1969-small-world-experiment]]).
+- Samples of items are biased too. The main sample behind the false-news result holds only stories that fact-checkers chose to check. The authors tested that limit themselves. Their own program pulled rumours from 2016 tweets, stories a fact-checker had covered were dropped, and three students rated the rest: 13,240 cascades. True and false stories differed in nearly the same way as in the main data ([[vosoughi-2018-true-false-news]], Key findings; p. 1150 of the paper). That eases the worry and does not end it: same team, same platform, one year. No outside team has repeated the check in the library (searched: library grep for 13,240 and the slug, 2026-12-27). A different way of picking posts on the same platform gave the opposite sign: posts that community fact-checkers rated misleading drew an estimated 36.62% fewer retweets than posts rated not misleading ([[drolsbach-2023-community-fact-checked]]). See [[false-news-spreads-faster-than-true]], contested.
+- Completed chains can understate true distance. In 1969 about one chain in five arrived ([[travers-1969-small-world-experiment]]). If long chains break more often, the chains that arrive are the short ones. That is an inference. The abstract of the 1969 study does not state it. The e-mail repeat modelled the dropout and estimated a median chain of 5 to 7 steps ([[dodds-2003-global-social-search]]).
 
 ### The boundary problem
 
@@ -104,15 +106,24 @@ A network has no natural edge. A study must draw one: a school, a village, a pla
 
 ### Confusing homophily with influence
 
-Similar people cluster. Similar people also act alike. So behaviour clusters in a network even when no one influences anyone. Observational data cannot in general separate the two ([[shalizi-2011-homophily-contagion]]). In one large network naive methods overstated peer influence by 300% to 700% ([[aral-2009-influence-homophily]]). The worked case is [[network-contagion-of-obesity-and-happiness]], graded contested: the clustering is real, the causal step is not established. The fix is assignment: randomize exposure or peers, or use an outside shock. See [[evidence-literacy]], section 5.
+Similar people cluster. Similar people also act alike. So behaviour clusters in a network even when no one influences anyone. Observational data cannot in general separate the two ([[shalizi-2011-homophily-contagion]]). In one large network naive methods overstated peer influence by 300% to 700% ([[aral-2009-influence-homophily]]). The worked case is [[network-contagion-of-obesity-and-happiness]], graded contested: the clustering is real, the causal step is not established. The fix is assignment: randomize exposure or peers, or use an outside shock.
+
+The fix has been tried on the worked case. The library holds four studies of roommates assigned by a college.
+
+- Weight, three studies, and the signs disagree. A heavier roommate went with more gain among 104 students at one United States university ([[van-woerden-2020-roommate-bmi]]). It went with less gain among women at another ([[yakusheva-2011-freshman-15-peer-effects]]; abstract only, no number read). A weak negative link appeared among 214 men at a college in Kolkata ([[frijters-2019-roommate-health-outcomes]]; its abstract reports no significant effect on weight gain).
+- Happiness, one study. Among 1,641 students, a roommate's happiness score did not predict the student's own score about seven months later ([[eisenberg-2013-roommate-mental-health-contagion]]).
+
+Assigned roommates are not chosen friends, so these studies test a neighbouring tie. The claim stays contested. See [[evidence-literacy]], section 5, for two cautions on assigned ties.
 
 ### Confusing reach with influence
 
-A hub reaches many people in one step. Whether they act is a separate question. On Twitter, follower count said little about who got retweeted ([[cha-2010-million-follower-fallacy]]). Predicting which user would produce a large cascade was unreliable ([[bakshy-2011-everyones-influencer]]).
+A hub reaches many people in one step. Whether they act is a separate question. On Twitter, follower count said little about who got retweeted ([[cha-2010-million-follower-fallacy]]). Large accounts produced the largest cascades on average, but predicting which user would produce one was unreliable ([[bakshy-2011-everyones-influencer]]).
+
+Do not overcorrect. For one class of content the main sources could be named in advance. In a 10% sample of 2020 tweets, 1,000 accounts picked on two months of past behaviour were the source of 73 to 78% of the low-credibility content retweeted over the next eight months ([[deverna-2024-superspreaders-low-credibility]]). The study counts retweets of what those accounts posted, not cascades. The set includes outlets and pundits with large followings, so it fits broadcast reach as well as it fits a spark.
 
 ### Reading shape from counts
 
-A large share count does not show person-to-person spread. In the Twitter data behind [[structural-virality]], a contested card, most large events grew by broadcast. Call an event viral only after you have the tree.
+A large share count does not show person-to-person spread. In the Twitter data behind [[structural-virality]], a contested card, popular events grew by broadcast, by chains and by mixes of the two. Spread through many generations was typically slight at every size, so popularity came mostly from the largest single broadcast ([[goel-2016-structural-virality]]). Call an event viral only after you have the tree.
 
 ### Treating a model network as the real one
 

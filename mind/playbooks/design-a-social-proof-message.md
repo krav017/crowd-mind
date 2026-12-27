@@ -5,7 +5,9 @@ title: "Design a social-proof message with real evidence"
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+r6_p8: {date: 2026-12-27, changed: "Step 8: the motive line now follows the source-credibility card and the synthesis (a stated motive to persuade weakens the message; one preregistered preprint on a chatbot, effect about halved and not reversed; no human sender in that test); Step 10: the no-message comparison is scoped to the pooled field experiments, as the claim words it; Common errors, Expecting a large shift: the held evidence on published sizes added without figures (nudge-unit trials against journal trials, the bias-corrected re-analysis for information nudges), neither specific to norm messages"}
+skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7, three changed places. Step 8 against the source-credibility card (Claim; How it fails) and the rauchfleisch-2026 note (preregistered, 1,500 UK adults, 12.6 to 6.3 points, not reversed, a chatbot, preprint); 'the card's one test' tried by grep of library, map, ledger/claims and frontier for a disclosed motive to persuade: no second held test. Step 10 against the claim social-proof-messaging-effects (Boundaries) and the goldstein-2008, bohner-2014 and scheibehenne-2016 notes: norm ahead of the standard sign in the original, not in the German replication, a disputed pooling of seven studies. Common errors against the dellavigna-2022 and maier-2022 notes: nudge-unit trials far below journal trials, evidence against an average effect for information nudges, overall evidence undecided, no figure for norm messages alone. Lead r6-leads lines 121 to 124 cured. Whole file: 10 grade labels equal today's grades (mass-persuasion-is-easy dead); kept lines on dynamic norms, the closer group, high baseline and the approval remedy tried against the cards. Agrees with synthesis section 7 rows 1 and 2. wording_check offline cross: 0 prose hits. Advisory, not a defect of this file: 'often no larger than a plain request' is the social-proof card's Claim sentence and rests on one held replication.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -41,9 +43,9 @@ Hold the tool loosely. The card [[social-proof]] is `contested`. So is the ledge
 5. **Measure the perception gap.** Ask a sample what they think others do. Under [[pluralistic-ignorance]] (`contested`) the message has room to work only when people underestimate the true rate. Correction moves beliefs more reliably than behaviour.
 6. **Check the baseline.** Both norm cards report weak effects when compliance is already high. If nearly everyone already acts, stop.
 7. **Draft the message.** One sentence of proof, one sentence of action. State the group, the behaviour, the source and the date.
-8. **Choose the sender.** [[source-credibility]] is `contested`: a trusted sender adds a modest advantage. A visible motive to sell cuts it.
+8. **Choose the sender.** [[source-credibility]] is `contested`: a sender seen as expert and trustworthy adds a modest advantage. A stated motive to persuade weakens the message. The card's one test is a preregistered preprint: people told that a chatbot had been instructed to persuade them moved about half as far, and the effect did not reverse ([[rauchfleisch-2026-persuasive-intent-disclosure]]). That test was of a chatbot, not a human sender.
 9. **Protect the people who already comply.** People who do better than the stated average may drift toward it. Add a line that approves of their conduct. This remedy is itself uncertain, per [[descriptive-and-injunctive-norms]].
-10. **Add a plain-request arm.** The support for norm messages compares them with no message. Only an arm with the same request and no social content shows whether the social part adds anything.
+10. **Add a plain-request arm.** The pooled field experiments compare norm messages with no treatment, per the claim. Where a norm sign was set against a standard sign, the original hotel study found the norm ahead and a German replication did not; a pooled re-analysis of seven towel studies leans toward the norm, and its method is disputed. Only an arm with the same request and no social content shows whether the social part adds anything.
 11. **Pre-register and forecast.** Write the outcome, the comparison and the stopping rule before launch. Log what you expect with [[write-a-forecast]].
 12. **Run with a random control group.** Read the result against the control, not against last month. Log it, including a null.
 
@@ -61,7 +63,7 @@ Hold the tool loosely. The card [[social-proof]] is `contested`. So is the ledge
 - **Assuming the closer group wins.** The evidence is inconsistent. Test it.
 - **Rounding up.** A share nudged upward to sound like a majority is fabrication.
 - **Reading a reminder effect as a social effect.** Without the plain-request arm you cannot tell them apart.
-- **Expecting a large shift.** Plan for a small effect. The ledger grades [[mass-persuasion-is-easy]] as `dead`.
+- **Expecting a large shift.** Plan for a small effect. Published sizes run high. Per the claim, trials run at scale by two United States nudge units averaged far less than trials in academic journals, across nudges of many kinds. One re-analysis that corrects the wider nudge literature for publication bias finds evidence against an average effect for information nudges, the class that norm messages belong to; its authors call the overall evidence undecided. Neither result is for norm messages alone. The ledger grades [[mass-persuasion-is-easy]] as `dead`.
 - **Skipping rivals.** Consult [[04-rival-explanations]]. Independent people responding to the same signal, such as a deadline or a price change, can mimic an effect. So can selection into the channel.
 
 ## Worked example

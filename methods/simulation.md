@@ -5,7 +5,9 @@ title: "Simulation: what agent-based models can and cannot show"
 status: verified
 author_agent: modeler
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7 read; every changed sentence compared with its note or card (bruch-2006, chacoma-2015, jayles-2017, sobkowicz-2009, fernandez-gracia-2014, efferson-2008, andreoni-2021, beaman-2021, card-2008, easterly-2009, helbing-2000, haghani-2019, garcimartin-2014, pastor-2015; cards agent-based-models, voter-model, bounded-confidence-models, threshold-models, schelling-tipping, critical-mass, small-world-networks; claims influencers-start-cascades, the-3-5-percent-rule). Opened today: the authors' 2009 reply (PMC4214614, eutils XML), the comment's preprint abstract (arXiv 0801.0719v1), the Jayles and Garcimartin abstracts (OpenAlex), the Pastor preprint (arXiv 1507.05110v1: 95 volunteers, 69 cm door) and the Windrum paper (jasss.org/10/2/8.html: different models can fit the same data). All 11 grade labels equal today's grades. Five leads cured; no M1 or O3 item names the guide. Absence lines tried by grep over library, map, claims, cases and frontier: opinion-distance tests (two held), voter rule on individuals (6 notes, none), measured thresholds (none), agent models with a forecast made in advance on field data (none; kim-2026, bonnasse-gahot-2018, weng-2012, zhao-2020, henein-2008, banerjee-2013, centola-2018 read). Section 5 checked against the folders; 85 tests pass. wording_check --offline --cross: 0 prose hits. Three wording fixes in place: the open point in the segregation exchange is scoped to strong preferences, as the comment's abstract has it; the Malawi sentence says many farmers, as the note does; the 2015 exit paper is said to report the effect again, since no opened page shows whether its runs are separate from the 2014 ones.", verdict: minor}
+r6_p8: {date: 2026-12-27, changed: "section 2: the 2006 segregation simulation claim is given as withdrawn by its authors in 2009 and the vignette result as standing; two held laboratory tests of opinion distance are named for bounded confidence; an earlier critique of opinion models is linked. Step 5: the corrected step-against-smooth result is stated. Section 4: level 3 example limited to the vignettes; voter-model and threshold absence lines scoped to the library with searches and the nearest held studies; the rebuilt segregation model bullet rewritten from the authors' reply; census-tract field tests added; exit experiments carry the pushing condition, the same-lab repeat and the 2024 re-examination recorded in the note. Section 6: the influencer claim's grade is stated"}
 review:
   verdict: pass
   date: 2026-12-13
@@ -29,11 +31,11 @@ The parent card is [[agent-based-models]], graded contested.
 ## 2. What a model cannot show
 
 - **That the rules operated.** "Enough for the pattern" is not "caused the pattern". Different rule sets can give the same output ([[windrum-2007-empirical-validation-abm]]).
-- **That people follow the rule.** In one study, high segregation in the simulation needed threshold-shaped preferences. Survey vignettes showed smooth preferences ([[bruch-2006-neighborhood-choice]]). The simulation half of that study was later disputed; see section 4.
+- **That people follow the rule.** The rule has to be measured on people. In one study, survey vignettes showed that people respond smoothly to the racial mix of a neighbourhood, not at a threshold ([[bruch-2006-neighborhood-choice]]). That finding stands. The same study's 2006 simulation claim, that high segregation needs threshold-shaped preferences, was withdrawn by its authors in 2009 after they found an error in their code; see section 4.
 - **Effect sizes in the world.** Every number in a run comes from the parameters. If the parameters are assumed, so is the output.
-- **Truth by repetition.** A model reproduced many times in simulation has confirmed its logic, not its fit to people. See [[bounded-confidence-models]], contested. The one human experiment in the library did not find the model's defining assumption ([[chacoma-2015-opinion-experiments]]).
+- **Truth by repetition.** A model reproduced many times in simulation has confirmed its logic, not its fit to people. See [[bounded-confidence-models]], contested. The model's defining assumption is that distant opinions carry no weight. Neither laboratory test in the library supports it. One found that opinion change did not depend on the gap between the two opinions ([[chacoma-2015-opinion-experiments]]). The other found that people used social information more as the gap between their own estimate and the group's grew ([[jayles-2017-social-information]]). Both asked for estimates of quantities, not political views.
 
-Modellers have no agreed way to validate these models against data ([[windrum-2007-empirical-validation-abm]]). A review by modellers reports many theory papers and little empirical work ([[flache-2017-models-social-influence]]).
+Modellers have no agreed way to validate these models against data ([[windrum-2007-empirical-validation-abm]]). A review by modellers reports many theory papers and little empirical work ([[flache-2017-models-social-influence]]). An earlier critique says physics-style opinion models are weakly tied to observed behaviour ([[sobkowicz-2009-opinion-physics-reality]]).
 
 ## 3. The workflow
 
@@ -59,7 +61,7 @@ Change the things you assumed were harmless.
 
 - **Noise.** Let agents sometimes break the rule. In simulation, a little random behaviour weakens the knife-edge result of the threshold model ([[macy-2020-predictability-paradox]]).
 - **Strictness.** A small chance of adopting below threshold reverses a well-known network conclusion drawn from strict thresholds ([[eckles-2024-long-ties]]).
-- **Functional form.** Swap a step rule for a smooth one ([[bruch-2006-neighborhood-choice]]).
+- **Functional form.** Swap a step rule for a smooth one. In the corrected runs of one segregation study, the step rule segregated more than the smooth rule when preferences were mild. When preferences were strong, both segregated ([[bruch-2006-neighborhood-choice]], Replication and critique).
 - **Update order, size, network.** Compare all-at-once with one-at-a-time updating. Double the population. Change the graph.
 
 A result that dies under one change belongs in the README as a limit.
@@ -77,17 +79,18 @@ Use these levels to say how far a model has been checked. Report the highest lev
 | 0 | verification | the code does what the rules say; seeded tests pass | every folder in `simulations/` |
 | 1 | face validity | the micro rule is plausible to people who know the setting | most opinion models |
 | 2 | pattern match | the output resembles a known aggregate pattern | [[voter-model]] |
-| 3 | micro test | the agent rule was measured on people | [[bruch-2006-neighborhood-choice]] |
+| 3 | micro test | the agent rule was measured on people | the survey vignettes in [[bruch-2006-neighborhood-choice]] |
 | 4 | prediction | the model forecast an outcome that was then observed | [[andreoni-2021-social-tipping]] |
 
 Notes on the levels.
 
 - Level 0 is about code, not the world.
-- Level 2 is weak alone. The voter model with noise and commuting matches the geography of United States county vote shares. No study shows that individuals change votes by copying ([[fernandez-gracia-2014-voter-model-voters]]). It has a partial macro test and no micro test.
-- Level 4 so far holds in built settings. A threshold model predicted whether groups abandoned a harmful norm in 96% of instances, in a laboratory where the experimenters set the payoffs ([[andreoni-2021-social-tipping]]). No study has measured individual thresholds in a real crowd beforehand ([[threshold-models]]).
-- Models reproduce unevenly. A published comment reports that a rebuilt version of one segregation model gave the reverse result for strong preferences ([[agent-based-models]]).
+- Level 2 is weak alone. The voter model with noise and commuting matches the geography of United States county vote shares ([[fernandez-gracia-2014-voter-model-voters]]). The fit is to aggregate statistics. The study does not observe anyone copying. No held study tests the copying rule on individuals (searched: library grep for voter model, voter rule, and random, unbiased or proportional copying, 2026-12-27: 6 notes, none a test on individuals). The nearest held laboratory study does not favour the rule: some learners followed the majority more than its share, and the rest ignored how common each choice was ([[efferson-2008-conformists-mavericks]]). So the model has a partial macro test and, in the library, no micro test of its copying rule ([[voter-model]], contested).
+- Level 4 is reached only in built settings, among the studies the library holds. A threshold model predicted whether groups abandoned a harmful norm in 96% of instances, in a laboratory where the experimenters set the payoffs ([[andreoni-2021-social-tipping]]). No held study measured individual thresholds in a real crowd beforehand ([[threshold-models]]). Among the held notes on agent models fitted to field data, none reports a forecast made before the outcome (searched: library grep for agent-based, agent model, simulation, fitted model and social force, with forecast, out of sample and in advance, 2026-12-27; the matching lines were read, and six of the notes in full). The nearest field result is indirect. In a seeding experiment in 200 Malawian villages, the pattern of results fits many farmers adopting only after they hear from more than one person. Nobody randomized how many people each farmer heard from ([[beaman-2021-network-targeting]]).
+- A published run can be wrong, and a rebuild can find it. A published comment rebuilt one segregation model and reported that its results for smooth preferences were incorrect. In their reply the authors reported an error in their code, said their 2006 results for smooth preference rules were wrong, and accepted that realistic preferences can produce high segregation. One point stays open: the commenters report that, when preferences are strong, smooth rules end more segregated than step rules, and the authors reject that ([[bruch-2006-neighborhood-choice]], Replication and critique; card [[agent-based-models]]).
+- Field tests of one model can disagree. Two studies used United States census tracts from 1970 to 2000 to test tipping. One found tipping-like jumps in white population flows in most cities ([[card-2008-tipping-segregation]]). The other concluded that the model mostly fails its tests ([[easterly-2009-racial-tipping-point]]). They test different predictions, and neither settles the question ([[schelling-tipping]], contested).
 
-The method earns most trust where physics limits behaviour, such as bodies at a bottleneck. Even there the tests are mixed. A pushed-particle model predicts that more rush gives slower exit ([[helbing-2000-escape-panic]]). One controlled experiment with 114 people never saw that ([[haghani-2019-push-shove]]). Another did ([[garcimartin-2014-faster-is-slower]]).
+The method earns most trust where physics limits behaviour, such as bodies at a bottleneck. Even there the tests are mixed. Later work credits a pushed-particle model with the prediction that more rush gives slower exit ([[helbing-2000-escape-panic]]). One controlled experiment with 114 people never saw that, with pushing kept non-aggressive ([[haghani-2019-push-shove]]). Another did ([[garcimartin-2014-faster-is-slower]]). The group behind it reported the effect again, with 95 volunteers told how hard to compete ([[pastor-2015-faster-is-slower]]). That is a follow-up from one lab, not an independent confirmation. The [[helbing-2000-escape-panic]] note records a 2024 re-examination, with no source note: it found that the paper's assumptions about panic do not match later evidence.
 
 ## 5. How to read the simulations in this repository
 
@@ -114,7 +117,7 @@ All linked cards are graded contested, except [[small-world-networks]], which is
 
 ## 6. Common abuses
 
-- **Treating a run as evidence.** A simulation result is a statement about the rules, not about people. In the ledger, [[watts-2007-influentials]] is listed against [[influencers-start-cascades]] and marked as simulation only. It shows that cascades without special people are possible. Field data must show the rest.
+- **Treating a run as evidence.** A simulation result is a statement about the rules, not about people. In the ledger, [[watts-2007-influentials]] is listed against [[influencers-start-cascades]] and marked as simulation only. It shows that cascades without special people are possible. Field data must show the rest. The field studies in the claim point both ways, and the claim is graded contested.
 - **Curve fitting.** A model with enough free parameters can match any one curve. Matching one aggregate pattern is weak support ([[windrum-2007-empirical-validation-abm]]). Ask how many parameters were tuned, on what data, and whether the fit was tested on data held back.
 - **Tuning until the story appears.** Parameter choices made after seeing output are the modeller's version of selective reporting. Fix the sweep range first. Report the whole sweep.
 - **Showing the best seed.** Report the distribution across seeds.
