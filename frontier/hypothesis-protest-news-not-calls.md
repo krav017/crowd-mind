@@ -5,7 +5,9 @@ title: "Hypothesis: within 7 days, reports of protest elsewhere predict a place'
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [clarke-2018-launching-revolution, tufekci-2012-tahrir-participation], thin_lines_changed: 0, changed: "two Egypt studies that lean toward organizing are added to what would count against the claim; the count of studies is worded as the closest ones; prediction, test, dates and grade not touched; no held study codes reports and calls and compares them"}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and the whole file. The Egypt bullet compared with clarke-2018 and tufekci-2012; the Iran, Belarus, India, Chile and China items compared with their notes. No held study codes posts as reports or calls and compares them (grep over library/). Prediction, test, precondition, dates and grade unchanged.", fixes: ["What would count against it: the note on tufekci-2012 reports how people heard (personal contact), not organizing, so 'Both lean toward organizing' now applies to the first study only"], verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -101,7 +103,7 @@ In one protest wave, among places that have not yet protested, the number of pos
 
 ## What is already tested
 
-Five studies with source notes bear on this claim, and three more are recorded without notes. None codes posts as reports or calls and compares the two as predictors of first protest in one wave.
+Five studies with source notes come closest to this claim, and three more are recorded without notes. None codes posts as reports or calls and compares the two as predictors of first protest in one wave.
 
 - **Calls, Iran 2017 to 2018.** 41,183 Instagram posts tied to an opposition channel, set against a catalogue of 216 protest days in 96 districts ([[kadivar-2024-online-calls-iran]], section Method, manuscript pp. 12-16). A call naming a district and a day went with larger protest there that day, p < 0.001 in each of the three models that include it (same note, section Key findings, Table 1, p. 20). Back-transformed, that is about 31 extra protesters, roughly 71% (footnote 18, p. 21). Videos of protest in nearby districts on the day before, the closest term to a report channel, reached p < 0.05 in only one of four models (Table 1, p. 21). The authors treat that term as a control, not as a test of reports against calls. Left open: the outcome is crowd size on the named day, in places already protesting as well as new ones; the report term counts videos from nearby districts, not posts reaching the place; Telegram was blocked mid-wave, so only Instagram is used (section Method, pp. 12-14). The incidental comparison leans toward calls, and this file counts it against the claim.
 - **Source of posts, Belarus 2020.** A vector autoregression on regional Telegram series found that posts by central opposition channels, NEXTA above all, led rises in protest, while chat among ordinary users was weaker and mostly followed protest ([[grechanaya-2026-belarus-telegram-leaders]], abstract). It splits by who posted, not by what the post did; NEXTA carried both news and calls (same note, section Replication and critique). Left open: content type. It bears on the hidden-coordination rival: public central channels, not only private groups, led.
@@ -130,6 +132,7 @@ Why the claim was re-scoped, and why the new scope is still open:
 
 - In Iran, calls naming a district and day predicted protest size there strongly, and nearby protest videos mostly did not ([[kadivar-2024-online-calls-iran]], section Key findings).
 - In Belarus, early-rising towns had prior local networks ([[mateo-2022-belarus-pre-existing-networks]], abstract). If organizing set where protest began, reports would follow onset, not lead it.
+- In Egypt in 2011, a case study credits the platforms with recruiting, planning and live updates for the opening protest of 25 January ([[clarke-2018-launching-revolution]], abstract), and people who went to Tahrir had heard mainly through personal contact, by Facebook, phone or face to face ([[tufekci-2012-tahrir-participation]], abstract). The first leans toward organizing. The second points to personal contact, not public channels. Neither compares calls with reports, and the second asked participants only.
 - Reports may predict first protest only where calls also circulated, which would make reports a by-product of organizing. Condition (3) below checks this.
 - The record-only rideshare study suggests the effect of protest news can flip sign with local beliefs. A pooled null for reports would then be hard to read; the split by prior protest history below is reported for this reason.
 

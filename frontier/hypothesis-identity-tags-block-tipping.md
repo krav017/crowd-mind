@@ -5,7 +5,9 @@ title: "Hypothesis: within 30 rounds, a 25% committed minority tips a partisan-l
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [efferson-2019-harmful-traditions], thin_lines_changed: 0, changed: "a model on traditions tied to group identity, from the lab of the label experiment, is added to why the claim is plausible; prediction, test, dates and grade not touched; no held study joins a committed minority with identity labels"}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and the whole file. The added model matches the efferson-2019 note, its shared authors with ehret-2022 and its lack of human data included. Counts from centola-2018, ye-2021, mlakar-2026, ehret-2022, andreoni-2021 and everall-2025 match their notes. No held study joins a committed minority with identity labels (grep over library/). Prediction, window, test, power and grade unchanged.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -115,6 +117,7 @@ Why the claim stands as written, and why it is still open:
 ## Why it is plausible
 
 - A partisan label that changed no payoff stopped a payoff-driven tip in the Ehret design ([[ehret-2022-group-identities-tipping]], section Key findings). A minority holding the other party's label adds an identity cost to every switch.
+- A model from the same lab as the Ehret experiment makes a related point about real traditions: where a tradition is part of group identity, success can hinge on breaking that link ([[efferson-2019-harmful-traditions]], Key findings). It has no new human data and is not independent support.
 - Tipping fails when deviating first is costly ([[andreoni-2021-social-tipping]], section Key findings). A label of the other camp is such a cost.
 - In a model, the critical share moves with readiness to change ([[iacopini-2022-critical-mass-groups]], section Key findings). There, people slow to change made the needed minority smaller, not larger. So this line supports the claim only if the label acts as a cost of switching, as in [[andreoni-2021-social-tipping]], and not as low readiness.
 - Card logic: [[committed-minorities]] (contested), [[critical-mass]] (contested), [[ingroup-and-outgroup]] (solid).
