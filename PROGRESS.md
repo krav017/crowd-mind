@@ -1,10 +1,10 @@
 # Progress
 
-**Phases 0 to 7 closed. Phase 8 resumed 2026-12-27 on the owner's order to finish it in one session: steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 to R5 are done and signed; step 0 (the 14 O3 notes) is RUNNING; R6, red-team round 2 and the close follow.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
+**Phases 0 to 7 closed. Phase 8 resumed 2026-12-27 on the owner's order to finish it in one session: steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 to R5 are done and signed; step 0 (the 14 O3 notes) is done; R6 is RUNNING; red-team round 2 and the close follow.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
 
 ## Next action
 
-> **RESUMED 2026-12-27 (owner order, DECISIONS 2026-12-27). Running now: step 0, batch N1 (the 14 O3 notes: librarian writes, skeptic signs; brief `work/brief-o3-notes.md`). Then batch N2 (impact list by topic, grade rulings), N3 (owners update every affected file, second key), then in this order:**
+> **RESUMED 2026-12-27 (owner order, DECISIONS 2026-12-27). Step 0 (the 14 O3 notes and every file they touch) is DONE and pushed. Running now: R6 (brief `work/brief-r6.md`; leads `work/r6-leads.md` and `work/r6-o3-leads.md`). Remaining order:**
 > 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.
 > 2. **R6b, mind (theorist).** `mind/00` to `08` and the 12 playbooks: findings in `work/redteam-r1-M1.md`, their lines in `work/r6-leads.md`, then a read against the corrected cards, `frontier/review.md` and the synthesis (`work/brief-mind-final.md`). `assess-a-claim-of-mass-panic` and `explain-a-market-move` were already corrected in R5.
 > 3. **R6c, methods (modeler).** The 6 guides: `work/redteam-r1-M1.md` and `work/r6-leads.md` (known stale: `evidence-literacy` L60, 0.45 is now 0.43; `computational-social-science` L93 and `networks` L94, the 2018 false-news study did test stories no fact-checker chose).
@@ -12,7 +12,7 @@
 > 5. **Red-team round 2**: seed 20261225, 20%, gate at 10%, details below. It is the last round.
 > 6. **Step 6, the close**, details below.
 >
-> **Step 0, before step 1: the owner APPROVED source notes for the 14 papers listed in O3 (2026-12-27).** The librarian writes them from opened sources, a skeptic signs them, then the cards and claims they touch are updated and re-graded where the rule requires it (`ledger/changelog.md`). Not started. The no-new-notes rule still holds for everything else.
+> **Step 0 is done (2026-12-27):** 14 notes written and signed, 80 touched files updated and signed, one new claim, no grade moved (see O3 below).
 
 Owner rules (DECISIONS 2026-12-20 and 2026-12-27): at most 8 agents in parallel, never two on one file; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written) and the 14 O3 papers; a fix that needs another new source narrows the sentence and records the search; skeptics write their own sign-offs.
 
@@ -58,13 +58,7 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 
 - **O1. Closed 2026-12-27.** The owner approved writing the skeptic's recorded verdicts into g-k notes that passed or were minor and had not changed since: 89 notes signed (`7ecb512`). The other 34 were reviewed afresh in R1.
 - **O2. For the hand-off.** `mellers-2014-forecasting-tournament`: the 2014 full text answers with a bot check, and the permission system refused a search for other copies. The note rests on the abstract and the same team's 2012 report. A copy supplied by the owner would settle it.
-- **O3. APPROVED by the owner 2026-12-27, notes not yet written: studies the reviews met that have no note** (the rule is no new notes except Dutta 2021). They are named in the files without weight. Ranked by what they could change:
-  1. Dang 2025 (doi 10.1177/18344909251386084): 14 samples, 2,078 people, effect 0.31 to 0.35. Could move `ego-depletion` from `dead` to `contested`.
-  2. Crabtree and Holbein 2026 (10.31235/osf.io/pbrej), the reply (10.2139/ssrn.7357040) and Dworschak 2023 (10.5129/001041523x16745900727169): decide how `nonviolent-campaigns-succeed-more-often` stands.
-  3. Eisenberg 2013 (10.1002/hec.2873), Yakusheva 2011 (10.1016/j.ehb.2010.12.002), Frijters 2019 (10.1002/hec.3901), van Woerden 2020 (10.1371/journal.pone.0242681): randomly assigned peers; `network-contagion-of-obesity-and-happiness` probably needs splitting in two.
-  4. Sun 2025 (10.21203/rs.3.rs-6660774/v1) and the Dutch Bad News trial (10.1016/j.chbr.2026.101471): inoculation, on a live dispute.
-  5. Haroon 2023 (10.1073/pnas.2213020120) and Ribeiro 2020 (10.1145/3351095.3372879): the two YouTube audits.
-  6. Goetzmann, Manninen and Tyler 2026 (10.3386/w34903): booms and crashes. Tannenberg 2021 (10.1080/13510347.2021.1981867): preference falsification in surveys.
+- **O3. DONE 2026-12-27.** The 14 approved notes are written (9 from full text, 5 from the abstract, none skipped) and signed; 80 files they touch were updated and signed by a second key (batches N1 to N3; `work/o3-impact-<topic>.md`, `work/o3-apply-*.md`). No existing grade moved. `ego-depletion` stays `dead` and its behavioural half is the new claim `mental-effort-lowers-later-self-control` (`contested`); `network-contagion-of-obesity-and-happiness` was not split (both halves `contested`); `nonviolent-campaigns-succeed-more-often` stays `contested` at the low end. Open checks for the hand-off: the pooled registered figure of Dang 2025 (supplement and OSF answered 403); the full texts of Goetzmann 2026, Tannenberg 2021, Yakusheva 2011, Crabtree 2026 and the Chenoweth reply; outside finds named by the second keys (Calvo 2019, Yakusheva 2014, Becker 2025).
 - **Step 6**: build_index, validate, tests, stats; README and PROGRESS counts; `FINAL.md`; move the open librarian requests into HANDOFF.md (206 note gaps, 18 unopened figures, the Kramer locator and effect sizes, 158 notes with no text to compare, the guess-2023 errata, the Ferguson erratum and p. 205, the 2018 trial's 15-minute screen, the stale "allcott-2020: only the abstract was read" line, class W42 dependents lines that name topics, `cases/README.md` count 41 against 40, outside finds with no note: Bellando 2010, Fujiwara 2023, Topic 2021, Usto 2019, Le and Caspar 2026, Prager 2011, Baron 2014, Khiani addendum 2; missing cards: endings, risk compensation, the attitude-to-behaviour step); O1; delete `work/`; push.
 
 ## Gates

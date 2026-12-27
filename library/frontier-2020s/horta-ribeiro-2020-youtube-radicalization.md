@@ -76,6 +76,4 @@ Leads for the owners, not grade rulings.
 - For independence counts, see the Independence bullet: under the current link this note is not a source separate from the Hosseinmardi panel.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27).
-
-Files that name the study without a link (grep for Ribeiro, the DOI and "349 channels", 2026-12-27): card [[engagement-ranking]]; claims [[algorithms-drive-polarization]] and [[identity-first-sorting-by-feeds]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-movements-and-mobilization]] and [[review]]; source note [[hosseinmardi-2021-radical-content-youtube]] (Replication and critique).
+Cited, as of 2026-12-27, by: cards [[echo-chambers]], [[engagement-ranking]]; claims [[algorithms-drive-polarization]], [[echo-chambers-enclose-most-users]], [[identity-first-sorting-by-feeds]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-movements-and-mobilization]], [[review]]; source notes [[haroon-2023-youtube-audit]], [[horta-ribeiro-2023-parler-deplatforming]], [[hosseinmardi-2021-radical-content-youtube]].

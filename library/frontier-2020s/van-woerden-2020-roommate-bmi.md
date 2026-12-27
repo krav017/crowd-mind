@@ -61,4 +61,4 @@ A lead for the owners, not a grade ruling.
 - The floormate null suggests that close daily contact, not a shared building, carried the effect.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27). Named without a link in `ledger/claims/network-contagion-of-obesity-and-happiness.md`.
+Cited, as of 2026-12-27, by: cards [[homophily]]; claims [[network-contagion-of-obesity-and-happiness]]; source notes [[christakis-2007-spread-obesity]], [[christakis-2013-social-contagion-theory]], [[frijters-2019-roommate-health-outcomes]], [[shalizi-2011-homophily-contagion]], [[yakusheva-2011-freshman-15-peer-effects]].

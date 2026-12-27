@@ -64,4 +64,4 @@ A lead for the owners, not a grade ruling.
 - The anxiety and male depression results are small, and the authors do not treat them as confirmed.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27). Named without a link in `ledger/claims/network-contagion-of-obesity-and-happiness.md`.
+Cited, as of 2026-12-27, by: cards [[emotional-contagion-appraisal]], [[emotional-contagion-mimicry]], [[homophily]], [[mcdougall-group-emotion]]; claims [[network-contagion-of-obesity-and-happiness]]; source notes [[christakis-2013-social-contagion-theory]], [[fowler-2008-spread-happiness]], [[shalizi-2011-homophily-contagion]].

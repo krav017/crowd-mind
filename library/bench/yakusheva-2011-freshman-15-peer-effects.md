@@ -58,4 +58,4 @@ A lead for the owners, not a grade ruling.
 - Weight to give it: low until the full text is read. The abstract has no sample size and no interval, and the same first author's larger 2014 study reports a different pattern.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27). Named without a link in `ledger/claims/network-contagion-of-obesity-and-happiness.md`.
+Cited, as of 2026-12-27, by: cards [[homophily]]; claims [[network-contagion-of-obesity-and-happiness]]; source notes [[christakis-2007-spread-obesity]], [[christakis-2013-social-contagion-theory]], [[eisenberg-2013-roommate-mental-health-contagion]], [[frijters-2019-roommate-health-outcomes]], [[shalizi-2011-homophily-contagion]], [[van-woerden-2020-roommate-bmi]].

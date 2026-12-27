@@ -66,4 +66,4 @@ A lead for the owners, not a grade ruling.
 - It adds nothing on durability.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27). Files that name the study without a link: `map/7-media-digital-crowds/misinformation/prebunking.md`, `map/2-social-influence/persuasion/inoculation-theory.md` and `ledger/claims/prebunking-durability.md`.
+Cited, as of 2026-12-27, by: cards [[inoculation-theory]], [[prebunking]]; claims [[prebunking-durability]]; frontier files [[frontier-misinformation-and-correction]], [[review]]; source notes [[higham-2024-difference-scores-discernment]], [[lu-2023-inoculation-meta]], [[maertens-2021-long-term-inoculation]], [[modirrousta-galian-2023-gamified-inoculation]], [[simchon-2026-inoculation-sdt-meta]], [[sun-2025-prebunking-ipd-network-meta]].

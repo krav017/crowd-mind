@@ -64,4 +64,4 @@ A lead for the owners, not a grade ruling.
 - With the Yakusheva and van Woerden notes, it shows that the sign of roommate effects on weight varies by setting. That supports splitting the obesity half from the happiness half only if the owners judge the obesity evidence mixed and the happiness evidence one-sided.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27). Named without a link in `ledger/claims/network-contagion-of-obesity-and-happiness.md`.
+Cited, as of 2026-12-27, by: cards [[homophily]]; claims [[network-contagion-of-obesity-and-happiness]]; source notes [[christakis-2007-spread-obesity]], [[christakis-2013-social-contagion-theory]], [[shalizi-2011-homophily-contagion]], [[van-woerden-2020-roommate-bmi]], [[yakusheva-2011-freshman-15-peer-effects]].

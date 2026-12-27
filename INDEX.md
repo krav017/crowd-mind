@@ -313,7 +313,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tell-herding-from-common-information]] · Tell herding from common information
 - [[write-a-forecast]] · Write a forecast
 
-### Claims (83)
+### Claims (84)
 
 - [[ai-dialogue-reduces-conspiracy-belief]] · Conversations with a large language model durably reduce conspiracy beliefs · `contested`
 - [[algorithms-drive-polarization]] · Feed algorithms drive political polarization · `contested`
@@ -362,6 +362,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mass-panic-in-disasters-is-rare]] · Mass panic in disasters is rare; cooperation is the common response · `contested`
 - [[mass-persuasion-is-easy]] · Mass audiences are easily persuaded by propaganda and advertising · `dead`
 - [[mass-social-media-induced-illness]] · Tic-like behaviours spread through social media as a new form of mass sociogenic illness · `contested`
+- [[mental-effort-lowers-later-self-control]] · Hard mental effort lowers self-control on the task that follows · `contested`
 - [[minimal-group-favouritism]] · People favour their in-group even when groups are arbitrary · `solid`
 - [[moral-outgroup-content-spreads-further]] · Moral-emotional and outgroup-hostile content spreads further online · `contested`
 - [[network-contagion-of-obesity-and-happiness]] · Obesity and happiness spread through friendship networks · `contested`

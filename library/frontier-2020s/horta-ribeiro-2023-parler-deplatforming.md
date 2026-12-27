@@ -17,7 +17,9 @@ independence_group: penn-css-nielsen-panel
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-27
+o3_p8: {date: 2026-12-27, added: [horta-ribeiro-2020-youtube-radicalization], changed: "Replication and critique, Independence: one sentence pair on the 2020 YouTube comment study by the same first author, which links to this note and counts in the same unit, on other data and with another team apart from West; the no-source-note line on the three related studies re-checked by library grep and kept"}
+skeptic_o3_p8: {date: 2026-12-27, checked: "git diff HEAD read; note read whole. The two added sentences against the author fields of this note and of horta-ribeiro-2020-youtube-radicalization (shared: Horta Ribeiro and West; no other held note has Ottoni, Virgilio Almeida or Meira in its authors field, by grep), the OpenAlex record of 10.1145/3351095.3372879 (five authors) and the author rule in DECISIONS.md. Unit recomputed with independence_units from tools/validate.py: five notes, this one, the 2020 comment study, hosseinmardi-2021, allen-2020 and allen-2024. Impact bullet cured; no frontmatter link added here, as the impact file asks. The line that the three related studies have no source note tried by grep of library/ for the three DOIs and first authors: holds. wording_check offline and cross: 0 prose hits. Advisory, not a fault of this change: the Within the library bullet names mccabe-2024 only, and the library also holds thomas-2023-disrupting-hate-deplatforming and mitts-2022-anti-vaccine-removal, which both link here.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-14
@@ -55,7 +57,7 @@ Record confirmed at Crossref (https://api.crossref.org/works/10.1093/pnasnexus/p
   - Horta Ribeiro, Jhaver and colleagues 2025, Proc. ACM HCI, doi 10.1145/3710960: across 165 bans of 101 influencers, attention to them on Google and Wikipedia fell after 12 months (-63% and -43%). Same first author and the same West lab, so not independent. It shows that removing a person can work even when removing a platform does not.
   - Buntain and Snegovaya 2025, PNAS Nexus, doi 10.1093/pnasnexus/pgaf333: after the January 2021 Twitter removals, only conservative-leaning survey respondents became less likely to stay active on Twitter.
 - Within the library, [[mccabe-2024-deplatforming-january-6]] finds that Twitter's removals cut misinformation on Twitter itself. The two results fit together: removal can lower reach on the platform that acts while total fringe use holds up elsewhere.
-- Independence: Hosseinmardi and Watts, the Penn Computational Social Science Lab and Nielsen panel data also underlie [[hosseinmardi-2021-radical-content-youtube]] and [[allen-2020-fake-news-ecosystem]]. Treat them as one independence group, not separate confirmations.
+- Independence: Hosseinmardi and Watts, the Penn Computational Social Science Lab and Nielsen panel data also underlie [[hosseinmardi-2021-radical-content-youtube]] and [[allen-2020-fake-news-ecosystem]]. Treat them as one independence group, not separate confirmations. The first author of this paper also wrote [[horta-ribeiro-2020-youtube-radicalization]], which links to this note under the author rule of 2026-12-27 (`DECISIONS.md`) and so counts in the same unit. That paper studies YouTube commenters, on other data and with another team, West apart (author fields compared, 2026-12-27).
 
 ## What it changes in the map
 It answers part of the open question about where removed users go. For a whole-platform removal, the best measured answer is that prior users went to other fringe sites within weeks, and total fringe use did not fall. Platform-level removals in isolation should be treated as reach displacement, not reach reduction, unless several venues act together. It gives no evidence on bans of single accounts or on effects beyond six weeks.

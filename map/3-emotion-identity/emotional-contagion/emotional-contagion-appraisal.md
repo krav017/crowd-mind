@@ -4,12 +4,14 @@ type: model-card
 title: Emotional contagion by social appraisal
 branch: 3
 grade: contested
-sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris, dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr]
+sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris, dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr, eisenberg-2013-roommate-mental-health-contagion]
 related: [emotional-contagion-mimicry, digital-emotion-contagion, informational-conformity, collective-fear, moral-outrage, ingroup-and-outgroup, self-categorization-theory, source-credibility, affect-heuristic, panic-myth, shared-fate]
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-27
+o3_p8: {date: 2026-12-27, added: [eisenberg-2013-roommate-mental-health-contagion], changed: "Best counter-evidence: the held assigned-roommate study added, with the anxiety and happiness figures, the overall null and its limits for this route; Rival explanations: held evidence of selection inside an assigned tie; grade paragraph and grade untouched"}
+skeptic_o3_p8: {date: 2026-12-27, checked: "git diff HEAD read whole. The new counter-evidence bullet and the selection line against the Eisenberg note and the author manuscript (PMC4381550): 1,641 first-year students, anxiety 0.053 (p = 0.05; 0.15 after correction for three tests), happiness -0.020 (SE 0.028), composite null not rejected, no appraisal measure in the study, closeness worded somewhat more likely. Impact bullets: cured; limits stated (transfer and not the route, months and not a decision moment). Grade paragraph left as ruled; library grep for appraisal: only the two Parkinson notes and the Hess theory paper bear on the route, so the one-group line and the no-replication line hold. Grade rule: contested stands. Sources all cited and verified. wording_check --offline --cross: 0 prose hits; own 7-word run test: 0 hits.", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr], thin_lines_changed: 0}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the two added notes: dezecache-2015 (opinion article, no data, abstract only) and wagenmakers-2016 (17 laboratories, pooled difference near zero). Both match. Absence lines tried by library grep for appraisal: only the two Parkinson notes and the Hess theory paper bear on this route, so no replication, meta-analysis or large preregistered test is held, and the one-group line stands. No ledger claim covers it. carryback.py at min-score 5: nothing missing that bears on the claim. Sources all verified and cited; labels match; wording check clean.", verdict: pass}
 glossary:
@@ -49,11 +51,12 @@ Grade: contested. The direct evidence is one small correlational diary study and
 ## Best counter-evidence
 - In the diary study the other person's emotion still predicted the participant's emotion after appraisals were controlled. Something more direct, or unmeasured, remained. [[parkinson-2009-affecting-others]]
 - The same study is self-report from one person in each pair. Mediation in correlational data cannot prove causal order. Feeling anxious may make a choice look riskier, not the reverse.
+- With partner choice removed, transfer is weak at most. The library holds one study of felt mood between people in daily contact that assigns the contact: 1,641 first-year students with roommates picked by their universities, screened before arrival and about seven months later. For each extra point on the roommate's starting anxiety score, the student's own later score rose by 0.053 points (p = 0.05, and 0.15 after the authors' correction for three tests). Happiness showed no transfer (-0.020, SE 0.028). Taken as one question, the null of no mental health contagion is not rejected. Limits for this card: no appraisals were measured, so the study tests transfer and not this route, and it measures mood on self-report screens months apart, not feeling at the moment of a decision. [[eisenberg-2013-roommate-mental-health-contagion]]
 - The rival account has a tested step: deliberately copied smiles did raise reported happiness in a preregistered study of 3,878 people. [[coles-2022-many-smiles]] The earlier rerun of the pen-in-mouth form of that step, pooled over 17 laboratories, found a difference near zero. [[wagenmakers-2016-facial-feedback-rrr]] The rival's standard statement is [[hatfield-1994-emotional-contagion]].
 
 ## Rival explanations
 - Independent people responding to the same signal. Two people facing the same risky choice both feel anxious with no transfer. This is the main threat to the diary evidence.
-- Selection, not influence. People choose partners, friends and crowds that already judge the world as they do.
+- Selection, not influence. People choose partners, friends and crowds that already judge the world as they do. One held study shows selection even inside an assigned tie: roommates who started with similar mental health were somewhat more likely to grow close. That is sorting on mood, not on judgments of an event. [[eisenberg-2013-roommate-mental-health-contagion]]
 - Mimicry and feedback. Feeling passes through copied expression, with no judgment in between. See [[emotional-contagion-mimicry]].
 - Reverse causation. Mood colours judgment. See [[affect-heuristic]].
 

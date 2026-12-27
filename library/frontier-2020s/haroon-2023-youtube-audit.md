@@ -80,6 +80,4 @@ Leads for the owners, not grade rulings.
 - Three audits of the same recommender report three different tilts (right here, left in Ibrahim 2023, moderately conservative in Brown 2026). A statement about which way YouTube leans should not rest on this paper alone.
 
 ## Cards that depend on it
-None yet (note written 2026-12-27).
-
-Files that name the study without a link (grep for Haroon, the DOI and "100,000 automated accounts", 2026-12-27): card [[engagement-ranking]]; claims [[algorithms-drive-polarization]] and [[identity-first-sorting-by-feeds]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-movements-and-mobilization]] and [[review]]; source note [[hosseinmardi-2021-radical-content-youtube]] (Replication and critique).
+Cited, as of 2026-12-27, by: cards [[echo-chambers]], [[engagement-ranking]]; claims [[algorithms-drive-polarization]], [[echo-chambers-enclose-most-users]], [[identity-first-sorting-by-feeds]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-movements-and-mobilization]], [[review]]; source notes [[horta-ribeiro-2020-youtube-radicalization]], [[hosseinmardi-2021-radical-content-youtube]].
