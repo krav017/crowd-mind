@@ -50,4 +50,5 @@ From the page body:
 Fixes the date most English restrictions were planned to end, for use as an event date in tests of behaviour that may track restrictions.
 
 ## Cards that depend on it
-None yet. Used for the test date in frontier file hypothesis-tic-wave-recedes-with-restrictions.
+Cited, as of 2026-12-27, by: frontier [[frontier-pandemic-collective-behaviour]], [[hypothesis-tic-wave-recedes-with-restrictions]].
+Earlier plan: Used for the test date in frontier file hypothesis-tic-wave-recedes-with-restrictions.

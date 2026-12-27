@@ -91,4 +91,5 @@ From the Working Paper 1049 page (opened in an earlier check):
 It shows who held more and who held less bitcoin around each fall: the largest wallets shrank and small ones grew, which fits the first-mover pattern in [[liu-2026-terra-luna-run]]. It is weaker evidence on that pattern than Liu, because the asset is not the one under stress and wallet size is not investor type. It also supports price-chasing entry as the adoption mechanism.
 
 ## Cards that depend on it
-None yet. Candidate use: the 2020-2022 crypto case, and cards on feedback trading.
+Cited, as of 2026-12-27, by: cards [[crypto-cycles]], [[trading-apps]]; cases [[bitcoin-bubble-2017]], [[crypto-cycle-2021]]; frontier [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]].
+Earlier plan: Candidate use: the 2020-2022 crypto case, and cards on feedback trading.

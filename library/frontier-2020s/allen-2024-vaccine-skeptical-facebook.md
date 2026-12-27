@@ -61,4 +61,5 @@ Limits. The impact estimate is a model chain: lab effects on stated intention, g
 It moves attention from false content to true-but-misleading content from mainstream outlets, and it shows why exposure must be multiplied by per-view effect. It fits [[budak-2024-misinformation-harms]] on low average exposure to false content, and it supports [[hypothesis-fact-check-selection-spread-gap]] in the narrow sense that what fact-checkers flag is not what carries most impact.
 
 ## Cards that depend on it
-None yet. Candidate: [[misinformation-spread]].
+Cited, as of 2026-12-27, by: cards [[misinformation-spread]]; cases [[covid-infodemic-2020]]; frontier [[frontier-misinformation-and-correction]], [[frontier-pandemic-collective-behaviour]], [[hypothesis-fact-check-selection-spread-gap]], [[review]].
+Earlier plan: Candidate: [[misinformation-spread]].

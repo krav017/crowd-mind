@@ -47,4 +47,5 @@ No replication found in OpenAlex searches on 2026-12-13; no retraction flag. The
 It cuts against two popular accounts at once. The challenge was not empty: behaviour moved beyond the cause itself. It was also not a lasting shift: the cascade left little trace after a year.
 
 ## Cards that depend on it
-None yet. Intended for the Ice Bucket Challenge case autopsy: persistence of effects, spillover to other giving.
+Cited, as of 2026-12-27, by: claims [[trust-migration-from-institutions-to-in-groups]]; cases [[ice-bucket-challenge-2014]].
+Earlier plan: Intended for the Ice Bucket Challenge case autopsy: persistence of effects, spillover to other giving.

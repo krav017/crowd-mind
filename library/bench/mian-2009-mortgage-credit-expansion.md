@@ -52,4 +52,5 @@ An observational study that compares ZIP codes inside the same county. ZIP codes
 It is the core evidence for the credit-supply account of the housing boom, the account closest to the popular "subprime" story.
 
 ## Cards that depend on it
-None yet. Intended for the US housing bubble 2008 case autopsy and credit-cycle cards.
+Cited, as of 2026-12-27, by: cases [[us-housing-bubble-2008]].
+Earlier plan: Intended for the US housing bubble 2008 case autopsy and credit-cycle cards.

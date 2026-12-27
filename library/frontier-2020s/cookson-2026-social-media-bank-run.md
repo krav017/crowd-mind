@@ -52,4 +52,5 @@ An observational study of US banks around the Silicon Valley Bank run, using com
 It is the first measured test of the claim in [[federal-reserve-2023-svb-review]] that social media fuelled the run. It supports a catalyst role with a modest measured size.
 
 ## Cards that depend on it
-None yet. Intended for the Silicon Valley Bank run 2023 case autopsy.
+Cited, as of 2026-12-27, by: cards [[narrative-economics]]; cases [[silicon-valley-bank-run-2023]]; frontier [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]]; synthesis [[unified-model]].
+Earlier plan: Intended for the Silicon Valley Bank run 2023 case autopsy.

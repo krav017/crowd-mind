@@ -110,4 +110,5 @@ Times are UTC as given in the paper.
 - For any test of whether public chatter or large exits come first, the Terra exit side is already timed to the minute, with a public package. Only a matched series of posts is missing.
 
 ## Cards that depend on it
-None yet. Candidate use: the 2020-2022 crypto case, and cards on bank runs and information cascades.
+Cited, as of 2026-12-27, by: cards [[crypto-cycles]]; cases [[crypto-cycle-2021]]; frontier [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]].
+Earlier plan: Candidate use: the 2020-2022 crypto case, and cards on bank runs and information cascades.

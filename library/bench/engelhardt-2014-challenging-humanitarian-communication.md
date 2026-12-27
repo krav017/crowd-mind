@@ -45,4 +45,5 @@ No replication was found in OpenAlex searches on 2026-12-13. OpenAlex shows no r
 It is the one peer-reviewed audience study of the event found so far. It treats backlash and persuasion as running together in the same viewers, not in two separate camps.
 
 ## Cards that depend on it
-None yet. Intended for the Kony 2012 case autopsy. Any claim about effect size must wait until the full text is read.
+Cited, as of 2026-12-27, by: cases [[kony-2012]].
+Earlier plan: Intended for the Kony 2012 case autopsy. Any claim about effect size must wait until the full text is read.

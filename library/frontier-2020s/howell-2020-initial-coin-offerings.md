@@ -48,4 +48,5 @@ OpenAlex marks the paper as not retracted. The outcome measures cover issuers, n
 It contests the popular account that the 2017 token boom was pure herding into worthless paper. Quality signals sorted outcomes. The abstract does not say whether this held at the December 2017 peak. A case autopsy should separate two crowds: buyers chasing price, and issuers whose results tracked disclosure.
 
 ## Cards that depend on it
-None yet. Candidate use: the 2017 Bitcoin and token-sale case, and cards on signalling and social proof in new markets.
+Cited, as of 2026-12-27, by: cases [[bitcoin-bubble-2017]].
+Earlier plan: Candidate use: the 2017 Bitcoin and token-sale case, and cards on signalling and social proof in new markets.

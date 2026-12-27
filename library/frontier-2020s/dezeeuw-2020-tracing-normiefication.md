@@ -46,4 +46,5 @@ The paper gives no calendar date for Q's move to 8chan. It supports the order of
 It adds archive evidence that 8chan became Q's home soon after the start and held steady from February 2018, which fits a November 2017 move better than a December 2018 one. It also supports the bridge role of YouTube and Reddit and the effect of Reddit's bans on volume, relevant to the [[misinformation-spread]] and [[agenda-setting]] cards.
 
 ## Cards that depend on it
-None yet. Intended for the [[qanon-2017-2021]] case: platform path, timing of the 8chan move, effect of Reddit bans.
+Cited, as of 2026-12-27, by: cases [[qanon-2017-2021]].
+Earlier plan: Intended for the [[qanon-2017-2021]] case: platform path, timing of the 8chan move, effect of Reddit bans.

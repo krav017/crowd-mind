@@ -51,4 +51,5 @@ An observational study of US mortgage originations and delinquencies before 2007
 It moves the housing bubble from a tale of reckless lending to a few towards a shared belief in rising prices held across the population. That is a crowd-belief mechanism, close to [[shiller-2015-irrational-exuberance]].
 
 ## Cards that depend on it
-None yet. Intended for the US housing bubble 2008 case autopsy.
+Cited, as of 2026-12-27, by: cases [[us-housing-bubble-2008]].
+Earlier plan: Intended for the US housing bubble 2008 case autopsy.

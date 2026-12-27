@@ -67,4 +67,5 @@ Limits visible from the abstract. One campus sample of young adults; the title f
 It adds a small TikTok data point to the pattern seen on Facebook and Instagram: feed content can change how people feel in the moment while, in this early report, seemingly leaving political attitudes flat over the study window. Weight it lightly until sample size and design are checked.
 
 ## Cards that depend on it
-None yet. Candidate card: [[affective-polarization]]. Related ledger claim: [[emotional-contagion-through-feeds]].
+Cited, as of 2026-12-27, by: claims [[emotional-contagion-through-feeds]]; frontier [[frontier-feeds-and-polarization]], [[review]].
+Earlier plan: Candidate card: [[affective-polarization]]. Related ledger claim: [[emotional-contagion-through-feeds]].

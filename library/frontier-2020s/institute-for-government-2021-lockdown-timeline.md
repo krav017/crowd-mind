@@ -55,4 +55,5 @@ Dates as printed on the chart (year inferred from the axis: March 2020 to March 
 Gives dated anchors for event studies of UK pandemic behaviour, such as panic buying around the 16 and 23 March 2020 announcements and the timing of later lockdowns.
 
 ## Cards that depend on it
-None yet. Used for dates in frontier files hypothesis-stockpiling-follows-announcements and hypothesis-tic-wave-recedes-with-restrictions.
+Cited, as of 2026-12-27, by: frontier [[frontier-pandemic-collective-behaviour]], [[hypothesis-stockpiling-follows-announcements]], [[hypothesis-tic-wave-recedes-with-restrictions]], [[review]].
+Earlier plan: Used for dates in frontier files hypothesis-stockpiling-follows-announcements and hypothesis-tic-wave-recedes-with-restrictions.

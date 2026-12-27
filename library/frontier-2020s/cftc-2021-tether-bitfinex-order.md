@@ -51,4 +51,5 @@ This is an enforcement finding, not a study. It shows the reserve claim was fals
 It moves one premise of the manipulation account from allegation to regulator finding. During the 2017 rise, buyers relied on a backing claim that was untrue on most sampled days. Crowd confidence partly rested on false proof.
 
 ## Cards that depend on it
-None yet. Candidate use: the 2017 case, and cards on false social proof and trust in intermediaries.
+Cited, as of 2026-12-27, by: cards [[crypto-cycles]]; cases [[bitcoin-bubble-2017]], [[crypto-cycle-2021]]; frontier [[frontier-retail-investors-and-social-finance]].
+Earlier plan: Candidate use: the 2017 case, and cards on false social proof and trust in intermediaries.

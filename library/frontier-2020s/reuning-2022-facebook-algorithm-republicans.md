@@ -56,4 +56,5 @@ Limits visible from the abstract. The design is a before-and-after comparison wi
 It is a natural-experiment style hint that a platform ranking change can shift relative engagement between political sides. The abstract does not report whether the pages changed what they posted, beyond noting that Democratic pages posted more often. Treat as suggestive: single break, engagement metric, causal link stated as possible.
 
 ## Cards that depend on it
-None yet. Candidate: [[engagement-ranking]].
+Cited, as of 2026-12-27, by: frontier [[frontier-feeds-and-polarization]], [[review]].
+Earlier plan: Candidate: [[engagement-ranking]].

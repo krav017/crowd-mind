@@ -47,4 +47,5 @@ An essay, so nothing to replicate. The author gives the 100 million figure witho
 It contests the pure "slacktivism" account. The viral burst sat on top of an organized core, and virality itself weakened the planned offline step.
 
 ## Cards that depend on it
-None yet. Intended for the Kony 2012 case autopsy: who moved first, why the April action underdelivered.
+Cited, as of 2026-12-27, by: cases [[kony-2012]].
+Earlier plan: Intended for the Kony 2012 case autopsy: who moved first, why the April action underdelivered.

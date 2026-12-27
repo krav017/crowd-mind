@@ -48,4 +48,5 @@ Journalism, not peer-reviewed. The account of who promoted Q relies heavily on t
 It is the second source for when Q moved to 8chan: November 2017, matching Papasavva's table 5 and not its section 2.2. It also names the early amplifiers, which bears on the "who moved first" question: a handful of entrepreneurs with audiences, not a crowd forming on its own.
 
 ## Cards that depend on it
-None yet. Intended for the [[qanon-2017-2021]] case: the 8chan date and who moved first.
+Cited, as of 2026-12-27, by: cases [[qanon-2017-2021]].
+Earlier plan: Intended for the [[qanon-2017-2021]] case: the 8chan date and who moved first.

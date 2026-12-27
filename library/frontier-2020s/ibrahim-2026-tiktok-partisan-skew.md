@@ -66,4 +66,5 @@ Limits stated by the authors (section Limitations). Bots are not people and cann
 It is the strongest test in the library of a recommendation-only feed, where self-selection is small. It shows that such a feed can deliver unequal partisan exposure to accounts given matched training. It does not show any effect on beliefs or behaviour. It fills part of the short-video gap noted in [[frontier-feeds-and-polarization]] and contrasts with the Facebook and Instagram experiments where user choice dominated, such as [[guess-2023-feed-algorithms]].
 
 ## Cards that depend on it
-None yet. Candidates: [[engagement-ranking]], [[echo-chambers]].
+Cited, as of 2026-12-27, by: frontier [[frontier-feeds-and-polarization]], [[review]].
+Earlier plan: Candidates: [[engagement-ranking]], [[echo-chambers]].

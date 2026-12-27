@@ -51,4 +51,5 @@ From the abstract: N = 1,958, in groups of 22 to 212 (mean 59). The HAL manuscri
 For [[exchange-after-first-estimates-helps]]: an independent test of discussion after private first answers that measures the crowd mean. It shows a gain on one of two numeric questions and no loss on the other. That supports "discussion does not harm the aggregate" more firmly than "discussion usually improves it". It does not on its own meet the bar for a second independent confirmation of the small-group route.
 
 ## Cards that depend on it
-None yet. Wisdom of crowds; deliberation and group accuracy.
+Cited, as of 2026-12-27, by: cards [[wisdom-of-crowds]]; claims [[crowd-wisdom-needs-independence]], [[exchange-after-first-estimates-helps]]; frontier [[frontier-collective-intelligence-and-forecasting]], [[hypothesis-blind-first-forecast-gain]], [[hypothesis-exchange-helps-mean-hurts-vote]].
+Earlier plan: Wisdom of crowds; deliberation and group accuracy.

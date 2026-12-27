@@ -55,4 +55,5 @@ An argument, not a study. The percentages are stated without sources on the open
 It supplies the strongest contesting account: a message tuned for sharing can misdirect policy. It also records the sharp decay of attention.
 
 ## Cards that depend on it
-None yet. Intended for the Kony 2012 case autopsy: rival explanations, lessons, attention decay.
+Cited, as of 2026-12-27, by: cases [[kony-2012]].
+Earlier plan: Intended for the Kony 2012 case autopsy: rival explanations, lessons, attention decay.

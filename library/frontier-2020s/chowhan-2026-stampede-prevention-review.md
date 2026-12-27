@@ -73,4 +73,5 @@ Sources opened on 2026-12-13. Record and abstract: Crossref (above), Public Heal
 It is the most recent systematic review of crowd-safety measures in the library. Its main value is negative: after a registered search, only 13 studies qualified, with no randomized trials and few hard outcomes. It supports layered prevention as a practice consensus, not as a measured effect. Simulation gains in density and bottleneck time should not be read as lives saved.
 
 ## Cards that depend on it
-None yet. Candidates: [[crowd-safety-engineering]], [[crowd-crush]], [[crowd-density-and-flow]]; the measures bullet in [[frontier-crowd-safety-and-dynamics]], as a nearest find.
+Cited, as of 2026-12-27, by: cards [[crowd-safety-engineering]]; frontier [[frontier-crowd-safety-and-dynamics]], [[hypothesis-warning-to-stop-interval]], [[review]].
+Earlier plan: Candidates: [[crowd-safety-engineering]], [[crowd-crush]], [[crowd-density-and-flow]]; the measures bullet in [[frontier-crowd-safety-and-dynamics]], as a nearest find.

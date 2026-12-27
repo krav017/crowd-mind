@@ -75,4 +75,5 @@ From the abstract only:
 Newcomers are not always the noise. Outside a surge, veterans' commentary can be the weaker signal. Any claim that forum fame dilutes signal through newcomers must explain this result. Describes evidence; not advice.
 
 ## Cards that depend on it
-None yet. Counter-evidence for frontier file hypothesis-forum-fame-dilutes-signal.
+Cited, as of 2026-12-27, by: cards [[finfluencers]], [[meme-stocks]]; cases [[gamestop-2021]]; frontier [[frontier-retail-investors-and-social-finance]], [[hypothesis-forum-fame-dilutes-signal]], [[review]].
+Earlier plan: Counter-evidence for frontier file hypothesis-forum-fame-dilutes-signal.

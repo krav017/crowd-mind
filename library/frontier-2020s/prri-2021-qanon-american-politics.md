@@ -57,4 +57,5 @@ Independent comparisons: the NPR/Ipsos poll of December 2020 found 17% calling a
 It gives the library its first prevalence figures for specific QAnon beliefs, not for the label. About one adult in seven agreed with the core claim in March 2021, after 6 January. That is higher than the share who view QAnon favourably in the Enders series, which fits the gap between agreeing with a tenet and backing a named movement. It bears on the [[conspiracy-belief]] card's point that visibility is not prevalence.
 
 ## Cards that depend on it
-None yet. Intended for the [[qanon-2017-2021]] case: independent prevalence of specific QAnon beliefs, March 2021.
+Cited, as of 2026-12-27, by: cases [[capitol-january-6-2021]], [[qanon-2017-2021]].
+Earlier plan: Intended for the [[qanon-2017-2021]] case: independent prevalence of specific QAnon beliefs, March 2021.

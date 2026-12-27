@@ -91,4 +91,5 @@ Comparison with outrage studies. This study measures the tone of the audience's 
 It adds reply-level detail to the true versus false spread gap and shows that the emotional profile linked to spread is not the same for false and true rumors. It describes how audiences reacted, not how a message was worded, so it cannot guide message design on its own. Because it reuses one dataset, it should not raise the count of independent sources behind [[false-news-spreads-faster-than-true]].
 
 ## Cards that depend on it
-None yet. Candidates: [[virality-drivers]], [[misinformation-spread]].
+Cited, as of 2026-12-27, by: claims [[false-news-spreads-faster-than-true]]; frontier [[frontier-misinformation-and-correction]], [[hypothesis-fact-check-selection-spread-gap]].
+Earlier plan: Candidates: [[virality-drivers]], [[misinformation-spread]].

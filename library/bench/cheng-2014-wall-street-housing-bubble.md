@@ -52,4 +52,5 @@ An observational study of the personal home transactions of mid-level managers i
 It is evidence that a bubble can be believed from the inside by informed professionals. That weakens explanations that rely only on cynical insiders, and it complements [[brunnermeier-2004-hedge-funds-bubble]], where sophisticated investors rode a bubble knowingly.
 
 ## Cards that depend on it
-None yet. Intended for the US housing bubble 2008 case autopsy.
+Cited, as of 2026-12-27, by: claims [[bubbles-are-identifiable-in-advance]]; cases [[us-housing-bubble-2008]].
+Earlier plan: Intended for the US housing bubble 2008 case autopsy.

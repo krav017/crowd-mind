@@ -85,4 +85,5 @@ Sources opened on 2026-12-19, each with HTTP 200. Record: Crossref (above) and O
 It is the nearest published side-by-side of human and model groups at equal size. Error agreement was much higher among models (mean Q of 0.855 against 0.387), and the gain from a plain average was smaller for models. It does not settle the forecasting question: the task is classification, the items are not after training cut-offs, and member accuracy differs between the two pools.
 
 ## Cards that depend on it
-None yet. Relevant to wisdom of crowds, model ensembles, and the frontier file hypothesis-model-ensembles-share-errors.
+Cited, as of 2026-12-27, by: frontier [[frontier-collective-intelligence-and-forecasting]], [[hypothesis-model-ensembles-share-errors]], [[review]].
+Earlier plan: Relevant to wisdom of crowds, model ensembles, and the frontier file hypothesis-model-ensembles-share-errors.

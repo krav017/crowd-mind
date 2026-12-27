@@ -47,4 +47,5 @@ OpenAlex marks the article as not retracted. Averages hide the spread: the abstr
 It supplies the reward signal that drew the crowd. Early buyers were visibly paid within weeks, which is the condition for feedback trading. It also links price to social-media attention, in line with [[liu-2021-risks-returns-cryptocurrency]].
 
 ## Cards that depend on it
-None yet. Candidate use: the 2017 case, and cards on feedback trading and attention-driven buying.
+Cited, as of 2026-12-27, by: cards [[crypto-cycles]]; cases [[bitcoin-bubble-2017]].
+Earlier plan: Candidate use: the 2017 case, and cards on feedback trading and attention-driven buying.

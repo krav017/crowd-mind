@@ -54,4 +54,5 @@ No retraction found (searched: PRRI page).
 It extends the prevalence series past 6 January 2021, which the Enders polls do not reach ([[enders-2021-who-supports-qanon]]). Belief in specific tenets held at about one adult in six and did not fall after deplatforming. That supports a stable-core reading in the [[conspiracy-belief]] card, with a small upward drift that should be held loosely.
 
 ## Cards that depend on it
-None yet. Intended for the [[qanon-2017-2021]] case: what stayed unpredictable after 2020, and the persistence of belief after the platform bans.
+Cited, as of 2026-12-27, by: cards [[conspiracy-belief]]; cases [[qanon-2017-2021]]; frontier [[frontier-misinformation-and-correction]], [[frontier-movements-and-mobilization]].
+Earlier plan: Intended for the [[qanon-2017-2021]] case: what stayed unpredictable after 2020, and the persistence of belief after the platform bans.

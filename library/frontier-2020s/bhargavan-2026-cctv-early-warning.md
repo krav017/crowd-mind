@@ -70,4 +70,5 @@ No retraction flag on OpenAlex. No citing works yet. Nothing can be said about i
 Nothing until the abstract is read. This note is a verified bibliographic record only. It must not be cited as support for any claim, including as a test of oscillation-based warning.
 
 ## Cards that depend on it
-None yet. Candidate for the frontier file hypothesis-oscillation-onset-warning once read.
+Cited, as of 2026-12-27, by: frontier [[frontier-crowd-safety-and-dynamics]], [[hypothesis-oscillation-onset-warning]], [[review]].
+Earlier plan: Candidate for the frontier file hypothesis-oscillation-onset-warning once read.

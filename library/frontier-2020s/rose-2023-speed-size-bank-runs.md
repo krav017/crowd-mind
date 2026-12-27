@@ -53,4 +53,5 @@ Locations refer to section headings of the web essay.
 It moves the explanation of run speed away from apps and toward depositor networks: a small number of large, connected depositors acting together. That is a crowd mechanism, but the crowd is a few hundred treasurers, not the public.
 
 ## Cards that depend on it
-None yet. Requested for frontier/frontier-retail-investors-and-social-finance.md (the run-speed Unknown).
+Cited, as of 2026-12-27, by: cases [[silicon-valley-bank-run-2023]]; frontier [[frontier-retail-investors-and-social-finance]], [[review]].
+Earlier plan: Requested for frontier/frontier-retail-investors-and-social-finance.md (the run-speed Unknown).

@@ -47,4 +47,5 @@ No replication found in OpenAlex searches on 2026-12-13; no retraction flag. Pub
 It gives a rare measured reproduction number for a named-nomination cascade. A value just above 1 fits a fast rise and a fast burnout.
 
 ## Cards that depend on it
-None yet. Intended for the Ice Bucket Challenge case autopsy: mechanism of spread, role of high-status nodes.
+Cited, as of 2026-12-27, by: cases [[ice-bucket-challenge-2014]].
+Earlier plan: Intended for the Ice Bucket Challenge case autopsy: mechanism of spread, role of high-status nodes.

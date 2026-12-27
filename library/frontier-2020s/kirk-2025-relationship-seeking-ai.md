@@ -128,4 +128,5 @@ Influence tasks (p. 17; v1 p. 20): under the preregistered design, participants 
 It is randomised evidence, from one unreviewed preprint, that a design choice in an AI agent (how warmly it courts the user) shifts attachment, demand and a belief about AI across a sample of UK adults over four weeks. That makes it relevant to repeated-exposure persuasion and to how a belief can spread through many private one-to-one chats rather than through a crowd. It does not yet show that relationship-seeking AI changes moral views or giving; those tests exist but their results are unpublished.
 
 ## Cards that depend on it
-None yet. Candidates: AI-mediated persuasion; parasocial attachment; belief change under repeated exposure.
+Cited, as of 2026-12-27, by: cards [[companion-bots]]; frontier [[frontier-generative-ai-and-synthetic-crowds]], [[review]].
+Earlier plan: Candidates: AI-mediated persuasion; parasocial attachment; belief change under repeated exposure.

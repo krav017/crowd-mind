@@ -68,4 +68,5 @@ From the abstract:
 It extends the dialogue-policing evidence to US protest policing after 2020, a setting where force-led tactics were the norm. It is an account of implementation, not a measured effect. Cards should cite it for feasibility (a US department adopted and kept the model across more than sixty events) and not for the size of any reduction in conflict.
 
 ## Cards that depend on it
-None yet. Candidates: [[policing-legitimacy]], [[elaborated-social-identity-model]], [[riot-escalation]]; the dialogue-policing bullet in [[frontier-crowd-safety-and-dynamics]], as a nearest find.
+Cited, as of 2026-12-27, by: cards [[elaborated-social-identity-model]], [[policing-legitimacy]]; claims [[indiscriminate-policing-escalates-crowd-conflict]]; frontier [[frontier-crowd-safety-and-dynamics]], [[review]].
+Earlier plan: Candidates: [[policing-legitimacy]], [[elaborated-social-identity-model]], [[riot-escalation]]; the dialogue-policing bullet in [[frontier-crowd-safety-and-dynamics]], as a nearest find.

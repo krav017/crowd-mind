@@ -79,4 +79,5 @@ From the abstract, Results:
 It is a nearest find, not support. It gives a large-sample basis for the idea that rescue breaths matter more when an arrest starts from lack of oxygen. That fits the call in [[choi-2025-itaewon-bystander-cpr]] for a crush-specific resuscitation protocol. It does not test that protocol, and it says nothing about crowds.
 
 ## Cards that depend on it
-None yet. Candidate: the resuscitation bullet in [[frontier-crowd-safety-and-dynamics]], as a nearest find and not as support; [[crowd-crush]] if a card discusses on-scene care.
+Cited, as of 2026-12-27, by: cases [[itaewon-crush-2022]]; frontier [[frontier-crowd-safety-and-dynamics]], [[review]].
+Earlier plan: Candidate: the resuscitation bullet in [[frontier-crowd-safety-and-dynamics]], as a nearest find and not as support; [[crowd-crush]] if a card discusses on-scene care.

@@ -50,4 +50,5 @@ The 17% "true" figure is close to PRRI's 15% agreement with a similar statement 
 A second, independent estimate of belief in the core QAnon claim, just before 6 January 2021. Two pollsters, two formats and two sampling methods both land near one adult in six. The large unsure group is itself a finding: many people neither accepted nor rejected the claim.
 
 ## Cards that depend on it
-None yet. Intended for the [[qanon-2017-2021]] case and the [[conspiracy-belief]] card: independent prevalence figure, December 2020.
+Cited, as of 2026-12-27, by: cases [[capitol-january-6-2021]], [[qanon-2017-2021]].
+Earlier plan: Intended for the [[qanon-2017-2021]] case and the [[conspiracy-belief]] card: independent prevalence figure, December 2020.

@@ -71,4 +71,5 @@ From the abstract.
 It weakens the popular claim that people under lockdown will soon stop complying out of boredom. Boredom was a little higher in stricter countries, on a weak cross-sectional association, and boredom did not feed through to less distancing in this panel. Any card on compliance fatigue should treat boredom as a weak lever and look elsewhere, for example trust or economic strain.
 
 ## Cards that depend on it
-None yet. Candidates: compliance fatigue; pandemic collective behaviour.
+Cited, as of 2026-12-27, by: frontier [[frontier-pandemic-collective-behaviour]], [[review]].
+Earlier plan: Candidates: compliance fatigue; pandemic collective behaviour.

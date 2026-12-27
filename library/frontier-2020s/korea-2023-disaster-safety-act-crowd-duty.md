@@ -60,4 +60,5 @@ From the official text, by article:
 It answers, in law, the question "who must act when a crowd gathers with no organiser" for one country, and only in part. It gives a legal anchor for the Itaewon case and for any card on crowd-safety governance. It shows what a post-disaster fix looks like in statute: a named duty holder for organiser-less festivals, a survey duty for crowded places, and powers to stop events and use phone data. It does not show that these steps reduce risk.
 
 ## Cards that depend on it
-None yet. Candidates: [[crowd-safety-engineering]], [[festival-crowds]]; the "Who holds the duty" item in [[frontier-crowd-safety-and-dynamics]]; the case [[itaewon-crush-2022]]. Related notes: [[un-hrc-2023-korea-concluding-observations]], [[su-2024-itaewon-preventable]], [[kim-2026-itaewon-early-warning-index]].
+Cited, as of 2026-12-27, by: cases [[itaewon-crush-2022]]; frontier [[frontier-crowd-safety-and-dynamics]], [[review]].
+Earlier plan: Candidates: [[crowd-safety-engineering]], [[festival-crowds]]; the "Who holds the duty" item in [[frontier-crowd-safety-and-dynamics]]; the case [[itaewon-crush-2022]]. Related notes: [[un-hrc-2023-korea-concluding-observations]], [[su-2024-itaewon-preventable]], [[kim-2026-itaewon-early-warning-index]].

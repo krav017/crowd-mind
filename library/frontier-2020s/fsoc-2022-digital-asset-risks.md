@@ -49,4 +49,5 @@ The report states that public accounts are uncertain about the proximate cause o
 It gives the dated chain of failures for the 2022 leg of the cycle and an official size estimate. It supports reading the episode as contagion through exposures, not only through mood.
 
 ## Cards that depend on it
-None yet. Candidate use: the 2020-2022 crypto case.
+Cited, as of 2026-12-27, by: cases [[crypto-cycle-2021]]; frontier [[hypothesis-run-chatter-follows-large-exits]].
+Earlier plan: Candidate use: the 2020-2022 crypto case.

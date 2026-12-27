@@ -57,4 +57,5 @@ The vote, the dissenters' names and the list of conclusions come from the front 
 It supplies the official timeline and the list of institutional actors for the housing-bubble case.
 
 ## Cards that depend on it
-None yet. Intended for the US housing bubble 2008 case autopsy and the mania anatomy cards.
+Cited, as of 2026-12-27, by: cases [[us-housing-bubble-2008]].
+Earlier plan: Intended for the US housing bubble 2008 case autopsy and the mania anatomy cards.
