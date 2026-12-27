@@ -17,7 +17,7 @@ independence_group: facebook-emotion-2014
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,18 +36,20 @@ librarian_fix_p8:
   - 'Replication and critique: the Panger critique, the Expression of Concern and the Flick ethics critique are now linked to their notes; the stale no-note sentence is cut.'
   - 'Replication and critique: one bullet added for the Kross 2019 test of emotion-word counts against self-reported feeling (4 experience-sampling studies).'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Kross 2019, Flick 2015 and Panger 2015 abstracts at OpenAlex; Verma and Panger DOIs equal their notes.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+librarian_twin_r7: {date: 2026-12-27, changed: "Method: sample size and the author-contribution line read in the paper's own front matter and footnotes (PMC4066473); Key findings: size as the first author later described it, from the jouhki-2016 note; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Record PMC4066473 opened (abstract, significance statement and author line; it does not serve the body): N = 689,003 and the author contributions line match. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Emotion can pass between people through text in a feed, with no face-to-face contact and no nonverbal cues. The authors present this as experimental proof of emotional contagion at network scale.
 
 ## Method
-A field experiment on Facebook, in volume 111, issue 24, pages 8788 to 8790. The platform lowered the share of positive or of negative posts shown in users' News Feeds. The outcome was the emotional wording of the users' own later posts. Abstract read on OpenAlex. The sample size is not in the abstract; the existing note [[goldenberg-2020-digital-emotion-contagion]] records 689,003 users from the significance statement.
+A field experiment on Facebook, in volume 111, issue 24, pages 8788 to 8790. The platform lowered the share of positive or of negative posts shown in users' News Feeds. The outcome was the emotional wording of the users' own later posts. Abstract read on OpenAlex. The sample size, 689,003 users, stands in the paper's significance statement, read on 2026-12-27 at PMC4066473 through the NCBI service, which gives the front matter and the author footnotes but not the body. The author-contribution line there credits all three with the design and the writing, and Kramer alone, who worked at Facebook, with running the experiment and with the analysis.
 
 ## Key findings
 - Fewer positive posts in the feed led to fewer positive and more negative posts by the user.
 - Fewer negative posts led to the opposite pattern.
 - The authors conclude that in-person contact is not required for contagion.
-- The abstract reports no effect size. Not verified.
+- The abstract reports no effect size, and the body was not read, so none is recorded. In a public post the first author later put it at about one emotional word fewer per thousand words, as quoted in [[jouhki-2016-facebook-experiment-research-ethics]].
 
 ## Replication and critique
 - Not retracted. The journal published an Editorial Expression of Concern about consent, [[verma-2014-expression-of-concern-kramer]], also recorded in [[goldenberg-2020-digital-emotion-contagion]]. [[flick-2015-informed-consent-facebook]] is an ethics critique: it argues that oversight was too thin and that the users never gave informed consent.
@@ -61,4 +63,4 @@ A field experiment on Facebook, in volume 111, issue 24, pages 8788 to 8790. The
 It is the only large randomized test showing that feed content shifts users' expressed emotion. It supports contagion of expression online. It says nothing about synchrony in real time, joint action, or how the online effect compares with a physical crowd.
 
 ## Cards that depend on it
-Digital emotion contagion; algorithmic amplification; parasocial crowds; research ethics on platforms.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[digital-emotion-contagion]], [[mcdougall-group-emotion]]; claims [[emotional-contagion-through-feeds]], [[network-contagion-of-obesity-and-happiness]], [[parasocial-crowds-synchronize-like-physical-ones]]; case [[facebook-emotional-contagion-2014]]; frontier file [[hypothesis-network-level-feed-effects]]; other file `methods/computational-social-science.md`.

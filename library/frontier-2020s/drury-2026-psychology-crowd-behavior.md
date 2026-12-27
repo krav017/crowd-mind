@@ -17,7 +17,9 @@ independence_group: reicher-drury-social-identity
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "the three other papers led by Drury are named and the joint count is stated; the link is set on drury-2018; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Author lists of the four Drury papers opened at OpenAlex; joint count right. le-bon-group-mind 13 to 12 units, mass-formation claim 8 to 7 against, both graded dead. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -40,10 +42,10 @@ A review article in a leading review journal, by a crowd psychologist at the Uni
 - The abstract reports no pooled effect sizes.
 
 ## Replication and critique
-No correction listed. It is a narrative review written by a leading advocate of the approach it reviews, so it is not a neutral audit and shares a research tradition with [[reicher-2011-mad-mobs]] and [[drury-2018-emergency-identity]]. Much of the underlying field evidence is interview and survey based. The abstract does not mention mass formation; its relevance is that it summarises the body of work on which crowd researchers rejected that idea in [[fichera-2022-mass-formation-fact-check]].
+No correction listed. It is a narrative review written by a leading advocate of the approach it reviews, so it is not a neutral audit. It shares a research tradition with [[reicher-2011-mad-mobs]]. Drury also wrote [[drury-2018-emergency-identity]] alone and led [[drury-2000-new-social-identities]] and [[drury-2020-riot-diffusion]]; the notes are linked and count as one source. Much of the underlying field evidence is interview and survey based. The abstract does not mention mass formation; its relevance is that it summarises the body of work on which crowd researchers rejected that idea in [[fichera-2022-mass-formation-fact-check]].
 
 ## What it changes in the map
 It is the current state-of-the-field statement against group-mind models from [[lebon-1895-crowd]] to [[desmet-2022-psychology-totalitarianism]]. Crowd members act on shared identity and norms and stay responsive to evidence.
 
 ## Cards that depend on it
-Group mind fallacy. Social identity model of crowds. Mass formation claim.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[le-bon-group-mind]]; claims [[mass-formation-psychosis]], [[the-group-mind]].

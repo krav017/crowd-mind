@@ -17,7 +17,9 @@ independence_group: social-identity-leadership
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "the text now says that barreto-2017, through its link to hogg-2001, counts within the same source as this note; author lists opened at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Author lists of steffens-2021, barreto-2017 and hogg-2001 opened at OpenAlex: no shared author, joined through the Hogg paper that carries the label; the joint count is right. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -42,10 +44,10 @@ A random-effects meta-analysis with k = 128 and N = 32,834. Outcomes include eva
 - The pooled coefficient was not on the opened page.
 
 ## Replication and critique
-OpenAlex lists no retraction. Independence is the main problem. Haslam and Platow wrote [[haslam-2020-leadership]], and van Knippenberg wrote [[van-knippenberg-2011-embodying]]. The theory's authors are pooling a literature they largely produced. A within-study replication of the ideal-type result (van Knippenberg et al. 2024, DOI 10.1177/15480518241227660) is by four of the same five authors, with Lee in place of Munt. The one meta-analysis from another lab is [[barreto-2017-prototypical-leaders]], and its senior author co-founded the theory. That paper found a smaller effect in experiments than in surveys. The abstract opened reports no publication-bias test. I found no adversarial or large preregistered test.
+OpenAlex lists no retraction. Independence is the main problem. Haslam and Platow wrote [[haslam-2020-leadership]], and van Knippenberg wrote [[van-knippenberg-2011-embodying]]. The theory's authors are pooling a literature they largely produced. A within-study replication of the ideal-type result (van Knippenberg et al. 2024, DOI 10.1177/15480518241227660) is by four of the same five authors, with Lee in place of Munt. The one meta-analysis from another lab is [[barreto-2017-prototypical-leaders]], and its senior author, Hogg, co-founded the theory. It shares no author with this paper. It is linked to Hogg's founding paper, [[hogg-2001-social-identity-leadership]], which carries the same group label as this note, so in a count the two meta-analyses stand as one source, not two. That paper found a smaller effect in experiments than in surveys. The abstract opened reports no publication-bias test. I found no adversarial or large preregistered test.
 
 ## What it changes in the map
 It is the largest evidence base for identity leadership and gives usable moderators. Because the evidence comes from inside one research tradition, it supports "contested".
 
 ## Cards that depend on it
-Identity leadership. Leader prototypicality. Follower identification. Group-serving behaviour.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[charisma]], [[freud-leader-identification]], [[identity-leadership-model]], [[self-categorization-theory]], [[uncertainty-identity]]; claims [[identity-leadership]].

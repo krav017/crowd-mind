@@ -17,12 +17,14 @@ independence_group: white-1929
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. Findings match the abstract. Shared author with White 1990 is declared in independence_group."
+librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: the abstract does not say why the cointegration tests find no bubble; the line that said so is corrected; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract re-opened; the new sentence matches it. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Lenders to stock brokers in 1929 priced their loans as if they expected share prices to fall. That pricing reveals a bubble component in stock prices, even though standard statistical tests find none.
@@ -33,7 +35,7 @@ The authors study the market for brokers' loans, the credit that financed margin
 ## Key findings
 - Earlier econometric studies had concluded that the American stock market showed no bubbles over a century. Historical accounts of 1929 said the opposite.
 - The bubble estimate drawn from loan pricing adds significantly to the explanation of stock price behaviour.
-- Cointegration tests on the same period still suggest no bubble. The authors treat this as a weakness of those tests.
+- Standard cointegration tests still suggest no bubble. The abstract sets the loan-based result against them and says no more: it does not say whether the authors blame the tests (abstract re-read at OpenAlex, 2026-12-27; the NBER copy, w3612, answered 403).
 - The abstract reports no rates, margins or sample sizes. Not verified.
 
 ## Replication and critique
@@ -47,4 +49,4 @@ The authors study the market for brokers' loans, the credit that financed margin
 Some informed lenders appear to have priced crash risk before October 1929. A bubble can coexist with participants who see it.
 
 ## Cards that depend on it
-Speculative bubbles; leverage and margin lending; bubble identification problem; informed money that rides a boom; Wall Street crash 1929 case.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): case [[wall-street-crash-1929]].

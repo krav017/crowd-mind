@@ -17,7 +17,9 @@ independence_group: dssw-noise-trader
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "Replication: the greenwood-2019 sentence was the wrong way round and now follows that note; abstract re-read at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract opened at OpenAlex, and the greenwood-2019 note for the turned sentence: a sharp rise raises the chance of a later crash; match. Group label unchanged. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Informed speculators do not always calm prices. If some traders buy after rises and sell after falls, informed traders can profit by buying ahead of them. That early buying sets off the trend-followers, and prices move further from fundamentals.
@@ -32,10 +34,10 @@ A theoretical model of an asset market with three kinds of trader: positive-feed
 - The paper reports no effect sizes; it is a model.
 
 ## Replication and critique
-OpenAlex shows no retraction. The model assumes feedback traders exist and does not explain why. Empirical support in this library is indirect: [[brunnermeier-2004-hedge-funds-bubble]] finds hedge funds rode the technology bubble instead of leaning against it, which matches the prediction. [[heemeijer-2009-expectations-feedback]] shows in the laboratory that positive feedback between forecasts and prices produces swings. Counterpoint: [[greenwood-2019-bubbles-for-fama]] shows a sharp run-up alone does not reliably predict a crash. The paper shares authors and framework with [[delong-1990-noise-trader-risk]], so the two are not independent sources.
+OpenAlex shows no retraction. The model assumes feedback traders exist and does not explain why. Empirical support in this library is indirect: [[brunnermeier-2004-hedge-funds-bubble]] finds hedge funds rode the technology bubble instead of leaning against it, which matches the prediction. [[heemeijer-2009-expectations-feedback]] shows in the laboratory that positive feedback between forecasts and prices produces swings. A related test, not a counterpoint: [[greenwood-2019-bubbles-for-fama]] finds that a sharp price rise in an industry does raise the chance of a later crash by a lot, while average returns afterwards are not unusually low. It does not test who trades, so it neither supports nor rejects the mechanism here. The paper shares authors and framework with [[delong-1990-noise-trader-risk]], so the two are not independent sources.
 
 ## What it changes in the map
 It moves positive feedback from a crowd-folly story to a mechanism that includes rational players. Smart money can be part of the loop.
 
 ## Cards that depend on it
-Feedback loops. Reflexivity. Limits to arbitrage. Bubbles.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[feedback-loops]], [[market-reflexivity]]; case [[dot-com-bubble-2000]].

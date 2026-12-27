@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 critscan_fix:
   date: 2026-12-14
   found: "A revised version, Federal Reserve Bank of Richmond Working Paper 24-10 (doi 10.21144/wp24-10, September 2024), abstract read at https://api.openalex.org/works/doi:10.21144/wp24-10. Its abstract reframes the result: a small number of large depositors drove the runs, shifting money into the biggest banks or out of banks altogether; run banks show both fundamental and non-fundamental drivers (solvency, liquidity, deposit concentration, coordination on public signals); survivors bridged outflows with Federal Home Loan Bank and discount-window borrowing and later replaced uninsured with insured deposits at higher rates."
@@ -95,6 +95,8 @@ review_2026_12_19b:
   not_opened: "The September 2024 full text, as before."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: the Table 5 figure for 13 March (4.67 points, not significant, p. 25) now stands beside the one for 10 March; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Staff report PDF opened: Table 5, 4.67 with standard error 3.62, not significant; match. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The March 2023 bank runs were wider than the two failures suggest and narrower than stock prices suggest. Large institutional depositors drove them.
@@ -137,7 +139,7 @@ From the June 2026 revision, Section 5 and Tables 6 and 7 (pp. 26-29):
 - Uninsured deposits held in fewer accounts (more concentrated) also predict a run, after controlling for the uninsured share (Section 5.2, p. 30; Table 7 column 3, p < 0.1).
 - Model fit: area under the ROC curve 0.766 to 0.833, adjusted R-squared 0.044 to 0.065 (Table 7, p. 29). The authors call an area of about 0.8 relatively high, against about 0.7 in studies that predict financial crises, and add that much stays unexplained: some weak banks were not run on and some stronger ones were (Section 5.4, p. 33).
 - Retail depositors: the authors find that run days look much like other days in the retail FedACH system and conclude that retail depositors did not contribute in any meaningful way (pp. 2, 11-12). This is a proxy, not a count of retail customers. FedACH is one of two ACH systems and carries about 60% of ACH value (p. 7, footnote 4). The authors also report a moderate dip at the first percentile of net ACH flows in the week of 13 March, which they say could reflect some retail withdrawals started on the run days (p. 12). The May 2024 text added that slower retail runs might have followed at other banks without the deposit guarantee announced on Sunday 12 March (May 2024, p. 1); that sentence was not found in the June 2026 text. The same May 2024 page names the two failed banks, Silicon Valley Bank and Signature, when it compares them with the 22 runs. Signature Bank's outflow is cited from a New York state report as 1,600 withdrawals totalling USD 18.6 billion, which the authors read as large institutional depositors (p. 17).
-- Order of runs across banks (read 2026-12-19). On Thursday 9 March Silicon Valley Bank lost a quarter of its deposits (25%), and Signature lost 20% the day after (p. 1). Five banks were run on Friday 10 March and 19 on Monday 13 March, some on both days (pp. 1, 11). On the Friday the outflows came late: for banks run that day, the afternoon share of payment value sent was 28 percentage points above normal, at about 90% (pp. 24-25, Table 5). The authors read that as a reaction to the closure news. On the Monday there was no such shift, so they find no sign that Monday's withdrawals had been queued before the Sunday guarantee (p. 25).
+- Order of runs across banks (read 2026-12-19). On Thursday 9 March Silicon Valley Bank lost a quarter of its deposits (25%), and Signature lost 20% the day after (p. 1). Five banks were run on Friday 10 March and 19 on Monday 13 March, some on both days (pp. 1, 11). On the Friday the outflows came late: for banks run that day, the afternoon share of payment value sent was 28 percentage points above normal, at about 90% (pp. 24-25, Table 5). The authors read that as a reaction to the closure news. On the Monday there was no such shift: Table 5 gives 4.67 points with a standard error of 3.62, not significant (p. 25, re-opened 2026-12-27). So they find no sign that Monday's withdrawals had been queued before the Sunday guarantee (p. 25).
 - Policy events the paper records (read 2026-12-19):
   - Closure. The FDIC made Silicon Valley Bank's closure public on Friday 10 March shortly before 12 p.m. Eastern (p. 24; p. 1 rounds this to 12 p.m.). Footnote 22 adds that California's Department of Financial Protection and Innovation closed the bank and made the FDIC receiver, and that the news ran at 11:39 a.m. on Bloomberg and at 11:58 a.m. on Dow Jones.
   - Guarantee. On Sunday 12 March at 6:15 p.m. Eastern the Treasury, the Federal Reserve and the FDIC said deposit insurance would cover every depositor at Silicon Valley Bank and Signature (p. 24). Footnote 23 adds that the Federal Reserve announced the Bank Term Funding Program (BTFP) in a statement at the same time.
@@ -173,4 +175,4 @@ From the Staff Report 1104 abstract (May 2024):
 A modern bank run is a small-number coordination event among large, connected depositors watching the same public signals.
 
 ## Cards that depend on it
-- [[silicon-valley-bank-run-2023]] (case autopsy).
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): case [[silicon-valley-bank-run-2023]]; frontier files [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]].

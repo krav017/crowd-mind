@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "paras 3.10 to 3.14 read and added: the refused and then executed shutdown of one phone network at Aldgate, and the fear of panic behind the refusal; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Report PDF opened: printed pp. 44 to 46, paras 3.10 to 3.14. Refusal by the command group, 1 km around Aldgate, noon to 4.45 pm and the lost-call estimate match; the pages report no panic after the closure. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -41,13 +43,14 @@ Numbers were read in the opened volume 1 PDF.
 - Passengers sat in darkness and could not reach drivers; drivers could not reach line control.
 - Survivor testimony from a Piccadilly Line carriage describes about half an hour without official contact. Passengers took charge, tried to calm others and tried to force doors. Two police officers then led them along the track.
 - The attacks directly caught up about 4,000 people; 946 injured people gave police statements. Hundreds left the scenes unrecorded.
+- The phone shutdown (printed pp. 44 to 46, paras 3.10 to 3.14, read 2026-12-27). A system can close a mobile network in one area to all but the emergency services. The command group for the whole response refused a request to use it around Aldgate station. Its reasons were the risk of public panic and doubt that the right staff carried the special phones. The City of London Police then had one network, O2, closed within 1 km of Aldgate from about noon to 4.45 pm, outside that chain of command. O2 put the lost calls by the public at several hundred thousand, perhaps over a million.
 - The foreword says passengers "helped and supported each other".
 
 ## Replication and critique
-The committee states its limits: hindsight, a focus on communications, and that it is no substitute for a statutory public inquiry. Testimony is self-selected and was given months later. The same testimony also records fear of fire in the carriage, and the report's own text says people were panicking about a possible fire (paragraph 4.7), so it does not show an absence of distress. Skeptic addition: contact was not absent everywhere. In the first Piccadilly Line carriage a survivor says the driver told passengers to walk down the track; the half hour without contact applies to passengers outside that carriage. Its picture of mutual help matches [[drury-2009-london-bombings]], which drew on different survivor accounts.
+The committee states its limits: hindsight, a focus on communications, and that it is no substitute for a statutory public inquiry. Testimony is self-selected and was given months later. The same testimony also records fear of fire in the carriage, and the report's own text says people were panicking about a possible fire (paragraph 4.7), so it does not show an absence of distress. Skeptic addition: contact was not absent everywhere. In the first Piccadilly Line carriage a survivor says the driver told passengers to walk down the track; the half hour without contact applies to passengers outside that carriage. Its picture of mutual help matches [[drury-2009-london-bombings]], which drew on different survivor accounts. The panic feared at command level (para 3.11) is an expectation held by officials. The paragraphs read report lost calls, and no panic, once the network was closed.
 
 ## What it changes in the map
 It is the official record that the first responders in the tunnels were passengers, and that the main failure was information, not crowd disorder.
 
 ## Cards that depend on it
-Collective resilience in emergencies. The panic myth. The London bombings case autopsy.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[collective-resilience]]; cases [[london-bombings-2005]]; frontier files [[frontier-crowd-safety-and-dynamics]].

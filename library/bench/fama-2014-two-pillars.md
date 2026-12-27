@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,8 @@ review:
     - "index values 1518, 3191, 1739, about 15% and 6.7% confirmed in the Nobel Foundation PDF"
     - "evidence_type changed from theory to review: the text is a lecture that reviews earlier work, not a model"
     - "critique corrected: Fama also reports the price-only index (648 against 618)"
+librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: house price index values added from p. 377 of the Nobel Foundation copy, with a remark that his 6.7% does not match the printed values, which give 6.2%; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Nobel lecture PDF opened, p. 377: 142.99, 206.52, 134.07, 165.91, 6.7% and 16%. The note is right that 134.07 against 142.99 is 6.2%. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Fama's Nobel lecture reviews market efficiency and asset pricing models. Its section on bubbles argues that the word has no reliable content: nobody has shown that large price declines can be predicted.
@@ -39,7 +41,7 @@ A lecture, not a new study. The bubble section uses earlier return-predictabilit
 - The five largest declines on the chart all follow strong rises and all sit near recessions. Fama reads prices as forecasting real activity.
 - Judging bubble forecasts by those who turned out right is selection after the fact.
 - Shiller's December 1996 warning: the market index stood at 1518, peaked at 3191 in September 2000, and at its March 2003 low was 1739, about 15% above the warning level.
-- A July 2003 housing warning: the later low in March 2012 was 6.7% below the starting index.
+- A housing warning, checked on the S&P/Case-Shiller 20-city index (p. 377; PDF p. 13, re-opened 2026-12-27). Fama takes Case and Shiller's 2003 paper as the first call and picks July 2003 as its date. The index stood at 142.99 then, peaked at 206.52 in July 2006, bottomed at 134.07 in March 2012 (6.7% below the start in his text; the two printed values give 6.2%), and was back at 165.91 in October 2013, 16% above it.
 
 ## Replication and critique
 - No retraction (OpenAlex record).
@@ -51,4 +53,4 @@ A lecture, not a new study. The bubble section uses earlier return-predictabilit
 It is the strongest opposing source for the claim that bubbles can be identified in advance. It sets the standard: a rule that works out of sample, across all forecasters, with dates.
 
 ## Cards that depend on it
-Bubble identification; efficient markets; hindsight and selection in bubble calls; joint hypothesis problem.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[collective-euphoria]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]], [[noise-traders]]; claim [[bubbles-are-identifiable-in-advance]]; cases [[dot-com-bubble-2000]], [[us-housing-bubble-2008]], [[wall-street-crash-1929]].

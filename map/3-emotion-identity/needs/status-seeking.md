@@ -11,7 +11,8 @@ author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-27
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 against the notes: atkisson-2012 (prestige used as much as success, although the less useful cue; same research group), brand-2020, brand-2021 with the 2021 null it records, bol-2018 (more than twice the funding over eight years, near one cutoff), van-de-rijt-2014, van-de-rijt-2019 (one group, as the card says), durkee-2020, anderson-2015, von-rueden-2016. Replication and critique sections, carryback at score 3 and the ledger claim conformist-and-prestige-biased-learning (contested today) read. wording_check --offline --cross: 0 prose hits.", verdict: pass}
-carryback_p8: {date: 2026-12-26, added: [brand-2021-domain-specific-prestige, chellappoo-2020-rethinking-prestige, van-de-rijt-2019-self-correcting], thin_lines_changed: 0, r2_sign34: {date: 2026-12-27, added: [atkisson-2012-prestige-arrowheads, bol-2018-matthew-effect-funding, van-de-rijt-2014-success-breeds-success], thin_lines_changed: 0, changed: "the fallback reading of prestige cues is no longer stated as settled"}}
+carryback_p8: {date: 2026-12-26, added: [brand-2021-domain-specific-prestige, chellappoo-2020-rethinking-prestige, van-de-rijt-2019-self-correcting], thin_lines_changed: 0, r2_sign34: {date: 2026-12-27, added: [atkisson-2012-prestige-arrowheads, bol-2018-matthew-effect-funding, van-de-rijt-2014-success-breeds-success], thin_lines_changed: 0, changed: "the fallback reading of prestige cues is no longer stated as settled"}, r7_twins: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "Real example: order of commitment and price corrected from the lucchini-2022 note; grade untouched"}}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Real example against the lucchini-2022 note and PMC8984357: same-day jump, second surge led, core position; no status motive measured. Units 10 to 9 through the brand-2020 link; contested stands. Sources, links and grade labels by script; wording_check offline: 0 prose hits", verdict: pass}
 glossary:
   status: Respect, admiration and deference that others give freely.
   prestige: Status granted for skill or value that others want access to.
@@ -62,7 +63,7 @@ Grade: contested. The motive has a review and an independent meta-analysis behin
 - Cumulative advantage. Early luck is amplified by attention, with no status motive needed. See [[cumulative-advantage]].
 
 ## Real example
-The GameStop squeeze, January 2021. On Reddit, commitment in posts rose before the first price surge, and the early committed users sat at the centre of the conversation network. The community's shared identity grew as the action went on. [[lucchini-2022-reddit-committed-minorities]] The study did not measure a status motive. Reading the central position of committed posters as rank earned by visible commitment is this card's interpretation.
+The GameStop squeeze, January 2021. On Reddit, posts that showed a stake rose tenfold on the very day the price first jumped, not before it, and clearly led only the second surge. The early committed users sat at the centre of the conversation network. The community's shared identity grew as the action went on. [[lucchini-2022-reddit-committed-minorities]] The study did not measure a status motive. Reading the central position of committed posters as rank earned by visible commitment is this card's interpretation.
 
 ## How to use it
 - Marketing: give real contributors visible, earned recognition, such as verified reviewer or founding member marks. Recognition must follow real contribution. Invented badges or fake endorsers are fabricated proof and out of scope.

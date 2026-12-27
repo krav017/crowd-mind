@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "the sentence on morgan-2012 now says one shared name, stated and not linked; author lists opened at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Author lists of muthukrishna-2016 and morgan-2012 opened at OpenAlex: one shared name, neither first nor senior on both, no shared data on the records; stated and not linked is right. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,10 +41,10 @@ Laboratory experiments that varied four things: the number of options, how much 
 - The authors call the conformist bias ubiquitous.
 
 ## Replication and critique
-No retraction (OpenAlex). The third author is a leading proponent of the theory, so this is not independent of [[henrich-2016-secret-of-our-success]]. [[efferson-2008-conformists-mavericks]] found many non-conformists. [[acerbi-2016-conformity-signatures]] shows that population-level curves can mimic conformity. [[eriksson-2007-conformist-critique]] disputes the theoretical case. No outside replication was found. Added by the skeptic: the second author is the first author of [[morgan-2012-social-learning]], so the two experiments are not independent of each other either.
+No retraction (OpenAlex). The third author is a leading proponent of the theory, so this is not independent of [[henrich-2016-secret-of-our-success]]. [[efferson-2008-conformists-mavericks]] found many non-conformists. [[acerbi-2016-conformity-signatures]] shows that population-level curves can mimic conformity. [[eriksson-2007-conformist-critique]] disputes the theoretical case. No outside replication was found. The second author, Morgan, is first author of [[morgan-2012-social-learning]] (author lists opened at OpenAlex, 2026-12-27). That is one shared name on a separate paper, and the records opened show no shared data. So the tie is stated here and not linked, and the two notes count as two sources.
 
 ## What it changes in the map
 It is the strongest supporting experiment for conformist transmission, and it specifies when the bias should be strong: many options, high stakes.
 
 ## Cards that depend on it
-Conformist transmission. Social learning strategies, see [[morgan-2012-social-learning]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[conformist-transmission]], [[tarde-imitation]], [[voter-model]]; claims [[conformist-and-prestige-biased-learning]].

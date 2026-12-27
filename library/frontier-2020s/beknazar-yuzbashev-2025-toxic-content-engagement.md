@@ -17,7 +17,7 @@ independence_group: beknazar-stalinski-toxicity-extension
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,6 +29,8 @@ review:
     - "Close wording: no 7-word run shared with the full text."
   fixes:
     - "Wrong label on a number: 0.054 s.d. is the authors' preferred index, which adds outcomes they did not preregister (section 3.1.5). The preregistered original index fell by 0.032 s.d., significant at 5% (Table 6). The note called 0.054 preregistered; corrected and the preregistered figure added."
+librarian_twin_r7: {date: 2026-12-27, changed: "deps line lists the citing files; Key findings says that the note holds no YouTube result for users' own posts; the Warwick copy did not answer today"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "The new line is true of the note: it gives figures for users own posts on Facebook and Twitter and none on YouTube. The Warwick copy was not re-opened. Dependents list equals a fresh grep. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Hiding toxic posts and comments from users for six weeks made them engage less with social media and post less toxic content themselves. Platforms that curb toxicity may give up some engagement.
@@ -44,7 +46,7 @@ From the abstract and the Introduction of the Warwick version.
 - The authors' preferred engagement index fell by 0.054 s.d. across the three platforms, most on Facebook. This index adds outcomes not in the preregistration, such as ads and post clicks; the narrower preregistered index fell by 0.032 s.d. (p < 0.05) (Introduction; section 3.1.5; section 3.2.6, Table 6). Facebook time fell 1.3 minutes a day, 9.2% of the mean (Introduction).
 - Ad impressions fell by 2.3 a day on Facebook (27%) and 0.5 a day on Twitter (6%) (Introduction).
 - Users spent 1.8 more minutes a day (22%) on 38 untreated related sites, mainly other social media such as Reddit (Introduction).
-- The toxicity of users' own posts and comments fell by 30% on Facebook and 25% on Twitter, although none of their own content was hidden (Introduction).
+- The toxicity of users' own posts and comments fell by 30% on Facebook and 25% on Twitter, although none of their own content was hidden (Introduction). This note holds no YouTube result for that outcome; the Warwick copy could not be reached on 2026-12-27 to check section 3.2.7.
 - Attrition after baseline was 10.6%, not different by arm (Introduction).
 - The survey experiment suggests toxic posts spark curiosity, and that what raises engagement need not raise welfare (abstract).
 
@@ -59,4 +61,4 @@ Independence: Beknazar-Yuzbashev and Stalinski also lead [[beknazar-yuzbashev-20
 It is causal evidence that toxic content raises engagement, measured by cutting exposure in real feeds. That supports the premise that engagement-optimized ranking has a reason to keep toxic posts. It also shows behavioural contagion of toxicity. It does not test effects on out-party feeling, so it bears on why ranking might favour hostile content, not on whether that content polarizes.
 
 ## Cards that depend on it
-[[engagement-ranking]], [[moral-outrage]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[digital-emotion-contagion]], [[engagement-ranking]]; claims [[emotional-contagion-through-feeds]], [[outrage-is-socially-reinforced-online]]; case [[facebook-emotional-contagion-2014]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-hostility-edge-from-ranking]], [[hypothesis-network-level-feed-effects]], [[hypothesis-superspreader-supply-substitution]], [[review]].

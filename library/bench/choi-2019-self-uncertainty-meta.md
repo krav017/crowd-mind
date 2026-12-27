@@ -17,7 +17,9 @@ independence_group: hogg-uncertainty-identity
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "the shared last author with barreto-2017 is stated and not linked, since the question differs; author lists opened at OpenAlex; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Author lists of choi-2019 and barreto-2017 opened at OpenAlex: one shared name, Hogg, on another question; stated and not linked is right. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The core prediction of uncertainty-identity theory holds on average: people who feel unsure about themselves identify more with their group. The link is small and depends on how uncertainty is made real in the study.
@@ -33,10 +35,10 @@ A meta-analysis of 35 studies from 30 papers, with 4,657 participants. Studies e
 - The signs in the abstract are not consistent with each other. The full text was not opened, so the direction of the two negative values is not verified here.
 
 ## Replication and critique
-No retraction (OpenAlex). The second author created the theory in [[hogg-2007-uncertainty-identity]], and much of the pooled work comes from his lab, so this is not an independent check. The abstract does not mention a test for publication bias. With 35 studies and effects this small, selective publication could account for a large share. No preregistered multi-site replication was found. [[holbrook-2011-unconscious-vigilance]] argues that such defensive effects follow any subtle alarm cue, which would make uncertainty less special.
+No retraction (OpenAlex). The second author created the theory in [[hogg-2007-uncertainty-identity]], and much of the pooled work comes from his lab, so this is not an independent check; the two notes carry one group label. Hogg is also last author of [[barreto-2017-prototypical-leaders]], a meta-analysis of a different question (how typical leaders are rated). That tie is stated here and not linked. The abstract does not mention a test for publication bias. With 35 studies and effects this small, selective publication could account for a large share. No preregistered multi-site replication was found. [[holbrook-2011-unconscious-vigilance]] argues that such defensive effects follow any subtle alarm cue, which would make uncertainty less special.
 
 ## What it changes in the map
 It sizes the effect for the uncertainty-identity card: real on average, small, and short of dramatic claims about extremism. It keeps the card at contested until an outside lab confirms it.
 
 ## Cards that depend on it
-Need for certainty: uncertainty-identity.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[uncertainty-identity]].

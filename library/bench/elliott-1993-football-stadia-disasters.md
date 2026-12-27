@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "Thesis now speaks of disasters that involved British fans, as the abstract does, and the Method says that Heysel is in Brussels; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract re-opened at OpenAlex: disasters that involved British fans; the new wording follows it. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,10 +27,10 @@ review:
     - "OpenAlex and Crossref records re-fetched: metadata, the four cases, 'about 250' deaths and the Mexico City and Bastia mentions match the abstract. No change needed."
 ---
 ## Thesis
-British stadium disasters were not isolated accidents. They were symptoms of one long management crisis in the football industry: stadiums and crowds were run badly for decades.
+Stadium disasters that involved British fans were not isolated accidents. They were symptoms of one long management crisis in the football industry: stadiums and crowds were run badly for decades.
 
 ## Method
-A comparative case review from crisis-management research. It covers four disasters involving British fans since 1971: Ibrox 1971, Bradford 1985, Heysel 1985 and Hillsborough 1989. The abstract was read on OpenAlex; the full text was not, so the authors' case-by-case evidence is not summarised here.
+A comparative case review from crisis-management research. It covers four disasters involving British fans since 1971: Ibrox 1971, Bradford 1985, Heysel 1985 and Hillsborough 1989. Three happened in Britain; Heysel is in Brussels. The abstract was read on OpenAlex (again on 2026-12-27); the full text was not, so the authors' case-by-case evidence is not summarised here.
 
 ## Key findings
 From the abstract:
@@ -44,4 +46,4 @@ OpenAlex flags no retraction. This is an interpretive review of four cases chose
 It places Hillsborough in a series. An analyst should ask what earlier near-misses and disasters the organisers had already seen, not treat the day as a surprise.
 
 ## Cards that depend on it
-Crowd crushes from density. Failure to learn from near-misses. Blame narratives after disasters.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[crowd-crushes-come-from-density-not-panic]]; cases [[hillsborough-1989]].

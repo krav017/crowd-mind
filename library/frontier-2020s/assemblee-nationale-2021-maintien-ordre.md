@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "researchers' hearing of 14 October 2020 (annex) read and added, each remark under its speaker, marked as testimony; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Report page opened and the hearing of 14 October 2020 read in French, each remark under its speaker: Codaccioni, Blanchard, Moreau de Bellaing, Jobard and Mouhanna match; all five took the oath. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,7 +35,7 @@ review:
 French public-order policing was strained by new forms of protest, above all the weekly Gilets jaunes marches of 2018-2019. The commission reviews doctrine, ethics and practice and proposes reforms. Jean-Michel Fauvergue chaired it; Jérôme Lambert was rapporteur.
 
 ## Method
-A parliamentary commission of inquiry of the National Assembly. It heard ministers, police and gendarmerie chiefs, the inspectorates, unions, magistrates, journalists, traders and rights bodies, and collected their statistics. The report was tabled on 20 January 2021. It is a political document with separate contributions from members, not a study.
+A parliamentary commission of inquiry of the National Assembly. It heard ministers, police and gendarmerie chiefs, the inspectorates, unions, magistrates, journalists, traders and rights bodies, and collected their statistics. The report was tabled on 20 January 2021. It is a political document with separate contributions from members, not a study. The annex prints the hearings; the one of 14 October 2020, a round table of five researchers under oath, was read on 2026-12-27.
 
 ## Key findings
 All read in the HTML text of the report.
@@ -44,12 +46,13 @@ All read in the HTML text of the report.
 - The report cites Amnesty International France for 11,203 people held in custody between 17 November 2018 and 12 July 2019.
 - It states that no precise statistics exist on injured demonstrators.
 - On the police side, a witness told the commission that 2,000 police and gendarmes were injured during the Gilets jaunes period. This is hearing testimony, not a figure the commission audited.
+- The researchers' hearing, 14 October 2020 (annex). Vanessa Codaccioni said that encircling crowds has become routine and hardens discontent, and that fear of injury keeps many people away. Emmanuel Blanchard said that specialist units were cut, that protests are harder to foresee and that joint planning with union stewards has broken down; he doubted that violence has grown over the long run. Cédric Moreau de Bellaing pointed to arrest targets, non-specialist units and first-time protesters who could not read police tactics. Fabien Jobard said that French policing has moved toward arrests while other European forces moved toward calming crowds, and that answering every offence at once makes escalation certain. Christian Mouhanna saw a hardening, perhaps among protesters and more clearly among the police, and a mostly well-meaning majority treated like the violent few.
 
 ## Replication and critique
-Figures come from the agencies under review, and the custody figure is second-hand. The chair's foreword refuses the term police violence as a systemic label while asking that unlawful force be investigated. [[baisnee-2021-violence-gilets-jaunes-framing]] argues that official sources shaped the public account.
+Figures come from the agencies under review, and the custody figure is second-hand. The chair's foreword refuses the term police violence as a systemic label while asking that unlawful force be investigated. The researchers' statements are expert opinion given to politicians. Several draw on their own fieldwork, but the hearing does not set out data or methods, so it cannot carry a claim on its own. [[baisnee-2021-violence-gilets-jaunes-framing]] argues that official sources shaped the public account.
 
 ## What it changes in the map
 It is the official record of scale and of the policing response, and it confirms the leaderless form from the state's side.
 
 ## Cards that depend on it
-Police-crowd interaction. Leaderless movements and negotiation failure. Escalation of force.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cases [[gilets-jaunes-2018]].

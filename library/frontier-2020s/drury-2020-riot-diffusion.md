@@ -17,7 +17,9 @@ independence_group: social-identity-crowd-network
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "the three other papers led by Drury are named and the joint count is stated; the link is set on drury-2018; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Author lists of the four Drury papers and the abstract (68 interviews, three places) opened at OpenAlex; joint count right. Fixed in place: one card added to the dependents list. wording_check offline: 0 prose hits", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -53,10 +55,10 @@ Comparison of three riot locations in the England disorders of August 2011. The 
 - The authors claim the model accounts for where diffusion stopped and in what order places rioted.
 
 ## Replication and critique
-No retraction on the OpenAlex record. The data are retrospective interviews from one riot wave, analysed by the authors of the model, so the fit is post hoc. The two routes borrow the cognitive and strategic split from [[reicher-1995-side-model]]. The study follows [[stott-2018-normative-dimensions-riot]] on the same events. Rival accounts of spread, such as simple contagion or threshold models, are not ruled out by interview data; see [[granovetter-1978-threshold]]. It partly answers the complaint in [[newburn-2021-urban-riot]] that spread is neglected.
+No retraction on the OpenAlex record. The data are retrospective interviews from one riot wave, analysed by the authors of the model, so the fit is post hoc. The two routes borrow the cognitive and strategic split from [[reicher-1995-side-model]]. The study follows [[stott-2018-normative-dimensions-riot]] on the same events. Drury also led [[drury-2000-new-social-identities]] and wrote [[drury-2018-emergency-identity]] and [[drury-2026-psychology-crowd-behavior]] alone, so all of these count as one source. Rival accounts of spread, such as simple contagion or threshold models, are not ruled out by interview data; see [[granovetter-1978-threshold]]. It partly answers the complaint in [[newburn-2021-urban-riot]] that spread is neglected.
 
 ## What it changes in the map
 It extends the identity model from one crowd to a chain of crowds. Hold it as a hypothesis with case support until it is tested on another riot wave.
 
 ## Cards that depend on it
-Elaborated social identity model. Social identity model of crowd behaviour. Riot diffusion.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[elaborated-social-identity-model]], [[riot-escalation]], [[social-identity-model-of-crowds]]; claims [[crowds-follow-shared-identity-and-norms]]; cases [[london-riots-2011]]; frontier files [[frontier-movements-and-mobilization]], [[hypothesis-protest-news-not-calls]].

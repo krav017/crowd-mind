@@ -17,7 +17,7 @@ independence_group: tetlock-forecasting
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -58,18 +58,27 @@ recheck_r7:
   - 'Copied-run check, body against the Mellers abstract and the Katsagounos full text: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+librarian_twin_r7: {date: 2026-12-27, changed: "Method: the statement on random assignment now rests on a companion report by the same team (Ungar and colleagues 2012, AAAI FS-12-06, pp. 37-42, opened), recorded as an outside find with what it says on forecasters who saw the spread of others' forecasts; the paper's full text was not opened (bot check); deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Companion report (Ungar and colleagues 2012) opened, pp. 37 to 42, and Figure 3 viewed: over 2,000 people, assignment by chance, three trainings times four ways of working, spread of forecasts about as good as the market, no figure printed for it, and the disagreement on teams against markets all match. Fixed in place: three files added to the dependents list. wording_check offline: 0 prose hits", verdict: minor}
 ---
 ## Thesis
 Forecast accuracy on world events can be raised by three behavioural steps: train people in probability, put them in teams, and group the best performers together.
 
 ## Method
-Field experiment inside a 2-year geopolitical forecasting tournament in which five university groups competed. This group tested training and teaming conditions as experimental manipulations and, in year 2, moved the year-1 top 2% into elite teams. Accuracy was scored on calibration and resolution. Record and abstract opened on OpenAlex. The number of forecasters and the assignment procedure are not in the abstract. Whether assignment was random was not verified on an opened page.
+Field experiment inside a 2-year geopolitical forecasting tournament in which five university groups competed. This group tested training and teaming conditions as experimental manipulations and, in year 2, moved the year-1 top 2% into elite teams. Accuracy was scored on calibration and resolution. Record and abstract opened on OpenAlex. The abstract gives neither the number of forecasters nor the way they were assigned. The paper's full text was not opened for this note: on 2026-12-27 the open eScholarship copy answered with a bot check and sent no file. A conference report by the same team states that assignment was random; see the last part of Key findings.
 
 ## Key findings
 - Probability training, team collaboration and tracking each improved calibration and resolution.
 - Training taught reference classes and averaging of estimates.
 - Combined with statistical aggregation, these methods gave the best forecasts in both years.
 - No effect sizes appear in the abstract.
+
+From a companion report, not from this paper. Ungar, Mellers, Satopää, Baron, Tetlock, Ramos and Swift 2012, on the first year of the Good Judgment Project, AAAI Technical Report FS-12-06, pp. 37-42 (https://cdn.aaai.org/ocs/5570/5570-23868-1-PB.pdf, opened 2026-12-27). It is an outside find with no note here. It comes from the same team, so it is not an independent source and supports no grade.
+- More than 2,000 people were recruited, and chance decided the condition of each (p. 38). There were 12 conditions: three kinds of training (none, probability, scenario) times four ways of working.
+- The four ways of working (p. 38): alone and blind to others; alone but shown the spread of forecasts in the group, with no contact; a prediction market; a team of 15 to 20 that explained its forecasts to each other.
+- Seeing the spread of others' forecasts helped accuracy, by about as much as the market did (p. 39). The authors note that anchoring theory would predict the opposite. The page prints no figure and no test for this comparison.
+- Both kinds of training improved accuracy, and teams did best of all (p. 39).
+- Pooled forecasts: markets and teams each beat the pooled forecasts of people working alone (p. 42). Pushing the pooled average away from 0.5 gave the lowest error; weighting people by test scores added least (pp. 39, 42). The report disagrees with itself on teams against markets: the conclusion puts teams first (p. 42), while the caption of Figure 1 puts plain team averages behind the market until they are weighted and transformed (p. 40).
 
 ## Replication and critique
 No retraction (OpenAlex). The main critique is [[hauenstein-2024-teams-training]], a reanalysis of the same data. With an item response model and controls for extraneous variables, the training and teaming effects shrank, vanished or reversed. The training effect was re-estimated over four years by the same lab in [[chang-2016-forecasting-training]]. An outside team, working with a small pool over 9 months, backs only the identification side: consistently accurate forecasters could be found ([[katsagounos-2021-superforecasting-reality-check]]). It does not back the training effect at the level of top forecasters. Its extra-training arm yielded the same count of superforecasters (one per arm), and its larger counts in the top 10% and 25% bands were not statistically significant on any of four scoring metrics (section 4.3, Fig. 3). Only tests on the whole score distribution favoured the trained arm (section 4.3, Fig. 5), and section 5 calls the training analysis inconclusive.
@@ -78,4 +87,4 @@ No retraction (OpenAlex). The main critique is [[hauenstein-2024-teams-training]
 It is the primary experimental source for the claim that forecasting is trainable. After the 2024 reanalysis, the trainable part must be held more loosely than the stable-skill part.
 
 ## Cards that depend on it
-Forecasting skill and calibration, see [[tetlock-2015-superforecasting]]. Team aggregation, see also [[surowiecki-2004-wisdom-of-crowds]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[forecasting-and-calibration]], [[wisdom-of-crowds]]; claims [[crowd-wisdom-needs-independence]], [[exchange-after-first-estimates-helps]], [[forecasting-skill-is-real-and-trainable]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[hypothesis-blind-first-forecast-gain]]; other file `methods/forecasting.md`.

@@ -17,10 +17,12 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
+librarian_twin_r7: {date: 2026-12-27, changed: "Replication: the original authors' reply read (PMC9351449) and summarised; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Reply of the meta-analysis authors opened (PMC9351449); the new sentences match. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Nudges may work under some conditions, but effects vary widely and the literature barely identifies those conditions. An average effect is the wrong thing to report.
@@ -36,10 +38,10 @@ A published letter responding to [[mertens-2021-effectiveness-of-nudging]]. The 
 - The authors name defaults as an exception where larger effects are plausible.
 
 ## Replication and critique
-No retraction listed. The original authors replied (doi 10.1073/pnas.2202928119, Crossref record opened; text not read). The companion letter [[maier-2022-nudging-publication-bias]] reaches a similar result with Bayesian model averaging. Both rely on bias-correction models, which rest on assumptions and behave poorly under high heterogeneity; the letter itself says some of the spread may come from variation in publication bias. Field data that need no such correction point the same way: [[dellavigna-2022-rcts-to-scale]]. Support for the defaults exception: [[jachimowicz-2019-default-effects-meta-analysis]].
+No retraction listed. The original authors replied to this and two other letters (doi 10.1073/pnas.2202928119; full text read through NCBI, PMC9351449, 2026-12-27). They agree on publication bias and agree with this letter that the spread of effects has to be understood. They say their dataset held too little information to test many of the likely moderators. They do not dispute the figures here. The companion letter [[maier-2022-nudging-publication-bias]] reaches a similar result with Bayesian model averaging. Both rely on bias-correction models, which rest on assumptions and behave poorly under high heterogeneity; the letter itself says some of the spread may come from variation in publication bias. Field data that need no such correction point the same way: [[dellavigna-2022-rcts-to-scale]]. Support for the defaults exception: [[jachimowicz-2019-default-effects-meta-analysis]].
 
 ## What it changes in the map
 It reframes the claim. The word to drop is reliably: some nudges in some settings work well, and the average tells a practitioner little about the next one.
 
 ## Cards that depend on it
-Nudges and choice architecture; heterogeneity of treatment effects; publication bias; defaults.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[cialdini-principles]], [[descriptive-and-injunctive-norms]], [[social-proof]]; claims [[nudges-reliably-change-behaviour]], [[social-proof-messaging-effects]]; other file `methods/evidence-literacy.md`.

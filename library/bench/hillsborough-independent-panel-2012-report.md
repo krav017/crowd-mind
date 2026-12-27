@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "printed pp. 14, 38, 42, 43, 57, 95 to 99, 326 and 327 read and added: causes of death, the crush, the control room, Taylor, the defence view, cuts to officers' statements; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Panel PDF opened: printed pp. 14, 38, 42, 43, 57, 95 to 97, 99, 326 and 327 read, and a word search for panic and density over the whole report. All figures and paragraphs match. Fixed in place: the last sentence on the edited statements; para 2.11.86 prints an example with the word chaos about thousands of people leaving the ground, so the absence now covers the word panic only. wording_check offline: 0 prose hits", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -29,7 +31,7 @@ review:
 The 1989 crush at Hillsborough stadium was foreseeable. It followed from known defects in the ground and failures of crowd management, not from drunken, late or violent fans.
 
 ## Method
-An official panel reviewed documents disclosed by public bodies and others about the disaster and its aftermath. Published 12 September 2012, 389 pages, ISBN 9780102980356. The record was confirmed on GOV.UK. The first 30 pages of the PDF, which hold the summary, were read. The rest was not.
+An official panel reviewed documents disclosed by public bodies and others about the disaster and its aftermath. Published 12 September 2012, 389 pages, ISBN 9780102980356. The record was confirmed on GOV.UK. The first 30 pages of the PDF, which hold the summary, were read on 2026-12-13. On 2026-12-27 printed pp. 14, 38, 42, 43, 57, 95 to 99, 326 and 327 were read. The other pages were not. Page numbers below are the printed ones; paragraph numbers follow the report.
 
 ## Key findings
 - 96 people died from the crush, as stated in the report.
@@ -37,12 +39,19 @@ An official panel reviewed documents disclosed by public bodies and others about
 - The panel lists failures at every level: approach to the turnstiles, too few turnstiles, no control of numbers per pen, crush barriers, the tunnel, the perimeter fence.
 - Crushing at earlier semi-finals had shown the risk.
 - The panel found no evidence that alcohol played any part, nor evidence of exceptional drunkenness, ticketlessness or violence.
+- Cause of death (p. 14, paras 61 to 63). Most deaths were recorded as traumatic or crush asphyxia. The panel doubts that all followed one quick course. In 28 people the blood flow had not been blocked in that way, and in 31 the heart and lungs went on working after the crush, in 16 of them for a long time. The two groups overlap.
+- The crush (p. 38, paras 1.82 to 1.89). More than 2,000 people went down the tunnel into pens that were already full, and the pens soon held twice their capacity. Fans called to police to open the gates to the pitch. The commander took the climbing for a pitch invasion, and that message went out to his officers. Survivors recalled people gasping in panic, unable to move.
+- The control room (pp. 95 to 97). After 2:35 p.m. it was chaotic, and extra officers were sent out in the belief that they faced disorder (para 2.2.62). The commander's deputy said that moving fans between pens, or closing the tunnel, never entered his mind (para 2.2.72). By 2:45 p.m. the tunnel was three-quarters full (para 2.2.77).
+- The first false story began that same afternoon in the control room, where football officials were told that fans had forced a gate (p. 99, para 2.2.91).
+- The Taylor inquiry (pp. 42 to 43). Its interim report of 1 August 1989 made 43 recommendations. It put the disaster down to the failure to close off the central pens once Gate C was open, and named failed police control as the main reason. Some fans had been drinking, but neither drink nor hooliganism was a cause. Fear of hooliganism had bent the police plan. The commander's account of a forced gate was untrue. No witness backed the press stories of theft and abuse of the dead.
+- The defence view (p. 57, paras 1.268 to 1.269). At the trial of two officers in 2000, counsel called the surge in the tunnel unique and impossible to foresee, and blamed a few over-eager fans.
+- Edited statements (pp. 326 to 327, paras 2.11.83 to 2.11.90). Words such as panic, chaos, confusion and fear were changed or cut in the statements of 23 officers; nine lost the word panic. Many of those lines were about senior officers or voices on the radio. None of the printed examples with the word panic is about the fans; one with the word chaos is about thousands of people pouring out of the ground (p. 327, para 2.11.86).
 
 ## Replication and critique
-This report is itself the correction of an earlier official and press account that blamed supporters. It is an archival review, not a scientific study, and covers one event. Later inquest proceedings were not checked for this note. [[de-almeida-2019-human-stampedes]] counts Hillsborough among the most studied cases.
+This report is itself the correction of an earlier official and press account that blamed supporters. It is an archival review, not a scientific study, and covers one event. Later inquest proceedings were not checked for this note. Two points bear on the panic question. Survivors did use the word panic for faces in the pen, but those people were trapped and could not flee. The officers' word panic, later cut, often concerned the police themselves. [[de-almeida-2019-human-stampedes]] counts Hillsborough among the most studied cases.
 
 ## What it changes in the map
 The clearest documented case of a crush first blamed on crowd behaviour and later traced to design and management. Use it as archival evidence against the popular account.
 
 ## Cards that depend on it
-Crowd crushes from density. Blame narratives after disasters. Panic myth.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[crowd-crush]], [[crowd-safety-engineering]], [[sport-crowds]]; claims [[crowd-crushes-come-from-density-not-panic]]; cases [[hillsborough-1989]]; frontier files [[frontier-crowd-safety-and-dynamics]]; other files [[assess-a-claim-of-mass-panic]], [[fieldwork]].

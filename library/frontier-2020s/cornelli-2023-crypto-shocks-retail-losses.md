@@ -17,7 +17,7 @@ unverified_reason:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -54,6 +54,8 @@ review_r6sign:
     - "Key findings: app users jumped after each shock, authors' portfolio reading (p. 3, Graph 1.B); whales cut bitcoin holdings, medium and more so small added, authors infer sales to smaller holders before the steep falls (p. 3, Graph 1.C); two-month lag (p. 3); almost three quarters above $20,000, median loss $431 of $900, over four fifths with a loss, majority in nearly all economies (p. 4); weak link with equity and FCI (p. 4). All match. The asset in the selling result is bitcoin, as the note says."
     - "Own words: no 7-word run shared with the PDF or the bulletin page (script); longest 6 tokens are a source name list and a date range. No quote. evidence_type report, access open, independence_group bis-crypto-app-data: right."
   fixes: []
+librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: price range, daily users and the numbers of new users in late 2017 and early 2021 added from p. 2 of the bulletin; deps line regenerated"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "BIS Bulletin 69 PDF opened, p. 2; the new sentences match. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 In the days after each of the two big crypto shocks of 2022, the largest bitcoin wallets shrank while small ones grew, and retail trading apps got busier. Over the longer run most retail app users probably lost money on bitcoin, yet the damage stayed inside the crypto sector.
@@ -72,6 +74,7 @@ A central-bank research bulletin, BIS Bulletin No 69, dated 20 February 2023; th
 - Trading: daily active users of the three exchange apps jumped after news of each shock broke (p. 3; Graph 1.B). The authors read this as users moving out of the tokens under stress into other crypto assets; that reading is theirs, not a measured flow.
 - Selling: in the days after both shocks, bitcoin held in wallets above 1,000 bitcoin fell, while bitcoin held in medium wallets, and still more in small wallets, rose (p. 3; Graph 1.C). The authors infer that larger holders sold to smaller ones ahead of the steepest price falls.
 - The asset in that result is bitcoin, not the Terra tokens or the FTX token that were under stress.
+- Background sizes, cited by the bulletin from Auer and colleagues 2022 and not measured in it (p. 2): bitcoin rose from about $250 in August 2015 to a peak of about $69,000 in November 2021, while the monthly average of daily users grew from about 100,000 to over 30 million. Close to 100 million people joined in the run-up of late 2017 and about 500 million in the one of early 2021.
 - Entry follows price: rises in user numbers lagged rises in the bitcoin price by about two months on average (p. 3; Graph 2.A).
 - Losses: almost three quarters of users downloaded an app when bitcoin was above $20,000. In the monthly-purchase simulation the median investor was down $431 of $900 invested by December 2022, and more than 80% of users ended with a loss (p. 4; Graph 2.B). In nearly all economies a majority of users probably lost money.
 - Spillover: across countries, crypto app use showed at most a weak link with equity or financial-conditions changes after either shock (p. 4; Graph 3, p. 5).
@@ -91,5 +94,4 @@ From the Working Paper 1049 page (opened in an earlier check):
 It shows who held more and who held less bitcoin around each fall: the largest wallets shrank and small ones grew, which fits the first-mover pattern in [[liu-2026-terra-luna-run]]. It is weaker evidence on that pattern than Liu, because the asset is not the one under stress and wallet size is not investor type. It also supports price-chasing entry as the adoption mechanism.
 
 ## Cards that depend on it
-Cited, as of 2026-12-27, by: cards [[crypto-cycles]], [[trading-apps]]; cases [[bitcoin-bubble-2017]], [[crypto-cycle-2021]]; frontier [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]].
-Earlier plan: Candidate use: the 2020-2022 crypto case, and cards on feedback trading.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[crypto-cycles]], [[trading-apps]]; cases [[bitcoin-bubble-2017]], [[crypto-cycle-2021]]; frontier files [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]].

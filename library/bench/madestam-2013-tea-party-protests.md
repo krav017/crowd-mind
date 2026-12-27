@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "Mellon 2024 abstract opened at OpenAlex and reported: 289 studies, 194 variables, violations often large enough to overturn results; what it does not say about this paper is stated; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract of Mellon 2024 opened at OpenAlex: 289 studies, 194 variables, many violations large enough to overturn results; it does not name this paper. Own abstract re-opened, not retracted. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -42,11 +44,11 @@ Natural experiment. Rain on 15 April 2009 is used as an instrument for rally att
 ## Replication and critique
 - No retraction flag in OpenAlex.
 - The design rests on the assumption that rain affects votes only through attendance.
-- Mellon (American Journal of Political Science, 2024, DOI 10.1111/ajps.12894) lists many ways weather instruments can violate that assumption. Only the Crossref record was opened; whether it discusses this paper was not checked.
-- No independent re-analysis was found.
+- Mellon (American Journal of Political Science, 2024, DOI 10.1111/ajps.12894) lists many ways weather instruments can violate that assumption. Its abstract (https://api.openalex.org/works/doi:10.1111/ajps.12894, opened 2026-12-27) speaks of every study that uses weather in this way. A review of 289 studies turned up 194 variables that others had tied to weather, each a possible second path. By the paper's estimate, many violations are large enough to overturn published results. The abstract does not name this paper, and the article text was not opened (the publisher page returned 403), so how this design fares in his test is not known here.
+- No independent re-analysis was found. Until one exists, read the vote effect as one study's estimate under a disputed assumption.
 
 ## What it changes in the map
 Turnout at a coordinating event is a cause of later movement strength, not only a symptom.
 
 ## Cards that depend on it
-Protest effectiveness; coordinating events; spillover from attendees to non-attendees; weather as natural experiment.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cases [[tea-party-2009]]; other files [[unified-model]].

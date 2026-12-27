@@ -17,7 +17,7 @@ independence_group: rose-fed-bank-run-history
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -57,6 +57,8 @@ review_2026_12_19b:
   note_for_citers: "Files that still cite pp. 2-5 for the seven facts should cite pp. 3-5."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: Silvergate's loss of about half its deposits after FTX failed (p. 10) and the names of the five platforms (p. 30) added; 'crypto lenders' corrected to crypto-asset platforms, since FTX was an exchange; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Working paper PDF opened: Silvergate in two waves (p. 10), five platforms (p. 30), 10 days and 21% (p. 31) match. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The usual story of the 2023 US banking crisis says that unrealized bond losses plus very high uninsured deposits set the run risk, and that social media and banking apps made the runs fast. The authors argue a better account is the banks' business model: the six worst-hit banks served crypto firms and venture-capital-backed firms, sectors already under strain in 2022. That account picks out the affected banks more precisely than balance-sheet ratios do.
@@ -76,12 +78,13 @@ Record confirmed on Crossref (report, Federal Reserve Bank of Chicago, 2025, two
   - 12 March (pp. 7-8). Regulators seized Signature. The FDIC used the systemic risk exception to protect uninsured depositors at both failed banks and moved them into bridge banks. That night the Federal Reserve used its Section 13(3) power to set up the Bank Term Funding Program; its loans were made against government securities valued at par.
   - After 12 March (p. 8). First Republic lost a further USD 40 billion on 13 March. Eleven large banks placed USD 30 billion with it on 16 March. Its borrowing from the discount window and the new programme peaked at USD 109 billion, and it was the only failed bank to use the new programme. Weak deposit figures in its 24 April earnings set off a second wave; regulators seized it that weekend and sold it to JPMorgan (Figure 1 dates this 1 May).
   - Not in the timeline: a sale of Silicon Valley Bank and any cost to the Deposit Insurance Fund (searched: full PDF text for First Citizens and Deposit Insurance Fund with line breaks ignored, 2026-12-19; First Citizens occurs only in a source list in a footnote on p. 34 and in the references on p. 44).
+- P. 10: Silvergate had two waves of withdrawals, in November 2022 and in March 2023. In the last quarter of 2022, within days of the collapse of FTX, it lost about half of its deposits (the paper cites a news report and Rose 2023 for this; for the second see [[rose-2023-speed-size-bank-runs]]). The authors call it a failed bank although it wound itself down and is missing from the FDIC's list.
 - P. 15: uninsured shares were 89% at Silvergate, 94% at Silicon Valley Bank and 89% at Signature, but 67% at First Republic. PacWest and Western Alliance sat less than 10 points from the roughly 45% industry average. Several unaffected banks, such as custody banks, also had very high uninsured shares.
 - Pp. 17-18: citing [[cipriani-2024-tracing-bank-runs]], 9 of the 22 banks run on in March 2023 were not in the worst decile on any of four balance-sheet measures. By the authors' reading, at least 19 of the 22 were not in the worst decile on both uninsured deposits and unrealized losses.
 - P. 28: the runs were mainly by institutions using wire transfers, which have been fast for decades. Apps and social media are retail tools, and retail depositors hold few uninsured balances.
 - P. 29: they cite [[cookson-2026-social-media-bank-run]] (working-paper version, 2023) as finding effects that are real but small relative to the crisis: 4.3% more stock loss for banks with high prior Twitter attention, and an extra 2.1% outflow of uninsured deposits per standard deviation of the combined exposure measure.
 - P. 30: press reports suggested private channels (chats, email, texts) carried warnings about Silicon Valley Bank before Twitter did. The authors read Twitter as trailing the run more than causing it.
-- Pp. 30-31: runs on five crypto lenders in 2022, whose clients had no branches and dealt with them electronically, mostly through apps, lasted 10 days on average and took about 21% of funds. That is far slower than the 2023 bank runs, which the authors take as evidence against a pure technology account.
+- Pp. 30-31: runs on five crypto-asset platforms in 2022 (Celsius, Voyager Digital, BlockFi, Genesis and FTX, described from Patel and Rose 2023), whose clients had no branches and dealt with them electronically, mostly through apps, lasted 10 days on average and took about 21% of funds. That is far slower than the 2023 bank runs, which the authors take as evidence against a pure technology account.
 - Pp. 5-6: policy should watch bank business models and the macro exposure of deposit bases. Monitoring social media is downgraded, not dropped.
 
 ## Replication and critique
@@ -97,6 +100,4 @@ Record confirmed on Crossref (report, Federal Reserve Bank of Chicago, 2025, two
 It is the strongest stated rival to the claim that funding structure alone set the 2023 run risk. In its account, the crowd that ran was a small, linked set of institutional clients from two stressed sectors. Shared exposure and shared networks drove them, more than public posts or app access. It also supplies a measurable alternative: sector concentration of the deposit base.
 
 ## Cards that depend on it
-- [[silicon-valley-bank-run-2023]] (case autopsy), for the timeline (pp. 6-9), the business-model rival and the critique of the social-media account.
-
-Also requested as counter-evidence for frontier/frontier-retail-investors-and-social-finance.md (Shown 5) and relevant to frontier/hypothesis-run-chatter-follows-large-exits.md (p. 30, Twitter trailing private channels).
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[reflexivity]]; cases [[crypto-cycle-2021]], [[silicon-valley-bank-run-2023]]; frontier files [[frontier-retail-investors-and-social-finance]], [[hypothesis-run-chatter-follows-large-exits]], [[review]].

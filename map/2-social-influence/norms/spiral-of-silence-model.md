@@ -33,7 +33,8 @@ theorist_fix_p8:
   - 'Evidence, national survey bullet: the 42% sentence and the Facebook sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
-carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 1}
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 1, r7_twins: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "Best counter-evidence, last bullet: the half of the 1998 survey that supports the theory added from the noelle-neumann-1984 note; grade untouched"}}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Changed bullet against the noelle-neumann-1984 note and the abstract of the 1998 survey of 217 adults (Moy and colleagues 2001, opened at OpenAlex): both halves of the result now stand. Contested stands. Sources, links and grade labels by script; wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Claim
 People who believe their opinion is losing public support speak out slightly less, and the theory adds that this silence makes the opinion look rarer and feeds on itself; the first step has weak support and the second has no direct test.
@@ -64,7 +65,7 @@ Grade: contested, matching the ledger claim [[spiral-of-silence]]. A narrower cl
 - Size: r = .10 means the perceived climate explains about 1% of the variance in expression. The strong popular version is not supported. [[matthes-2018-spiral-silence-meta]]
 - The loop is untested. The meta-analysis covers the silencing step only. No source in the library follows a group over time to show silence shifting the perceived climate (searched 2026-12-26: library and ledger for spiral of silence; seven notes, none a panel test of the loop).
 - A conceptual review after 25 years found inconsistent definitions and measures, and argued that these explain much of the variation in results. [[scheufele-2000-spiral-of-silence-review]]
-- The strongest effect sits among close ties, not in the anonymous public that the theory describes. The founding note records one 1998 survey of 217 adults, with no note of its own, in which agreement with family and friends predicted speaking out and agreement with society at large did not. [[noelle-neumann-1984-spiral-of-silence]]
+- The strongest effect sits among close ties, not in the anonymous public that the theory describes. The founding note records one 1998 survey of 217 adults, with no note of its own, in which agreement with family and friends predicted speaking out and agreement with society at large did not. The same survey also has a result on the theory's side: fear of isolation did hold people back from voicing what they took to be a minority view. [[noelle-neumann-1984-spiral-of-silence]]
 
 ## Rival explanations
 - Selection, not influence. People choose discussion partners and networks that agree with them. Those in agreeable settings talk more because the setting was chosen, not because a climate pushed them. See [[homophily]].

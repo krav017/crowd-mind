@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,8 @@ review:
     - "Mechanical fix: verified_via now records the address the old link redirects to, which is the page actually read."
     - "Wording is the note's own. No quote is used. The two linked notes are verified and are described correctly."
     - "No card or case cites this note yet. The dot-com case does not list it as a source."
+librarian_twin_r7: {date: 2026-12-27, changed: "deps line lists the citing files (navigation only; the release page was not re-opened, sec.gov answered 403)"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Only the dependents list changed; it equals a fresh grep. No sentence about the source changed, and sec.gov was not re-opened. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Regulators found that investment banking interests had undue influence over stock research at ten large firms during the technology boom and its aftermath. Analysts faced conflicts of interest that the firms did not manage.
@@ -50,4 +52,4 @@ These are settled allegations, not court findings. The release does not measure 
 It documents that a trusted information source was compromised while the crowd was buying. Expert endorsement during a boom can be a paid signal.
 
 ## Cards that depend on it
-Authority and expert signals; conflicts of interest in information supply; social proof from analyst ratings; dot-com bubble case.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[analyst-herding]]; case [[dot-com-bubble-2000]].

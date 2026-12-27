@@ -17,7 +17,9 @@ independence_group: social-identity-crowd-network
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "the three other papers led by Drury are named and the joint count is stated; the link is set on drury-2018; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Author lists of the four Drury papers opened at OpenAlex: same first author, one unit. Units recomputed over all cards and claims with the validator functions: no solid grade loses footing. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -37,10 +39,10 @@ Participant observation at one environmental protest. Qualitative analysis of ho
 - No numbers in the abstract.
 
 ## Replication and critique
-No retraction on the OpenAlex record. This is a single case studied by the model's own authors, with qualitative data. It builds on [[reicher-1996-battle-westminster]] and [[stott-1998-how-conflict-escalates]]. A longitudinal survey design later found identity change after collective participation in a very different setting, see [[khan-2016-collective-participation-identity]], though again from the same research network. [[gorringe-2012-facilitating-ineffective-protest]] and [[adang-2015-project-x-haren]] show limits of the policing side of the model. No preregistered test of the identity-change step was found.
+No retraction on the OpenAlex record. This is a single case studied by the model's own authors, with qualitative data. It builds on [[reicher-1996-battle-westminster]] and [[stott-1998-how-conflict-escalates]]. A longitudinal survey design later found identity change after collective participation in a very different setting, see [[khan-2016-collective-participation-identity]], though again from the same research network. Drury also led [[drury-2020-riot-diffusion]] and wrote [[drury-2018-emergency-identity]] and [[drury-2026-psychology-crowd-behavior]] alone. The four are joined by a shared label or a link, and count as one source. [[gorringe-2012-facilitating-ineffective-protest]] and [[adang-2015-project-x-haren]] show limits of the policing side of the model. No preregistered test of the identity-change step was found.
 
 ## What it changes in the map
 It adds the dynamic part to the crowd model: identity is an outcome of crowd events as well as an input. Grade it as one lab's field evidence.
 
 ## Cards that depend on it
-Elaborated social identity model. Radicalization through protest. Empowerment in crowds.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[elaborated-social-identity-model]], [[riot-escalation]]; claims [[indiscriminate-policing-escalates-crowd-conflict]]; other files [[fieldwork]].

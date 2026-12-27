@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-27
 redteam_round5:
   date: 2026-12-14
   verdict: pass
@@ -32,6 +32,8 @@ review:
   fixes:
     - "Record re-fetched at Crossref and OpenAlex: PNAS 122(47), e2522924122, 2025-11-17, two authors, type letter, not retracted. Each Key findings line is in the text served by OpenAlex."
     - "One-sided by the note's own statement. The opposing letter and the team's response are still unread."
+librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: the line that no project paper mentioned the emergency measures is limited to papers out before the letter, since a project paper of 2026 mentions them (its full text opened); deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract page opened and the 2026 paper read (PMC13418747): it mentions the temporary changes, so the limit to papers out before the letter is right. That the 2023 papers are silent is the letter speaking; they were not searched for this. wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The Meta 2020 election papers depended on the company for how key variables were defined and measured. That dependence weakens peer review and replication, and it raises a conflict of interest that the academic authors understate.
@@ -43,7 +45,7 @@ A published letter, dated 17 November 2025, answering a letter by González-Bail
 - The research team used Meta's internal classifiers and categories to estimate users' political views and to label content, including misinformation.
 - Outside researchers cannot inspect those classifiers, so reviewers could not check the measures and others cannot replicate them.
 - Meta deployed "break glass" measures while the studies were in the field. These shifted the live algorithm towards less polarising and more reliable news.
-- None of the Science or Nature papers mentioned those measures. Other researchers reported them later.
+- By the letter's account, none of the Science or Nature papers mentioned those measures, and other researchers reported them later. This holds for papers out before the letter. A project paper of July 2026, [[bergeron-boutin-2026-untrustworthy-sources-meta]], does mention temporary changes by Meta and says the academic authors had not known of them (its full text, opened 2026-12-27).
 - The letter says the team's own response to that criticism accepts that different ranking choices by Facebook might have produced different results.
 
 ## Replication and critique
@@ -53,4 +55,4 @@ No retraction (OpenAlex flag is false). This is one side of an exchange. The opp
 It adds a measurement caveat to the timing caveat. Even a clean randomised design inherits the platform's own definitions of ideology and misinformation.
 
 ## Cards that depend on it
-Algorithmic amplification and polarisation. Industry-funded research and conflicts of interest. External validity of platform experiments.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[affective-polarization]], [[echo-chambers]], [[engagement-ranking]], [[homophily]]; claims [[algorithms-drive-polarization]], [[echo-chambers-enclose-most-users]], [[identity-first-sorting-by-feeds]], [[time-ordered-feed-leaves-affective-polarization-unchanged]], [[us-elite-outparty-posts-draw-more-engagement]]; case [[meta-election-studies-2020]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-hostility-edge-from-ranking]], [[review]].

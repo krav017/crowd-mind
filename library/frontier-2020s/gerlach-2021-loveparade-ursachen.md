@@ -17,7 +17,9 @@ independence_group: loveparade-court-record
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-27
+librarian_twin_r7: {date: 2026-12-27, changed: "pp. 27, 38, 39 and 73 re-read and p. 74 read: ramp width planned and actual, the 14:30 jam, climbers drawing others, the limited effect of a rail halt; deps line lists the citing files"}
+skeptic_twin_r7: {date: 2026-12-27, checked: "Report PDF opened: printed pp. 27, 38, 39, 73 and 74 read in German. 22.0 and 10.6 m, the 14:30 jam as the cause of the cordons, the climbers, the three points and the rail halt match, hedges kept. wording_check offline: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -60,7 +62,7 @@ The court-appointed expert concludes that uncoordinated flow control, in a site 
 ## Method
 Public 124-page write-up, in German, by the traffic engineer who served as court expert, with access to all files and evidence. It reconstructs the day from video, witness statements and simulations, one of them without police cordons.
 
-What was read. On 2026-12-13: introduction, timeline passages and the summary chapter. On 2026-12-19 the whole PDF was extracted to text and searched, and the passages cited below were read at their pages: printed pages 1, 13, 19 to 22, 24, 25, 27 to 29, 37 to 42, 64, 73, 76 to 78, 82, 103, 104 and 114 to 116. Five pages hold images only (printed pp. 30 to 34); they were viewed and show simulation snapshots with time stamps, no text claims. The remaining pages were searched for the terms used here but not read in full.
+What was read. On 2026-12-13: introduction, timeline passages and the summary chapter. On 2026-12-19 the whole PDF was extracted to text and searched, and the passages cited below were read at their pages: printed pages 1, 13, 19 to 22, 24, 25, 27 to 29, 37 to 42, 64, 73, 76 to 78, 82, 103, 104 and 114 to 116. On 2026-12-27 pages 27, 38, 39 and 73 were read again and page 74 was read for the first time. Five pages hold images only (printed pp. 30 to 34); they were viewed and show simulation snapshots with time stamps, no text claims. The remaining pages were searched for the terms used here but not read in full.
 
 Page numbers in this note are the printed ones ("S. N" in the page header). The PDF page is the printed page plus 4. All clock times are for 24 July 2010 and are the report's own; where it gives different times in different places, each is listed with its page and they are not reconciled here. English wording is this note's paraphrase of the German.
 
@@ -71,6 +73,10 @@ Totals
 - Date: 24 July 2010. Deaths: 21. Injured on the day: at least 652 (pp. 1, 29).
 - About 107,000 to 118,000 people had entered the event area by 17:10. The organiser had expected up to about 290,000 by 17:00 (p. 13).
 - Plans showed 32 entry lanes per side. At most 16 per side operated (p. 42).
+
+The ramp and the jam that came first
+- The narrowest point of the east ramp was planned at 22.0 m. Fence panels that should have been cleared before opening were left standing and cut it to about 10.6 m. The third police cordon was placed at that point (p. 38).
+- The organiser's entry control noticed a jam at the top of the east ramp at about 14:30. That jam, not the waves, is what led to the cordons; for the third one, people starting to leave by the ramp was a second reason (p. 39).
 
 Closing the two entries
 - At about 15:30 the organiser's entry control proposed to the police section arriving at its container that both entries be shut for a time, that a barrier be set on the east ramp and that the west ramp be opened for inflow. The police section agreed in principle (p. 20). Police radio messages on the plan are logged at 15:33, 15:46 and 15:48 (pp. 20 to 21).
@@ -97,7 +103,7 @@ Police cordons
 - Pages 20 and 21 describe three cordons. Pages 103 and 104 speak of four. The note does not resolve this.
 
 Onset of waves on the lower east ramp: the statements, each with its page
-- p. 27: after people began climbing the light mast (from about 16:23) and the container and narrow stairs (from about 16:26), movement toward these three points turned into waves. No single onset time is given. The mood is said to have tipped at about 16:30.
+- p. 27: after people began climbing the light mast (from about 16:23) and the container and narrow stairs (from about 16:26), movement toward these three points turned into waves. No single onset time is given. The mood is said to have tipped at about 16:30. So by this page some of the motion began while people were climbing from impatience or for fun, before the crowd felt in danger.
 - p. 28: from about 16:38, frequent and extended waves are visible on camera near the stairs, reaching over large parts of the southern east ramp and parts of the west tunnel. The same wording is on p. 76.
 - p. 78: waves were recorded about 15 minutes before the police vehicle drove through; the vehicle is put at about 16:51 (pp. 73, 77, 78). The report prints no clock time for this; subtracting gives about 16:36, which is this note's arithmetic.
 - p. 82: a dense crush with waves on the lower east ramp from about 16:30 to 17:10.
@@ -111,6 +117,11 @@ Peak and pile
 - All 21 fatal injuries occurred on the east ramp near the narrow stairs; 584 people are reported injured on the east ramp (p. 28).
 - The crush on the lower east ramp lasted from about 16:30 to about 17:10 (pp. 28, 39).
 - Clearing: police reached the southern light mast at about 16:48 and cleared the crush there by about 17:00; work on the pile began at 17:02 at the latest; the area was clear at about 17:16 (pp. 28, 76).
+
+Why people moved toward the mast, the container and the stairs
+- The climbing could be seen from almost anywhere on the ramp. Some climbers were cheered at the top, and the author thinks that this drew others after them (p. 73). He calls it a contributing cause, not necessarily the trigger: such waves also arise in one-way queues when the front cannot tell the back what is happening (pp. 73 to 74).
+- Some witnesses took the way up the ramp to be fenced off (pp. 39, 73).
+- Stopping the trains would probably have changed little (p. 74). Rail traffic was already cut back sharply from 15:26 because people were on the tracks, and any halt would have needed lead time.
 
 The expert's judgement on the last moment to act (p. 103)
 - Once the west fence panels were opened at about 16:31 and the east entry was opened shortly after, there was, in hindsight, probably no longer any way to prevent the deaths by coordinated control measures.
@@ -130,4 +141,4 @@ Limits visible in the report itself. The start of the waves is dated three ways 
 Shifts weight from decisions on the day to design: undersized entries and one shared bottleneck for inflow and outflow. Actual attendance was far below popular figures. For the question of how long a crowd gives warning: the entries were ordered shut at 15:53 and 15:55, held for 4 and 7 minutes, and inflow did not finally stop until about 16:55 (west) and 17:10 (east); waves were on camera at an entry from 15:54 and on the ramp from 16:30 to 16:38; the pile formed at 16:45 to 16:49. On these times the order to stop inflow came before the ramp waves. The order was given to clear a jam at the top of the east ramp, not in answer to waves. This note's reading, not the report's wording: the case shows a stop order that could not be held, more than a warning that came late.
 
 ## Cards that depend on it
-Crowd crushes from density. Case autopsy love-parade-2010.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[crowd-crush]], [[crowd-safety-engineering]]; claims [[crowd-crushes-come-from-density-not-panic]], [[dense-crowds-move-collectively-without-intent]]; cases [[love-parade-2010]]; frontier files [[frontier-crowd-safety-and-dynamics]], [[hypothesis-oscillation-onset-warning]], [[hypothesis-warning-to-stop-interval]], [[review]].
