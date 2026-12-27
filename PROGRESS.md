@@ -1,10 +1,10 @@
 # Progress
 
-**Phases 0 to 7 closed. Phase 8 is paused at the owner's stop before R6 (2026-12-27): steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 to R5 are done and signed; R6, red-team round 2 and the close are owed.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
+**Phases 0 to 7 closed. Phase 8 resumed 2026-12-27 on the owner's order to finish it in one session: steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 to R5 are done and signed; step 0 (the 14 O3 notes) is RUNNING; R6, red-team round 2 and the close follow.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
 
 ## Next action
 
-> **STOPPED before R6 on the owner's instruction (message of 2026-12-27). Nothing is running. When the owner resumes, in this order:**
+> **RESUMED 2026-12-27 (owner order, DECISIONS 2026-12-27). Running now: step 0, batch N1 (the 14 O3 notes: librarian writes, skeptic signs; brief `work/brief-o3-notes.md`). Then batch N2 (impact list by topic, grade rulings), N3 (owners update every affected file, second key), then in this order:**
 > 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.
 > 2. **R6b, mind (theorist).** `mind/00` to `08` and the 12 playbooks: findings in `work/redteam-r1-M1.md`, their lines in `work/r6-leads.md`, then a read against the corrected cards, `frontier/review.md` and the synthesis (`work/brief-mind-final.md`). `assess-a-claim-of-mass-panic` and `explain-a-market-move` were already corrected in R5.
 > 3. **R6c, methods (modeler).** The 6 guides: `work/redteam-r1-M1.md` and `work/r6-leads.md` (known stale: `evidence-literacy` L60, 0.45 is now 0.43; `computational-social-science` L93 and `networks` L94, the 2018 false-news study did test stories no fact-checker chose).
@@ -14,7 +14,7 @@
 >
 > **Step 0, before step 1: the owner APPROVED source notes for the 14 papers listed in O3 (2026-12-27).** The librarian writes them from opened sources, a skeptic signs them, then the cards and claims they touch are updated and re-graded where the rule requires it (`ledger/changelog.md`). Not started. The no-new-notes rule still holds for everything else.
 
-Owner rules (DECISIONS 2026-12-20): at most 4 agents in parallel; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written); a fix that needs a new source narrows the sentence and records the search.
+Owner rules (DECISIONS 2026-12-20 and 2026-12-27): at most 8 agents in parallel, never two on one file; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written) and the 14 O3 papers; a fix that needs another new source narrows the sentence and records the search; skeptics write their own sign-offs.
 
 ### Where things stand (2026-12-27)
 
