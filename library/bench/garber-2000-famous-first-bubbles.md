@@ -14,11 +14,12 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: garber-tulips
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Calling an episode a bubble or a mania is often a way to skip the work of explaining it. The three most famous early bubbles have explanations based on market fundamentals.

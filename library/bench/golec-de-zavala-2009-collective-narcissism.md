@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: golec-cichocka-collective-narcissism
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Added: the founding author's 2022 meta-analytic review, opened on OpenAlex. No independent meta-analysis was found."
     - "Holtzman 2024 (Collabra, DOI 10.1525/collabra.117048) was opened and left out: it criticises a different measure, not this scale."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Some people hold an inflated belief in their group's greatness and are emotionally invested in it. The paper names this collective narcissism. It claims that this, not narcissism about the self, explains hostility toward other groups.

@@ -14,10 +14,10 @@ access: paywalled
 tier: E
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -29,6 +29,7 @@ librarian_fix_p8:
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
   - 'Replication and critique: the stale sentence that the Yechiam and Zeif 2025 abstract was not available is replaced by what the abstract says; the Walasek 2024 meta-analysis is added with its pooled value.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Old DOIs equal the Ruggeri, Brown and Gal notes. Walasek 2024 at OpenAlex (1.31; 1.10 to 1.53). Yechiam and Zeif 2025 at RePEc (84, 163, 149,218, about 1.07, not significantly above 1).", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Expected utility theory does not describe how people actually choose under risk. People judge outcomes as gains and losses from a reference point, not as final wealth. They also replace probabilities with decision weights. The paper offers prospect theory as a descriptive alternative.

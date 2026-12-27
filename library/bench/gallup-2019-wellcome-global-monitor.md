@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: wellcome-global-monitor
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,6 +39,7 @@ librarian_independence_p8:
   - 'https://wellcome.org/insights/reports/wellcome-global-monitor-2018 (200): report page for the 2018 wave.'
   - 'https://api.osf.io/v2/preprints/sbgjq_v1/ (200): Ireland 2026 abstract names Wellcome Global Monitor microdata for 2018 and 2025.'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; independence_group: Wellcome report page (200) is the 2018 wave; OpenAlex abstract of doi 10.31235/osf.io/sbgjq_v1 names Wellcome Global Monitor microdata for 2018 and 2025; ireland-2026 carries the same group. The OSF API record returned 403 to me.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Most people worldwide trust scientists at least moderately, but high trust is uncommon and varies sharply by region. Trust in science goes with trust in national institutions.

@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: hollander-turowetz
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "re-fetched the OpenAlex record: 91 recordings, four accounts for continuing and three for stopping match the abstract"
     - "added the Haslam and Reicher 2018 rejoinder, the strongest reply to this critique"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Participants who went on in Milgram's experiments did not explain themselves by loyalty to science. They treated the situation as harmless and trusted that the experimenter would not let anyone be hurt. Several processes, not one, produced the obedient outcome.

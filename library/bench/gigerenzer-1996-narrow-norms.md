@@ -14,17 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "Chandrashekar 2021 abstract re-opened on Crossref: N = 1,032, Linda effect held, James profile did not replicate; matches the note"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 The heuristics-and-biases programme rests on two weak points. It judges answers against statistical norms that are too narrow, and it explains errors with heuristics so loosely defined that they can account for any result. Research should build precise process models that say when an illusion appears and when it goes away.

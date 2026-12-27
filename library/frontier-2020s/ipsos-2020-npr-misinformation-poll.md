@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: ipsos-npr-polls
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-read on the Ipsos page: release dated 30 December 2020, contact and author Mallory Newall. Section 'Detailed Findings': core QAnon statement 47% false, 37% unsure, 17% true; deep state 39%, called another QAnon tenet; 83% concerned and 54% very concerned; 69% accept the result. Section 'About the Study': 21 to 22 December 2020, 1,115 adults online in English with Black and Hispanic oversamples, opt-in, partner and river sample, weights on gender, age, race and ethnicity, region and education, no margin of error for non-probability polls, credibility interval 3.3 points or 4.8 with design effect 1.5. All as stated"
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 A poll release. Many Americans were worried about false information at the end of 2020, yet many also could not reject false claims about recent events, including a core QAnon claim.

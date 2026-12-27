@@ -15,10 +15,10 @@ tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
 shares_authors_with: [liu-2025-llm-incentivized-humans]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -110,6 +110,7 @@ librarian_fix_p8:
   - 'https://export.arxiv.org/api/query?id_list=2604.03202 (200): Caffier and colleagues, abstract read; N = 658 and 642.'
   changed:
   - 'Replication and critique: the Caffier 2026 preprint is now linked to its note; the stale no-note clause is cut; the human writer groups are stated from the Method section of that note.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Hewitt and Tappin on arXiv 2606.16475 and 2505.09662. Caffier bullet against the arXiv abstract of 2604.03202 (N = 658, 642) and the Method of the Caffier note (16 graduate students; lay Prolific users).", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.

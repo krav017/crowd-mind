@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: westwood-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -29,6 +29,7 @@ librarian_fix_p8:
   changed:
   - 'Key findings: the 5.4-point effect now names its measure and direction (a rise in out-party warmth), read in the full text.'
   - 'Method: the full-text page opened for that point is recorded.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; PMC12501179 full text (75,746 bytes): out-party warmth up 5.4 points on 101; Figure 1 caption ATE 5.4, SE 0.4.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Short interventions can lower hostility toward the other party, but the drop is small and fades fast. They are tools for testing mechanisms, not a scalable cure for affective polarization.

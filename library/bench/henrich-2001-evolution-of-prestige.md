@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1007/s11229-020-02565-8 (200): Chellappoo, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the Chellappoo 2020 critique and the Durkee 2020 test of status accounts, with the recorded reply.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Durkee 2020 (515, 240, 2,751, 14) and Chellappoo 2020 at OpenAlex; the reply is in the Durkee note. Chellappoo is the only critique-type note on prestige in the library.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Prestige is a by-product of social learning. People evolved to pick out skilled models and copy them. To get close to those models they offer deference. The visible pattern of deference then tells newcomers whom to copy.

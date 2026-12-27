@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -45,6 +45,7 @@ librarian_fix_p8:
   - 'https://api.crossref.org/works/10.1073/pnas.2013443118 (200): significance statement read.'
   changed:
   - 'Key findings: the comparison with unverified bots is now stated for visibility only, as in the abstract; centrality is attributed to the significance statement and the title.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Abstract (OpenAlex): more visible than unverified bots. Significance statement (Crossref): more visible and central, bots not named. Title. All three attributions right.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 During mass political mobilizations, bots are not the central voices. Verified accounts, including news outlets, are far more visible.

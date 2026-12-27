@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -25,6 +25,7 @@ review:
     - "skeptic check 2026-12-14: the chapter in verified_via, the report overview and the methodology page re-opened (all HTTP 200, dated 15 January 2026, by Brian Kennedy and Emma Kikuchi). Every figure matches: wave 182, 20 to 26 October 2025, 5,111 of 5,866 sampled, 87% and cumulative 3%, 4,945 online and 166 by telephone, plus or minus 1.7 points, Asian adults and parents oversampled; 77% (28% and 49%), 76% a year earlier, 87% in April 2020, near the December 2021 level; Democrats 90%, Republicans 65%, both largely unchanged; gap broadly similar in every survey since 2021; Republicans down 22 points April 2020 to December 2021, steady since; White Republicans 64% against 85%; 56% against 37% among Democrats by degree; eight groups, falls 2020 to 2023 and no fall since; losing ground up 28 points among Democrats, down 12 to about one-third among Republicans; 84%, 93% and 76% on research investment."
     - "Fixed in place: What it changes said 'after the 2025 cuts to federal science'; the report describes a proposed budget with large science cuts that Congress was working to reject in part, so the sentence now says proposed cuts; 'swapped places' restated as what the report says (Democrats more negative, Republicans less, Democrats now 33 points more likely to say losing ground). Shared phrases with the pages are the Pew question wording and titles. Same panel series as kennedy-2023 and tyson-2024, as stated. No trading advice."
 librarian_wording_p8: {date: 2026-12-20, runs: 5, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 US confidence in scientists held steady between October 2024 and October 2025, at a level close to December 2021 and still below April 2020. The party gap is wide but has barely moved since 2021. The trust loss since the pandemic sits with Republicans.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ review:
       checks:
         - "Edited reproduction paragraph checked against the I4R report and response PDFs (Zenodo record 24893775, opened 2026-12-13): about 20 hours against 12, file-structure problems, two dat_long.csv versions, broad preregistration match, 101 of 726 (13.9%), response dated 6 December 2025 with the package-update and heuristic-forecast points. All match. Abstract re-fetched: 86/359, 120/546, 802 lay people unchanged."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Social scientists, as a group, do not forecast change in society better than simple statistical rules or lay people do. Being an expert in the field is not enough. What helps is narrow domain expertise, simple models and the use of past data.

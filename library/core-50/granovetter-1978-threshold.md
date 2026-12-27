@@ -14,10 +14,10 @@ access: paywalled
 tier: D
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; link-only change: Each DOI in the old sentence equals the doi_or_url of the linked note (script, then read). No number dropped or added (script).", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 The model gives each person a threshold: how many others, as a count or a fraction, must already be acting before that person joins. At that level the gains from joining start to outweigh the costs for that individual. What a crowd ends up doing depends on the whole distribution of thresholds, not on the average attitude. Two groups with nearly the same average preferences can end up with very different outcomes, for example a full riot in one and a single act in the other.

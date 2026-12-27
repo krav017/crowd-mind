@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: helbing-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1287/trsc.1040.0108 (200): abstract read; it does not mention where obstacles are placed.'
   changed:
   - 'Key findings: "suitably placed" is cut; the abstract says only that obstacles can help.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; OpenAlex abstract: obstacles can help; nothing on placement.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 The shape of a walkway changes how a crowd organises itself, so geometry is a safety tool. Experiments plus calibrated simulation can tell designers which shapes keep flow smooth and pressure low.

@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -31,6 +31,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1145/3178876.3186160 (200): Lederrey and West, abstract read; half a standard deviation, 20 or more ratings.'
   changed:
   - 'Replication and critique: sentences added for Lederrey and West 2018, an observational study that found a lasting first-rating effect, with the difference in setting stated.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; fixed in place: \"free ratings of beers there\" became \"ratings of beers on two rating sites there\". Source of the check: Neither the OpenAlex abstract of doi 10.1145/3178876.3186160 nor the lederrey-2018-when-sheep-shop note says the ratings were free. The other Lederrey figures match.", verdict: minor, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 In a real paid market for well-known films, rigged peer ratings move choices at first, then the market corrects.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 critscan_fix:
   date: 2026-12-14
   found: "Two later waves of the same Pew panel series are in the library: [[tyson-2024-trust-scientists-policymaking]] (October 2024) and [[kennedy-2026-confidence-scientists-2025-wave]] (October 2025). They show the decline in this report's title stopped after 2023: 76% in 2024 and 77% in 2025, with the party gap broadly stable since 2021. This note still said the newer 2024 report was not opened."
@@ -35,6 +35,7 @@ review:
       checks:
         - "Report page re-fetched 2026-12-13: 8,842 adults, 25 September to 1 October 2023, address-based panel; 73%, 14 points, 39% to 23%, 27% from 12%, 57% and 16 points; party section 38% from 14% with most of the shift in the first two years, Democrats 86%, 37% from 55% in November 2020, Republicans 47% versus 70% in 2019, Democrats 69% and 8 points; lower confidence in elected officials, journalists, religious leaders and business leaders. All match."
 librarian_wording_p8: {date: 2026-12-20, runs: 6, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Trust in scientists in the United States is lower than before the pandemic, among both Democrats and Republicans. Scientists still rank above most other groups.

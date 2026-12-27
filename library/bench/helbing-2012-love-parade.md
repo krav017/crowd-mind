@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: helbing-crowd-physics
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -31,6 +31,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1088/1742-5468/2013/02/p02028 (200): Ma and colleagues, abstract read.'
   changed:
   - 'Replication and critique: sentences added for Ma 2013, an independent video analysis of the same event.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Ma 2013 abstract at OpenAlex: video just before the Love Parade disaster, turbulent features, crowd pressure as indicator. No author shared with the Helbing notes' author fields.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 The deaths at the 2010 Love Parade in Duisburg came from a breakdown of the whole system of planning and crowd management, not from a crowd that lost its mind or pushed on purpose.

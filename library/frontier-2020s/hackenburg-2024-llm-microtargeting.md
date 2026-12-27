@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 critscan_fix:
   date: 2026-12-14
   found: "Published PNAS letter exchange, both read in full at Europe PMC. Teeny and Matz, 'We need to understand when not if generative AI can enhance personalized persuasion', PNAS 121(43) e2418005121, doi 10.1073/pnas.2418005121 (PMC11513910): a reanalysis of this paper's data finds the personalization manipulation check weak (two-thirds of comparisons non-significant, all small), and argues demographic traits are shallow targets. Hackenburg and Margetts, 'Reply to Teeny and Matz', PNAS 121(43) e2418817121, doi 10.1073/pnas.2418817121 (PMC11513937): the authors accept that personalization was only marginally perceptible and say the paper does not conclude that tailoring cannot work; they call the result a lower bound for current models."
@@ -36,6 +36,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; link-only change: Each DOI in the old sentence equals the doi_or_url of the linked note (script, then read). No number dropped or added (script).", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Messages written by GPT-4 shift political attitudes. In this test, tailoring them to the reader's demographic and political profile added no measurable persuasion. Readers barely noticed the tailoring, so the null speaks to this form of tailoring with one model and one prompt, not to tailoring in general.

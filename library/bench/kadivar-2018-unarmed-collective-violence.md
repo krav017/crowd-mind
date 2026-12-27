@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "2026-12-13 red-team re-audit: minor; a sentence said many campaigns coded as nonviolent included rioting, which the opened abstract does not state; flagged as not read and the two-to-one figure linked to its source note"
     - "2026-12-13 red-team re-audit, second pass: the coding claim was traced to the authors' preprint full text and is now sourced"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Riots and other violence by unarmed civilians are a category of their own. They go with political liberalisation, so what matters for a democracy campaign may be staying unarmed, not staying nonviolent.

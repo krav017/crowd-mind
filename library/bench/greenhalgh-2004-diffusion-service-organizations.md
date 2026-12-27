@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   redteam:
     - "red-team 2026-12-13: record and abstract re-fetched at Crossref and OpenAlex; metadata and findings match; an unsupported superlative (broadest modern stocktake) and a claim about thin evidence that the abstract does not make were reworded"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Spreading and sustaining an innovation inside service organizations depends on more than the traits of the innovation and of individual adopters. The review offers a compact, evidence-based model of diffusion in health service organizations and lists what is still unknown.

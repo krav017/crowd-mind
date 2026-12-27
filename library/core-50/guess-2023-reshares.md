@@ -14,10 +14,10 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: meta-2020-election
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -41,6 +41,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the Freiling and Scheufele letter, the Thorp and Vinson editorial and the Bagchi letter are now linked to their notes.'
   - 'Replication and critique: the stale sentence that the Bagchi letter was not opened is replaced by what its arXiv abstract says (emergency ranking changes cut misinformation in the algorithmic control group).'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Old DOIs equal the doi_or_url of the Freiling and Thorp notes. Bagchi sentence against the arXiv abstract of 2409.18393 (journal reference Science eLetter 26 Sep 2024).", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 The reshare button is a strong pipe for political news, including low-quality news. Closing that pipe for a user changes exposure and knowledge but leaves political attitudes where they were.

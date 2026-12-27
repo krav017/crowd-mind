@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Mechanical fix: removed the 2010 to 2011 inquest dates and the public-inquiry campaign sentence; neither is in the opened PDF. The inquiry point is now attributed to the London Assembly review, paragraph 1.12."
     - "Mechanical fix: the report does list response lesson areas (21 July entry), so the thesis no longer says it ignores the response."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 This is the UK government's narrative of the 7 July 2005 attacks. It fixes the timeline and casualty counts and then describes the four bombers and how they prepared. It lists areas of lessons for the response in a few lines. It does not assess passenger behaviour.

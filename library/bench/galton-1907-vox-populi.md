@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1609/hcomp.v7i1.5271 (200): Simoiu and colleagues, abstract read; 1,000 questions, 50 domains, more than 500,000 responses, nearly 2,000 participants.'
   changed:
   - 'Replication and critique: sentences added for Simoiu 2019, the largest crowd-accuracy experiment held in the library.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; fixed in place: \"The largest test in the library is\" became \"A much larger test is\". Source of the check: navajas-2018-debates records N = 5,180, more people than the nearly 2,000 in Simoiu 2019. The Simoiu figures themselves match the OpenAlex abstract of doi 10.1609/hcomp.v7i1.5271.", verdict: minor, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 The middle guess of a large crowd of ordinary people can land very close to the truth. Galton offered this as evidence on how far popular judgment can be trusted.

@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,6 +35,7 @@ librarian_fix_p8:
   - 'Key findings: counts, sample sizes and 95% intervals added from pp. 407-408; the line that the metric is unknown is replaced (it is Pearson r).'
   - 'Replication and critique: "the abstract reports no test for publication bias" replaced by what the full text does and says (p. 412).'
   - 'Frontmatter: venue now gives the printed page range 398-415 read on the PDF.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; PDF (473,730 bytes, 19 pages, printed 398-415): every added count, N, interval and page (404, 405, 407, 408, 412) found; no funnel, fail-safe, trim or Egger in the text.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Across online experiments, anonymity goes with more conformity to group norms, not less. The size is small and depends on the kind of anonymity.

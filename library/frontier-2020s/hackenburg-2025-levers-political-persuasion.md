@@ -15,10 +15,10 @@ tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
 shares_authors_with: [costello-2024-ai-conspiracy-dialogues, lin-2025-ai-voter-persuasion, liu-2025-llm-incentivized-humans]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -156,6 +156,7 @@ librarian_independence_p8:
   - 'https://api.crossref.org/works/10.1038/s41586-025-09771-9 (200): author list read'
   - 'https://export.arxiv.org/api/query?id_list=2505.09662 (200): author list read'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; shares_authors_with: OpenAlex author list of doi 10.1126/science.aea3884 has Tappin, Hewitt, Lin, Rand. Rand is on doi 10.1126/science.adq1814; Lin and Rand on doi 10.1038/s41586-025-09771-9 (Crossref); Hewitt and Tappin on arXiv 2505.09662.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 What makes a conversational model persuasive is how it is trained and prompted, not how big it is or how much it knows about the listener. The same methods that raise persuasion lower accuracy.

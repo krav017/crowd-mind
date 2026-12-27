@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Committee page re-fetched and read: 22 December 2021, five members, ten killed, hundreds injured, 50,000, 9:00 p.m., twenty minutes, 9:38 p.m., 10:10 p.m., 7 and 12 January 2022 all traced."
     - "The timeline is second-hand (press reports and a police log), as the note says. The barricade concern is a relayed attendee statement, not a finding."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Five members of Congress from both parties opened an inquiry into whether the promoter, Live Nation, took adequate steps to protect the Astroworld audience.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,6 +34,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: one bullet added for the Kelly and Rose 2025 working paper, which argues against the balance-sheet account.'
   - 'Cards that depend on it: the line that nothing cites the note is replaced by the case that cites it.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; Kelly and Rose abstract at OpenAlex and the kelly-2025-rushing-to-judgment note (fact 3, pp. 3-4; predictive power, p. 17). The case silicon-valley-bank-run-2023 lists the note in sources.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 Rising interest rates cut the market value of US bank assets. A bank with large losses, thin capital and many uninsured depositors can then suffer a self-fulfilling run even when its assets are fully liquid.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -60,6 +60,7 @@ review_r6sign:
   fixes:
     - "Method, Study 1: 'Users could switch the filter off per post; fewer than 1% did.' The paper (4.1) gives the under-1% figure per showing of the toggle, not per user. Narrowed to 'the switch was used in under 1% of the times it was shown'."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 ---
 ## Thesis
 On the neighbourhood platform Nextdoor, filtering offensive but rule-compliant content cut how often it was seen, in one trial almost to zero, but did not change how users visited, read or posted. The authors conclude that hidden, visibility-only moderation moves exposure, not behaviour.

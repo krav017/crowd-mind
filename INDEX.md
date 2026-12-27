@@ -153,14 +153,14 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **cultural-learning**
 
-- [[conformist-transmission]] · Conformist transmission · `contested` · verified
-- [[payoff-biased-learning]] · Payoff-biased learning · `contested` · verified
-- [[prestige-bias]] · Prestige-biased learning · `contested` · verified
+- [[conformist-transmission]] · Conformist transmission · `contested` · draft
+- [[payoff-biased-learning]] · Payoff-biased learning · `contested` · draft
+- [[prestige-bias]] · Prestige-biased learning · `contested` · draft
 
 **forecasting-mimesis**
 
-- [[forecasting-and-calibration]] · Forecasting and calibration · `contested` · verified
-- [[mimetic-desire]] · Mimetic desire (Girard), a philosophical lens · `hypothesis` · verified
+- [[forecasting-and-calibration]] · Forecasting and calibration · `contested` · draft
+- [[mimetic-desire]] · Mimetic desire (Girard), a philosophical lens · `hypothesis` · draft
 
 **heuristics-prospect**
 
