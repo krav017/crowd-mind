@@ -5,9 +5,9 @@ claim: Tic-like behaviours spread through social media as a new form of mass soc
 grade: contested
 supporting: [mueller-vahl-2022-social-media-illness, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, martino-2022-functional-tic-registry, jack-2023-tic-incidence-covid, radhakrishnan-2022-pediatric-ed-mental-health]
 opposing: [conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hartung-2025-msmi-tic-followup]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; four changed passages and one list entry. Arbuckle sentences against the arbuckle-2022 note (Method; Key findings; Replication and critique): independent of the Hannover and Calgary groups, published functional cases set beside 89 children with Provisional Tic Disorder seen a median of 3.6 months after the first tic, obscene words or gestures in 1 of the 89 against over half of reported functional cases, functional side drawn from published reports that favour striking cases, no measure of viewing: match. Hartung bullet against the hartung-2025 note (Method; Key findings; Replication and critique): 30 patients from the Hannover clinic, mean 26.3 months, 19 improved and 7 in full remission, change in daily social media time made no difference, no control group, same clinic as the Hannover paper: match. Absence line now scoped to the lists; the 11 library notes on tics were grepped today and none adds a comparison group on exposure. Lists: 7 slugs exist, all verified true. hartung-2025 as opposing is fair. Units: supporting 4, opposing 3; no listed note is a replication, meta-analysis or large preregistered study. Grade contested follows. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -41,6 +41,7 @@ skeptic_fix_p8:
     grade_effect: 'none; contested stands. Solid rule re-applied: no listed note is a replication, meta-analysis or large preregistered study (types read from the 7 notes: primary-study, dataset, report, critique).'
     twins: 'python3 tools/twins.py --slug arbuckle-2022-functional-tic-vs-provisional: copies in map/7-media-digital-crowds/online-collectives/social-media-induced-illness.md, cases/digital/tiktok-tics-2021.md, frontier/frontier-pandemic-collective-behaviour.md and frontier/review.md agree with the note; no other ledger copy.'
 carryback_p8: {date: 2026-12-27, added: [jack-2023-tic-incidence-covid, radhakrishnan-2022-pediatric-ed-mental-health], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All cited notes opened, with their Replication and critique sections. Hannover from May 2019 and about half male, 2.5 to 13.1 with a peak in March 2021 (jack-2023), the 2020, 2021 and January 2022 emergency visits (radhakrishnan-2022), 32 patients, and the 47% marked as unpublished match. The line that no study has a comparison group for exposure tried by library grep, holds. Units: Hannover cases, registry and viewpoint count once; Hull, Olvera, Jack and Radhakrishnan are separate, and the last two show timing, not cause. Contested stands. Sibling card agrees. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

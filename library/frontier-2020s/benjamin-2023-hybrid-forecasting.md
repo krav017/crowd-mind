@@ -17,6 +17,7 @@ independence_group: hybrid-forecasting-competition
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD. arXiv 2412.10981v1 PDF, pp. 8 and 14, sections 3.6, 5.5 and 5.6, and reference 34: random assignment, about 30 minutes, once in the second active week, reading control without tips, d = 0.56, t(410) = 3.55, up to 7% against an order by closing date and popularity: all match; the passage gives no group sizes and no preregistration for the main contrast. Deps line equals a fresh grep. wording_check offline and a 6-word check against the PDF: 0 hits.", verdict: pass}
 last_checked: 2026-12-27
 review:
   verdict: minor
@@ -32,6 +33,7 @@ review:
         - "independence_group hybrid-forecasting-competition is correct (same RCT-B season as himmelstein-2021; Atanasov, Budescu and Himmelstein are shared authors). No 7-word run shared with the abstract or full text other than the title. No trading advice."
 redteam_fix_r1: {date: 2026-12-26, changed: "Dependents line corrected: it now lists the two frontier files that cite the note and marks the two cards it named as candidates that do not cite it."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read: only the dependents line changed. OpenAlex record and abstract re-opened (200; not retracted). Grep of map, cases, ledger, frontier and mind re-run today: the two frontier files cite the note, and the forecasting-and-calibration card now cites it too (carry-back sweep of 2026-12-26, after the librarian's edit), so 'No card cites it' had gone stale. Fixed in place: that card moved from candidate to citing file; wisdom-of-crowds still does not cite it. No fact about the study changed.", verdict: minor}
+librarian_twin_r5: {date: 2026-12-27, changed: "training result given its design: random assignment, one session of about 30 minutes, reading control, what the passage leaves out; deps line lists the citing files"}
 ---
 ## Thesis
 A forecasting system that shows people machine forecasts and then blends human and machine forecasts can beat a human-only crowd on real geopolitical questions. The gains were consistent but small. The bigger payoff was scale: machine forecasts kept the blend accurate when fewer people answered each question.
@@ -51,7 +53,8 @@ Record opened at Crossref (title, 29 authors, AI Magazine 44(1), pages 112-128, 
 - **Individuals (pp. 11-12, Table 3).** Arms C and D beat arm B. By mean standardised Brier, the control group scored best of all four arms (-0.021 against 0.051, 0.039 and 0.002). Only the most skilled forecasters with model access beat control (z-Brier -0.618 against -0.545 for control). The interactive arm D did not add accuracy, and its tools were rarely used.
 - **Models alone (pp. 12-13).** A simple ARIMA plus exponential-smoothing ensemble beat the average human forecast but trailed the best human-only aggregate. Model and human scores correlated only about 0.3 across questions, so they failed on different questions.
 - **Scale (pp. 13-14).** Forecasters who saw model forecasts produced aggregates about 6% better in Brier score; adding models at the aggregation stage cut Brier scores by a further 2% to 3% (the paper writes "2%-3% points"). No single stage was statistically significant on its own. When human forecasts were randomly removed, including models slowed the loss of accuracy.
-- **Other parts (p. 14).** Brief training beat a reading control (d = 0.56). A question-recommender gave up to 7% lower Brier scores over a popularity ranking.
+- **Training (p. 14, section 5.5).** Users were assigned at random to one training session of about 30 minutes or to a control group. The control group read popular articles about forecasting that held no tips on accuracy. The session came once, in a user's second active week. Trained users were more accurate afterwards (d = 0.56). For this contrast the passage gives no group sizes, no test statistic and no preregistration, and it sends readers to a 2019 conference paper for detail. Animated lessons beat static ones on accuracy (t = 3.55 on 410 degrees of freedom, p < .001). The lessons also taught when to trust a machine forecast (p. 8, section 3.6), so this is not a test of training in probability alone.
+- **Question matching (p. 14, section 5.6).** A question-recommender gave up to 7% lower Brier scores than an order set by closing date and popularity.
 - Authors' summary (p. 16): gains from hybrid forecasting were consistent but modest.
 
 ## Replication and critique
@@ -66,4 +69,4 @@ Record opened at Crossref (title, 29 authors, AI Magazine 44(1), pages 112-128, 
 It is the largest direct field test of a human-machine forecasting crowd in the library. It moves human-AI hybrid crowds from untested to tested once, in one competition, with small aggregate gains. It also shows that how human forecasts are weighted mattered more than adding the machine. Pre-2023 machine models here are time-series methods, not language models, so it says nothing direct about crowds that include chatbots.
 
 ## Cards that depend on it
-Cited by, as of 2026-12-27 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[forecasting-and-calibration]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[review]]. Candidate card, which does not cite it yet: [[wisdom-of-crowds]]. Related note: [[schoenegger-2024-silicon-crowd]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[forecasting-and-calibration]]; claims [[forecasting-skill-is-real-and-trainable]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[review]]. Candidate card, which does not cite it yet: [[wisdom-of-crowds]]. Related note: [[schoenegger-2024-silicon-crowd]].

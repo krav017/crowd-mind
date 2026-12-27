@@ -5,9 +5,9 @@ claim: Likes and shares teach users to express more moral outrage over time
 grade: contested
 supporting: [brady-2021-social-learning-outrage, lindstrom-2021-reward-learning-social-media]
 opposing: [brady-2023-overperception-outrage, brady-2026-redesigning-algorithms-norms, johnen-2018-digital-outcry, sawaoka-2018-paradox-viral-outrage, beknazar-yuzbashev-2025-toxic-content-engagement]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed sentence. Old: no strong opposing study exists. New: no strong opposing study was found in that search (OpenAlex, 2026-12-13). The new sentence claims less and names its search; nothing else changed. Lists: 3 slugs exist, all verified true. Units: supporting 2, opposing 1; neither supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows from missing independent confirmation. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -25,12 +25,13 @@ skeptic_fix_p8:
   grade_effect: none; contested stands.
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 carryback_p8: {date: 2026-12-27, added: [brady-2026-redesigning-algorithms-norms, johnen-2018-digital-outcry, sawaoka-2018-paradox-viral-outrage, beknazar-yuzbashev-2025-toxic-content-engagement, candia-2026-moral-saturation, rebasso-2026-moral-content-selection], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 13 cited notes opened, with their Replication and critique sections. Abstracts of the 2021 paper, Turner 2026 and Ryu and Lee 2025 opened at OpenAlex: 7,331 users, 12.7 million tweets, 240 people, 2,696 users and 25 million comments match, and neither outside test measures outrage. 2,000 Bluesky users and the null on engagement (brady-2026) and 25% to 30% on two platforms after six weeks (beknazar-yuzbashev-2025) match. Units: 1 for the outrage step plus Lindstrom for posting rate only; against, the same lab twice and three outside teams that set limits. A single lab without replication; contested stands. Card moral-outrage agrees. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["the 2021 abstract says positive social feedback, not likes and shares; the sentence now says so, as the note and the moral-outrage card do"]}
 ---
 ## Why this grade
 
 One well-designed paper from one lab supports the claim. Nobody outside that lab has repeated it. That is contested by rule.
 
-The direct evidence is [[brady-2021-social-learning-outrage]]. Two preregistered observational studies covered 7,331 Twitter users and 12.7 million tweets. Users whose outrage posts drew more likes and shares were more likely to post outrage later. Two preregistered experiments, 240 people in total, tested the same learning process. The abstract gives no effect size.
+The direct evidence is [[brady-2021-social-learning-outrage]]. Two preregistered observational studies covered 7,331 Twitter users and 12.7 million tweets. Users whose outrage posts drew more positive social feedback were more likely to post outrage later. Two preregistered experiments, 240 people in total, tested the same learning process. The abstract gives no effect size.
 
 Partial outside support: [[lindstrom-2021-reward-learning-social-media]], from a different lab (its first author co-wrote a 2023 review with Brady, so independence is partial after that), fitted reward-learning models to more than one million posts by more than 4,000 people and ran an experiment with 176 people. It shows likes shape how often people post. It does not show likes shape what they say. The outrage-specific step rests on the Brady paper alone.
 

@@ -5,13 +5,14 @@ claim: Asset bubbles can be identified before they burst
 grade: contested
 supporting: [greenwood-2019-bubbles-for-fama, phillips-2011-explosive-behavior, shiller-2015-irrational-exuberance, sornette-2003-stock-markets-crash, brunnermeier-2004-hedge-funds-bubble, griffin-2011-tech-bubble, temin-2004-riding-south-sea-bubble, greenwood-2022-predictable-financial-crises]
 opposing: [fama-2014-two-pillars, goetzmann-2015-bubble-investing, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic, pastor-2006-nasdaq-bubble, cheng-2014-wall-street-housing-bubble]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [griffin-2011-tech-bubble, temin-2004-riding-south-sea-bubble, greenwood-2022-predictable-financial-crises, pastor-2006-nasdaq-bubble, cheng-2014-wall-street-housing-bubble], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; every sentence of the body against the 14 listed notes. By hand, supporting 7 units (greenwood-2019 and greenwood-2022 share authors) and opposing 6; the body states no count. Lists right. Contested right: no replication, meta-analysis or large preregistered study is held, and the 2026 abstract is stated from both sides. Carryback at 3: battalio-2006 does not bear on spotting bubbles.", verdict: pass}
 ---
 ## Why this grade
 

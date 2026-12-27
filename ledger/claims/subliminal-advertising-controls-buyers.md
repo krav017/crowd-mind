@@ -5,13 +5,14 @@ claim: Subliminal advertising controls what people buy
 grade: dead
 supporting: [karremans-2006-beyond-vicary]
 opposing: [pratkanis-1992-cargo-cult-subliminal, trappey-1996-subliminal-meta-analysis, smarandescu-2015-limits-subliminal-persuasion, greenwald-1991-subliminal-audiotapes, moore-1982-subliminal-advertising]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [moore-1982-subliminal-advertising, doyen-2012-behavioral-priming, weingarten-2016-primed-concepts-action], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. karremans, pratkanis, trappey, smarandescu, greenwald, moore, doyen, weingarten and bargh notes opened with their Replication and critique sections; abstracts of moore-1982, weingarten-2016 and trappey-1996 re-opened at OpenAlex. All match. Units: 1 for, 4 against (Pratkanis with Greenwald, Trappey, Smarandescu, Moore). Dead stands. Carry-back leads left belong to the sibling claim on behavioural priming. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

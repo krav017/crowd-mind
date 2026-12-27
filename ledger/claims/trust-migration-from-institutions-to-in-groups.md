@@ -5,9 +5,9 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries, ireland-2026-science-versus-scientists-trust]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
@@ -25,7 +25,7 @@ review:
     agent: librarian
     verdict: signed; status verified
     opened:
-      - "https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (HTTP 200): Key findings give 76%, up slightly from 73% in October 2023, a halt to the pandemic decline."
+      - "https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (HTTP 200): Key findings give 76% in October 2024 against 73% a year earlier, so the fall seen in the pandemic had stopped."
       - "https://www.pewresearch.org/science/2026/01/15/americans-confidence-in-scientists/ (HTTP 200): Key takeaways give 77% (28% and 49%), 76% the year before, similar to December 2021."
       - "tyson-2024, kennedy-2026 and kennedy-2023 notes re-read: all verified: true, status verified, group pew-atp-trust-in-scientists."
     confirmed:
@@ -83,6 +83,7 @@ countersign_3:
   advisory:
     - "Not blocking. fazio-2023 studies exposure to a viral campaign in survey data, not an assigned treatment, so 'an outcome of an intervention' is loose for that note."
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 0, note: "no slug added; the valgardsson-2025 bullet now separates the full data set from the pooled democracies and gives the sizes"}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. valgardsson, fazio and brady-2022 notes opened, abstracts of the first two re-opened: 3,377 and 2,799 surveys, 143 countries and 89 democracies, 8.4, 7.3, 12.5 and 5.2 points match. Absence line tried by library grep (interpersonal, social and generalised trust, neighbours): holds. No source shows the migration half, so hypothesis stands. Fixed in place: one line of my own record of 2026-12-14 in this file sat too close to the Pew page and is reworded. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 ---
 ## Why this grade
 The claim has two halves: trust in institutions is falling, and that trust is moving to peers and in-groups. The first half has partial support. The second half has no supporting source, and the nearest measure points the other way.

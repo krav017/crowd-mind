@@ -5,13 +5,14 @@ claim: Thirty-eight witnesses watched Kitty Genovese die and did nothing
 grade: dead
 supporting: [rosenthal-1964-thirty-eight-witnesses]
 opposing: [manning-2007-kitty-genovese, kassin-2017-killing-kitty-genovese, griggs-2015-genovese-textbooks, lurigio-2015-genovese-half-truths]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [lurigio-2015-genovese-half-truths, philpot-2020-cctv-intervention, liebst-2019-cctv-bystander], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. manning, kassin, griggs, rosenthal, lurigio, philpot and liebst notes opened with their Replication and critique sections; abstracts of Lurigio 2015 and Gallo 2015 re-opened. All match. Two evidence lines against (Manning, Kassin); Lurigio is an essay and Griggs relies on Manning; Levine is an author on both manning-2007 and philpot-2020, as the text says. Dead stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

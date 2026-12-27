@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the one citing file equals a fresh grep of the nine folders. Findings and critique sections read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 The Genovese story as the public knows it rests on badly inaccurate reporting. A revisionist account has replaced it among scholars, while the dramatised version keeps its place in crime writing and psychology textbooks.
@@ -40,4 +42,4 @@ No retraction on the Crossref or OpenAlex record. This is an essay about books, 
 A second, independent field confirms the 38-witness story is half truth at best. It also names the mechanism of the myth: sensational reporting plus a book by the editor.
 
 ## Cards that depend on it
-The 38 Genovese witnesses (dead). Media amplification of crime stories. Bystander effect.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[the-38-genovese-witnesses]].

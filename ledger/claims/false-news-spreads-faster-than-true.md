@@ -5,13 +5,14 @@ claim: False news spreads farther and faster than true news
 grade: contested
 supporting: [vosoughi-2018-true-false-news, mosleh-2025-news-quality-seven-platforms]
 opposing: [juul-2021-cascade-size-matching, cinelli-2020-covid-infodemic, drolsbach-2023-community-fact-checked, altay-2023-misinformation-on-misinformation]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [mosleh-2025-news-quality-seven-platforms, prollochs-2021-emotions-rumors], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; mosleh-2025 (10,966,502 posts, seven platforms, about 7%, sources and engagement, not stories and cascades), prollochs-2021 (same cascades as vosoughi-2018), juul-2021, drolsbach-2023, cinelli-2020 and altay-2023 match their notes. No independent replication on other cascades: tried by library grep, holds. Units: 2 for, 4 against. Contested right. Card misinformation-spread agrees. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

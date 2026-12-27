@@ -5,13 +5,14 @@ claim: People favour their in-group even when groups are arbitrary
 grade: solid
 supporting: [tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, mullen-1992-ingroup-bias-meta, lane-2016-discrimination-laboratory, tajfel-1979-intergroup-conflict]
 opposing: [brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [rubin-1998-self-esteem-hypothesis, brown-2000-social-identity-theory], thin_lines_changed: 0}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All cited notes opened, with their Replication and critique sections. The added sentences on rubin-1998, brown-2000 and the Romano results match their notes. Units, recounted from author lists: 4 for (the Tajfel papers as one; Balliet; Mullen; Lane), three of them independent meta-analyses, so solid meets the rule; the opposing notes limit the reading of the effect and do not report its absence. Both sibling cards hold the same sources. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

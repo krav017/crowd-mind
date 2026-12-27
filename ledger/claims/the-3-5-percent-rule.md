@@ -5,14 +5,15 @@ claim: Any campaign that mobilizes 3.5% of the population in protest wins
 grade: dead
 supporting: [chenoweth-2011-why-civil-resistance-works, stephan-2008-why-civil-resistance-works, chenoweth-2019-physics-dissent]
 opposing: [chenoweth-2020-three-point-five-rule, chenoweth-2020-future-nonviolent-resistance, anisin-2020-debunking-nonviolent-myths, lehoucq-2016-does-nonviolence-work]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: dead, reason: "the claim is a universal law; the rule's own author documents two campaigns above 3.5% that failed and calls it a tendency, and no independent test exists"}
 carryback_p8: {date: 2026-12-27, added: [lehoucq-2016-does-nonviolence-work, kadivar-2018-unarmed-collective-violence], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. The nine notes behind the text opened (three Chenoweth, stephan-2008, anisin, lehoucq, kadivar, onken) with their Replication and critique sections. Crabtree and Holbein abstract and the Chenoweth and Stephan reply opened: neither states a threshold. Units: 1 team for, 3 against (the later papers of the same team, Anisin, Lehoucq). Dead as a rule stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

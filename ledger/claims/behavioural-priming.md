@@ -5,10 +5,11 @@ claim: Subtle primes such as age-related words change complex social behaviour
 grade: dead
 supporting: [bargh-1996-automaticity-social-behavior, weingarten-2016-primed-concepts-action]
 opposing: [doyen-2012-behavioral-priming, shanks-2013-priming-intelligent-behavior, odonnell-2018-professor-priming-rrr, klein-2014-many-labs, kahneman-2017-priming-comment]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 10 cited notes opened. Author overlap recounted from Crossref: the 51 authors of Many Labs and the 124 of the registered report share one, Frankowska. The abstract of the 2024 review of close replications opened at OpenAlex (10.15626/mp.2022.3308): 52 independent replications, d = 0.002, none significant; 12 of 18 with an original author succeeded, so the sentence on successes holds. Units with data: 2 against, as the claim says; 2 for. Dead stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 2, note: "no slug added; the five opposing notes recounted as three units, two of them with data"}

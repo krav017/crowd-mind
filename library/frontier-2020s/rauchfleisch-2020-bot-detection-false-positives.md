@@ -17,12 +17,14 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps section only; the three citing files equal a fresh grep of the nine folders, and the two cards named as candidates do not cite the note. Critique section read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-14
   notes:
     - "Re-opened 2026-12-14: OpenAlex abstract (n = 4,134, five datasets, three months, is_retracted false), Crossref (PLOS ONE 15(10) e0241045, 22 October 2020, no update relation) and the PLOS full text: AUC 0.85 vs 0.94; 0.76 for German politicians and bots; at the 0.76 cut-off with 15% bots, precision 0.59 (41% false flags) and recall 0.2; German set 24% precision and 90% missed; 27.2% of new bots and 7.4% of German politicians above and below the cut-off at least once; 4,583 accounts queried, 374,724 scores, 3 March to 2 June 2019. The 4,134 versus 4,583 gap is recorded honestly. Critique search: none. No 7-word run shared with the abstract."
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 Botometer, the most used tool for counting Twitter bots in social science, gives scores that are too imprecise for counting bots in a general sample. Scores are worse outside English and drift from day to day. Any fixed cut-off will label many real people as bots and miss most real bots, so prevalence estimates built on it are unreliable and hard to replicate.
@@ -56,7 +58,4 @@ Record: OpenAlex (verified_via) gives title, two authors, PLOS ONE 15(10), e0241
 - It does not test LLM-written accounts; it predates them.
 
 ## Cards that depend on it
-- [[synthetic-consensus]]
-- [[misinformation-spread]]
-- Related older source: [[ferrara-2016-rise-social-bots]].
-- Frontier file that may cite it after review: [[frontier-generative-ai-and-synthetic-crowds]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[troll-farms-shift-opinion]]; frontier files [[frontier-generative-ai-and-synthetic-crowds]], [[review]]. Candidate cards, which do not cite it yet: [[synthetic-consensus]], [[misinformation-spread]]. Related older source: [[ferrara-2016-rise-social-bots]].

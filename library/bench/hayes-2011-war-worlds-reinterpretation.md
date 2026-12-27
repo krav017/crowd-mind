@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the two citing files equal a fresh grep of the nine folders. Findings and critique sections read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 The broadcast is wrongly read as a one-way show of media power. Listeners did not mainly flee. They talked: to family, neighbours, the police, newspapers and the network.
@@ -39,4 +41,4 @@ No correction listed at Crossref. This is interpretive work on a retained set of
 It replaces "panic" with a testable description: fear plus active checking through networks. That is the same pattern seen in real emergencies. It keeps the true part of the story, that some listeners were scared, and drops the false part, mass flight.
 
 ## Cards that depend on it
-Mass panic myth. Information seeking under threat. Rumour verification through social ties.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[war-of-the-worlds-mass-panic]]; cases [[war-of-the-worlds-1938]].

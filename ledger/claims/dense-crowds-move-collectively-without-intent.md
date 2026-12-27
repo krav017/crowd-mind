@@ -5,13 +5,14 @@ claim: At extreme density, large parts of a crowd start to move together, in wav
 grade: solid
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, ma-2013-crowd-quakes, gu-2025-collective-oscillations]
 opposing: [pastor-2015-faster-is-slower, liang-2024-seoul-crowd-crush, helbing-2000-escape-panic]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-crushes-come-from-density-not-panic: three labs measured involuntary collective motion on video in three settings, one of them an independent conceptual replication on a second disaster, and no failed replication was found"}
 carryback_p8: {date: 2026-12-27, added: [sieben-2023-love-parade-eyewitnesses, gerlach-2021-loveparade-ursachen, su-2024-itaewon-preventable, haghani-2019-push-shove], thin_lines_changed: 0}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; helbing-2007, helbing-2012, ma-2013, gu-2025, sieben-2023, gerlach-2021 (pp. 27 and 73), haghani, su, pastor and liang notes read. 3 supporting units (Helbing, Ma, Gu), one of them typed as a replication, so solid holds. Opposing items limit scope and do not deny the waves.", verdict: pass}
 ---
 ## Why this grade
 

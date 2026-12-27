@@ -5,9 +5,9 @@ claim: "In United States data from 2016 and 2020, a minority of users accounted 
 grade: solid
 supporting: [grinberg-2019-fake-news-twitter, bergeron-boutin-2026-untrustworthy-sources-meta, deverna-2024-superspreaders-low-credibility, guess-2020-untrustworthy-websites, baribi-bartov-2024-supersharers]
 opposing: [moore-2023-untrustworthy-websites-2020]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two small rewordings and one new block (Outside the sentence). Rewordings: 23% of users on Facebook and 11% on Instagram for 80% of exposure; a one-in-ten sample of public tweets. Same figures and meaning. New block against its notes. altay-2026: 443 studies, almost no logged exposure data for video or messaging platforms (pp. 11-12), 5 of 19 concentration studies state the top 1%, median 70%, range 37% to 80% (pp. 1, 9), Twitter/X in 13 of 19 (p. 4), single author, preprint, examples drawn from grinberg-2019 and guess-2020: match. dahlke-2026: 1,069 US adults (p. 25), 16.5% against 26.1% in 2020 (p. 7), 46.0 against 22.8 visits among the exposed with interval 23.4 to 68.6 and a one-tailed test (p. 8), same team and panel design as moore-2023, preprint, no top-group share of volume: match; the note itself records that the 2023 abstract gives 26.2% where this paper gives 26.1%, and the claim attributes each figure to its own paper. chen-2023: 1,181 people, 1.7% (0.0 to 5.6) and 0.6% (0.0 to 4.6) of participants supplied 80% of minutes on alternative and extremist channels (Results, Fig. 2), channels sorted by type: match. Lists: 6 slugs exist, all verified true (guess-2020-untrustworthy-websites reads draft pending the g-k signatures). Grade solid re-applied in units. The validator gives 4 supporting units, one of them large and preregistered. A stricter count that joins notes sharing any author (the Meta paper lists Guess and Nyhan, who wrote the browsing study, and Lazer, senior author of the 2016 Twitter study; those links are not recorded as shares_authors_with) gives 2 units: the joined one with the large preregistered study, and deverna-2024, which shares no author with the other four. Still at least two independent units, so the rule is met either way. Unread-erratum rule: Crossref records for all five supporting DOIs opened today; none lists a correction or retraction. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 review:
@@ -38,6 +38,7 @@ skeptic_fix_p8:
   twins: 'python3 tools/twins.py for the three slugs: copies in frontier/frontier-misinformation-and-correction.md and frontier/review.md already carry the 2024 wave, the review and the YouTube shares; no other ledger file cites dahlke-2026 or altay-2026. ledger/claims/fake-news-exposure-is-concentrated.md line 51 holds for its own measure and was not changed.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 carryback_p8: {date: 2026-12-27, added: [altay-2023-misinformation-on-misinformation], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. grinberg, bergeron-boutin, deverna, guess-2020, baribi-bartov, moore-2023, guess-2019, dahlke-2026 and altay-2023 notes opened; the published Dahlke abstract re-opened (16.5%, 46.0 visits, 6.5%): match. Units: 4 for by the validator; 2 on a strict author count, with Meta, Guess, Grinberg and Baribi-Bartov joined through Guess, Nyhan and Lazer, and DeVerna apart. One is large and preregistered, so solid holds on both counts. 1 against. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

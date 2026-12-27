@@ -5,9 +5,9 @@ claim: Synchronized ritual gatherings raise bonding and wellbeing among particip
 grade: contested
 supporting: [paez-2015-perceived-emotional-synchrony, pizarro-2022-collective-effervescence-meta, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, rennung-2016-synchrony-prosociality-meta, hopkins-2015-explaining-effervescence, neville-2011-experience-collective-participation, clingingsmith-2009-impact-hajj, liebst-2019-sources-effervescence, yudkin-2022-transformative-mass-gatherings]
 opposing: [atwood-2022-expectancy-synchrony]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed paragraph, one removed request and one list entry. Atwood paragraph against the atwood-2022 note (Method; Key findings; Replication and critique): most synchrony studies lack adequate controls for experimenter bias, several outside replications with such controls did not recover the effects, the abstract neither names nor counts them, preregistered expectation study with people who never moved in synchrony, expectations matched the published pattern including the nulls, designs cannot rule out expectancy, no proof of no effect: all match. Lists: 6 slugs exist, all verified true (khan-2016 reads draft pending the g-k signatures). atwood-2022 as opposing is fair. Units: supporting 4, opposing 1. Grade contested follows: the causal leg is challenged. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -28,6 +28,7 @@ skeptic_fix_p8:
   twins: 'python3 tools/twins.py --slug atwood-2022-expectancy-synchrony: copies in map/3-emotion-identity/collective-emotion/collective-effervescence.md and map/8-movements-physical-crowds/ritual-crowds/festival-crowds.md agree; no other ledger copy.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 carryback_p8: {date: 2026-12-27, added: [hopkins-2015-explaining-effervescence, neville-2011-experience-collective-participation, clingingsmith-2009-impact-hajj, liebst-2019-sources-effervescence, yudkin-2022-transformative-mass-gatherings, eade-1991-contesting-the-sacred], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; all cited notes read, Hopkins abstract opened (10.1080/02699931.2015.1015969). Six groups recounted from author lists and right. Blinded and unblinded figures match the rennung and mogan notes. Contested right. Fixed: the Hopkins abstract is silent on synchrony, so the sentence no longer says it was ruled out.", verdict: minor}
 ---
 ## Why this grade
 
@@ -35,7 +36,7 @@ The association is consistent. One visa lottery shows that attending a mass ritu
 
 Field evidence:
 
-- [[tewari-2012-mass-gatherings-wellbeing]] followed 416 pilgrims and 127 controls at a month-long Hindu festival. Pilgrims reported a rise in well-being relative to controls. [[khan-2016-collective-participation-identity]] is the same project and found stronger identification one month later. Attendance was self-selected. All measures are self-report. A third paper from the project surveyed the 416 pilgrims and traces the good feeling to seeing the crowd as sharing one's identity, not to synchrony ([[hopkins-2015-explaining-effervescence]]). [[neville-2011-experience-collective-participation]], which shares an author with it, reports the same link among football fans, demonstrators and festival visitors.
+- [[tewari-2012-mass-gatherings-wellbeing]] followed 416 pilgrims and 127 controls at a month-long Hindu festival. Pilgrims reported a rise in well-being relative to controls. [[khan-2016-collective-participation-identity]] is the same project and found stronger identification one month later. Attendance was self-selected. All measures are self-report. A third paper from the project surveyed the 416 pilgrims and traces the good feeling to seeing the crowd as sharing one's identity; its abstract does not mention synchrony ([[hopkins-2015-explaining-effervescence]]). [[neville-2011-experience-collective-participation]], which shares an author with it, reports the same link among football fans, demonstrators and festival visitors.
 - [[clingingsmith-2009-impact-hajj]] removes self-selection. Pakistan allotted Hajj visas by lottery. Winners came back believing more in equality and harmony across ethnic groups and Islamic sects than losers did. The outcomes are survey answers from one country and one cohort, the effect sizes were not read, and the authors credit mixing with foreign pilgrims, not a shared high.
 - [[paez-2015-perceived-emotional-synchrony]] links felt emotional unison at marches and demonstrations to identity and positive affect. Four studies: two correlational, one semi-longitudinal, one experimental. Synchrony is self-reported.
 - [[pizarro-2022-collective-effervescence-meta]] pools 50 studies with 182,738 participants. Effervescence correlates with group identity, r = 0.52 in demonstrations. The team overlaps with the 2015 paper. The pooled figures are correlations between self-reports.

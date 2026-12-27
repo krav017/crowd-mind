@@ -5,9 +5,9 @@ claim: "Recommendation feeds sort people by identity first and information secon
 grade: hypothesis
 supporting: [milli-2025-engagement-divisive-content, rathje-2021-outgroup-animosity, huszar-2022-algorithmic-amplification-politics, gonzalez-bailon-2023-ideological-segregation, piccardi-2025-feed-reranking, brady-2017-moral-contagion, brady-2023-algorithm-mediated-social-learning, yu-2024-partisanship-social-media, brady-2025-moral-contagion-replication, brady-2026-redesigning-algorithms-norms, gauthier-2026-x-feed-algorithm]
 opposing: [chen-2023-youtube-subscriptions, guess-2023-feed-algorithms, nyhan-2023-like-minded-sources, guess-2023-reshares, hosseinmardi-2021-radical-content-youtube]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed sentences. First sentence now scoped to the library (no study in the library tests the claim as stated): a narrower statement than before, and no note read today contradicts it. New Freiling sentence against the freiling-2025 note (Method; Key findings): published letter, Meta's own classifiers, emergency ranking changes during the study window, argument and not new data: match; the caveat is the same one the parent claim algorithms-drive-polarization carries. Lists: 11 slugs exist, all verified true (gonzalez-bailon-2023, guess-2023-feed-algorithms and guess-2023-reshares read draft pending the g-k signatures). The three Meta notes in opposing are one unit (meta-2020-election), as the body says. Grade hypothesis unchanged since 2026-12-13 and still fits: no direct test in the library, and the file names one. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -56,6 +56,7 @@ skeptic_fix_p8:
     lists: unchanged.
     grade_effect: none; hypothesis stands.
 carryback_p8: {date: 2026-12-27, added: [yu-2024-partisanship-social-media, brady-2025-moral-contagion-replication, brady-2026-redesigning-algorithms-norms, gauthier-2026-x-feed-algorithm, hosseinmardi-2021-radical-content-youtube, bagchi-2024-algorithms-curb-misinformation, stray-2026-prosocial-ranking-challenge], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; yu-2024, brady-2025 (1.13, 1.06 to 1.20, 27 studies, five labs), brady-2026, gauthier-2026 (3.7 points, 0.12 standard deviations), hosseinmardi-2021, stray-2026 (0.03) and bagchi-2024 match. No study compares the two kinds of sorting: tried by library grep, holds. Hypothesis with a proposed test, right. The body gives no unit total; by author lists the supporting side is fewer than its 11 notes (rathje-2021 shares two authors with brady-2025; Brady is on four of the listed papers). Advisory, not a fail: levy-2021 and bakshy-2015 bear on ranking against own choice on Facebook, are carried by the sibling cards, and could be named here. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 No study in the library tests the claim as stated. No source compares sorting by identity with sorting by information on the same users. The evidence is nearby, and it points both ways.

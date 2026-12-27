@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the two citing files equal a fresh grep of the nine folders. Critique section read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +26,7 @@ review:
     - "Open Library work and editions records re-fetched by the skeptic; ISBN 9780809031610, 337 pages and the description confirmed"
     - "venue corrected: the opened 2015 record names Farrar, Straus and Giroux; the 2016 Hill and Wang edition sits on a separate record (https://openlibrary.org/search.json?q=broadcast+hysteria+schwartz), and its format is not stated there, so 'paperback' was removed"
     - "limit kept visible: description only, book not read; supports direction, not a rate of fright"
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 Few listeners thought a real attack was under way. The lasting event was the scandal afterwards: a national argument about the power of radio, which the author treats as a second kind of panic.
@@ -45,4 +47,4 @@ No retraction applies to a book. Its direction agrees with the independent criti
 It adds a primary-source base, the Welles mail, to the case against the mass panic story. It moves the crowd event from the living rooms to the press reaction.
 
 ## Cards that depend on it
-Mass panic myth. Moral panic about new media. Media effects, strong versus limited.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[war-of-the-worlds-mass-panic]]; cases [[war-of-the-worlds-1938]].

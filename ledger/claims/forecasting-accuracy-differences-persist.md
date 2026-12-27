@@ -5,13 +5,14 @@ claim: "Some people forecast geopolitical questions more accurately than others,
 grade: solid
 supporting: [mellers-2015-superforecasters, himmelstein-2021-forecasting-forecaster-accuracy, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, karger-2025-forecastbench]
 opposing: [hauenstein-2024-teams-training]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from forecasting-skill-is-real-and-trainable: persistence of accuracy differences is reported in two separate tournaments by different first authors and teams, plus an outside conceptual replication; training is excluded"}
 carryback_p8: {date: 2026-12-27, added: [karger-2025-forecastbench, grossmann-2023-societal-change-forecasts], thin_lines_changed: 0}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; karger-2025 (39 people, 0.096 against 0.121 for 500, 200 questions, shares Tetlock, forecasters saw each other) and grossmann-2023 match. Units: 5 notes, 4 units (mellers-2015 with karger-2025 one; himmelstein; katsagounos; mandel), 1 against. Solid meets the rule: different teams, and katsagounos-2021 is a replication. Fixed: the grossmann line now carries the disputed 2026 code rerun, from its held note. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 ---
 ## Why this grade
 
@@ -34,4 +35,4 @@ Down to contested:
 
 Would strengthen it: a preregistered test of rank stability across separate years in a tournament with no link to the original funder, and a meta-analysis of test-retest reliability of forecasting accuracy.
 
-The claim must not be stretched to training, to non-geopolitical domains or to a stable top 2%. Those stay under the parent claim. On societal trends, for one, teams of social scientists did on average no better than simple statistical rules ([[grossmann-2023-societal-change-forecasts]]). That study scores the average team and does not test persistence.
+The claim must not be stretched to training, to non-geopolitical domains or to a stable top 2%. Those stay under the parent claim. On societal trends, for one, teams of social scientists did on average no better than simple statistical rules ([[grossmann-2023-societal-change-forecasts]]). That study scores the average team and does not test persistence. A 2026 attempt to rerun that paper's code failed; its authors answer that the code runs when their instructions are followed ([[martinovici-2026-forecasting-collaborative-reproduction]]).

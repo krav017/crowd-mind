@@ -5,9 +5,9 @@ claim: Visible popularity makes cultural hits more unequal and less predictable
 grade: contested
 supporting: [salganik-2006-music-lab, salganik-2008-leading-herd-astray, macy-2019-opinion-cascades, epstein-2021-local-trends, muchnik-2013-social-influence-bias, van-de-rijt-2014-success-breeds-success, salganik-2009-web-experiments-cultural-markets, glenski-2017-rating-effects-reddit]
 opposing: [van-de-rijt-2019-self-correcting, godinho-de-matos-2016-culling-the-herd]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one added passage and one reworded sentence. Lederrey sentences against the lederrey-2018 note (Method; Key findings): observational natural experiment, the same beers matched across two rating sites, second rating half a standard deviation higher after a very high first rating than after a very low one, still visible after 20 or more ratings, no count of beers in the abstract: match. Weighing it below the randomized film study is fair. Van de Rijt rewording (2026-12-26): the old wording is in git history at ebc3b01 and is not repeated here, since it carried the copied run; the new sentence says the authors read the result as a sign that cumulative advantage matters less than earlier work assumed. Same reading and same comparison as the old sentence, and consistent with the van-de-rijt-2014 note on diminishing returns to larger seeded advantages. Lists: 7 slugs exist, all verified true (glenski-2017 and godinho-de-matos-2016 are body-only and read draft pending the g-k signatures). lederrey-2018 in neither list is fair. Units: supporting 5, opposing 1. Grade contested unchanged; history rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -40,6 +40,7 @@ skeptic_fix_p8:
     grade_effect: 'none; contested stands. No changelog row.'
     status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 carryback_p8: {date: 2026-12-27, added: [salganik-2009-web-experiments-cultural-markets, glenski-2017-rating-effects-reddit, godinho-de-matos-2016-culling-the-herd, stein-2023-realtime-user-ratings], thin_lines_changed: 3, note: "the first three were already discussed in the body and now stand in the lists; stein-2023 in the body only, since it tests political statements"}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All cited notes opened with their critique sections; Glenski, Stein, Epstein, Fox, Lederrey and Godinho lines match. Units by hand: 6 for (Salganik; Macy; Epstein; Muchnik; van de Rijt; Glenski), 2 against; the van de Rijt group is on both sides. Contested stands. Carryback at 3: merton-1948 is left, an essay that does not bear. Card social-proof agrees. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

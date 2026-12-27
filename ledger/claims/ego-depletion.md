@@ -5,9 +5,9 @@ claim: Self-control is a limited resource that is depleted by use
 grade: dead
 supporting: [baumeister-1998-ego-depletion, hagger-2010-ego-depletion-meta-analysis, dang-2021-ego-depletion-multilab]
 opposing: [hagger-2016-ego-depletion-rrr, vohs-2021-ego-depletion-multisite, carter-2015-depletion-meta-analysis]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one reworded sentence. The old wording is in git history at ebc3b01 and is not repeated here, since it carried the copied run. New: the confirmatory Bayesian test favoured no effect by a factor of 4 over an alternative centred on 0.30. Same factor, same direction and same alternative as the old sentence, and it matches the vohs-2021 note (Method: informed prior centred on 0.30; Key findings: the null made the data 4 times more likely than the informed alternative). No number changed. Lists: 6 slugs exist, all verified true (hagger-2010 reads draft pending the g-k signatures). Grade dead re-read against the rule: two multi-lab preregistered projects with different first authors found effects near zero, and the body states the Dang result (d = 0.10) fairly as the strongest counter-evidence. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -25,6 +25,7 @@ skeptic_fix_p8:
   grade_effect: 'none; dead stands. No changelog row.'
   status_change: 'verified to draft; reviewer_agent cleared; needs the librarian countersign.'
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; six notes read, Dang 2025 abstract opened (10.1177/18344909251386084: 14 samples, 2,078 people, 0.31 to 0.35, not retracted). Ten shared authors between the 2016 and 2021 projects as the vohs note lists them, so one unit; carter-2015 a second; dang-2021 a third with four and two shared names stated in its note. Dead signable for the resource claim as worded: near zero in both projects, no resource measured. The upgrade trigger is stated and may be met once Dang 2025 has a note.", verdict: pass}
 ---
 ## Why this grade
 

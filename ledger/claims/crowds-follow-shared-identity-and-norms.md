@@ -5,9 +5,9 @@ claim: Crowds act on shared identity and group norms, not mindlessness
 grade: contested
 supporting: [reicher-1984-st-pauls, postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, adang-2015-project-x-haren, baudains-2013-target-choice-london-riots, couch-1968-collective-behavior-stereotypes, waddington-2008-madness-mob, da-costa-2023-collective-behavior-review]
 opposing: [adang-2015-project-x-haren, tiratelli-2021-riot-patterns, nassauer-2019-situational-breakdowns, da-costa-2023-collective-behavior-review]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed passage at the end of the follow-up paragraph. Against the paez-2015 note (Method; Key findings): four studies of folkloric marches and protest demonstrations, two correlational, one semi-longitudinal, one experimental, participation went with stronger collective identity and identity fusion, abstract only with no sample sizes, self-report: match. Against the pizarro-2022 note (Method; Key findings): 50 studies, r = 0.52 for group identity in demonstrations; author field shows Paez, Rime, Basabe, Zumeta and Wlodarczyk on both papers, so calling it the same group is right. The narrowed absence line (no field study from outside the network that measures shared identity at an event and tests whether it guides conduct) is scoped to the library and carries its search; no note read here contradicts it. Lists: 6 distinct slugs exist, all verified true (adang-2015 sits on both lists). paez-2015 and pizarro-2022 in neither list is fair. Units: supporting 5, opposing 2. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -30,6 +30,7 @@ skeptic_fix_p8:
   twins: 'python3 tools/twins.py --slug paez-2015-perceived-emotional-synchrony: the ledger copies in collective-effervescence-bonds-ritual-crowds and parasocial-crowds-synchronize-like-physical-ones describe the four studies the same way. map/1-foundations-history/modern-turn/social-identity-model-of-crowds.md line 64 is scoped to conduct and holds.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 carryback_p8: {date: 2026-12-27, added: [baudains-2013-target-choice-london-riots, couch-1968-collective-behavior-stereotypes, waddington-2008-madness-mob, da-costa-2023-collective-behavior-review, nassauer-2019-situational-breakdowns, mcphail-1994-dark-side-purpose, spears-2016-deindividuation, reicher-1985-psychological-theory-intergroup, stott-2018-normative-dimensions-riot, rost-2016-online-firestorms, ball-2012-representing-riots, drury-2020-riot-diffusion], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; all 29 cited notes read. Added sentences match baudains-2013 (choice model, detected offenders only), couch-1968, mcphail-1994, waddington-2008, nassauer-2019, da-costa-2023 (16 reviews; 0.34 in the abstract, 0.41 in the body), stott-2018 (41 accounts), drury-2020 (68 people, three places) and rost-2016. 11 units by author lists. Both lists right. Contested right: the identity half has no outside replication. Absence line tried by grep on riot, looting and fans: no outside field test of identity as a guide to conduct. newburn-2021 left out is no harm; it tests nothing.", verdict: pass}
 ---
 ## Why this grade
 

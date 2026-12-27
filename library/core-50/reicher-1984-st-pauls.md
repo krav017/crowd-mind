@@ -13,11 +13,13 @@ unverified_reason:
 access: paywalled
 tier: B
 evidence_type: primary-study
-independence_group:
+independence_group: reicher-crowd-identity
+shares_authors_with: [reicher-2011-mad-mobs]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD. Author lists at OpenAlex (this paper and reicher-1996: Reicher alone; stott-1998: Stott and Reicher) and Open Library (Mad Mobs and Englishmen: Reicher and Stott), so group and link join one line. Units recomputed: le-bon-group-mind 13 to 12 and the-group-mind opposing 9 to 8, both dead; the claim's text already counts the Reicher group once. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +35,7 @@ librarian_fix_p8:
   changed:
   - 'Studies named by DOI or record address are now links to their notes: stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
+librarian_twin_r5: {date: 2026-12-27, changed: "independence_group set to reicher-crowd-identity and a link set to reicher-2011-mad-mobs, after the author lists were opened; stated in the text; deps line lists the citing files"}
 ---
 ## Thesis
 A riot has limits, and the limits have a social pattern. Who joins, what gets attacked and where the action stops all follow from how the crowd defines itself. Theories that treat rioters as isolated individuals who have lost control cannot explain those limits. A social identity account can.
@@ -48,10 +51,10 @@ A detailed case study of one event: the disturbances in the St Pauls district of
 - No effect sizes exist. This is a qualitative field study of a single riot.
 
 ## Replication and critique
-OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1002/ejsp.2420140102). A single case cannot be replicated in the strict sense. The pattern was re-examined in later riots by overlapping author teams: Stott, Drury and Reicher on Tottenham and Hackney in 2011 ([[stott-2017-tottenham-hackney-riots]]) and Stott and colleagues on Haringey ([[stott-2018-normative-dimensions-riot]]). The Tottenham and Hackney abstract argues that the riots cannot be understood without the identity dynamics of crowd interaction. The Haringey abstract reports targets shifting from police to looting. It says earlier research neglected how the form of a riot changes, and that the result confirms and extends the later elaborated model. It does not comment on the 1984 paper by name. The evidence is one author's qualitative reading of one event, and the abstract gives no data sources. I found no failed replication or formal rebuttal in OpenAlex searches run on 2026-12-13, which is not proof that none exists. Independent confirmation by other labs is thin, so claims resting on this paper alone stay contested. See also [[postmes-1998-deindividuation]] for quantitative evidence on the same question, and [[reicher-2011-mad-mobs]].
+OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1002/ejsp.2420140102). A single case cannot be replicated in the strict sense. The pattern was re-examined in later riots by overlapping author teams: Stott, Drury and Reicher on Tottenham and Hackney in 2011 ([[stott-2017-tottenham-hackney-riots]]) and Stott and colleagues on Haringey ([[stott-2018-normative-dimensions-riot]]). The Tottenham and Hackney abstract argues that the riots cannot be understood without the identity dynamics of crowd interaction. The Haringey abstract reports targets shifting from police to looting. It says earlier research neglected how the form of a riot changes, and that the result confirms and extends the later elaborated model. It does not comment on the 1984 paper by name. The evidence is one author's qualitative reading of one event, and the abstract gives no data sources. I found no failed replication or formal rebuttal in OpenAlex searches run on 2026-12-13, which is not proof that none exists. Reicher also wrote [[reicher-1996-battle-westminster]] alone, and [[stott-1998-how-conflict-escalates]] and [[reicher-2011-mad-mobs]] with Stott (author lists opened 2026-12-27), so these four count as one line. Independent confirmation by other labs is thin, so claims resting on this paper alone stay contested. See also [[postmes-1998-deindividuation]] for quantitative evidence on the same question.
 
 ## What it changes in the map
 It proposes replacing "the mob loses its mind" with "the crowd follows an identity". It is the founding field study for the social identity model of crowd behaviour and the starting point for the later elaborated model.
 
 ## Cards that depend on it
-Social identity model of crowd behaviour. Crowd norms and target selectivity. Elaborated social identity model. Riot dynamics. Critique of Le Bon and of deindividuation.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[le-bon-group-mind]], [[mcphail-critique]], [[social-identity-model-of-crowds]]; claims [[crowds-follow-shared-identity-and-norms]], [[the-group-mind]]; cases [[st-pauls-riot-1980]]; other files [[fieldwork]].

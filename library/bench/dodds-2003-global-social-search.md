@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the three citing files equal a fresh grep of the nine folders. Body read; no absence line to try. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +26,7 @@ review:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1126/science.1081058; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "evidence_type replication kept: it is a conceptual replication, as the note says, and it shares an author with watts-1998-small-world-networks, so those two count as one team"
     - "red-team 2026-12-13 (second pass): first Key findings bullet repeated a 9-word run from the abstract; reworded. Numbers 60,000, 18, 13 and 5 to 7 re-confirmed in the abstract."
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 A modern, global repeat of the small-world experiment. It asks whether ordinary people can route a message to a distant stranger, and which ties they use.
@@ -46,4 +48,4 @@ No retraction flag on OpenAlex. The abstract gives no completion count; the auth
 Separate two claims: short paths exist (supported) and people reliably find them (weak without motivation). Hubs are not required for search.
 
 ## Cards that depend on it
-Small-world networks. Degree and hubs. Clustering and weak ties.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[clustering-and-weak-ties]], [[small-world-networks]]; claims [[weak-ties-carry-novel-opportunities]].

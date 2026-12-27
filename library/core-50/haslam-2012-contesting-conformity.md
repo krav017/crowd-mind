@@ -13,11 +13,12 @@ unverified_reason:
 access: open
 tier: C
 evidence_type: critique
-independence_group:
+independence_group: haslam-reicher
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD. OpenAlex author lists: Haslam and Reicher wrote this paper and reicher-2006 and are both on haslam-2019, so the group joins one team. Units recomputed: automatic-obedience opposing 5 to 4 and engaged-followership 7 to 6 (contested), stanford-prison-experiment opposing 5 to 4 (dead; its text already counts the group once). Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -27,6 +28,7 @@ librarian_fix_p8:
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; link-only change: Each DOI in the old sentence equals the doi_or_url of the linked note (script, then read). No number dropped or added (script).", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+librarian_twin_r5: {date: 2026-12-27, changed: "independence_group set to haslam-reicher after the author lists were opened, and stated in the text; deps line lists the citing files"}
 ---
 ## Thesis
 Milgram's obedience studies and Zimbardo's Stanford Prison Experiment do not show that people slide into tyranny through blind conformity. People follow a harmful authority when they identify with it and believe its cause is right. Harm comes from engaged followers, not passive ones.
@@ -47,10 +49,11 @@ An open-access essay that reviews evidence. It draws on three bodies of work: hi
 - Partly independent support: [[perry-2019-credibility-incredulity]] used Milgram's archive to show that belief in the shocks tracked defiance. That undermines the classic reading but points to scepticism, not identification, as the cause.
 - Independent archival support on Stanford: [[letexier-2019-debunking-spe]] used the study's archives and interviews with 15 participants. He reports that guards got precise instructions on how to treat prisoners and that data collection was biased and incomplete.
 - Counterweight: partial replications still find high continuation rates ([[burger-2009-replicating-milgram]]), so the behaviour is real even if its meaning is disputed.
+- Independence: the same two authors wrote [[reicher-2006-bbc-prison-study]], and both are on [[haslam-2019-rethinking-cruelty]] (author lists opened at OpenAlex, 2026-12-27). These notes share the group `haslam-reicher` and count as one voice.
 - The essay is an argument by interested parties. Engaged followership has mostly been tested by its own authors.
 
 ## What it changes in the map
 It moves Milgram and Zimbardo from proof of automatic obedience to contested history. It supplies the main rival mechanism for harmful compliance: shared identity with a leader and a cause. See [[milgram-1974-obedience]].
 
 ## Cards that depend on it
-Engaged followership. Obedience to authority. Stanford Prison Experiment (dead as popularly stated). Identity leadership. Banality of evil (ledger claim).
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[cialdini-principles]], [[engaged-followership]]; claims [[automatic-obedience]], [[stanford-prison-experiment-roles-create-cruelty]].

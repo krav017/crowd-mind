@@ -17,7 +17,9 @@ independence_group: pooley-socolow
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the two citing files equal a fresh grep of the nine folders. Critique section read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 The fright on 30 October 1938 was small and mild compared with the legend, both the 1938 version and today's. So the broadcast is poor proof that media can take over a whole country's thinking.
@@ -41,4 +43,4 @@ No correction found. It is an essay, not a data paper, and most of the text was 
 An early scholarly statement that the mass panic was hyped. It separates jammed phone lines, which happened, from flight and death, which did not.
 
 ## Cards that depend on it
-Mass panic myth. Press amplification of crowd events.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[war-of-the-worlds-mass-panic]]; cases [[war-of-the-worlds-1938]].

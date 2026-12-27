@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the old text said none, and the six citing files now listed equal a fresh grep of the nine folders. Critique section read; its absence lines are dated index searches and no held note answers them. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -37,6 +38,7 @@ review:
     - "Key findings: 'point estimates for beliefs were no larger than Blocking's' was wrong for the three misinformation outcomes, where Scrubbing's estimates are slightly larger; corrected with the numbers."
     - "Replication and critique, recheck after the cross-file pass: the timing-confound line said the election 'fell between' control and treated recruits; reworded to match supplement K.5 and the Method bullet (inside the later recruits' treatment window, not most controls')."
     - "Replication and critique: joint interaction test p = .060 added; the registration comparison corrected (app usage, not affective polarization, is the first research question; the affective-polarization emphasis is in the title and aim) and the weekly-use compliance rule added; the four reasons for primary-study now stated in the note."
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 Hiding political leaders from people's X timelines, without touching whom they follow, cut how much low-credibility and partisan material they saw and passed on. Over about a month, it also made them better at telling true political claims from false ones. The authors read this as evidence that elite visibility is a lever platforms could pull.
@@ -80,4 +82,4 @@ Numbers as read in the full text, Results 2.2 and 2.3. Effects compare each arm 
 It is a direct field test of the top-down account of misinformation: a few prominent accounts drive much of what people see and share. Removing them, not reranking the whole feed, moved exposure, resharing and stated beliefs. It sits beside [[piccardi-2025-feed-reranking]] and [[gauthier-2026-x-feed-algorithm]], which change feeds by other means, and fits observational work on concentrated supply such as [[grinberg-2019-fake-news-twitter]]. Given the timing confound and a single preprint, it should be read as suggestive, not settled.
 
 ## Cards that depend on it
-None yet. Candidate uses: cards on elite cues and misinformation supply, feed-level interventions, and the frontier theme on misinformation and correction.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[affective-polarization]]; claims [[algorithms-drive-polarization]]; frontier files [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-superspreader-supply-substitution]], [[review]].

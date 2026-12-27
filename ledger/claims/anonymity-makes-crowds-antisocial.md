@@ -5,10 +5,11 @@ claim: Anonymity in a crowd makes people antisocial
 grade: contested
 supporting: [zimbardo-1969-human-choice, diener-1976-halloween-deindividuation, chu-2026-anonymity-cyber-aggression]
 opposing: [postmes-1998-deindividuation, huang-2016-anonymity-conformity-meta, johnson-1979-valence-of-cues, reicher-1995-side-model, spears-2016-deindividuation, rost-2016-online-firestorms]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 9 cited notes opened, with their Replication and critique sections, and festinger-1952. huang-2016 (0.16, 0.33, two kinds not different from zero), rost-2016 with the laboratory experiment its note records, and chu-2026 (80 studies, 57,725, r = .463) match. Library grep on anonymity and deindividuation tried. Units: 3 for, 4 against (the three rival-model papers as one voice). Not dead: the outside pooling measures conformity, and chu-2026 points the other way. Contested stands. Card deindividuation-and-side agrees. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed passages and one list entry. Chu bullet against the chu-2026 note (Method; Key findings; Replication and critique): meta-analysis, 80 studies, 57,725 participants, r = .463 with interval .342 to .568, authors read it as support for deindividuation theory, online only, correlations cannot separate cause from selection, abstract silent on manipulated anonymity and on group norms: all match. Last line of the grade section against the same note: written from the abstract, full text unread: match. Lists: 8 slugs exist, all verified true (huang-2016 reads draft pending the g-k signatures). chu-2026 as supporting is fair and its limits are in the body. Units: supporting 3, opposing 4. Grade contested follows; history rows for dead and contested on 2026-12-13 present; no change in phase 8. wording_check offline cross: one 7-token run shared with the spears-2016 full text in the Postmes bullet, a sentence that predates phase 8. Fixed in place: the phrase on anonymity and group immersion reworded, same meaning, checked against the postmes-1998 note. Re-run after the fix: 0 prose hits.", verdict: minor}
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}

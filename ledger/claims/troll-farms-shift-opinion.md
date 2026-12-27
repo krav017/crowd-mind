@@ -5,9 +5,9 @@ claim: Foreign troll farms and bot networks measurably shifted voters' opinions
 grade: contested
 supporting: [ruck-2019-ira-twitter-polls]
 opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one rewritten passage on the Dutta study and one trimmed frontmatter line. Against the dutta-2021 note (Method; Key findings; Replication and critique): users whom IRA accounts had retweeted, replied to and mentioned; 1,839 with under 5,000 followers and 3,056 with 5,000 or more as Table 1 prints them (p. 90:8); six outcomes, all about posting, none on attitude or vote (p. 90:9); tweets and candidate tags rose in all four groups from the six months before first contact to the six months after; overall sentiment moved by 0.008 at most on a scale from -1 to 1; the change is tested inside the contacted groups only; baseline of 8,023 users with no contact date, compared on monthly levels over January 2009 to December 2016 and 2014 to 2016; nothing randomized; the authors do not claim cause and effect (p. 90:21): all match. The absence line (no individual-level study in the library reports a shift in attitudes or vote) agrees with the eady-2023, bail-2020 and dutta-2021 notes. Lists: 4 slugs exist, all verified true (gonzalez-bailon-2021 reads draft pending the g-k signatures). dutta-2021 in neither list is fair: it measures neither opinion nor vote. Units: supporting 1, opposing 3. Grade contested unchanged since 2026-12-13; no history row owed. wording_check offline cross: one 8-token run shared with the eady-2023 abstract in the Eady bullet (the two percentages and the words between them), which predates phase 8. Fixed in place: reworded, same 1% and 70%, checked against the eady-2023 note. Re-run after the fix: 0 prose hits.", verdict: minor}
 grade_history:
@@ -117,6 +117,7 @@ skeptic_fix_p8:
     grade_effect: 'none; contested stands. No changelog row.'
     status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 carryback_p8: {date: 2026-12-27, added: [goldstein-2024-ai-generated-propaganda, go-2026-coordinated-llm-comments, peisakhin-2018-russian-television-ukraine, mueller-2019-russian-interference-report, rauchfleisch-2020-bot-detection-false-positives], thin_lines_changed: 3}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All twelve notes behind the changed lines opened (eady, bail, ruck, gonzalez-bailon, dutta, goldstein, go, peisakhin, mueller, rauchfleisch, ssci, dellavigna); abstracts of Eady, Bail, Goldstein and Go re-opened: match. The line that no exposure study exists for Facebook or Instagram was tried by library grep: holds. Units: 1 for, 3 against. Contested stands at the low end. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

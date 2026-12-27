@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the one citing file equals a fresh grep of the nine folders. Critique section read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 The evidence does not support the idea that subliminal advertising techniques change what consumers want or do.
@@ -39,4 +41,4 @@ No correction found. The review is over 40 years old. Its two-part verdict has h
 It draws the line the map needs. Subliminal perception exists. Subliminal persuasion as popularly described does not follow from it.
 
 ## Cards that depend on it
-Subliminal advertising myth. Priming and its limits. Perception without awareness.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[subliminal-advertising-controls-buyers]].

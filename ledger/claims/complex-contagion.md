@@ -5,14 +5,15 @@ claim: Costly or risky behaviours need reinforcement from several contacts, so c
 grade: contested
 supporting: [centola-2010-online-network-experiment, monsted-2017-twitter-bots, state-2015-equal-sign, romero-2011-hashtag-diffusion, lee-2025-complex-contagion-field-experiment, alexander-2022-seeding-urban-india, beaman-2021-network-targeting, gonzalez-bailon-2011-protest-recruitment]
 opposing: [eckles-2024-long-ties, ugander-2012-structural-diversity, weng-2013-virality-community, aral-2017-exercise-contagion, wan-2025-reach-reinforcement, st-onge-2023-nonlinear-bias, shalizi-2011-homophily-contagion]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The reinforcement half has independent support, but the network half (clustered beats random) rests on one unreplicated experiment from one lab and is challenged by a 2024 model. No replication, meta-analysis or large preregistered study exists for the full claim."}
 carryback_p8: {date: 2026-12-27, added: [lee-2025-complex-contagion-field-experiment, alexander-2022-seeding-urban-india, beaman-2021-network-targeting, gonzalez-bailon-2011-protest-recruitment, aral-2017-exercise-contagion, wan-2025-reach-reinforcement, st-onge-2023-nonlinear-bias, shalizi-2011-homophily-contagion], thin_lines_changed: 0}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; 17 notes read. Six teams and three exposure experiments counted from author lists, right. 13 units over 15 listed notes (romero and ugander share Kleinberg, lee and wan share Riedl and Lazer). Contested right. Fixed: the Weng note supports the claim for most memes and limits it for the most viral; the sentence gave the second half only.", verdict: minor}
 ---
 ## Why this grade
 
@@ -22,7 +23,7 @@ Half one: several sources raise adoption more than one does. Six teams report it
 
 Half two: clustered networks therefore spread such behaviour better. Only [[centola-2010-online-network-experiment]] tested this on people. It comes from the lab that wrote the theory in [[centola-2007-complex-contagions]]. No replication was found. That is a single famous study.
 
-Counter-evidence. [[eckles-2024-long-ties]] shows by model that a small chance of adopting below threshold lets long ties win again. [[ugander-2012-structural-diversity]] found the number of separate friend clusters predicted joining Facebook. With that number held fixed, having more contacts on the site usually went with a lower chance of joining. That is the opposite of redundancy helping. [[weng-2013-virality-community]] found the most viral memes crossed communities like simple contagions. [[romero-2011-hashtag-diffusion]] found that for idioms, exposures after the first added little.
+Counter-evidence. [[eckles-2024-long-ties]] shows by model that a small chance of adopting below threshold lets long ties win again. [[ugander-2012-structural-diversity]] found the number of separate friend clusters predicted joining Facebook. With that number held fixed, having more contacts on the site usually went with a lower chance of joining. That is the opposite of redundancy helping. [[weng-2013-virality-community]] cuts both ways: most memes stayed inside one community, as complex contagion predicts, but the most viral ones crossed communities like simple contagions. [[romero-2011-hashtag-diffusion]] found that for idioms, exposures after the first added little.
 
 Solid needs a replication, a meta-analysis or a large preregistered study. None exists for this claim. [[guilbeault-2018-complex-contagions-review]] is a narrative review from the same lab and does not count.
 

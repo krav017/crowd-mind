@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the 11 citing files equal a fresh grep of the nine folders. Absence lines tried by library grep: chu-2026-anonymity-cyber-aggression is a later and larger pool, but of aggression and not of conformity, so the line on later meta-analyses was narrowed to anonymity and conformity. wording_check offline: 0 prose hits.", verdict: minor}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,6 +37,7 @@ librarian_fix_p8:
   - 'Replication and critique: "the abstract reports no test for publication bias" replaced by what the full text does and says (p. 412).'
   - 'Frontmatter: venue now gives the printed page range 398-415 read on the PDF.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; PDF (473,730 bytes, 19 pages, printed 398-415): every added count, N, interval and page (404, 405, 407, 408, 412) found; no funnel, fail-safe, trim or Egger in the text.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 Across online experiments, anonymity goes with more conformity to group norms, not less. The size is small and depends on the kind of anonymity.
@@ -51,10 +53,10 @@ Meta-analysis of 13 journal articles on anonymity and conformity to group norms 
 - The authors read the result as in line with [[reicher-1995-side-model]].
 
 ## Replication and critique
-No retraction found. Thirteen articles is a small base. The full text runs no test for publication bias (searched the PDF text for funnel, fail-safe, trim and Egger). It names that bias as a limit and says pooled effects may be overstated (p. 412). Unpublished work was left out by design (p. 404). The outcome is conformity to a group norm, not antisocial behaviour as such; the link to the anonymity claim is by inference. The settings are online text groups, not street crowds. Even so, it is the main quantitative check on [[postmes-1998-deindividuation]] by authors who did not create the model, and it points the same way. No listing in OpenAlex of a later, larger meta-analysis was found on 2026-12-13.
+No retraction found. Thirteen articles is a small base. The full text runs no test for publication bias (searched the PDF text for funnel, fail-safe, trim and Egger). It names that bias as a limit and says pooled effects may be overstated (p. 412). Unpublished work was left out by design (p. 404). The outcome is conformity to a group norm, not antisocial behaviour as such; the link to the anonymity claim is by inference. The settings are online text groups, not street crowds. Even so, it is the main quantitative check on [[postmes-1998-deindividuation]] by authors who did not create the model, and it points the same way. No listing in OpenAlex of a later, larger meta-analysis of anonymity and conformity was found on 2026-12-13.
 
 ## What it changes in the map
 Independent support, in a second domain, for the norm-following account of anonymity. It also sets a limit: the effect is small and not general across anonymity types.
 
 ## Cards that depend on it
-Anonymity makes crowds antisocial (dead). SIDE model. Online anonymity and group norms.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[deindividuation-and-side]], [[le-bon-group-mind]], [[mcphail-critique]], [[pile-ons]], [[self-categorization-theory]], [[social-identity-model-of-crowds]], [[what-died-and-why]]; claims [[anonymity-makes-crowds-antisocial]], [[crowds-follow-shared-identity-and-norms]], [[mass-formation-psychosis]], [[the-group-mind]].

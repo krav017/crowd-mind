@@ -5,13 +5,14 @@ claim: The 1938 War of the Worlds broadcast caused nationwide mass panic
 grade: dead
 supporting: [cantril-1940-invasion-from-mars]
 opposing: [pooley-2013-panic-myth, pooley-2013-invasion-misremembered, socolow-2008-hyped-panic, campbell-2010-getting-it-wrong, hayes-2011-war-worlds-reinterpretation, schwartz-2015-broadcast-hysteria, drury-2018-emergency-identity]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [socolow-2008-hyped-panic, hayes-2011-war-worlds-reinterpretation, schwartz-2015-broadcast-hysteria, potter-2003-letters-fcc-war-worlds], thin_lines_changed: 3}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All nine cited notes opened with their Replication and critique sections, and heyer-2003 (craft of the play, abstract only, no weight on scale); Hayes and Battles abstract re-opened. 5,000 households, 2 percent, six hospitals, 1,086 of 1,770 letters and about 40 percent of more than 600 writers match. Lists right; potter-2003 in the body only is fair, since it repeats the 1 million figure unchecked. Lines on 1938: 4 against by author (Pooley and Socolow, Campbell, Hayes and Battles, Schwartz), 1 for. Dead stands. The case agrees. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

@@ -5,10 +5,11 @@ claim: Conversations with a large language model durably reduce conspiracy belie
 grade: contested
 supporting: [costello-2024-ai-conspiracy-dialogues, boissin-2025-ai-perceived-human, costello-2025-just-the-facts, costello-2026-unfolding-conspiracies, meyer-2024-street-epistemologist-chatbot, ballot-2026-chatbots-conspiracy-ai-label]
 opposing: [meyer-2024-street-epistemologist-chatbot, costello-2026-llm-bunking-conspiracies]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. costello-2024, costello-2026-unfolding, costello-2025, boissin-2025, ballot-2026, meyer-2024, costello-2026-bunking, rauchfleisch-2026 and carrillo-2026 notes opened. The line that none of the three measured the treated belief again later was tried on the open full text of costello-2025 (arXiv 2611.05572): holds. Taking costello-2026-unfolding out of opposing is right: its follow-ups asked about other beliefs. Units: 3 for (Costello lab, Meyer, Ballot), 2 against; contested stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_r6:

@@ -5,13 +5,14 @@ claim: Cohesive groups fall into groupthink and this causes policy fiascos
 grade: contested
 supporting: [janis-1982-groupthink, esser-1998-groupthink-review]
 opposing: [tetlock-1992-groupthink-test, mullen-1994-cohesiveness-decision-quality, park-2000-groupthink-empirical, park-1990-groupthink-review, fuller-1998-organizational-tonypandy]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [markou-2025-fda-voting-protocols], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; markou-2025 (2007 switch to simultaneous votes, fewer unanimous votes, wider information, fewer safety events; one switch, abstract only) matches; Aldag and Fuller 1993 is worded as the janis and fuller notes record it. The only meta-analysis line tried by library grep, holds. Units: 2 for (a book and a review, no experiment), 4 against. Contested right: mullen-1994 keeps the conditional form with a directive leader, so the claim is not dead. Carryback at score 3: no candidate. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

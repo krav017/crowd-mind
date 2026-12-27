@@ -5,9 +5,9 @@ claim: Bystanders in groups do not help
 grade: contested
 supporting: [darley-1968-bystander-intervention, latane-1981-group-size-helping, fischer-2011-bystander-meta-analysis, liebst-2019-cctv-bystander]
 opposing: [philpot-2020-cctv-intervention, levine-2008-responsive-bystander, manning-2007-kitty-genovese, kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -17,6 +17,7 @@ review:
   fixes:
     - "noted that the three opposing sources share one author, so their independence is limited"
 carryback_p8: {date: 2026-12-27, added: [kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; the 11 notes read, Dezecache abstract opened on OpenAlex. 7 author-linked units by hand (the camera, group-size and Genovese papers form one chain through Levine). Contested right. Fixed: only the Drury note speaks of strangers, so the lead sentence no longer does; the camera line now says what it counts, since the Itaewon study also counts victims helped. Carryback at 3: nothing left that bears.", verdict: minor}
 ---
 ## Why this grade
 
@@ -28,9 +29,9 @@ Statement 2: so victims in groups get no help. The evidence runs against this. [
 
 The two statements fit together. Each person's chance can fall while the chance that someone helps rises.
 
-Other teams report help among strangers in dangerous emergencies. In accounts from more than 90 survivors of the 2005 London bombings, mutual help was common and selfish acts were rare ([[drury-2009-london-bombings]]). 32 survivors of the Bataclan attack often reported supportive acts ([[dezecache-2021-mass-shooting]]). In the Itaewon crush, bystanders gave 19 of the 22 resuscitations that began before ambulance crews took over ([[choi-2025-itaewon-bystander-cpr]]). Those 22 were only 18.5% of the 119 registered victims, so most got none in that time. None of the three counts the emergencies in which nobody helped.
+Other teams report help in dangerous emergencies. In accounts from more than 90 survivors of the 2005 London bombings, mutual help was common and selfish acts were rare ([[drury-2009-london-bombings]]). 32 survivors of the Bataclan attack often reported supportive acts ([[dezecache-2021-mass-shooting]]). In the Itaewon crush, bystanders gave 19 of the 22 resuscitations that began before ambulance crews took over ([[choi-2025-itaewon-bystander-cpr]]). Those 22 were only 18.5% of the 119 registered victims, so most got none in that time. None of the three counts the emergencies in which nobody helped.
 
-Not solid: the claim as stated is statement 2. Not dead: only the camera study counts how often a victim gets help. It comes from one team, covers only public conflicts on urban cameras, and has no independent replication. One researcher, Mark Levine, is an author of the camera study, the group-size experiments and the Genovese paper, so those three are not independent lines. The Copenhagen study, on the other side, is by the camera team too. The inhibition effect behind the claim is real.
+Not solid: the claim as stated is statement 2. Not dead: only the camera study counts, event by event, how often somebody helps. It comes from one team, covers only public conflicts on urban cameras, and has no independent replication. One researcher, Mark Levine, is an author of the camera study, the group-size experiments and the Genovese paper, so those three are not independent lines. The Copenhagen study, on the other side, is by the camera team too. The inhibition effect behind the claim is real.
 
 ## What would change the grade
 

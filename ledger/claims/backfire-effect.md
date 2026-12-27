@@ -5,10 +5,11 @@ claim: Correcting a false belief makes people believe it more strongly
 grade: dead
 supporting: [nyhan-2010-when-corrections-fail]
 opposing: [wood-2019-elusive-backfire-effect, guess-2020-counter-attitudinal-backlash, swire-thompson-2020-backfire-review, nyhan-2021-backfire-durability, chan-2017-debunking-meta, walter-2019-continued-influence-meta]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 12 cited notes opened, with their Replication and critique sections. chan-2017 (52 samples, 6,878, d 1.14 to 1.33) and walter-2019 (32 studies, r = -.05) match and share no author. The five studies of partisan messages match their notes, and none measures belief in a false claim after a correction. Library grep for backfire tried: no held meta-analysis pools it. Units: 1 for (the 2010 study), 5 against (Wood, by record only; Guess; Swire-Thompson; Chan; Walter; the 2021 paper not counted as independent). Dead stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one reworded sentence. The old wording is in git history at ebc3b01 and is not repeated here, since it carried the copied run. New: two used Mechanical Turk samples and the third a sample representative of the national population. Same count of experiments and same two kinds of sample as the old sentence, and it matches the guess-2020-counter-attitudinal-backlash note, Method (three survey experiments, two with Mechanical Turk workers, the third built to represent the national population). No number, list or grade changed. Lists: 5 slugs exist, all verified true. Grade dead unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}

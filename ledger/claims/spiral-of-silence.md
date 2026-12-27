@@ -5,13 +5,14 @@ claim: People who think they hold a minority view fall silent, which makes the v
 grade: contested
 supporting: [noelle-neumann-1984-spiral-of-silence, matthes-2018-spiral-silence-meta, hampton-2014-social-media-spiral]
 opposing: [matthes-2018-spiral-silence-meta, scheufele-2000-spiral-of-silence-review]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [scheufele-2000-spiral-of-silence-review], thin_lines_changed: 1, note: "Moy, Domke and Stamm 2001 worded as recorded in the noelle-neumann-1984 note, not counted"}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All five notes opened with their critique sections; abstracts of Matthes, Scheufele and Moy, and of Moy, Domke and Stamm 2001, re-opened at OpenAlex and they match. Units by hand: 3 for (Noelle-Neumann; Matthes; Hampton), 2 against (Matthes; Scheufele). Contested stands. Carryback at 3: no candidate. Absence lines tried by grep of library/ for spiral, silence and self-censor: no panel or test of the return loop. Card spiral-of-silence-model agrees. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

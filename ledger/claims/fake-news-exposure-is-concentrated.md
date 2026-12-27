@@ -5,9 +5,9 @@ claim: Fake news exposure and sharing are concentrated in a small share of users
 grade: contested
 supporting: [grinberg-2019-fake-news-twitter, guess-2020-untrustworthy-websites, guess-2019-fake-news-facebook, baribi-bartov-2024-supersharers, moore-2023-untrustworthy-websites-2020, budak-2024-misinformation-harms, bergeron-boutin-2026-untrustworthy-sources-meta, deverna-2024-superspreaders-low-credibility, altay-2026-misinformation-prevalence-review]
 opposing: [moore-2023-untrustworthy-websites-2020]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 review:
   verdict: minor
@@ -18,6 +18,7 @@ grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. Solid needs a replication, meta-analysis or large preregistered study of the claim itself. The only replication in the library, Moore 2023, measures who is exposed and how many, not concentration, and it finds 26.2% of Americans exposed at least once. The one repeat of the concentration statistic comes from the original group. Two independent groups do agree on volume, so the grade can return to solid once an outside study reports the user-share statistic."}
 carryback_p8: {date: 2026-12-27, added: [altay-2026-misinformation-prevalence-review, altay-2022-quantifying-infodemic, dahlke-2026-ai-untrustworthy-websites-2024, chen-2023-youtube-subscriptions, altay-2023-misinformation-on-misinformation], thin_lines_changed: 5}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; the eight listed notes, dahlke-2026, chen-2023 and the altay notes read. 19 concentration studies, median 70% (37 to 80%), 13 of 19 on Twitter/X, 12.0% median reach, 2.3% and 14.0%, 16.5%, 1.7% of the panel for 80% of minutes, and 62% match. Abstract of dahlke-2026 opened on OpenAlex: no user share of volume; its preprint PDF returned 403 today. Units from author lists: 7 for (grinberg and baribi-bartov one; the two Guess papers one), 1 against. Contested right. Carryback at score 3 read: the rest concerns belief or feeds, not concentration. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

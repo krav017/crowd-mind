@@ -5,13 +5,14 @@ claim: Expansive postures raise testosterone, lower cortisol and increase risk t
 grade: dead
 supporting: [carney-2010-power-posing, cuddy-2018-postural-feedback-p-curve]
 opposing: [ranehill-2015-power-posing-robustness, simmons-2017-power-posing-p-curve, carney-2016-power-poses-position, gronau-2017-power-pose-felt-power]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 1, note: "no list change; two lines corrected from the ranehill-2015 and carney-2010 notes"}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All six notes opened with their critique sections; Barel abstract re-opened at OpenAlex (92 people, no testosterone or felt-power result, part support on cortisol and risk). Units by hand: 1 for, 4 against (Ranehill; Simmons; Carney's own statement; Gronau). Dead stands. Carryback at 3: no candidate. No card covers it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 

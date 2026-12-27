@@ -5,14 +5,15 @@ claim: "Like-minded groups that discuss a contested political issue with little 
 grade: contested
 supporting: [hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms, schkade-2010-deliberation-extremism]
 opposing: [gronlund-2015-enclave-deliberation]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from group-polarization-in-deliberation: three experiments by three unrelated teams in three countries agree, and one is a large preregistered experiment; the claim is limited to unstructured talk"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence makes two comparisons and each rests on one study. The contrast with mixed groups is the preregistered Hobolt test and has no second independent study. The contrast with like-minded groups under rules comes from one Finnish team, read as an abstract with no sample or effect size. The three experiments agree in direction, but the only preregistered test is not the contrast the other two ran, so the solid rule is not met for the sentence as written."}
 carryback_p8: {date: 2026-12-27, added: [luskin-2022-deliberative-distortions, fishkin-2021-america-one-room, sunstein-2009-going-to-extremes], thin_lines_changed: 0}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. hobolt, strandberg, schkade, gronlund, luskin-2022, fishkin-2021, sunstein and isenberg notes opened with their Replication and critique sections; parent claim and the group-polarization card agree. Units: 3 for (Hobolt, Strandberg, Schkade), 1 against (Gronlund, which overlaps the Strandberg team). Each contrast in the sentence rests on one study, so contested stands. Fixed in place: Moderated groups became Groups in Deliberative Polls, because the luskin-2022 note has moderation of its 21 polls as unverified. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 ---
 ## Why this grade
 
@@ -31,7 +32,7 @@ Three experiments by unrelated teams agree in direction. [[hobolt-2023-partisan-
 
 Limits. The last two notes rest on abstracts and record no sample or effect size. In Hobolt the absolute rise in same-party groups was small, 1.97 points, and mixed groups fell by 3.2, so part of the gap is mixed groups depolarizing. 66 of the 724 were in a no-discussion arm. Each study is one issue and one session. Persistence is untested. The only meta-analysis, [[isenberg-1986-group-polarization-meta]], has no readable result and carries no weight here.
 
-Strongest counter-evidence: in [[gronlund-2015-enclave-deliberation]] like-minded groups under deliberative rules became more tolerant. That marks the boundary of this claim. It does not contradict it. Moderated groups that are not sorted by view mark the same edge. Across 2,601 pairs of group and issue from 21 Deliberative Polls, the faint average drift was toward moderation ([[luskin-2022-deliberative-distortions]]). At a national weekend of the same programme, 526 US voters moved toward each other ([[fishkin-2021-america-one-room]]). Its own team wrote both papers, and neither tests free talk among the like-minded. [[sunstein-2009-going-to-extremes]] restates the Schkade experiment by one of its authors and adds no new test.
+Strongest counter-evidence: in [[gronlund-2015-enclave-deliberation]] like-minded groups under deliberative rules became more tolerant. That marks the boundary of this claim. It does not contradict it. Groups in Deliberative Polls, which do not bring like-minded people together on purpose, mark the same edge. Across 2,601 pairs of group and issue from 21 Deliberative Polls, the faint average drift was toward moderation ([[luskin-2022-deliberative-distortions]]). At a national weekend of the same programme, 526 US voters moved toward each other ([[fishkin-2021-america-one-room]]). Its own team wrote both papers, and neither tests free talk among the like-minded. [[sunstein-2009-going-to-extremes]] restates the Schkade experiment by one of its authors and adds no new test.
 
 ## What would change the grade
 

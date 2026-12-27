@@ -5,9 +5,9 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-wisdom-needs-independence: a preregistered study of 1,120 people with an internal replication (Becker 2019) plus the same result from unrelated labs (Jayles 2017, Navajas 2018); no failed replication of the narrow statement was found"}
@@ -96,6 +96,7 @@ countersign_r6d:
   advisory: "Not blocking. The becker-2021 note could narrow its own locator for the three figures to p. 21 at its next edit."
   verdict: "signed; status verified"
 carryback_p8: {date: 2026-12-27, added: [farrell-2011-social-influence-letter, almaatouq-2020-adaptive-networks, frey-2021-sequential-wisdom, da-2020-harnessing-wisdom-crowds, simoiu-2019-wisdom-at-scale, kontalexi-2026-mean-vs-median], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; 15 cited notes read. The four data sets of Almaatouq 2022 match its note. Frey, Da and Simoiu do test exposure before the first answer. 5 units by author lists (Becker and Centola papers count once). Contested right: small-group discussion still rests on Navajas 2018; library grep on discussion, teams and estimates found no second test of the crowd average (gurcay-2015 tests members, mellers-2014 a reanalysed tournament, burdea-2025 votes).", verdict: pass}
 ---
 ## Why this grade
 

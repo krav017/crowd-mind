@@ -5,14 +5,15 @@ claim: "Short-form video shortens attention"
 grade: hypothesis
 supporting: [nguyen-2025-short-form-video, chiossi-2023-short-form-videos-prospective-memory, barton-2025-context-switching-prospective-memory, yan-2024-short-video-attention-eeg]
 opposing: [tang-2026-short-form-video, andrzejewski-2024-flynn-effect-attention]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: hypothesis, reason: "no study in the library tests a lasting causal effect on attention; support is cross-sectional correlation plus two small experiments on immediate prospective memory, so the causal claim is untested"}
 carryback_p8: {date: 2026-12-27, added: [andrzejewski-2024-flynn-effect-attention], thin_lines_changed: 2, note: "Arouch and colleagues 2026 is an outside find with no note; named, not counted"}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All six notes opened with their critique sections; abstracts of Arouch, Meng and Nguyen re-opened at OpenAlex and they match. Units by hand: 4 for, 2 against, none of them a causal test of a lasting effect. Hypothesis stands and a test is proposed. Carryback at 3: no candidate. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 The claim says that watching short video causes a lasting drop in attention. No study in the library tests that.

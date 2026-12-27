@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the two citing files equal a fresh grep of the nine folders. Critique section read; no absence line that a held note answers. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +27,7 @@ review:
     - "the page also carries Cantril's interview reasons for belief (it did not sound like a play; prestige of the speakers); not yet in the note, request to the librarian"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
 ---
 ## Thesis
 The listener mail held in the regulator's own files shows a split public. Many writers demanded punishment. A large minority praised the play and warned against censorship.
@@ -47,4 +49,4 @@ The article repeats the claim that at least one million of 9 to 12 million liste
 It gives countable traces of the reaction: calls and letters, most of them not panic. It shows that checking by telephone was the typical act.
 
 ## Cards that depend on it
-Mass panic myth. Rumour checking. Moral panic about new media.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): claims [[war-of-the-worlds-mass-panic]]; cases [[war-of-the-worlds-1938]].

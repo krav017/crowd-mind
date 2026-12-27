@@ -5,10 +5,11 @@ claim: Security analysts herd toward consensus for career reasons
 grade: contested
 supporting: [hong-2000-analysts-career-concerns, clement-2005-analyst-herding, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, scharfstein-1990-herd-behavior-investment, kim-2023-do-analysts-herd, trueman-1994-analyst-forecasts-herding]
 opposing: [bernhardt-2006-who-herds, chen-2006-analysts-weighting, da-2020-harnessing-wisdom-crowds, roider-2016-reputational-herding-lab]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 12 cited notes opened, with their Replication and critique sections, and bikhchandani-2000. da-2020 figures (0.424, 0.150, 30,429, 0.113) match the note; share of sell-side users (6.42%) read in the open full text. kim-2023 as the one held test for herding in earnings forecasts: tried by library grep, holds; its Kims and Woojin Kim of jegadeesh-2010 are different people. Units: recommendations 2, career pattern 2, one incentive test, two models; against 4. Contested stands. Cards analyst-herding and reputational-herding agree. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [kim-2023-do-analysts-herd, trueman-1994-analyst-forecasts-herding, da-2020-harnessing-wisdom-crowds, roider-2016-reputational-herding-lab, chevalier-1999-career-concerns-fund-managers], thin_lines_changed: 2}

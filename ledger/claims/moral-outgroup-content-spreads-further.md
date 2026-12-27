@@ -5,9 +5,9 @@ claim: Moral-emotional and outgroup-hostile content spreads further online
 grade: contested
 supporting: [brady-2017-moral-contagion, brady-2025-moral-contagion-replication, rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, milli-2025-engagement-divisive-content, candia-2026-moral-saturation, klinger-2023-campaigns-uglier]
 opposing: [burton-2021-reconsidering-moral-contagion, candia-2026-moral-saturation, martin-gutierrez-2024-in-party-love, marks-2025-ingroup-solidarity-crises, kyrychenko-2024-social-identity-ukraine, kasper-2025-ingroup-outgroup-sharing, rebasso-2026-moral-content-selection, brady-2026-redesigning-algorithms-norms]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -63,12 +63,13 @@ countersign_r6b:
     - "Run check: abstracts re-fetched 2026-12-20 (OpenAlex for 12 DOIs; PubMed 34112981 for burton-2021; publisher page for candia-2026, which has no OpenAlex abstract). Script check over the whole file, frontmatter included: no run of 7 or more tokens shared with any of them."
   verdict: "signed; status verified"
 carryback_p8: {date: 2026-12-27, added: [brady-2026-redesigning-algorithms-norms, marks-2025-ingroup-solidarity-crises, kyrychenko-2024-social-identity-ukraine, kasper-2025-ingroup-outgroup-sharing, rebasso-2026-moral-content-selection], thin_lines_changed: 3}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All cited notes opened, with their Replication and critique sections, and robertson-2023, berger-2012 and goldenberg-2020. The Wang and Inbar abstract (10.1037/xge0001247) opened at OpenAlex: matches. Units, recounted from author lists: 5 for (Brady with Rathje; Yu; Milli; Candia in part; Klinger), 6 against, with brady-2026 and candia-2026 sharing Kteily. Real evidence on both sides; contested stands. Sibling cards moral-outrage and virality-drivers agree. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["the absence line on causal effects had no scope, and the library holds a randomized headline test with clicks as the outcome; the line is now scoped and names it"]}
 ---
 ## Why this grade
 
 The claim joins two halves. One has consistent evidence in a narrow form, for US political elites. The other has real evidence on both sides. The joined claim takes the lower grade.
 
-All of this is about an association: among political posts, these kinds of wording go with more shares and engagement. No source shows a causal effect of wording.
+All of this is about an association: among political posts, these kinds of wording go with more shares and engagement. No source cited here shows that such wording causes sharing. In randomized headline tests on one news site, negative words raised clicks, which are not shares ([[robertson-2023-negativity-news]]).
 
 Out-group half. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 posts. Each extra out-group term raised the odds of a share by 67%. [[yu-2024-partisanship-social-media]] comes from a different team with a different classifier: 1,195,844 tweets from 564 US politicians. Attacks on the other party drew more likes and shares than praise of one's own. The project was preregistered, but the engagement comparison was a registered research question, RQ1, that set no expected direction (pp. 806-807), while the registered supply hypothesis H1, that politicians post more attacks than praise, was rejected (pp. 805, 813) (yu-2024 note, Replication and critique). So the engagement result is a registered analysis, not a confirmed prediction. [[milli-2025-engagement-divisive-content]], a third team, found in a preregistered audit that engagement ranking amplified out-group hostile posts. That audit measures what ranking shows, not what users share.
 

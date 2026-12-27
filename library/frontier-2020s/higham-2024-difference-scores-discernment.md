@@ -17,7 +17,8 @@ independence_group: southampton-higham-sdt
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD. Both abstracts and author lists at OpenAlex. 10.3758/s13423-025-02827-x (volume 33, 2025-12-15): same three authors, preregistered, N = 150, counterbalanced headlines, no change overall, a stricter bias in the 2023 order: match. 10.21203/rs.3.rs-6660774/v1 (2025-05-26): 30 experiments, N = 30,530, no gain in discrimination, incentives help, gain after three to four weeks with a stricter criterion: match. Title search shows the preprint and a dataset record, no journal version. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-14
@@ -27,6 +28,7 @@ review:
     - "Both leads (doi 10.3758/s13423-025-02827-x and 10.21203/rs.3.rs-6660774/v1) appear in the OpenAlex citing list; no citing work is titled as a reply or rebuttal."
     - "evidence_type critique and independence_group southampton-higham-sdt are right; the group is now also set on modirrousta-galian-2023-gamified-inoculation, which shares two authors. No ledger claim graded solid cites either note, so no independence count changes."
     - "Wording: no 7-word run shared with the abstract or the Lu full text."
+librarian_twin_r5: {date: 2026-12-27, changed: "the two leads opened as abstracts and summarised: the Bad News rerun is by the same three authors, the network meta-analysis by another team; deps line lists the citing files"}
 ---
 ## Thesis
 A common way to score whether a misinformation intervention helps people tell true from false content is to subtract the mean rating of false items from the mean rating of true items. The authors argue this score is not a clean measure of discernment. It moves when people change where they set their threshold for saying "true", so it can show a gain that is not a real gain in telling the two apart. They recommend signal detection measures, such as the area under the ROC curve.
@@ -49,10 +51,12 @@ No retraction found (OpenAlex, 2026-12-14). No published reply or rebuttal found
 
 The argument is methodological, and two of the authors also wrote [[modirrousta-galian-2023-gamified-inoculation]], which applied ROC analysis to five game studies and found no discrimination gain. The same lab therefore stands on one side of the dispute. On the other side, [[simchon-2026-inoculation-sdt-meta]] takes the signal detection route the paper recommends and still finds discrimination gains for inoculation games and videos, with no shift in response bias. That result accepts the measurement point but rejects the conclusion that inoculation gains are artefacts. The paper's claim is that difference scores can mislead, not that every reported gain is false.
 
-Leads not yet in the library, found in the OpenAlex citing list: a 2025 re-examination of the Bad News game with Indian headlines (Psychonomic Bulletin and Review, doi 10.3758/s13423-025-02827-x) and a 2025 preprint network meta-analysis of prebunking on discrimination and criterion (doi 10.21203/rs.3.rs-6660774/v1). Neither was opened beyond its title.
+Two later works from the OpenAlex citing list bear on the dispute. Neither has a note here. Both abstracts were read at OpenAlex on 2026-12-27.
+- Seabrooke, Modirrousta-Galian and Higham (Psychonomic Bulletin and Review 33, online December 2025, doi 10.3758/s13423-025-02827-x). These are the same three authors, so it is not an outside voice. It is a preregistered rerun of a 2023 study of the Bad News game with Indian headlines. The 150 participants held Indian nationality and came through Prolific. Unlike the 2023 study, it swapped which headlines came before and after the game. Over the whole sample, neither discrimination nor response bias changed. In the condition that kept the 2023 order, discrimination did not change either, but people leaned more toward calling items false.
+- Sun and colleagues (Research Square preprint, posted 26 May 2025, doi 10.21203/rs.3.rs-6660774/v1; no journal version in an OpenAlex title search on 2026-12-27). A different team pooled individual data from 30 experiments and 30,530 people in a network meta-analysis. Inoculation and media literacy training did not raise discrimination; they made people stricter, so that more items were judged false. Financial incentives did raise it. That agrees with this paper and pulls against [[simchon-2026-inoculation-sdt-meta]]. One extended analysis in the same abstract does report better discrimination after 3 to 4 weeks, together with a stricter criterion, so the null is not uniform.
 
 ## What it changes in the map
 Any discernment result built from a difference of mean ratings should be read as provisional until a criterion-free measure confirms it. This applies directly to [[lu-2023-inoculation-meta]], whose discernment estimates are difference scores. When a card says an intervention "improves discernment", it should name the measure.
 
 ## Cards that depend on it
-[[prebunking]], [[inoculation-theory]]. Ledger: [[prebunking-durability]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[inoculation-theory]], [[prebunking]]; claims [[prebunking-durability]]; frontier files [[frontier-misinformation-and-correction]], [[review]].

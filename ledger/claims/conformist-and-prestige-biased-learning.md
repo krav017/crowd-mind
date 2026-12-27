@@ -5,9 +5,9 @@ claim: People copy the majority and the prestigious more than chance or payoff a
 grade: contested
 supporting: [richerson-2004-not-by-genes-alone, henrich-2016-secret-of-our-success, henrich-2001-evolution-of-prestige, muthukrishna-2016-conformist-transmission, efferson-2008-conformists-mavericks, morgan-2012-social-learning, brand-2020-prestige-online, atkisson-2012-prestige-arrowheads, brand-2021-domain-specific-prestige, deffner-2020-dynamic-social-learning, toyokawa-2019-wisdom-madness-crowds, mcelreath-2008-payoff-frequency-strategies, molleman-2014-learning-strategy-differences]
 opposing: [eriksson-2007-conformist-critique, acerbi-2016-conformity-signatures, chellappoo-2020-rethinking-prestige]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 review:
   verdict: fail-fixed
@@ -23,6 +23,7 @@ grade_history:
   - {date: 2026-12-13, grade: contested, reason: "Second-key review, grade unchanged. The prestige-bias review by Jimenez and Mesoudi was moved out of the opposing list: its abstract weighs evidence for and against and states no verdict."}
   - {date: 2026-12-13, grade: contested, reason: "Red-team re-audit, grade unchanged. The prestige half had missed three items: the Atkisson 2012 experiment (support, same research group as Brand 2020), the Chellappoo 2020 critique and the Watson 2021 null. All three are now stated."}
 carryback_p8: {date: 2026-12-27, added: [brand-2021-domain-specific-prestige, deffner-2020-dynamic-social-learning, toyokawa-2019-wisdom-madness-crowds, mcelreath-2008-payoff-frequency-strategies, molleman-2014-learning-strategy-differences, durkee-2020-status-allocation], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; all cited notes read, abstracts of Deffner 2020 (10.1098/rsos.200734) and Watson 2021 (10.3390/g12040089) opened. Author clusters rebuilt from the lists: McElreath, Morgan and Laland, Mesoudi, with Molleman outside. Contested right. Carryback at 3: the status-seeking notes left are not about copying.", verdict: pass}
 ---
 ## Why this grade
 

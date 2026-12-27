@@ -5,13 +5,14 @@ claim: "Nudges reliably change behaviour"
 grade: contested
 supporting: [mertens-2021-effectiveness-of-nudging, jachimowicz-2019-default-effects-meta-analysis, dellavigna-2022-rcts-to-scale, bergquist-2019-social-norms-field-meta, allcott-2011-social-norms-energy]
 opposing: [maier-2022-nudging-publication-bias, szaszi-2022-no-large-consistent-nudge-effects, dellavigna-2022-rcts-to-scale, foxcroft-2015-social-norms-alcohol, allcott-2015-site-selection-bias]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 carryback_p8: {date: 2026-12-27, added: [bergquist-2019-social-norms-field-meta, foxcroft-2015-social-norms-alcohol, allcott-2011-social-norms-energy, allcott-2015-site-selection-bias], thin_lines_changed: 2}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 9 cited notes opened, with their Replication and critique sections, and rhodes-2020, bohner-2014 and allcott-2014. 0.45, 0.68, 0.31, 0.08, 0.04 with 0.00 to 0.14, -0.01 to 0.08, 126 trials, 23 million, 1.4 against 8.7, 91 field experiments, 2.0%, 10 and 101 sites match. The line that no method predicts which nudge works where tried by library grep for nudge, megastudy and default, holds. Units: 5 for (Mertens; Jachimowicz; DellaVigna; Bergquist; Allcott); against, the two letters on one dataset, DellaVigna, Foxcroft and Allcott. A small average is well supported, 'reliably' is not; contested stands. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["pointer added to the sibling claim that carries the other norm-message notes, with the size of the second pool as its note gives it (rhodes-2020-changing-norms, Method and Key findings)"]}
 ---
 ## Why this grade
 The claim is true in a weak form and false in the form usually sold.
@@ -22,7 +23,7 @@ Against: two reanalyses of the Mertens data show the average collapses after cor
 
 The decisive source cuts both ways, so it is listed on both sides. [[dellavigna-2022-rcts-to-scale]] covers all 126 trials run by two US nudge units, 23 million people, with no selective publication. The average effect was 1.4 percentage points, against 8.7 in academic journals. It is clearly above zero and about one sixth of the published figure.
 
-One kind of nudge has tests of its own: telling people what others do. A review of 91 field experiments found a positive average against no treatment; whether it corrected for publication bias was not verified ([[bergquist-2019-social-norms-field-meta]]). A Cochrane review of such messages for student drinkers found effects its authors judged too small to matter ([[foxcroft-2015-social-norms-alcohol]]). Home energy reports cut use by 2.0% on average ([[allcott-2011-social-norms-energy]]), but the first 10 sites substantially overstated what the next 101 achieved ([[allcott-2015-site-selection-bias]]). The two energy papers share one author and one programme, so they count once.
+One kind of nudge has tests of its own: telling people what others do. A review of 91 field experiments found a positive average against no treatment; whether it corrected for publication bias was not verified ([[bergquist-2019-social-norms-field-meta]]). A Cochrane review of such messages for student drinkers found effects its authors judged too small to matter ([[foxcroft-2015-social-norms-alcohol]]). Home energy reports cut use by 2.0% on average ([[allcott-2011-social-norms-energy]]), but the first 10 sites substantially overstated what the next 101 achieved ([[allcott-2015-site-selection-bias]]). The two energy papers share one author and one programme, so they count once. The rest of the evidence on norm messages, including a second pool of 110 articles with small average effects, is in [[social-proof-messaging-effects]].
 
 Boundary: defaults hold up better. Maier found the evidence undecided for structure nudges, and Szaszi names defaults as the likely exception. The size of 0.68 is still probably too high.
 

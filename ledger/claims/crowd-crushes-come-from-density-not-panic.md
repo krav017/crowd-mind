@@ -5,9 +5,9 @@ claim: Crowd disasters come from density and design failures, not from stampedin
 grade: contested
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity, gerlach-2021-loveparade-ursachen, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families, su-2024-itaewon-preventable, cocking-2013-talking-hillsborough, elliott-1993-football-stadia-disasters, ventre-1981-crowd-ingress, choi-2025-itaewon-bystander-cpr, barr-2023-bethnal-green]
 opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush, haghani-2019-push-shove, pastor-2015-faster-is-slower]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -87,6 +87,7 @@ countersign_r6z:
   advisory: "Not blocking. The hsieh-2009 and yang-2024 notes are status draft while their own corrections are signed. The facts this claim takes from them match the opened PDF and abstract directly, and neither note is in supporting or opposing."
   verdict: "signed; status verified"
 carryback_p8: {date: 2026-12-27, added: [gerlach-2021-loveparade-ursachen, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families, su-2024-itaewon-preventable, cocking-2013-talking-hillsborough, elliott-1993-football-stadia-disasters, ventre-1981-crowd-ingress, choi-2025-itaewon-bystander-cpr, haghani-2019-push-shove, barr-2023-bethnal-green, pastor-2015-faster-is-slower, garcimartin-2014-faster-is-slower, scraton-2013-legacy-hillsborough], thin_lines_changed: 1}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; changed sentences against 18 notes, page references included. About 14 supporting units by strict author links (Drury, Haghani, Helbing and the Hillsborough panel each count once); the body states no number. Contested right: no supporting note is a replication, a meta-analysis or a large preregistered study. Fruin 1993 has no note, checked by grep. Carryback at 3: the rest are not about causes of crushes.", verdict: pass}
 ---
 ## Why this grade
 

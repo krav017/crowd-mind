@@ -5,9 +5,9 @@ claim: Human attention span has shrunk to 8 seconds, shorter than a goldfish
 grade: dead
 supporting: []
 opposing: [maybin-2017-attention-span-myth, andrzejewski-2024-flynn-effect-attention]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
@@ -17,6 +17,7 @@ review:
   fixes:
     - "red-team 2026-12-13, minor: the file said the Microsoft report note was unverified and the Bradbury note had failed review; both notes are verified now. Text updated and the report note linked as context."
 carryback_p8: {date: 2026-12-27, added: [nguyen-2025-short-form-video], thin_lines_changed: 0}
+librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. maybin, andrzejewski, nguyen, gausby, bradbury, mark and lorenz-spreen notes opened; Nguyen abstract re-opened (71 studies, r = -0.38, correlational): match. Units: 0 for, 2 against. The sibling claim short-form-video-shortens-attention agrees. Dead stands: the number has no traceable source. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 ---
 ## Why this grade
 
