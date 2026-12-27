@@ -6,10 +6,11 @@ branch: 3
 grade: contested
 sources: [crockett-2017-moral-outrage-digital-age, brady-2025-moral-contagion-replication, brady-2021-social-learning-outrage, batson-2007-anger-at-unfairness, jordan-2016-third-party-punishment-signal, sawaoka-2018-paradox-viral-outrage, burton-2021-reconsidering-moral-contagion, brady-2023-overperception-outrage, candia-2026-moral-saturation, lindstrom-2021-reward-learning-social-media, rebasso-2026-moral-content-selection, brady-2026-redesigning-algorithms-norms]
 related: [pile-ons, digital-emotion-contagion, virality-drivers, engagement-ranking, affective-polarization, ingroup-and-outgroup, status-seeking, pluralistic-ignorance, descriptive-and-injunctive-norms, collective-action-framing]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the four added notes: candia-2026 (1,621,147 observations, peak at density 0.30), lindstrom-2021 (posting rate, not content; 176 in the experiment), rebasso-2026 (three preregistered studies, selection not sharing), brady-2026 (2,000 Bluesky users, registered report, ranking built by the authors). All match, and both earlier red-team corrections are in place. Single-lab lines re-tried by library grep for outrage (26 notes): the outrage-specific reinforcement, signalling and backlash results each still rest on one group; johnen-2018 and rost-2016 are about joining firestorms and are carried by pile-ons, and beknazar-yuzbashev-2025 and gruning-2026 hide toxic or offensive content, not outrage, so they stay with engagement-ranking. The 2026 replication report on brady-2023 is unread in its note, so nothing to carry. Labels match; wording check clean.", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [candia-2026-moral-saturation, lindstrom-2021-reward-learning-social-media, rebasso-2026-moral-content-selection, brady-2026-redesigning-algorithms-norms], thin_lines_changed: 1}
 review:
   verdict: pass

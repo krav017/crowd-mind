@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, bruch-2006-neighborhood-choice, windrum-2007-empirical-validation-abm, flache-2017-models-social-influence, helbing-2000-escape-panic, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, granovetter-1978-threshold, sobkowicz-2009-opinion-physics-reality, pastor-2015-faster-is-slower, card-2008-tipping-segregation, easterly-2009-racial-tipping-point]
 related: [schelling-tipping, threshold-models, critical-mass, voter-model, bounded-confidence-models, feedback-loops, crowd-density-and-flow, panic-myth, informational-cascades]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the rewritten Bruch and Mare text against the bruch-2006 note and the authors' 2009 reply (PMC4214614, opened today), and the added text on helbing-2000, sobkowicz-2009, pastor-2015 (95 volunteers), card-2008 and easterly-2009 against their notes. Fixed in place: the card said a rebuild by others was needed to show the error; the reply says the authors found it while preparing the code for release. Known-line twin cured. Ledger grade label matches. Sources verified and cited; wording_check 0 prose hits.", verdict: minor}
 carryback_p8: {date: 2026-12-26, added: [sobkowicz-2009-opinion-physics-reality, pastor-2015-faster-is-slower, card-2008-tipping-segregation, easterly-2009-racial-tipping-point], thin_lines_changed: 0}
 glossary: {agent-based model: "a computer simulation in which many simple agents follow local rules and the group pattern is read off the run", micro rule: "the rule one agent follows when it reacts to its surroundings", proof of possibility: "a demonstration that a rule set is sufficient for a pattern, not that it caused it", calibration: "setting a model's parameters from measured data instead of by assumption", equifinality: "different rule sets producing the same aggregate pattern"}
 review:
@@ -51,7 +52,7 @@ All four are theory or single studies. No replication, meta-analysis or large pr
 ## Best counter-evidence
 - [[windrum-2007-empirical-validation-abm]]: modellers have no agreed way to validate these models against data. The paper compares three approaches and presents none as settled.
 - [[flache-2017-models-social-influence]]: a review by seven modellers. It reports a strong imbalance between many theory papers and little empirical work. An earlier critique says the same of physics-style opinion models ([[sobkowicz-2009-opinion-physics-reality]]).
-- The Bruch and Mare simulation result did not survive. A published comment rebuilt the model and reported that the published results for smooth preferences were incorrect. In their reply the authors reported an error in their simulation code, stated that their 2006 results for continuous preference functions were wrong, and accepted that realistic preferences can produce high segregation. They still reject the commenters' report that smooth rules end more segregated than step rules ([[bruch-2006-neighborhood-choice]], Replication and critique; reply read in full by the note's author). A published simulation can be wrong, and here it took a rebuild by others to show it.
+- The Bruch and Mare simulation result did not survive. A published comment rebuilt the model and reported that the published results for smooth preferences were incorrect. In their reply the authors reported an error in their simulation code, stated that their 2006 results for continuous preference functions were wrong, and accepted that realistic preferences can produce high segregation. They still reject the commenters' report that smooth rules end more segregated than step rules ([[bruch-2006-neighborhood-choice]], Replication and critique; reply read in full by the note's author). A published simulation can be wrong. Here others rebuilt the model and got a different result, and the authors found their error while preparing the code for release.
 - [[haghani-2019-push-shove]]: a controlled exit experiment with 114 people. More rush never gave slower egress, against the "faster is slower" prediction credited to the simulation in [[helbing-2000-escape-panic]]. Another experiment did observe slowing ([[garcimartin-2014-faster-is-slower]]), so the tests are mixed. The group behind that experiment repeated the effect with 95 volunteers, with sheep and with grains ([[pastor-2015-faster-is-slower]]); the people followed instructed levels of competitiveness in a drill.
 
 ## Rival explanations

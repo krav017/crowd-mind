@@ -6,10 +6,11 @@ branch: 3
 grade: contested
 sources: [hogg-2007-uncertainty-identity, choi-2019-self-uncertainty-meta, holbrook-2011-unconscious-vigilance, rubin-1998-self-esteem-hypothesis, barreto-2017-prototypical-leaders, hogg-2001-social-identity-leadership, abrams-1990-self-categorization-influence, pew-2025-public-trust-government, bond-1996-culture-conformity, steffens-2021-leader-prototypicality, antonakis-2010-causal-claims, brown-2000-social-identity-theory]
 related: [need-to-belong, status-seeking, significance-quest, social-identity-theory, self-categorization-theory, identity-leadership-model, demagoguery, charisma, hoffer-true-believer, informational-conformity, collective-fear, conspiracy-belief, group-polarization, ingroup-and-outgroup]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the added sentences on bond-1996, steffens-2021 (k = 128, N = 32,834, moderate to large, stronger for people who identify with the group), antonakis-2010 and brown-2000, each compared with its note. Remaining candidates (Asch replications, charisma critique) do not test the claim. The line on no outside or preregistered replication was tried in the library and holds. Two ledger grade labels match. Sources verified and cited; wording_check 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [bond-1996-culture-conformity, steffens-2021-leader-prototypicality, antonakis-2010-causal-claims, brown-2000-social-identity-theory], thin_lines_changed: 0}
 glossary:
   self-uncertainty: Feeling unsure about who you are, what to think and how to act.

@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [scharfstein-1990-herd-behavior-investment, hong-2000-analysts-career-concerns, chevalier-1999-career-concerns-fund-managers, clement-2005-analyst-herding, roider-2016-reputational-herding-lab, bernhardt-2006-who-herds, chen-2006-analysts-weighting, jegadeesh-2010-do-analysts-herd, welch-2000-herding-security-analysts, kim-2023-do-analysts-herd]
 related: [informational-cascades, analyst-herding, institutional-herding, normative-conformity, status-seeking, positioning-and-crowding, groupthink, limits-to-arbitrage, preference-falsification]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the added sentences on kim-2023, scharfstein-1990, welch-2000 and roider-2016, each compared with its note. Fixed in place: the line that all field evidence is correlational is narrowed to the evidence above it, because the card itself reports a natural experiment (kim-2023) and later field evidence recorded in the roider-2016 note. Two ledger grade labels match. Sources verified and cited; wording_check 0 prose hits.", verdict: minor}
 carryback_p8: {date: 2026-12-26, added: [welch-2000-herding-security-analysts, kim-2023-do-analysts-herd], thin_lines_changed: 1}
 glossary: {reputational herding: "copying peers because being wrong alone damages a career more than being wrong together", career concerns: "the effect of expected future pay and job security on present decisions", anti-herding: "shading a forecast away from the consensus to stand out", bold forecast: "a forecast that moves away from both the consensus and the forecaster's own earlier number"}
 ---
@@ -38,7 +39,7 @@ Professionals who are judged against their peers copy each other and discard the
 - [[welch-2000-herding-security-analysts]]: in buy, hold and sell recommendations, one analyst's call pulled the next two analysts' calls the same way. The paper tests for herding, not for career incentives, and fits copying on information at least as well.
 - [[jegadeesh-2010-do-analysts-herd]]: prices reacted more to recommendations that moved away from the consensus, which implies analysts shade toward it. The test does not observe motive.
 
-All field evidence is correlational. No replication, meta-analysis or large preregistered study exists in the library. The ledger claim [[analysts-herd-for-career-reasons]] is graded contested, as is [[institutional-herding-is-modest]]. This card is contested.
+The field evidence above is correlational. No replication, meta-analysis or large preregistered study exists in the library. The ledger claim [[analysts-herd-for-career-reasons]] is graded contested, as is [[institutional-herding-is-modest]]. This card is contested.
 
 ## Best counter-evidence
 - [[roider-2016-reputational-herding-lab]] is the most direct test. A laboratory asset market let reputational incentives arise between subject investors and subject employers. A sizable share of investors followed the trend even without reputation at stake, and reputational concerns added little. It is one unreplicated study with students and small stakes. The note records later field evidence that points the other way: a 2025 comparison of award-winning sell-side analysts with runners-up reports results consistent with a reputational mechanism, with higher reputation going with less herding. No effect size was read, and it has no source note.

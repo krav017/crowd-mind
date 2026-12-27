@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [bikhchandani-1992-informational-cascades, welch-2000-herding-security-analysts, anderson-1997-cascades-laboratory, hung-2001-cascades-replication, weizsacker-2010-follow-others, goeree-2007-self-correcting-cascades, ziegelmeyer-2010-fragility-cascades, drehmann-2005-herding-contrarian-internet, cipriani-2005-herd-behavior-laboratory-market, cipriani-2009-herding-professionals, banerjee-1992-herd-behavior, noth-2002-cascades-overconfidence, ziegelmeyer-2013-weizsacker-comment, kubler-2004-limited-depth-reasoning]
 related: [reputational-herding, threshold-models, social-proof, informational-conformity, cumulative-advantage, preference-falsification, wisdom-of-crowds, analyst-herding, retail-herding, epistemic-vigilance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the added sentences on cipriani-2009, banerjee-1992, noth-2002, ziegelmeyer-2013 and kubler-2004, each compared with its note. The count of three laboratories agrees with noth-2002 and the ledger claim. Candidates alevy-2007, celen-2004, bikhchandani-2024 and frey-2021 opened: the card already carries their point or they do not bear on the claim. Ledger grade label matches. Sources verified and cited; wording_check 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [cipriani-2009-herding-professionals, banerjee-1992-herd-behavior, noth-2002-cascades-overconfidence, ziegelmeyer-2013-weizsacker-comment, kubler-2004-limited-depth-reasoning], thin_lines_changed: 0}
 glossary: {informational cascade: "a run of choices in which each person copies predecessors and ignores the own private signal", private signal: "a noisy piece of evidence that only one decision maker sees", herd: "many people making the same choice, whether or not they ignored private information", cascade fragility: "the prediction that a cascade breaks easily because little information lies under it"}
 ---

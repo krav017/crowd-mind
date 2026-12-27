@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [noelle-neumann-1984-spiral-of-silence, matthes-2018-spiral-silence-meta, scheufele-2000-spiral-of-silence-review, hampton-2014-social-media-spiral, glynn-1997-spiral-silence-meta]
 related: [pluralistic-ignorance, preference-falsification, normative-conformity, echo-chambers, agenda-setting, pile-ons, threshold-models, homophily]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the noelle-neumann-1984 note (survey of 217 adults: family and friends predicted speaking out, society at large did not; worded as recorded in the note, not counted) and the hampton-2014 note (1,801 adults; 86%; 42%; 14% and 0.3%). Thin line holds: none of the seven notes on the topic is a panel test of the loop, and matthes-2018 says the same. carryback.py: no candidate at 4 or more. Grade contested, level with claim spiral-of-silence.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed (Evidence, national survey bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the hampton-2014-social-media-spiral note (verified true; status draft only because its g-k signature is not yet written): 1,801 adults and 86% unchanged; 42% is the share of Facebook and Twitter users willing to post about the story; for Facebook users who felt their network agreed, the likelihood of joining a discussion there was about double. The departure is right: the triage clause named a place for the posting that the old card sentence did not state. Stated willingness, both figures and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass

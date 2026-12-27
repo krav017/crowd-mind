@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [lebon-1895-crowd, festinger-1952-deindividuation, postmes-1998-deindividuation, mcphail-1991-madding-crowd, couch-1968-collective-behavior-stereotypes, letexier-2019-debunking-spe, drury-2009-everyone-for-themselves, haghani-2019-panic-irrationality-herding, schweingruber-2005-crowd-myths, huang-2016-anonymity-conformity-meta, haslam-2019-rethinking-cruelty, quarantelli-1954-panic, aguirre-2011-station-fire, fahy-2012-panic-fire, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, chu-2026-anonymity-cyber-aggression, zimbardo-2020-dehumanizing-environments]
 related: [le-bon-group-mind, freud-leader-identification, mcphail-critique, deindividuation-and-side, social-identity-model-of-crowds, panic-myth, crowd-crush, bystander-intervention, descriptive-and-injunctive-norms]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 glossary:
   group mind: The classic idea that a crowd forms one primitive mind that replaces the minds of its members.
   antinormative behaviour: Conduct that breaks general social rules, the outcome classic deindividuation theory predicted.
@@ -25,6 +25,7 @@ review:
     - "Numbers checked against re-fetched abstracts: 60 studies (Postmes and Spears 1998), 15 participants (Le Texier 2019), 21 survivors of 11 emergencies (Drury et al. 2009)."
     - "Open point for the theorist: step 6 (zombie claim) cites no source; schweingruber-2005-crowd-myths is verified and fits."
 carryback_p8: {date: 2026-12-26, added: [schweingruber-2005-crowd-myths, huang-2016-anonymity-conformity-meta, haslam-2019-rethinking-cruelty, quarantelli-1954-panic, aguirre-2011-station-fire, fahy-2012-panic-fire, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, chu-2026-anonymity-cyber-aggression, zimbardo-2020-dehumanizing-environments], thin_lines_changed: 2}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the ten added notes: schweingruber-2005 (20 books, seven myths), huang-2016 (13 articles, 23 correlations, 2,042 participants, r = 0.16), haslam-2019, quarantelli-1954, aguirre-2011, fahy-2012, elinder-2012 (18 disasters, more than 15,000 people), frey-2010, chu-2026 (80 studies, 57,725 participants, r = .463), zimbardo-2020. All match, and the false absence named in the carry-back list is cured. carryback.py at min-score 5: the leads left repeat points the card holds through its strand cards and ledger claims (Stanford critiques, the side model, further panic reviews). Grade labels beside the linked ledger claims match today. Grade contested unchanged. Fix in place: the Lusitania line gave the sinking time and only the selfish half of a two-ship comparison; elinder-2012 found no link with duration, so the time was cut and the Titanic half of the same abstract added. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
 The classic picture of the crowd as mindless, lawless and panic-prone failed in three strands, but only the group-mind strand is dead; the other two are contested, and the verdict on each is only as strong as its own evidence.
@@ -60,7 +61,7 @@ Why contested, not solid: only the deindividuation strand has meta-analyses. One
 
 ## Best counter-evidence
 - [[haghani-2019-panic-irrationality-herding]], a systematic review by crowd-dynamics researchers, finds no agreed definition of panic. A claim that an undefined thing is rare cannot be checked cleanly.
-- Large maritime datasets limit the cooperation story. [[elinder-2012-maritime-disasters]]: across 18 disasters and more than 15,000 people, crew survived at a higher rate than passengers and women at a lower rate than men. [[frey-2010-titanic-lusitania]]: survival on the Lusitania, which sank in 18 minutes, fitted selfish behaviour. Both measure who lived, not what people did.
+- Large maritime datasets limit the cooperation story. [[elinder-2012-maritime-disasters]]: across 18 disasters and more than 15,000 people, crew survived at a higher rate than passengers and women at a lower rate than men. [[frey-2010-titanic-lusitania]]: survival on the Lusitania fitted selfish behaviour, while on the Titanic it followed social norms and class. Both measure who lived, not what people did.
 - The anonymity strand is not buried. Ledger claim [[anonymity-makes-crowds-antisocial]] lists experiments in which anonymous participants did act worse, and [[chu-2026-anonymity-cyber-aggression]], a meta-analysis of 80 studies with 57,725 participants in which anonymity correlated with cyber aggression at r = .463. That pool is correlational, so aggressive users seeking anonymity is not ruled out. The rival model itself predicts antisocial acts when the group norm is antisocial.
 - The original Stanford authors still defend the study as showing what dehumanising settings do. Their reply, [[zimbardo-2020-dehumanizing-environments]], reports no new data, and its abstract does not rebut the specific archive findings. The critics answered in the same issue. See [[stanford-prison-experiment-roles-create-cruelty]].
 - The group mind was never made testable, so no study refutes it directly. It died of missing evidence.

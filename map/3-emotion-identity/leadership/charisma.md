@@ -6,11 +6,12 @@ branch: 3
 grade: contested
 sources: [weber-1978-economy-society, antonakis-2021-charismatic-speech, degroot-2000-charismatic-leadership-meta, van-knippenberg-2013-charisma-critique, selb-2018-hitler-speeches, antonakis-2010-causal-claims, hogg-2001-social-identity-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders]
 related: [identity-leadership-model, demagoguery, freud-leader-identification, le-bon-group-mind, source-credibility, prestige-bias, parasocial-bonds, epistemic-vigilance, obedience-to-authority, finfluencers]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-26, added: [steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: the five-country figures in antonakis-2021 (0.52 in person k = 4, 0.21 overall k = 10, 0.01 virtual k = 6), steffens-2021 (k = 128, N = 32,834, no pooled coefficient stated), barreto-2017 (35 studies, N = 6,678, .49 and .35), the 2017 meta-analysis whose abstract could not be opened (van-knippenberg-2013 note) and the 1896 campaign tour, about one percentage point (selb-2018 note). All match; second-hand studies are worded as recorded and carry no weight. Library grep for charisma (8 notes besides the generated bibliography, all cited or opened): no held replication or critique is missing. No ledger claim names charisma. Sources all verified and cited; wording check clean.", verdict: pass}
 glossary:
   charismatic authority: Weber's term for rule that rests on followers treating one person as exceptional.
   charismatic signalling: A style of speech, built from learnable verbal and delivery elements, that can be manipulated in an experiment.

@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [asch-1956-minority-of-one, bond-1996-culture-conformity, franzen-2023-asch-replication, deutsch-1955-normative-informational, bond-2005-group-size-conformity, abrams-1990-self-categorization-influence, perrin-1981-asch-child-of-time, lalancette-1990-asch-fails-again, mori-2010-asch-without-confederates, capuano-2024-conformity-systematic-review, friend-1990-asch-misinterpretation, baron-1996-task-importance]
 related: [informational-conformity, descriptive-and-injunctive-norms, pluralistic-ignorance, preference-falsification, spiral-of-silence-model, minority-influence-and-conversion, obedience-to-authority, self-categorization-theory, need-to-belong, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the capuano-2024 (48 articles, no pooling), friend-1990 (99 accounts, 1953 to 1984) and baron-1996 notes and their abstracts, and against the perrin-1981 note for the Usto rerun (95 students, 35.4%, worded as recorded in the note, not counted). Thin lines hold: abrams-1990 is the one direct test of the social-cost reading here; no direct replication of the Baron crossover is held. Remaining candidates bailey-2022, acerbi, haslam-2012 and schweingruber do not bear on the Claim. Grade contested, level with claim conformity-under-ambiguity-and-unanimity.", fix: "Grade paragraph: the bare core was said to be likely solid if graded alone; the ledger has since graded it, so the claim is now linked with its grade.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -56,7 +57,7 @@ Facing a majority that gives a plainly wrong answer, a minority of public answer
 - The Perrin note records one more modern rerun with no note of its own: 95 students in Bosnia and Herzegovina yielded on 35.4% of critical trials.
 - Meta-analysis of 125 Asch-type studies: group-size effects differ between public and private answers and between face-to-face and booth procedures. Same first author and study pool as the 1996 meta-analysis, so the two count as one evidence group. [[bond-2005-group-size-conformity]]
 
-Grade: contested. The bare core, that some answers yield to a wrong majority, has a meta-analysis and an independent modern replication and would grade solid alone. This card also asserts moderators, and it sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested. A card may not out-grade the ledger. The normative reading itself, fear of social cost as the cause, has one verified direct test here, from one lab: [[abrams-1990-self-categorization-influence]].
+Grade: contested. The bare core, that some answers yield to a wrong majority, has a meta-analysis and an independent modern replication, and the ledger grades it solid on its own: [[asch-minority-yields-to-wrong-majority]]. This card also asserts moderators, and it sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested. A card may not out-grade the ledger. The normative reading itself, fear of social cost as the cause, has one verified direct test here, from one lab: [[abrams-1990-self-categorization-influence]].
 
 ## Best counter-evidence
 - British students complied on 1 of 396 critical trials. Yielding returned to roughly Asch's level among youths on probation facing probation officers. [[perrin-1981-asch-child-of-time]]

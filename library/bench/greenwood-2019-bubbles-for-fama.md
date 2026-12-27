@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,8 @@ review:
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "sample periods confirmed in the EconPapers abstract"
     - "added to Replication and critique: Goetzmann, Manninen and Tyler 2026 out-of-sample extension (abstract opened)"
+librarian_twin_r2: {date: 2026-12-27, changed: "Replication and critique: the 2026 working paper now gets both halves of its abstract, opened today at OpenAlex and NBER (these findings repeated out of sample; booms not a reliable sign of a crash), with no verdict drawn from the abstract alone; deps line lists citing files"}
+skeptic_twin_r2: {date: 2026-12-27, checked: "git diff HEAD read, each changed sentence against the OpenAlex abstract of 10.3386/w34903 opened today: analysis carried through 2024, findings replicated out of sample on 1871 to 1938 industry data, booms not a reliable predictor of crashes, higher volatility with large gains and large losses both likelier. Both halves are given and the refusal to call it a confirmation or a refutation is right on an abstract that does not say which findings. Crossref author lists: no shared author, so outside team holds. The NBER page returned 403 to this check; nothing rests on it alone. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 The paper tests Fama's statement that stock prices show no bubbles. A sharp price run-up does not predict low average returns. It does predict a much higher chance of a crash, and features of the run-up say which booms are most at risk.
@@ -44,11 +46,11 @@ The authors study industry portfolios in the United States from 1926 to 2014 and
 - No retraction (OpenAlex record).
 - It answers [[fama-2014-two-pillars]] directly and concedes part of his case.
 - [[goetzmann-2015-bubble-investing]] uses national markets and finds a crash after a boom only slightly more likely than at any other time. The two differ in unit and definitions.
-- The number of sharp run-ups in any such sample is small. The authors' working paper says some traits help time the bubble (NBER, DOI 10.3386/w23191). No independent out-of-sample test was opened for this note.
-- Skeptic addition: Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903; abstract opened at https://api.openalex.org/works/doi:10.3386/w34903) extend this industry analysis through 2024 and re-run it out of sample on industry data from 1871 to 1938. Their abstract says booms do not reliably predict crashes. Booms predict higher later volatility, so both large gains and large losses become more likely. That weakens the crash-probability finding here. It is a working paper and has no note yet.
+- The number of sharp run-ups in any such sample is small. The authors' working paper says some traits help time the bubble (NBER, DOI 10.3386/w23191). One outside team has tested the industry analysis on new data; see the next line.
+- Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903; abstract opened at https://api.openalex.org/works/doi:10.3386/w34903 and on the NBER page on 2026-12-27) carry this industry analysis on to 2024 and test it on older industry data, 1871 to 1938. Their abstract says two things. The findings of this paper were repeated out of sample. And booms are not a reliable sign of a coming crash: what they predict is higher volatility, so big gains and big losses both become more likely. It does not say which findings were repeated or how the two statements fit together. The full text was not read (the PDF returned 403). So this note counts the paper neither as a confirmation of the crash-probability finding nor as a refutation. It shares no author with this paper, and it has no note here.
 
 ## What it changes in the map
 It replaces a yes-or-no question with a probability. After a large run-up, crash risk rises while the average return stays ordinary. Timing remains uncertain. This note describes evidence and gives no instruction to buy or sell.
 
 ## Cards that depend on it
-Bubble identification; crash probability after run-ups; share issuance and turnover as warning signs; market efficiency.
+As of 2026-12-27 these files cite the note: cards [[collective-euphoria]], [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[crypto-cycles]]; case [[dot-com-bubble-2000]]; claim [[bubbles-are-identifiable-in-advance]]; reasoning file [[07-failure-modes]]; playbook [[detect-a-late-stage-mania]]; synthesis file [[unified-model]].

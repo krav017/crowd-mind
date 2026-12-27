@@ -24,7 +24,7 @@ review:
     - "Fix: removed 'the students were the same people each week', which no opened page supports."
     - "OpenAlex search found no direct or preregistered replication of the football studies. The Kwon note now records an independent 2023 meta-analysis with larger estimates; it has no source note, so the card does not cite it."
 redteam_fix_r1: {date: 2026-12-27, changed: "Fusion in football fans added from newson-2018; the political sign tests restated from the sigelman-1986 note as it stands today (one null, later positive studies by two teams); fusion meta-analysis added (work/redteam-r1-C2.md, unit 6; work/r1-resign-results.md, A4)."}
-carryback_p8: {date: 2026-12-27, added: [balliet-2014-ingroup-favoritism-meta, varmann-2023-fusion-meta, newson-2018-football-warriors, klein-2024-fusion-outgroup-trust], thin_lines_changed: 1}
+carryback_p8: {date: 2026-12-27, added: [balliet-2014-ingroup-favoritism-meta, varmann-2023-fusion-meta, newson-2018-football-warriors, klein-2024-fusion-outgroup-trust], thin_lines_changed: 1, r2_handon: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "2016 re-creation of the football studies added from the cialdini-1976 note (clothing yes, pronouns no); replication line and grade line restated; grade untouched"}}
 ---
 ## Claim
 A fandom is a social identity built around a shared object, and the strength of that identity predicts how much fans display membership and how much time and money they say they will spend.
@@ -40,12 +40,12 @@ A fandom is a social identity built around a shared object, and the strength of 
 
 ## Boundary conditions
 - The verified evidence is sport only. Music, gaming, celebrity and brand fandoms are not covered by any verified note in the library.
-- Display after wins was seen for cheap, reversible signals such as clothing and pronouns. Outside sport it has been tested on political signs, with one null and later positive results. See Best counter-evidence.
+- Display after wins was seen for cheap, reversible signals: clothing, and less surely pronouns. Outside sport it has been tested on political signs, with one null and later positive results. See Best counter-evidence.
 - The pooled link is to stated intentions. Intentions overstate behaviour.
 - Mere labels produce weak bias. In-group favouritism in cooperation is larger when members depend on each other (d = 0.42) than when they do not (d = 0.19) ([[balliet-2014-ingroup-favoritism-meta]]; not about fans).
 
 ## Evidence
-- Founding field studies. Three field experiments with university students and their school's football team. More students wore school clothing after a win than after a non-win. Students said "we" more when describing a win. The effect was strongest after a threat to the student's public image ([[cialdini-1976-basking-reflected-glory]]). Sample sizes and effect sizes: not verified.
+- Founding field studies. Three field experiments with university students and their school's football team. More students wore school clothing after a win than after a non-win. Students said "we" more when describing a win. The effect was strongest after a threat to the student's public image ([[cialdini-1976-basking-reflected-glory]]). Sample sizes and effect sizes: not verified. That note records a 2016 re-creation of the first two studies by an outside team. The clothing result came back and the pronoun result did not (Jensen and colleagues; abstract only, no source note of its own).
 - Pooled modern evidence. A random-effects meta-analysis found a pooled effect of team identification of 0.39 on intention to attend games (13 studies) and 0.42 on intention to buy licensed goods (9 studies) ([[kwon-2022-team-identification-meta-analysis]]). The underlying studies are mostly cross-sectional surveys. An outside team later pooled 52 studies with 43,608 participants and reported r = .47 for attendance and r = .49 for merchandise (Lee, Lee and Kang 2023, recorded in the same note; no source note of its own). The direction holds. The size moves between pools.
 - Theory. Part of self-image comes from group membership, and people seek a positive comparison for their group ([[tajfel-1979-intergroup-conflict]]).
 - The bond with the figure. A meta-analysis of 120 studies found that parasocial bonds go with identification and persuasion ([[tukachinsky-2020-parasocial-meta-analysis]]).
@@ -53,10 +53,10 @@ A fandom is a social identity built around a shared object, and the strength of 
 
 ## Best counter-evidence
 - The first test outside sport failed. Supporters of winning candidates did not keep yard signs up longer than supporters of losers ([[sigelman-1986-birg-replication]]). Later political tests, recorded in that note, found the effect: two field studies in Flanders by one team, and one of home signs after the 2008 United States presidential election by another. None has a source note yet. A 2014 paper suggests the null arose because the contests were for low-profile offices, which is an explanation after the fact. Display after wins needs a result the public cares about; it is not shown to be automatic.
-- No large preregistered direct replication of the football studies was found by the librarian.
+- The football design has one repeat on record, and it split: clothing yes, pronouns no (see Evidence). Its authors still report more use of words like "we", but the abstract does not say compared with what. It gives no sample size and does not mention preregistration. No large preregistered direct replication was found by the librarian.
 - The meta-analysis cited here has small pools and measures intentions, with shared method variance. Cause cannot be read off.
 - The ledger grades [[parasocial-crowds-synchronize-like-physical-ones]] as hypothesis. Claims that online fandoms act like stadium crowds have no direct support.
-- Grade: contested. One founding study, political tests that mostly support it but rest on abstracts without source notes, and one noted meta-analysis of intentions in one domain.
+- Grade: contested. One founding study, one outside re-creation that upheld one of two results, political tests that mostly support it, and one noted meta-analysis of intentions in one domain. The re-creation and the positive political tests rest on abstracts without source notes, so they do not count toward the grade.
 
 ## Rival explanations
 - Selection, not influence. People who already spend heavily on a team call themselves strong fans. Identity may follow spending.
@@ -64,7 +64,7 @@ A fandom is a social identity built around a shared object, and the strength of 
 - Image management without identity. People attach themselves to any winner to look good, with no lasting membership. The original authors read their result this way.
 
 ## Real example
-The 1976 university field studies are the documented case. Observers counted students wearing school-identifying clothing after football games. The count was higher after wins than after non-wins. When students described a game, they said "we" more for a win ([[cialdini-1976-basking-reflected-glory]]). The team's result was the variable that changed. Sample sizes: not verified.
+The 1976 university field studies are the documented case. Observers counted students wearing school-identifying clothing after football games. The count was higher after wins than after non-wins. When students described a game, they said "we" more for a win ([[cialdini-1976-basking-reflected-glory]]). The team's result was the variable that changed. Sample sizes: not verified. The 2016 re-creation recorded in that note found the clothing pattern again but not the pronoun one.
 
 ## How to use it
 - Marketing: measure identification, not only purchases. It is the better leading indicator of stated demand, with the intention caveat. Give fans real ways to show membership. Do not invent fan numbers or fake fan accounts.

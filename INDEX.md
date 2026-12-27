@@ -11,67 +11,67 @@ Map of every note, by branch and by type. Links are file slugs.
 **classical-crowd-theory**
 
 - [[freud-leader-identification]] · Freud: identification with the leader · `dead` · draft
-- [[le-bon-group-mind]] · Le Bon: group mind, suggestion, contagion · `dead` · draft
+- [[le-bon-group-mind]] · Le Bon: group mind, suggestion, contagion · `dead` · verified
 - [[mcdougall-group-emotion]] · McDougall: group emotion · `contested` · draft
 - [[tarde-imitation]] · Tarde: imitation · `contested` · draft
 
 **mass-society-propaganda**
 
-- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · draft
-- [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · draft
-- [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · draft
-- [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · draft
+- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · verified
+- [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · verified
+- [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · verified
+- [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · verified
 - [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · draft
 - [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · draft
 
 **modern-turn**
 
-- [[deindividuation-and-side]] · Deindividuation and the SIDE model · `contested` · draft
-- [[elaborated-social-identity-model]] · Elaborated social identity model (ESIM) · `contested` · draft
+- [[deindividuation-and-side]] · Deindividuation and the SIDE model · `contested` · verified
+- [[elaborated-social-identity-model]] · Elaborated social identity model (ESIM) · `contested` · verified
 - [[mcphail-critique]] · McPhail's critique of the madding crowd · `contested` · draft
-- [[self-categorization-theory]] · Self-categorization theory · `contested` · draft
+- [[self-categorization-theory]] · Self-categorization theory · `contested` · verified
 - [[social-identity-model-of-crowds]] · Social identity model of crowd behaviour (SIM) · `contested` · draft
-- [[social-identity-theory]] · Social identity theory · `contested` · draft
+- [[social-identity-theory]] · Social identity theory · `contested` · verified
 
 **what-died**
 
-- [[what-died-and-why]] · What died in classic crowd theory, and why · `contested` · draft
+- [[what-died-and-why]] · What died in classic crowd theory, and why · `contested` · verified
 
 ### 2-social-influence (19)
 
 **conformity**
 
-- [[informational-conformity]] · Informational conformity (Sherif) · `contested` · draft
-- [[normative-conformity]] · Normative conformity (Asch) and its moderators · `contested` · draft
+- [[informational-conformity]] · Informational conformity (Sherif) · `contested` · verified
+- [[normative-conformity]] · Normative conformity (Asch) and its moderators · `contested` · verified
 
 **group-decisions**
 
 - [[bystander-intervention]] · Bystander intervention · `contested` · verified
-- [[group-polarization]] · Group polarization · `contested` · draft
-- [[groupthink]] · Groupthink · `contested` · draft
+- [[group-polarization]] · Group polarization · `contested` · verified
+- [[groupthink]] · Groupthink · `contested` · verified
 
 **minority-influence**
 
-- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · draft
-- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · draft
+- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · verified
+- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · verified
 
 **norms**
 
 - [[descriptive-and-injunctive-norms]] · Descriptive and injunctive norms · `contested` · draft
-- [[dynamic-norms]] · Dynamic norms · `contested` · draft
-- [[pluralistic-ignorance]] · Pluralistic ignorance · `contested` · draft
+- [[dynamic-norms]] · Dynamic norms · `contested` · verified
+- [[pluralistic-ignorance]] · Pluralistic ignorance · `contested` · verified
 - [[preference-falsification]] · Preference falsification · `contested` · draft
-- [[spiral-of-silence-model]] · Spiral of silence · `contested` · draft
+- [[spiral-of-silence-model]] · Spiral of silence · `contested` · verified
 
 **obedience**
 
-- [[engaged-followership]] · Engaged followership · `contested` · draft
-- [[obedience-to-authority]] · Obedience to authority (Milgram) · `contested` · draft
+- [[engaged-followership]] · Engaged followership · `contested` · verified
+- [[obedience-to-authority]] · Obedience to authority (Milgram) · `contested` · verified
 
 **persuasion**
 
 - [[cialdini-principles]] · Cialdini's principles of influence · `contested` · draft
-- [[elaboration-likelihood-model]] · Elaboration likelihood model · `contested` · draft
+- [[elaboration-likelihood-model]] · Elaboration likelihood model · `contested` · verified
 - [[inoculation-theory]] · Inoculation theory · `contested` · draft
 - [[social-proof]] · Social proof · `contested` · draft
 - [[source-credibility]] · Source credibility · `contested` · draft
@@ -83,50 +83,50 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[collective-effervescence]] · Collective effervescence · `contested` · draft
 - [[collective-euphoria]] · Collective euphoria · `hypothesis` · draft
 - [[collective-fear]] · Collective fear · `contested` · draft
-- [[moral-outrage]] · Moral outrage · `contested` · draft
+- [[moral-outrage]] · Moral outrage · `contested` · verified
 
 **emotional-contagion**
 
 - [[digital-emotion-contagion]] · Digital emotion contagion · `contested` · draft
-- [[emotional-contagion-appraisal]] · Emotional contagion by social appraisal · `contested` · draft
-- [[emotional-contagion-mimicry]] · Emotional contagion by mimicry · `contested` · draft
+- [[emotional-contagion-appraisal]] · Emotional contagion by social appraisal · `contested` · verified
+- [[emotional-contagion-mimicry]] · Emotional contagion by mimicry · `contested` · verified
 
 **identity**
 
-- [[collective-narcissism]] · Collective narcissism · `contested` · draft
+- [[collective-narcissism]] · Collective narcissism · `contested` · verified
 - [[identity-fusion]] · Identity fusion · `contested` · draft
-- [[ingroup-and-outgroup]] · Ingroup favouritism and outgroup bias · `solid` · draft
+- [[ingroup-and-outgroup]] · Ingroup favouritism and outgroup bias · `solid` · verified
 - [[shared-fate]] · Shared fate · `contested` · draft
 
 **leadership**
 
-- [[charisma]] · Charisma · `contested` · draft
-- [[demagoguery]] · Demagoguery · `contested` · draft
+- [[charisma]] · Charisma · `contested` · verified
+- [[demagoguery]] · Demagoguery · `contested` · verified
 - [[identity-leadership-model]] · Identity leadership · `contested` · draft
 
 **needs**
 
 - [[need-to-belong]] · Need to belong · `contested` · draft
-- [[significance-quest]] · Quest for significance · `contested` · draft
+- [[significance-quest]] · Quest for significance · `contested` · verified
 - [[status-seeking]] · Status seeking · `contested` · draft
-- [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · draft
+- [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · verified
 
 ### 4-collective-dynamics (18)
 
 **cascades-herding**
 
-- [[informational-cascades]] · Informational cascades · `contested` · draft
-- [[reputational-herding]] · Reputational herding · `contested` · draft
+- [[informational-cascades]] · Informational cascades · `contested` · verified
+- [[reputational-herding]] · Reputational herding · `contested` · verified
 
 **diffusion**
 
 - [[bass-diffusion-model]] · Bass diffusion model · `contested` · draft
-- [[cumulative-advantage]] · Cumulative advantage · `contested` · draft
-- [[diffusion-of-innovations]] · Diffusion of innovations (Rogers) · `contested` · draft
+- [[cumulative-advantage]] · Cumulative advantage · `contested` · verified
+- [[diffusion-of-innovations]] · Diffusion of innovations (Rogers) · `contested` · verified
 
 **feedback**
 
-- [[feedback-loops]] · Feedback loops (positive and negative) · `contested` · draft
+- [[feedback-loops]] · Feedback loops (positive and negative) · `contested` · verified
 - [[reflexivity]] · Reflexivity (beliefs that change what they describe) · `contested` · draft
 
 **networks**
@@ -134,12 +134,12 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · draft
 - [[homophily]] · Homophily · `contested` · draft
 - [[network-degree-and-hubs]] · Degree and hubs · `contested` · draft
-- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · draft
-- [[small-world-networks]] · Small-world networks · `solid` · draft
+- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · verified
+- [[small-world-networks]] · Small-world networks · `solid` · verified
 
 **simulation**
 
-- [[agent-based-models]] · Agent-based models · `contested` · draft
+- [[agent-based-models]] · Agent-based models · `contested` · verified
 - [[bounded-confidence-models]] · Bounded-confidence models · `contested` · draft
 - [[voter-model]] · Voter model · `contested` · draft
 

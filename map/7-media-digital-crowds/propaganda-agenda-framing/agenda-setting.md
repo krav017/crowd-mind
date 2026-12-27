@@ -4,7 +4,7 @@ type: model-card
 title: Agenda setting
 branch: 7
 grade: contested
-sources: [mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, lippmann-1922-public-opinion, guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention]
+sources: [mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, lippmann-1922-public-opinion, guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention, dellavigna-2007-fox-news]
 related: [lippmann-pseudo-environment, framing-effects, propaganda, attention-economy, engagement-ranking, attention-driven-trading, narrative-economics]
 status: draft
 author_agent: theorist
@@ -24,10 +24,10 @@ review:
     - "Fix: the line that attention decays within days had no source. Softened to say no note gives a decay rate."
     - "The boundary condition on unobservable issues is flagged in the card as unsourced; it stays as a stated inference, not as evidence."
     - "Caution for the orchestrator: mccombs-1972-agenda-setting and luo-2018-agenda-setting-meta are verified: true but still status: draft. Their records match what the card says; they need a skeptic signature."
-carryback_p8: {date: 2026-12-27, added: [gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention], thin_lines_changed: 2}
+carryback_p8: {date: 2026-12-27, added: [gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention], thin_lines_changed: 2, r2_handon: {date: 2026-12-27, added: [dellavigna-2007-fox-news], thin_lines_changed: 0, changed: "Claim narrowed from no reliable change in opinion to less sure than the effect on attention, after gauthier-2026 (ranking, not coverage) and dellavigna-2007; grade untouched"}}
 ---
 ## Claim
-News coverage raises how much the public attends to an issue, without reliably changing what the public thinks about it.
+News coverage raises how much the public attends to an issue more surely than it changes what the public thinks about it.
 
 ## Mechanism
 1. Most public affairs are out of direct reach. People know them through reports. See [[lippmann-pseudo-environment]].
@@ -38,7 +38,7 @@ News coverage raises how much the public attends to an issue, without reliably c
 6. The agenda at any moment is the result of this loop, not a one-way order from the media.
 
 ## Boundary conditions
-- The effect is on salience. Attitude change from mass messages is mostly small; see [[propaganda]].
+- The well-tested effect is on salience. Attitude change from mass messages is mostly small; see [[propaganda]].
 - It is stronger for issues people cannot observe themselves, such as foreign policy, and weaker for issues they live with, such as prices. This follows from the mechanism; no source note in the library measures it.
 - Aggregate correlations across a few issue categories overstate the effect on any one person.
 - The evidence base ends before feed-driven news dominated. On feeds, ranking sets exposure person by person.
@@ -55,7 +55,8 @@ News coverage raises how much the public attends to an issue, without reliably c
 - Direction. A time-series study of tweets by United States legislators and citizens in the 113th Congress found that legislators followed public attention more often than they led it, with media coverage controlled ([[barbera-2019-who-leads-who-follows]]). It tests politicians, not newsrooms, but it shows the agenda can run from the crowd upward. A study of 29 political issues in 2012 also found attention running both ways between traditional and social media (Neuman and colleagues 2014, recorded in the luo-2018 note; no source note of its own).
 - Aggregation. The meta-analysis itself found that the unit of analysis was the main moderator. High correlations over a handful of issues say little about individuals.
 - Narrow outcome. The experiment measured Twitter posts for one week.
-- Salience and opinion are not cleanly separate. In the X experiment the same switch also moved views on two current events by about 0.1 standard deviations, while affective polarization did not move ([[gauthier-2026-x-feed-algorithm]]).
+- Salience and opinion are not cleanly separate. In the X experiment the switch that moved priorities by 0.11 standard deviations also moved views on two current events, by 0.08 and 0.12. Affective polarization did not move ([[gauthier-2026-x-feed-algorithm]]). So on that feed opinion shifted about as much as priorities. The test varied ranking and not coverage, so it strains the claim without testing it.
+- Coverage can move votes a little. United States towns that gained one slanted news channel between 1996 and 2000 shifted 0.4 to 0.7 percentage points toward its party ([[dellavigna-2007-fox-news]]; observational). No study cited here measures attention and opinion after the same news coverage.
 
 ## Rival explanations
 - Independent people responding to the same signal. A real event, such as a price spike or an attack, raises both coverage and public concern. Neither causes the other.
@@ -67,7 +68,7 @@ News coverage raises how much the public attends to an issue, without reliably c
 The King experiment is itself a documented event. Small outlets ran stories on subjects the researchers approved, on dates fixed by random draw. Public discussion of those policy areas rose that week across subgroups ([[king-2017-news-media-public-expression]]). Because the dates were random, real-world events cannot explain the rise.
 
 ## How to use it
-- Marketing: earned coverage puts a category or problem on the buyer's mind. It does not win the preference. In United States general elections, campaign contact changed candidate choice by zero on average ([[kalla-2018-minimal-persuasive-effects]]). Pair it with real proof at the point of choice.
+- Marketing: earned coverage puts a category or problem on the buyer's mind. Do not count on it to win the preference. In United States general elections, campaign contact changed candidate choice by zero on average ([[kalla-2018-minimal-persuasive-effects]]). Pair it with real proof at the point of choice.
 - Sales: ask what the prospect has been reading. Their trade press sets which objections come first.
 - Trading: coverage volume shows where attention is concentrating. See [[attention-driven-trading]] and [[narrative-economics]]. This describes a mechanism, not a signal to act on.
 - Forecasting: predict what people will talk about next week from coverage. Do not predict which side they take.

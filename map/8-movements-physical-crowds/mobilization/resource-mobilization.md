@@ -4,13 +4,13 @@ type: model-card
 title: Resource mobilization
 branch: 8
 grade: contested
-sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass, mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below]
+sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass, mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below, us-doj-2016-neshoba-murders-report]
 related: [political-opportunity, collective-action-framing, networked-protest, critical-mass, threshold-models, social-identity-theory, hoffer-true-believer, arendt-mass-atomization, riot-escalation, moral-outrage]
 status: draft
 author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-27
-carryback_p8: {date: 2026-12-27, added: [mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-27, added: [mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below], thin_lines_changed: 0, r2_handon: {date: 2026-12-27, added: [us-doj-2016-neshoba-murders-report], thin_lines_changed: 0, changed: "Freedom Summer: the purpose now rests on the federal report; accepted applicants is now applicants who withdrew, as the 1986 note supports"}}
 glossary:
   social movement organization: A formal group that collects and spends money, labour and contacts in pursuit of a movement's goal.
   social movement industry: All the organizations that pursue the same broad goal and compete for the same supporters.
@@ -51,7 +51,7 @@ Movements rise and fall with the supply of money, labour, skills and organizatio
 
 - [[mccarthy-1977-resource-mobilization]]: the founding essay. A vocabulary and a set of propositions. No data.
 - [[cress-1996-mobilization-margins]]: fieldwork on 15 homeless movement organizations in 8 U.S. cities. Three resource configurations marked the survivors. Support from benefactors secured survival. Small-N, one team, not replicated. The outcome is survival, not turnout.
-- [[mcadam-1986-high-risk-activism]]: applications of 720 Freedom Summer volunteers and 241 accepted applicants who withdrew. Those who went had more organizational memberships and more ties to other volunteers. This supports step 6. One campaign. A second paper, written with a colleague on the same applicants, argues that ties work by backing or opposing a person's decision, not by contact alone [[mcadam-1993-social-ties-activism]]; it shares the data and counts with the first.
+- [[mcadam-1986-high-risk-activism]]: applications of 720 Freedom Summer volunteers and 241 applicants who withdrew. Those who went had more organizational memberships and more ties to other volunteers. This supports step 6. One campaign. A second paper, written with a colleague on the same applicants, argues that ties work by backing or opposing a person's decision, not by contact alone [[mcadam-1993-social-ties-activism]]; it shares the data and counts with the first.
 - [[mateo-2022-belarus-pre-existing-networks]]: Belarus, August 2020. Per the abstract, networks that already existed in a town help explain which towns rose in the first week. A different author, country and decade, and the same direction as step 6. Early towns may differ in other ways too.
 - [[oliver-1985-critical-mass]]: formal model and simulations. It shows why a few high-resource contributors can start action. No field data. A survey experiment put a made-up student protest to 880 undergraduates. On average, each extra participant was seen as adding less than the last, which is the case where the model expects free-riding and no take-off (Robbins, Matsueda and Pfaff 2020, recorded in the Oliver note; no source note). These were stated intentions.
 - [[vanzomeren-2008-simca]] and [[agostini-2021-collective-action-meta]]: meta-analyses of 182 effects and of 1,235 effects. Belief that the group can succeed has a medium-sized effect on collective action. This is a psychological proxy for resources. It is not a test of organizational resources. The two share an author and count as one source.
@@ -76,7 +76,7 @@ No replication, meta-analysis or preregistered test of the organizational claim 
 
 ## Real example
 
-Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Agreement with the cause disposed people to apply. It was not what mainly separated those who went from those who withdrew. Those who went had more memberships, more past activism and more ties to other volunteers. Networks and organizations turned sympathy into bodies on the ground.
+Freedom Summer, 1964. A Mississippi civil rights organization, COFO, planned that summer's drive to register Black voters ([[us-doj-2016-neshoba-murders-report]]). People applied to take part, and some withdrew. McAdam argues that agreement with the cause made a person readier to go, but it was not what mainly separated those who went from those who withdrew. Those who went had more memberships, more past activism and more ties to other volunteers ([[mcadam-1986-high-risk-activism]]). Networks and organizations turned sympathy into bodies on the ground.
 
 ## How to use it
 

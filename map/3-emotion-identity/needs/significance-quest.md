@@ -6,10 +6,11 @@ branch: 3
 grade: contested
 sources: [kruglanski-2014-significance-quest, kruglanski-2022-significance-quest-theory, da-silva-2023-significance-quest-meta, wolfowicz-2021-radicalization-risk-factors, pfundmair-2022-exclusion-radicalism, mcadam-1986-high-risk-activism, satyanath-2017-bowling-for-fascism, mcadam-1993-social-ties-activism]
 related: [need-to-belong, status-seeking, uncertainty-identity, hoffer-true-believer, arendt-mass-atomization, identity-fusion, collective-narcissism, collective-action-framing, resource-mobilization, moral-outrage, propaganda, demagoguery, conspiracy-belief, clustering-and-weak-ties]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: one added sentence on mcadam-1993-social-ties-activism, compared with its note (ties can support or oppose joining; same applicant pool as the 1986 study, so one source). carryback.py candidates read and none tests the claim. Known-line twin cured. The line that no ledger claim covers the theory still holds. Sources verified and cited; wording_check 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [mcadam-1993-social-ties-activism], thin_lines_changed: 0}
 glossary:
   significance: Having worth in the eyes of others who share one's values.

@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [sparkman-2017-dynamic-norms, aldoh-2021-dynamic-norms-replication, reintgen-kamphuisen-2026-dynamic-norms-meta, andreoni-2021-social-tipping, cialdini-1990-focus-theory]
 related: [descriptive-and-injunctive-norms, social-proof, threshold-models, critical-mass, committed-minorities, diffusion-of-innovations, pluralistic-ignorance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the sparkman-2017, aldoh-2021 and reintgen-kamphuisen-2026 notes; abstracts opened for Sparkman and Walton 2017, Aldoh 2024 (N = 1,294), Weikertova and Urban 2023 (d = 0.07) and Reintgen Kamphuisen 2026. All numbers match; the two studies without a note are worded as recorded in the notes and not counted. Thin line on transfer to other domains holds: the four library notes that mention dynamic norms are pro-environmental or theory. Candidates bergquist-2019, rhodes-2020 and foxcroft-2015 concern static norms.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

@@ -6,9 +6,9 @@ branch: 1
 grade: dead
 sources: [bernays-1928-propaganda, bernays-1947-engineering-consent, murphree-2015-torches-of-freedom, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, mercier-2017-how-gullible, mercier-2020-not-born-yesterday, dellavigna-2007-fox-news, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis, straus-2007-hate-radio, pfander-2025-news-judgements-meta, amsalem-2020-framing-meta-analysis, broockman-2016-reducing-transphobia, kalla-2020-exclusionary-attitudes, dechene-2010-truth-effect-meta]
 related: [lippmann-pseudo-environment, ellul-total-propaganda, le-bon-group-mind, propaganda, source-credibility, social-proof, cialdini-principles, epistemic-vigilance, agenda-setting, synthetic-consensus, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Real example rewritten (handoff sentence; the theorist departed from the handoff text on one clause). Each sentence compared with the murphree-2015-torches-of-freedom note as re-signed today (Thesis, Method, Key findings, Replication and critique): the march is the stock proof of his power over the press; staging held; press success smaller than told; press coverage measured, not behaviour; the abstract does not give the subject of the march; the tie to women smoking comes from the outside find Topic 2021, named with its DOI as context and not support, and not in sources. The departure (no taboo clause) is right: the note does not hold it. The one quote is two words. Best counter-evidence line on the staging agrees with the note. Grade dead unchanged; no source added. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
@@ -48,6 +48,7 @@ theorist_fix_p8:
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 carryback_p8: {date: 2026-12-26, added: [pfander-2025-news-judgements-meta, amsalem-2020-framing-meta-analysis, broockman-2016-reducing-transphobia, kalla-2020-exclusionary-attitudes], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [dechene-2010-truth-effect-meta], thin_lines_changed: 1, changed: "the repetition line set against the held meta-analysis; Pfander authors close to Mercier"}}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the added notes: pfander-2025, amsalem-2020 (138 experiments), broockman-2016 (56 canvassers, 501 voters), kalla-2020 (230 canvassers, 6,869 voters, d = .04 to .08), dechene-2010 (51 studies), the Canadian repeat of Coppock (15 advertisements, 3,346 people) and the Martin and Yurukoglu estimate (0.3 points for 2.5 minutes), the last two worded as recorded in the notes. All match. The repetition line named in the twin list is cured. carryback.py at min-score 5: the leads left are studies of dialogue with a chatbot, a different mechanism. Grade dead unchanged and equal to the ledger. Fix in place: the new-product line said untested here, while a held reanalysis of a new drug did add advertising data; it now says only that no held note gives the size of such an effect. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
 Bernays claimed that a small group of specialists can reliably arrange what a mass public wants by working through trusted leaders and staged events; as stated this is `dead`, because measured effects of mass persuasion are small and his proof cases rest on his own telling.
@@ -68,7 +69,7 @@ The book calls the people who do this an "invisible government". It borrows its 
 - The tactics exist and are used. That part is not in doubt.
 - The claimed result, reliable control of mass wants, fails in the two best-measured settings: United States general elections and established consumer brands.
 - Sustained broadcast exposure is a different setting. Observational studies there find effects that are not zero. See Best counter-evidence.
-- Effects appeared in two uncommon situations: contact long before election day, which decays, and an unusually unpopular candidate position with heavy targeting. New products may differ from established brands; that is untested here (searched 2026-12-26: library for new product; the hits are diffusion models, not tests of advertising effect).
+- Effects appeared in two uncommon situations: contact long before election day, which decays, and an unusually unpopular candidate position with heavy targeting. New products may differ from established brands; no held note gives the size of an advertising effect for a new product (searched 2026-12-26: library for new product; the hits are diffusion models, not tests of advertising effect).
 - Reach is not persuasion. A count of channels says nothing about minds changed.
 
 ## Evidence

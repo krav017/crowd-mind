@@ -4,13 +4,13 @@ type: model-card
 title: Collective action frames
 branch: 8
 grade: contested
-sources: [snow-1986-frame-alignment, benford-2000-framing-processes, benford-1997-insiders-critique, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, vanzomeren-2008-simca, bos-2020-populist-identity-framing, mcadam-1986-high-risk-activism, agostini-2021-collective-action-meta, mcadam-1993-social-ties-activism, opp-1993-dissident-groups-networks, kalla-2018-minimal-persuasive-effects]
+sources: [snow-1986-frame-alignment, benford-2000-framing-processes, benford-1997-insiders-critique, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, vanzomeren-2008-simca, bos-2020-populist-identity-framing, mcadam-1986-high-risk-activism, agostini-2021-collective-action-meta, mcadam-1993-social-ties-activism, opp-1993-dissident-groups-networks, kalla-2018-minimal-persuasive-effects, us-doj-2016-neshoba-murders-report, mcadam-1989-biographical-consequences]
 related: [framing-effects, resource-mobilization, political-opportunity, networked-protest, moral-outrage, social-identity-theory, ingroup-and-outgroup, demagoguery, narrative-economics, agenda-setting]
 status: draft
 author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-27
-carryback_p8: {date: 2026-12-27, added: [agostini-2021-collective-action-meta, mcadam-1993-social-ties-activism, opp-1993-dissident-groups-networks, kalla-2018-minimal-persuasive-effects], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-27, added: [agostini-2021-collective-action-meta, mcadam-1993-social-ties-activism, opp-1993-dissident-groups-networks, kalla-2018-minimal-persuasive-effects], thin_lines_changed: 0, r2_handon: {date: 2026-12-27, added: [us-doj-2016-neshoba-murders-report, mcadam-1989-biographical-consequences], thin_lines_changed: 0, changed: "Freedom Summer: the purpose now rests on the federal report; accepted is kept only for the 1989 sample; 1986 supports applicants who withdrew"}}
 glossary:
   collective action frame: A shared reading of a situation that names a wrong, a culprit and a remedy, and calls for joint action.
   frame alignment: The fit between how a person reads a situation and how a movement reads it.
@@ -64,7 +64,7 @@ The three framing papers share authors and count as one source. The independent 
 
 - [[amsalem-2020-framing-meta-analysis]]: effects on behaviour were negligible, and effects under competing frames were small. The framing claim is about participation, which is behaviour.
 - [[chong-2007-framing-competitive-democracies]]: under competition, the quality of a frame matters more than its repetition. Loud framing alone does little.
-- [[mcadam-1986-high-risk-activism]]: agreement with the cause was not what mainly separated Freedom Summer volunteers from accepted applicants who withdrew. Ties, memberships and past activism were. In 1993 the same author and a colleague went back to the same applicants and argued that a tie matters when it backs or opposes the decision, not as mere contact [[mcadam-1993-social-ties-activism]]. That is a refinement, not a second test.
+- [[mcadam-1986-high-risk-activism]]: agreement with the cause was not what mainly separated Freedom Summer volunteers from applicants who withdrew. Ties, memberships and past activism were. In 1993 the same author and a colleague went back to the same applicants and argued that a tie matters when it backs or opposes the decision, not as mere contact [[mcadam-1993-social-ties-activism]]. That is a refinement, not a second test.
 - [[opp-1993-dissident-groups-networks]]: a survey of Leipzig residents, taken in 1990 about the protests of 1989. Per the abstract, opposition groups could not shape what moved the population to march. Discontent joined to a sense of having political influence predicted taking part, and friends were the main setting. This speaks against the part of the claim that gives organizers the work. Answers were given a year later, after the regime fell.
 - [[kalla-2018-minimal-persuasive-effects]]: a neighbouring field, not a movement test. Across 49 field experiments, campaign contact in U.S. general elections had an average effect of zero on candidate choice. It does not cover turnout or joining.
 - [[benford-1997-insiders-critique]]: a founder lists seven flaws, among them few systematic tests, lists of frames in place of tests, and a focus on leaders. This is self-criticism, not an outside audit.
@@ -78,7 +78,7 @@ The three framing papers share authors and count as one source. The independent 
 
 ## Real example
 
-Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Applicants shared the movement's reading of the situation. That shared frame disposed them to apply. It was not the main predictor of who went. Among accepted applicants, 720 went and 241 withdrew, and the difference lay mainly in memberships, past activism and ties. The case fits the modest version of the model: alignment is a filter for entry, not the engine of turnout.
+Freedom Summer, 1964. A Mississippi civil rights organization, COFO, planned that summer's drive to register Black voters ([[us-doj-2016-neshoba-murders-report]]). People applied to take part. McAdam argues that sharing the movement's values made a person readier to go. Values were not the main difference between those who went and those who did not. Of the applicants he compared, 720 went and 241 withdrew, and they differed mainly in memberships, past activism and ties ([[mcadam-1986-high-risk-activism]]). His later follow-up of the same pool says its own no-shows had been accepted, so in that sample the project had not turned them away ([[mcadam-1989-biographical-consequences]]). The case fits the modest version of the model: alignment is a filter for entry, not the engine of turnout.
 
 ## How to use it
 

@@ -4,12 +4,12 @@ type: model-card
 title: "Canetti: crowd types"
 branch: 1
 grade: hypothesis
-sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters, alnabulsi-2014-hajj-density-safety, ma-2013-crowd-quakes, sieben-2023-love-parade-eyewitnesses]
+sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters, alnabulsi-2014-hajj-density-safety, ma-2013-crowd-quakes, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations]
 related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, arendt-mass-atomization, hoffer-true-believer, mcphail-critique, social-identity-model-of-crowds, elaborated-social-identity-model, collective-effervescence, shared-fate, crowd-density-and-flow, crowd-crush, panic-myth, festival-crowds, pilgrimage-crowds, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Novelli bullet, result sentence). Compared with the Method and Key findings of the novelli-2013-crowdedness-identification note (verified, re-signed 2026-12-20): 48 and 112 respondents unchanged; stronger identification goes with feeling less crowded, a place in the densest part and more positive emotion. The reworded sentence states an association, as the old one did; the limits sentence and the link are unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   open crowd: "Canetti's term for a crowd with no boundary that seeks to keep growing."
@@ -39,6 +39,7 @@ theorist_fix_p8:
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 carryback_p8: {date: 2026-12-26, added: [alnabulsi-2014-hajj-density-safety, ma-2013-crowd-quakes, sieben-2023-love-parade-eyewitnesses], thin_lines_changed: 2}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: novelli-2013 (48 and 112 respondents, delay, setting, fee), alnabulsi-2014 (1,194 pilgrims, safety not comfort, same lab), ma-2013, sieben-2023 (136 statements). All match, and the Novelli twin line is cured. The line that no independent replication is held: library grep repeated, none found. carryback.py at min-score 5: no lead left that tests the typology or the touch reversal. Grade hypothesis unchanged, test stated. Fix in place: the periodic-motion paper was given second-hand through the ma-2013 note although it has a verified note of its own; the sentence now links gu-2025-collective-oscillations, added to sources. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
 Canetti proposed in 1960 that crowds form because density cancels the ordinary fear of being touched, and that they fall into types by shape and ruling emotion; this is a literary vocabulary with no direct test, and in the surveys from one lab that examined a piece of it, comfort in density went with identifying with the crowd.
@@ -72,7 +73,7 @@ Proposed test. Write a coding manual for the types from observable features: bou
 ## Best counter-evidence
 - [[mcphail-1991-madding-crowd]]: the classic theories explained crowds before anyone had recorded what people in them do. Observed gatherings show varied, purposive action, not one ruling emotion per crowd. See [[mcphail-critique]].
 - [[reicher-2001-crowd-dynamics]]: the standard review contrasting classic models with models of crowd sociality. A pointer to the shared-identity literature, not separate evidence. See [[social-identity-model-of-crowds]].
-- [[helbing-2007-crowd-disasters]]: video of the Mina disaster on 12 January 2006. Flow passed from smooth to stop-and-go to turbulent, and turbulence killed. A second team found the same signature in video taken just before the 2010 Love Parade disaster and reports that crowd pressure worked as a warning indicator ([[ma-2013-crowd-quakes]]); that note records a later paper that calls the Duisburg motion periodic, not turbulent. From a third lab, 136 police witness statements from that event describe falls, piling and wedging; helping was the behaviour named most often and witnesses rejected the idea of mass panic ([[sieben-2023-love-parade-eyewitnesses]]). The ledger grades [[crowd-crushes-come-from-density-not-panic]] `contested`.
+- [[helbing-2007-crowd-disasters]]: video of the Mina disaster on 12 January 2006. Flow passed from smooth to stop-and-go to turbulent, and turbulence killed. A second team found the same signature in video taken just before the 2010 Love Parade disaster and reports that crowd pressure worked as a warning indicator ([[ma-2013-crowd-quakes]]); a later paper from another lab calls the Duisburg motion periodic, not turbulent ([[gu-2025-collective-oscillations]]). From a third lab, 136 police witness statements from that event describe falls, piling and wedging; helping was the behaviour named most often and witnesses rejected the idea of mass panic ([[sieben-2023-love-parade-eyewitnesses]]). The ledger grades [[crowd-crushes-come-from-density-not-panic]] `contested`.
 - The ledger grades [[the-group-mind]] `dead`. A crowd said to want growth reads as a single subject. This paraphrases standard descriptions; the book was not opened. [[brighenti-2010-crowds-packs]] disputes that reading of Canetti.
 
 ## Rival explanations

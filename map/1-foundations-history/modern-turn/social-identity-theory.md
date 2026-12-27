@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [tajfel-1979-intergroup-conflict, tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, brown-2000-social-identity-theory, rubin-1998-self-esteem-hypothesis, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership, mullen-1992-ingroup-bias-meta, romano-2021-national-parochialism]
 related: [self-categorization-theory, social-identity-model-of-crowds, ingroup-and-outgroup, need-to-belong, status-seeking, uncertainty-identity, collective-narcissism, affective-polarization]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Rubin bullet, verdict sentence). Compared with the Thesis, Method and Key findings of the rubin-1998-self-esteem-hypothesis note (verified): narrative review of more than 40 studies; no convincing support for the hypothesis in its full, unqualified form. Count, scope word and link kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   minimal group paradigm: "Experiment in which people are sorted on a trivial basis and then divide rewards between anonymous members of each group."
@@ -34,6 +34,7 @@ theorist_fix_p8:
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 carryback_p8: {date: 2026-12-26, added: [mullen-1992-ingroup-bias-meta, romano-2021-national-parochialism], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the two added notes: mullen-1992 (moderate size, no number in the abstract, stronger when the in-group was salient, real groups above artificial ones, the reverse of lane-2016) and romano-2021 (42 nations, similar degree, private and public choices, shared authors, correction not opened). All match, and the private-choice point is set against yamagishi-2008 as the note does. carryback.py at min-score 5: no lead left. Ledger sibling minimal-group-favouritism (solid) agrees and already carries both studies; the card stays contested because it also grades the motive. wording_check: 0 prose hits.", verdict: pass}
 ---
 ## Claim
 Part of a person's self-image comes from group membership, and the wish for that image to be positive leads people to favour their own group, even when the groups are arbitrary and no interests clash.

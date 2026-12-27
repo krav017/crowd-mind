@@ -6,9 +6,9 @@ branch: 1
 grade: dead
 sources: [lebon-1895-crowd, allport-1924-social-psychology, mcphail-1991-madding-crowd, reicher-1984-st-pauls, postmes-1998-deindividuation, drury-2026-psychology-crowd-behavior, dezecache-2015-contagion-limits, reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression]
 related: [tarde-imitation, mcdougall-group-emotion, freud-leader-identification, mcphail-critique, social-identity-model-of-crowds, deindividuation-and-side, what-died-and-why, panic-myth, emotional-contagion-mimicry]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,18 +19,19 @@ review:
     - "no fixes needed"
     - "red-team re-audit 2026-12-13, verdict minor: all seven notes opened; abstracts of postmes-1998 and reicher-1984 re-fetched at OpenAlex; the Allport Bastille passage and the group fallacy heading read in the Internet Archive text. One wording fix: the Reicher abstract speaks of limits of crowd action, not targets"
     - "second red-team pass 2026-12-13: the five mechanism steps and the jury, voter and parliament chapters checked against the Project Gutenberg text; abstracts of drury-2026 (OpenAlex) and dezecache-2015 (PubMed) re-fetched; an unsourced sentence about press accounts removed from the real example"
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 glossary:
   group mind: "Le Bon's supposed single collective mind that replaces the minds of crowd members."
   suggestion: "Le Bon's term for uncritical acceptance of ideas, modelled on hypnosis."
   group fallacy: "Allport's name for treating a crowd or group as if it had a mind of its own."
 carryback_p8: {date: 2026-12-26, added: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the seven added notes: reicher-1996 and stott-1998 (case studies, same network), huang-2016 (13 articles, 23 correlations, 2,042 participants, r = .16), couch-1968, schweingruber-2005 (20 books), waddington-2008, chu-2026 (80 studies, 57,725 participants, r = .463, correlational). All match. carryback.py at min-score 5: the leads left over (spears-2016, adang-2015, reicher-1995, vanzomeren-2008, reicher-1985) add no missing point on the group mind. Grade dead unchanged. Fix in place: the Mechanism opening said no step was ever measured, while the card cites later tests of the anonymity step; it now says that Le Bon measured none of them. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
 Le Bon claimed in 1895 that people in a crowd lose their individual minds and merge into one impulsive, credulous collective mind that leaders steer by suggestion; this is history, and modern evidence does not support it.
 
 ## Mechanism
-This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. No step was ever measured.
+This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. He measured none of the steps.
 
 1. Anonymity. The person is hidden in the mass and stops feeling responsible.
 2. Contagion. Feelings and acts pass from person to person like an infection.

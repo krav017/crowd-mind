@@ -10,7 +10,7 @@ status: draft
 author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-27
-carryback_p8: {date: 2026-12-27, added: [stott-1998-how-conflict-escalates, edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report], thin_lines_changed: 1, note: "red-team C2 fail fixed from the sigelman-1986 and kwon-2022 notes as they stand today; edmans-2007 and the 2012 panel report were already linked in the body and are now in sources"}
+carryback_p8: {date: 2026-12-27, added: [stott-1998-how-conflict-escalates, edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report], thin_lines_changed: 1, note: "red-team C2 fail fixed from the sigelman-1986 and kwon-2022 notes as they stand today; edmans-2007 and the 2012 panel report were already linked in the body and are now in sources", r2_handon: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "2016 re-creation of the football studies added from the cialdini-1976 note (clothing yes, pronouns no)"}}
 glossary:
   basking in reflected glory: Showing off a tie to a winning group that one did nothing to help win.
   team identification: How far a fan treats the team as part of the self.
@@ -46,7 +46,7 @@ A sport crowd is a recurring ritual crowd in which fans treat the team's result 
 - Disorder is more likely with a rival, a sense of standing threat, or policing that treats all fans as dangerous.
 
 ## Evidence
-- [[cialdini-1976-basking-reflected-glory]]: three field studies of university students. More students wore school clothing after a win. They said "we" more about wins. No effect sizes were read.
+- [[cialdini-1976-basking-reflected-glory]]: three field studies of university students. More students wore school clothing after a win. They said "we" more about wins. No effect sizes were read. That note records a 2016 re-creation of the first two studies by an outside team. The clothing result came back and the pronoun result did not (Jensen and colleagues; abstract only, no source note).
 - [[kwon-2022-team-identification-meta-analysis]]: meta-analysis. Team identification predicts intention to attend (pooled effect 0.39, 13 studies) and intention to buy merchandise (0.42, 9 studies). These are stated intentions from surveys, not sales. The direction holds across pools and the size does not. An earlier pool by the same first author gave .567 and .403, and an outside team's pool of 52 studies gave .47 for attendance and .49 for merchandise (both recorded in the Kwon note; no source notes).
 - [[leitner-2022-ghost-games-home-advantage]]: systematic review of 26 studies of matches without supporters. Home advantage weakened. Two routes are named: less referee bias and lost emotional support. It is a narrative review with no pooled number.
 - [[newson-2018-football-warriors]]: survey of 465 Brazilian fans. Fusion with the fan group plus perceived threat from rivals went with reported violence. Personal maladjustment did not.

@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,8 @@ review:
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "about 10% confirmed in the OpenAlex abstract"
     - "added to Replication and critique: Goetzmann, Manninen and Tyler 2026 follow-up (abstract opened)"
+librarian_twin_r2: {date: 2026-12-27, changed: "Replication and critique: the 2026 working paper by the same first author now gets both halves of its abstract, opened today at OpenAlex and NBER (greenwood-2019 findings repeated out of sample; booms not a reliable predictor of crashes); deps line lists citing files"}
+skeptic_twin_r2: {date: 2026-12-27, checked: "git diff HEAD read, each changed sentence against the OpenAlex abstract of 10.3386/w34903 opened today: 1792 to 2024, bubbles extremely rare, the 2019 industry findings replicated out of sample on 1871 to 1938 data, booms not a reliable predictor of crashes; the abstract does not say which findings or reconcile the two. Same first author (Crossref). The NBER page returned 403 to this check; nothing rests on it alone. No published version in the record's relations. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Bubbles look common because we remember the booms that ended badly. Count all booms, and most did not crash. A boom raises crash risk only slightly.
@@ -44,10 +46,10 @@ The author uses a broad panel of world equity markets from the start of the 20th
 - It supports the caution in [[fama-2014-two-pillars]] with data from many countries.
 - [[greenwood-2019-bubbles-for-fama]] finds a substantially higher crash probability after sharp industry run-ups. The gap may come from the unit of analysis, the size of rise required and the definition of a crash. No paper that reconciles the two was opened.
 - It also bears on the case histories in [[aliber-2023-manias-panics-crashes]] and [[mackay-1841-delusions]], which sample on the crashes.
-- Skeptic addition: the author returns to the question with co-authors in Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903; abstract opened at https://api.openalex.org/works/doi:10.3386/w34903). On United States data from 1792 to 2024 they again find bubbles extremely rare and report that booms do not reliably predict crashes. Same first author, so it is not independent of this note.
+- Skeptic addition: the author returns to the question with co-authors in Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903; abstract opened at https://api.openalex.org/works/doi:10.3386/w34903, and again with the NBER page on 2026-12-27). On United States data from 1792 to 2024 they again find bubbles extremely rare and report that booms do not reliably predict crashes. The same abstract also says that they repeated the industry findings of [[greenwood-2019-bubbles-for-fama]] out of sample, on data from 1871 to 1938. It does not say which findings, or how that sits with the statement on crashes, so it does not close the gap described above. The full text was not read. Same first author, so it is not independent of this note.
 
 ## What it changes in the map
 It supplies the base rate that case-based bubble lore lacks. A boom alone is weak evidence of a coming crash. Any bubble call should state the base rate first.
 
 ## Cards that depend on it
-Bubble identification; base rates; survivorship and salience in financial history; booms versus bubbles.
+As of 2026-12-27 these files cite the note: cards [[minsky-kindleberger-anatomy]], [[crypto-cycles]]; case [[wall-street-crash-1929]]; claim [[bubbles-are-identifiable-in-advance]]; reasoning file [[07-failure-modes]]; playbook [[detect-a-late-stage-mania]]; application file [[crowd-patterns-in-markets]]; synthesis file [[unified-model]].

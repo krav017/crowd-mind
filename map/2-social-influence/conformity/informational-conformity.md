@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [sherif-1936-social-norms, bailey-2022-weight-of-advice-meta, baron-1996-task-importance, abrams-1990-self-categorization-influence, deutsch-1955-normative-informational, bond-2005-group-size-conformity, lalancette-1990-asch-fails-again, lorenz-2011-social-influence-wisdom, franzen-2023-asch-replication, perrin-1981-asch-child-of-time, bond-1996-culture-conformity, becker-2019-wisdom-partisan-crowds]
 related: [normative-conformity, social-proof, descriptive-and-injunctive-norms, informational-cascades, conformist-transmission, self-categorization-theory, wisdom-of-crowds, epistemic-vigilance, source-credibility, pluralistic-ignorance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the franzen-2023, perrin-1981, bond-1996, becker-2019, baron-1996, abrams-1990, sherif-1936, lalancette-1990, bailey-2022 and lorenz-2011 notes; abstracts of Franzen, Perrin, Becker and Abrams opened. 33% to 25%, 1 of 396, 24 networks and 35% match. Thin lines: autokinetic occurs in two library notes only (sherif, abrams), no replication of the Baron crossover is held. Candidates friend-1990, mori-2010, capuano-2024 and asch-1956 concern the plain line task. Grade contested, level with claim conformity-under-ambiguity-and-unanimity.", fix: "Grade paragraph: the Abrams autokinetic experiment was said to have found convergence; its abstract reports how far confederates shaped the norm. Reworded to that.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -51,7 +52,7 @@ When people are unsure what is true, they treat other people's judgments as evid
 - Two experiments with wrong confederates: accuracy incentives reduced yielding on an easy task and increased it on a hard task. No rates verified. One lab, and no direct replication of the crossover was found. The easy-task half has modern support: a 2023 replication paid for correct line judgments and the error rate fell from 33% to 25% ([[franzen-2023-asch-replication]]). [[baron-1996-task-importance]]
 - Meta-analysis of 125 Asch-type studies: the group-size curve differs between public and private answers. The author reads private, indirect settings as the informational case. [[bond-2005-group-size-conformity]]
 
-Grade: contested. The broad claim sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested, and a card may not out-grade it. No direct replication of Sherif's convergence is held. The nearest is the autokinetic experiment in [[abrams-1990-self-categorization-influence]], which found convergence and a limit on it; the Sherif note also records a 1961 extension across laboratory generations whose abstract was not read. The one meta-analysis measures private advice-taking, not group norm formation. A narrower claim, "people weight others' judgments as evidence, more so under uncertainty", is closer to solid. Related claims [[rational-herding-and-fragile-cascades]] and [[conformist-and-prestige-biased-learning]] are contested too.
+Grade: contested. The broad claim sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested, and a card may not out-grade it. No direct replication of Sherif's convergence is held. The nearest is the autokinetic experiment in [[abrams-1990-self-categorization-influence]], where confederates shaped the emerging norm, and shaped it less when they were marked as an out-group; the Sherif note also records a 1961 extension across laboratory generations whose abstract was not read. The one meta-analysis measures private advice-taking, not group norm formation. A narrower claim, "people weight others' judgments as evidence, more so under uncertainty", is closer to solid. Related claims [[rational-herding-and-fragile-cascades]] and [[conformist-and-prestige-biased-learning]] are contested too.
 
 ## Best counter-evidence
 - People under-use others. Average shifts stay below half even for a high-quality adviser, so "people copy when unsure" overstates it. [[bailey-2022-weight-of-advice-meta]]

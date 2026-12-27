@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [milgram-1963-behavioral-study, milgram-1974-obedience, haslam-2014-meta-milgram, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience, caspar-2016-coercion-agency, haslam-2014-nothing-by-mere-authority, hollander-2017-normalizing-trust]
 related: [engaged-followership, identity-leadership-model, source-credibility, cialdini-principles, normative-conformity, informational-conformity, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the haslam-2014-nothing-by-mere-authority, hollander-2017 and caspar-2016 notes; abstracts of Hollander, Haslam 2014 (josi.12072), Perry, Packer and Goetz 2023 opened. Thin line on full voltage tried by grep: four notes, all on Milgram's own records. Suzuki 2019 and Goetz 2023 have no note, as the card says. Candidates haslam-2012 and reicher-2012 state the rival account, which the card carries through haslam-2014 and the link to engaged-followership. Grade contested, level with claim automatic-obedience.", fix: "Hollander bullet: mostly changed to often (the abstract says often), and the remark on the agentic state separated from the authors' own reading, which concerns identification with science only.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Boundary conditions first bullet reworded (the eight predictors) and Evidence, Haslam bullet changed from meta-analysis to pooled reanalysis. Compared with the Method, Key findings and Replication and critique of the haslam-2014-meta-milgram note (verified; evidence_type primary-study; group milgram-yale-data): 21 conditions, N = 740, 43.6% unchanged; eight factors, three on the experimenter, one on peer pressure to disobey, three on the teacher and learner relation, one on distance from the experimenter; the abstract gives no direction or size; a pooled reanalysis of one laboratory's records and not independent of the original. The grade paragraph does not count it as a leg: one original and two independent partial replications, grade contested, level with ledger claim automatic-obedience. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
@@ -72,7 +73,7 @@ Grade: contested. The behaviour has one original and two independent partial rep
 - [[perry-2019-credibility-incredulity]]: archival reanalysis. In 18 of 23 variations, participants who fully believed the shocks were real gave lower shocks than doubters. Some counted obedience was people playing along. Limit: belief was reported afterwards, so the direction of cause is open.
 - [[packer-2008-systematic-disobedience]]: in all eight studies examined, refusal was most likely at 150 volts, where the learner first asks to be released. Refusal did not track the learner's rising pain. That looks like a judgment, not a reflex.
 - [[haslam-2014-nothing-by-mere-authority]]: an experiment in a milder analogue task by the rival model's own team. Continuing rose the more a prod appealed to science and fell the more it was an order. If orders as such reduce compliance, obedience is the wrong name for the behaviour. One research group, one analogue task.
-- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants mostly described the situation as harmless and said they trusted the experimenter. That fits neither an agentic state nor, by the authors' reading, identification with science. Limit: spoken accounts can hide motives.
+- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants often described the situation as harmless and said they trusted the experimenter. The authors read this as evidence against identification with science; it gives no direct support to an agentic state either. Limit: spoken accounts can hide motives.
 - The pooled rate is below one half. The famous 65% describes one condition.
 - No full-voltage replication under current ethics rules is in the library (searched 2026-12-26: library for full voltage and 450 volts; four notes, all on Milgram's own records). The Dolinski abstract says ethical considerations prevent one. Burger stopped at 150 volts to protect participants.
 

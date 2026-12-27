@@ -6,11 +6,12 @@ branch: 4
 grade: contested
 sources: [maruyama-1963-second-cybernetics, heemeijer-2009-expectations-feedback, muchnik-2013-social-influence-bias, glenski-2017-rating-effects-reddit, van-de-rijt-2014-success-breeds-success, van-de-rijt-2019-self-correcting, delong-1990-positive-feedback-trading, abeliuk-2017-taming-unpredictability, hommes-2013-reflexivity-expectations-feedback, brunnermeier-2004-hedge-funds-bubble, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop]
 related: [reflexivity, cumulative-advantage, informational-cascades, threshold-models, critical-mass, social-proof, engagement-ranking, market-reflexivity, noise-traders, limits-to-arbitrage, minsky-kindleberger-anatomy, liquidity-cascades, agent-based-models, wisdom-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
-carryback_p8: {date: 2026-12-26, added: [hommes-2013-reflexivity-expectations-feedback, brunnermeier-2004-hedge-funds-bubble, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 2, changed: "Glenski 2017 is a primary study, not a replication, in line with its note"}}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, including the r2_handon sentence: the added text on maruyama-1963, heemeijer-2009, hommes-2013 (bubbles in six of seven markets), brunnermeier-2004, godinho-de-matos-2016, lederrey-2018, and comments in Muchnik against posts in Glenski, each compared with its note. Fixed in place: the grade line on market evidence now repeats the convergent result and the indirect field support the card already lists; the founding essay gives no quantitative rule, as its note says, not no rule. Ledger grade label matches. Sources verified and cited; wording_check 0 prose hits.", verdict: minor}
+carryback_p8: {date: 2026-12-26, added: [hommes-2013-reflexivity-expectations-feedback, brunnermeier-2004-hedge-funds-bubble, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 2, changed: "Glenski 2017 is a primary study, not a replication, in line with its note"}, r2_handon: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "Grade reasoning: the two vote experiments treated different items, comments in Muchnik and posts in Glenski, in line with both notes"}}
 glossary: {positive feedback: "a loop in which a change causes more change in the same direction", negative feedback: "a loop in which a change causes a push back toward the starting level", initial kick: "the small early deviation that a positive loop enlarges", loop gain: "how much extra change one unit of change produces on the next round"}
 review:
   verdict: pass
@@ -30,7 +31,7 @@ When a crowd's outcome feeds back into the next round of behaviour, the sign of 
 4. In a positive loop the reaction adds to the change. A high score draws more votes. A rising price draws more buyers.
 5. Under a positive loop a small accidental push grows. The direction of the final result follows the direction of the push ([[maruyama-1963-second-cybernetics]]).
 6. Similar starts can therefore end far apart.
-7. Amplification stops when a negative loop takes over: quality becomes visible, attention runs out, or buyers run out of money. The founding essay says as much in words: a real system holds both kinds of loop, and an amplifying loop can turn into a counteracting one, as when returns diminish ([[maruyama-1963-second-cybernetics]], pp. 14 to 15). It gives no rule for when.
+7. Amplification stops when a negative loop takes over: quality becomes visible, attention runs out, or buyers run out of money. The founding essay says as much in words: a real system holds both kinds of loop, and an amplifying loop can turn into a counteracting one, as when returns diminish ([[maruyama-1963-second-cybernetics]], pp. 14 to 15). It gives no quantitative rule for when.
 
 ## Boundary conditions
 - The outcome must be visible to later actors. Hidden counts cannot feed back.
@@ -46,7 +47,7 @@ When a crowd's outcome feeds back into the next round of behaviour, the sign of 
 - [[van-de-rijt-2014-success-breeds-success]]: randomized gifts of early success in four live systems. Each raised later success.
 - [[delong-1990-positive-feedback-trading]]: a model, not data. Informed traders can profit by buying ahead of trend-followers, which strengthens the loop. Field support is indirect: during the technology bubble, hedge funds were heavily invested in technology stocks and cut their holdings shortly before those stocks fell ([[brunnermeier-2004-hedge-funds-bubble]]).
 
-Grade reasoning. The narrow step, a random early upvote raising a post's later score, has two independent randomized field experiments; the second is not typed as a replication. The wider claim falls short of solid. The second experiment disagrees on comments and on negative pushes. The market evidence is one laboratory. Long-run lock-in is disputed. No ledger claim covers feedback loops as such. The nearest, [[social-influence-makes-hits-unpredictable]], is graded contested. The card takes the lower grade.
+Grade reasoning. The narrow step, a random early upvote raising an item's later score, has two independent randomized field experiments, on comments in the first and on posts in the second. The second is not typed as a replication. The wider claim falls short of solid. The second experiment disagrees on comments and on negative pushes. The market evidence is one laboratory, with a convergent result from another on a different task and indirect field support. Long-run lock-in is disputed. No ledger claim covers feedback loops as such. The nearest, [[social-influence-makes-hits-unpredictable]], is graded contested. The card takes the lower grade.
 
 ## Best counter-evidence
 - [[van-de-rijt-2019-self-correcting]] reanalysed experiments where early signals favoured the worse option and ran a new one to convergence. The better option gained ground each time and won every trial of the new experiment. Lasting lock-in of a poor option needs special conditions.

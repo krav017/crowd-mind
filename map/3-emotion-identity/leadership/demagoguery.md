@@ -6,11 +6,12 @@ branch: 3
 grade: contested
 sources: [lowenthal-1949-prophets-deceit, bos-2020-populist-identity-framing, selb-2018-hitler-speeches, mercier-2017-how-gullible, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis, straus-2007-hate-radio, amsalem-2020-framing-meta-analysis, kalla-2020-exclusionary-attitudes]
 related: [charisma, identity-leadership-model, propaganda, ingroup-and-outgroup, collective-narcissism, moral-outrage, epistemic-vigilance, le-bon-group-mind, hoffer-true-believer, collective-action-framing, affective-polarization, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, amsalem-2020-framing-meta-analysis, kalla-2020-exclusionary-attitudes], thin_lines_changed: 2}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: straus-2007 (radio not a primary cause, conditional effects), amsalem-2020 (138 experiments, no sizes given), kalla-2020 (6,869 voters, 0.04 to 0.08, at least four months), and the four second-hand studies as recorded in the bos-2020, yanagizawa-drott-2014, selb-2018 and coppock-2020 notes. All match; none carries weight. Absence lines tried by library grep for populist, demagogue, xenophobia and scapegoat (13 notes): no replication of the 15-country experiment and no pooled test of demagogic speech is held. carryback.py at min-score 5: the 2020 book repeats the cited 2017 review, the rest are advertising, canvassing or chatbot studies. Labels match the two dead claims.", fix: "Two Rwanda lines narrowed to the note as it stands: 'served as a natural experiment' became an observational comparison of villages with and without reception, since the note says the natural-experiment reading is not verified; 'state backing and local enforcement raise the effect' became the setting in which the result was found, since no comparison is recorded.", verdict: minor}
 glossary:
   demagoguery: Leadership by speech that binds an in-group against a blamed out-group and offers the speaker as the remedy.
   agitator: Lowenthal and Guterman's term for a speaker who keeps grievance alive instead of solving it.
@@ -43,11 +44,11 @@ Step 6 is this card's reading of the evidence below. The 1949 catalogue describe
 - It works on prior prejudice. Nazi radio moved people most in places with a long record of anti-Semitism and pushed the other way where there was little. [[adena-2015-radio-nazis]]
 - The choice of enemy matters. Blaming elites showed the clearest persuasive power; the abstract does not report the same for blaming immigrants. [[bos-2020-populist-identity-framing]]
 - One-sided settings help. Persuasion is rare where a rival side answers and party cues are strong. [[kalla-2018-minimal-persuasive-effects]] The one positive result for Hitler's speeches came in a short, one-sided campaign. [[selb-2018-hitler-speeches]]
-- State backing and local enforcement raise the effect. [[yanagizawa-drott-2014-propaganda-rwanda]]
+- The Rwandan radio result came under state backing and local enforcement. It may not carry over to settings without them. [[yanagizawa-drott-2014-propaganda-rwanda]]
 
 ## Evidence
 - Survey experiment, 15 European countries, N = 7,286: the anti-elitist identity frame persuaded and mobilised. No effect size verified. Not confirmed as preregistered. No direct replication was found. The note records a companion experiment by two members of the same team, with no source note: populist messages widened the perceived divide between the people and out-groups only in some cases, with small effects and no regional pattern. [[bos-2020-populist-identity-framing]]
-- Rwanda, 1994: village radio reception served as a natural experiment. The study attributes about 51,000 perpetrators, roughly 10% of the violence, to one station. Spillover to nearby villages exceeded the direct effect for militia violence. Two critiques dispute the size or the inference. One, written before this study from timing, broadcast content and interviews with convicted perpetrators, rejects radio as a primary cause and finds only conditional media effects. [[straus-2007-hate-radio]] The other, recorded in the note, argues that reception is a weak proxy for listening. A 10% share is consistent with radio as a secondary factor. [[yanagizawa-drott-2014-propaganda-rwanda]]
+- Rwanda, 1994: an observational study compared villages with and without reception of one radio station. It attributes about 51,000 perpetrators, roughly 10% of the violence, to that station. Spillover to nearby villages exceeded the direct effect for militia violence. Two critiques dispute the size or the inference. One, written before this study from timing, broadcast content and interviews with convicted perpetrators, rejects radio as a primary cause and finds only conditional media effects. [[straus-2007-hate-radio]] The other, recorded in the note, argues that reception is a weak proxy for listening. A 10% share is consistent with radio as a secondary factor. [[yanagizawa-drott-2014-propaganda-rwanda]]
 - No replication, meta-analysis or large preregistered study tests demagogic speech itself. The nearest held pool is a meta-analysis of 138 political framing experiments: medium effects on attitudes and emotions, negligible effects on behaviour, and small effects where opposing frames compete. It covers framing in general. [[amsalem-2020-framing-meta-analysis]] The grade cannot exceed contested.
 - The popular version, the spellbinding orator who converts a nation, is the ledger claim [[mass-persuasion-is-easy]], graded dead. The related [[mass-formation-psychosis]] is also dead.
 

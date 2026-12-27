@@ -6,11 +6,12 @@ branch: 3
 grade: contested
 sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris, dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr]
 related: [emotional-contagion-mimicry, digital-emotion-contagion, informational-conformity, collective-fear, moral-outrage, ingroup-and-outgroup, self-categorization-theory, source-credibility, affect-heuristic, panic-myth, shared-fate]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-26, added: [dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the two added notes: dezecache-2015 (opinion article, no data, abstract only) and wagenmakers-2016 (17 laboratories, pooled difference near zero). Both match. Absence lines tried by library grep for appraisal: only the two Parkinson notes and the Hess theory paper bear on this route, so no replication, meta-analysis or large preregistered test is held, and the one-group line stands. No ledger claim covers it. carryback.py at min-score 5: nothing missing that bears on the claim. Sources all verified and cited; labels match; wording check clean.", verdict: pass}
 glossary:
   social appraisal: Using another person's emotion as evidence about how to judge an event.
   appraisal: A person's judgment of what an event means for them, such as how risky or important it is.

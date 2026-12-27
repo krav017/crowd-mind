@@ -6,9 +6,9 @@ branch: 1
 grade: contested
 sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects, straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta, dechene-2010-truth-effect-meta]
 related: [lippmann-pseudo-environment, bernays-engineering-consent, arendt-mass-atomization, hoffer-true-believer, propaganda, preference-falsification, spiral-of-silence-model, pluralistic-ignorance, descriptive-and-injunctive-norms, epistemic-vigilance, obedience-to-authority, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
@@ -28,6 +28,7 @@ review:
     - "Red-team re-audit 2026-12-13, verdict minor: abstracts of Voigtlander 2015, Cantoni 2017, Huang 2018, Yanagizawa-Drott 2014, Adena 2015 and Kalla 2018 re-fetched on OpenAlex; all numbers match. Ellul's steps re-checked against the Wikipedia article text. Two loose phrases fixed: the glossary said few believe hard propaganda, which no source states; the real example said students were compared just before and just after the change, a design detail not in the abstract."
 redteam_fix_r1: {date: 2026-12-26, changed: "Voigtlander sentence reworded in own words; the Huang bullet now carries the held China study that bounds it."}
 carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta], thin_lines_changed: 0, twins_14: {date: 2026-12-27, added: [dechene-2010-truth-effect-meta], thin_lines_changed: 2, changed: "Huang bullet given its design and its later extensions; the repetition line set against the held meta-analysis; Pfander authors close to Mercier"}}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the added notes: straus-2007 (disputes radio as a main cause), shen-2025 (six experiments, 5,165 people), coppock-2020 (59 experiments), pfander-2025, dechene-2010, and the rewritten huang-2018 bullet (598 crowdsourced volunteers, 0.069 on a 0 to 1 scale, later extensions). All match. The red-team C1 line on Voigtlander and the two twin lines are cured. carryback.py at min-score 5: no lead left that changes the narrow or the strong version of the claim. Grade contested unchanged. Fix in place: the Boundary list (childhood, years of schooling, state monopoly) was headed as if it covered all supporting evidence, but the radio studies and the Chinese experiments under Evidence concern adults; the heading now names the schooling evidence only. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
 Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling shift attitudes, and crude propaganda can deter dissent without persuading.
@@ -45,7 +46,7 @@ The steps are Ellul's claims in [[ellul-1965-propaganda]], as secondary descript
 Ellul's categories have no agreed measure and cannot fail a test as stated. The model is a lens.
 
 ## Boundary conditions
-The supporting evidence comes from a narrow set of conditions:
+The schooling evidence comes from a narrow set of conditions:
 - Childhood and adolescence, not adulthood.
 - Years of exposure, not single messages.
 - A state monopoly over school and media.

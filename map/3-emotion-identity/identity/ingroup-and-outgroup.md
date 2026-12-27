@@ -6,11 +6,12 @@ branch: 3
 grade: solid
 sources: [tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, mullen-1992-ingroup-bias-meta, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership, romano-2021-national-parochialism, tajfel-1979-intergroup-conflict, rubin-1998-self-esteem-hypothesis, brown-2000-social-identity-theory]
 related: [social-identity-theory, self-categorization-theory, shared-fate, identity-fusion, collective-narcissism, affective-polarization, homophily, need-to-belong, moral-outrage, echo-chambers]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-26, added: [rubin-1998-self-esteem-hypothesis, brown-2000-social-identity-theory], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: rubin-1998 (narrative review of more than 40 studies, no convincing support for the full self-esteem hypothesis), brown-2000 (self-esteem hypothesis among five problems, minimal group effect not disputed), the author correction in romano-2021 (listed on Crossref, not opened). All match. Solid re-counted: three independent meta-analyses (Mullen 1992, Balliet 2014, Lane 2016), and the ledger claim minimal-group-favouritism is solid today. Library grep for minimal group, in-group bias and self-esteem hypothesis (15 notes) and carryback.py at min-score 1: no held replication or critique is missing. Sources all verified and cited; labels match; wording check clean.", verdict: pass}
 glossary:
   minimal group: A group created in the laboratory on a trivial basis, with no history, no contact and no shared interest.
   ingroup favouritism: Giving better treatment or ratings to members of one's own group.

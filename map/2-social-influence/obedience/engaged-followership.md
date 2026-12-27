@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [reicher-2012-working-toward-experimenter, haslam-2014-nothing-by-mere-authority, birney-2022-toxic-science, haslam-2014-happy-service, hollander-2017-normalizing-trust, haslam-2012-contesting-conformity, haslam-2014-meta-milgram, caspar-2016-coercion-agency, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience]
 related: [obedience-to-authority, identity-leadership-model, social-identity-theory, self-categorization-theory, charisma, source-credibility, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the perry-2019, packer-2008, hollander-2017 and birney-2022 notes; abstracts of Perry, Packer, Hollander, Haslam 2014 (josi.12072) and both 2018 replies opened. 18 of 23, eight studies, 150 volts and 91 interviews match. Both C1 points are cured (Claim reworded, 2018 rejoinder named). The line on the unread 2026 lead matches the birney note as it stands. That note is behind: the PubMed abstract (PMID 42174339) is open and reports a preregistered null for identification on disobedience; a note is owed, then this card and its grade paragraph must be re-read. Candidates burger-2009 and dolinski-2017 test the behaviour, not this Claim. Four sources are one group and are counted once. Grade contested, level with claim automatic-obedience.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Hollander bullet). Compared with the Thesis and Key findings of the hollander-2017-normalizing-trust note (verified true; status draft only because its g-k signature is not yet written): 91 interviews unchanged; identification with science was not how obedient participants tended to explain themselves. The hedge (mostly, for tended) and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: one hit, in the Claim, a common connective phrase the triage classed generic and matched to a text other than the cited one; the changed line has none.", verdict: pass}
 glossary:
   engaged followership: Carrying out a leader's request because one identifies with the leader's cause, not because one was ordered.

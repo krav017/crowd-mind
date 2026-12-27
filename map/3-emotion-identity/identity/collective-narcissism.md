@@ -6,11 +6,12 @@ branch: 3
 grade: contested
 sources: [golec-de-zavala-2009-collective-narcissism, sternisko-2021-national-narcissism, fatfouta-2021-collective-narcissism-replication, brewer-1999-ingroup-love, balliet-2014-ingroup-favoritism-meta]
 related: [ingroup-and-outgroup, identity-fusion, social-identity-theory, conspiracy-belief, misinformation-spread, moral-outrage, demagoguery, affective-polarization, significance-quest, status-seeking, propaganda]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-26, added: [balliet-2014-ingroup-favoritism-meta], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the balliet-2014 sentence matches its note (favouring the in-group, not harming the out-group); the 2022 review by the founding author is worded as the golec-de-zavala-2009 note records it, in-house and with no pooled number (abstract re-opened on OpenAlex). Absence lines tried by library grep for narcissism: no independent meta-analysis is held and the only replication is the failed one. Two outside meta-analyses of conspiracy belief (Psychological Bulletin 2023 and 2025, abstracts opened on OpenAlex) do not name collective narcissism in the abstract, so they do not change the line. Same-network line holds: one author sits on both supporting papers. Sources all verified and cited; wording check clean.", verdict: pass}
 glossary:
   collective narcissism: The belief that one's group is exceptional and is not given the recognition it is owed.
   national narcissism: Collective narcissism with the nation as the group.

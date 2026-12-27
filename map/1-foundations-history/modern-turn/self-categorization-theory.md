@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [turner-1987-rediscovering-social-group, abrams-1990-self-categorization-influence, hornsey-2008-historical-review, barreto-2017-prototypical-leaders, steffens-2021-leader-prototypicality, reicher-1995-side-model, huang-2016-anonymity-conformity-meta, stott-2018-normative-dimensions-riot, bond-1996-culture-conformity, postmes-1998-deindividuation, chu-2026-anonymity-cyber-aggression, balliet-2014-ingroup-favoritism-meta]
 related: [social-identity-theory, social-identity-model-of-crowds, elaborated-social-identity-model, deindividuation-and-side, identity-leadership-model, informational-conformity, normative-conformity, group-polarization]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 glossary:
   depersonalization: "Seeing oneself as an interchangeable member of a category instead of a unique person; not a loss of self."
   salience: "Which level of self-definition, personal or group, is switched on in a given situation."
@@ -22,6 +22,7 @@ review:
     - "Red-team re-audit 2026-12-13: abstracts of Abrams 1990, Barreto 2017, Steffens 2021, Huang and Li 2016 and Stott 2018 re-fetched on OpenAlex; all numbers match. Fixes: the claim said influence flows only from the in-group, but the Abrams abstract reports out-group influence rising in private, so only became mainly and the private-response result was added to Evidence and Best counter-evidence; the month August and the word retrospective were not in the Stott abstract and were removed; reicher-1995-side-model was in sources but uncited in the body and is now cited."
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
 carryback_p8: {date: 2026-12-26, added: [bond-1996-culture-conformity, postmes-1998-deindividuation, chu-2026-anonymity-cyber-aggression, balliet-2014-ingroup-favoritism-meta], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the four added notes: bond-1996 (Asch results shift with culture and period; the same limit stands in the abrams-1990 note), postmes-1998 (60 studies, authors of the model), chu-2026 (80 studies, 57,725 participants, r = .463, group norms not known to be coded), balliet-2014 (0.32, 0.19, 0.42). All match. Thin line on abrams-1990: library grep for self-categorization and in-group influence finds no direct replication. carryback.py at min-score 5: the leads left are other Asch studies with no group label, a review by the same school, and tiratelli-2021, none of which tests the claim. No ledger claim covers the theory. Grade contested unchanged. wording_check: 0 prose hits.", verdict: pass}
 ---
 ## Claim
 When a shared category becomes salient, people define themselves as interchangeable members of it and take its norms as their own, so influence flows mainly from those seen as in-group.

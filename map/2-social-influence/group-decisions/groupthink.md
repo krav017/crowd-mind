@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [janis-1982-groupthink, mullen-1994-cohesiveness-decision-quality, tetlock-1992-groupthink-test, park-2000-groupthink-empirical, park-1990-groupthink-review, esser-1998-groupthink-review, fuller-1998-organizational-tonypandy, turner-1998-groupthink-25-years, markou-2025-fda-voting-protocols]
 related: [group-polarization, normative-conformity, informational-conformity, pluralistic-ignorance, preference-falsification, obedience-to-authority, identity-leadership-model, reputational-herding, what-died-and-why, wisdom-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the markou-2025-fda-voting-protocols note and abstract, and the Aldag and Fuller 1993 sentence against the janis-1982 note that records it and the 1993 abstract (worded as recorded in the note, not counted). Thin lines tried by grep: devil's advocate, premortem and dialectical inquiry occur in the janis and fuller notes only, neither a test. carryback.py: no candidate at 4 or more. Grade contested, level with claim groupthink-causes-fiascos.", verdict: pass}
 glossary:
   groupthink: Janis's name for a decision group that puts agreement ahead of testing its own plan.
   cohesiveness: How strongly members are attached to the group, through liking, task commitment or pride.

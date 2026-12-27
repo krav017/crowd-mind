@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,8 @@ review:
     - Fixed the description of Goetzmann, Manninen and Tyler (2026). Their abstract reports replicating the industry run-up findings out of sample, not a weakening.
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+librarian_twin_r2: {date: 2026-12-27, changed: "Replication and critique: the 2026 working paper now gets both halves of its abstract, opened today at OpenAlex and NBER (2019 industry findings repeated out of sample; booms not a reliable predictor of crashes); deps line lists citing files"}
+skeptic_twin_r2: {date: 2026-12-27, checked: "git diff HEAD read, each changed sentence against the OpenAlex abstract of 10.3386/w34903 opened today: both halves given (2019 findings replicated out of sample on 1871 to 1938 data; booms not a reliable predictor of crashes; higher volatility). The abstract covers stock market booms and industry portfolios, not credit, so the last sentence on scope holds. The NBER page returned 403 to this check; nothing rests on it alone. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Financial crises can be forecast in probability terms. When credit and asset prices have both grown fast, a crisis in the next few years becomes far more likely. The authors read this as support for the Kindleberger-Minsky boom-bust credit cycle.
@@ -44,11 +46,11 @@ The paper uses historical data on financial crises around the world after the Se
 - No retraction (OpenAlex and Crossref records).
 - It extends [[schularick-2012-credit-booms-gone-bust]], which used credit alone on a longer sample.
 - Even in the red zone, most three-year windows end without a crisis. [[gorton-2020-good-booms-bad-booms]] stresses that many booms are benign.
-- Same author group as [[greenwood-2019-bubbles-for-fama]]. Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903) extended the related industry run-up analysis through 2024 and repeated it on 1871 to 1938 data. Their abstract says booms do not reliably predict crashes but do predict higher volatility. That bears on equity run-ups, not on the credit result here. No independent out-of-sample test of this paper was opened.
+- Same author group as [[greenwood-2019-bubbles-for-fama]]. Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903) extended that paper's industry run-up analysis through 2024 and tested it on 1871 to 1938 data. Their abstract (opened at https://api.openalex.org/works/doi:10.3386/w34903 and on the NBER page on 2026-12-27) says two things: the 2019 findings were repeated out of sample, and booms are not a reliable predictor of crashes, though they do predict higher volatility. It does not explain how the two fit, and the full text was not read. Both bear on equity run-ups, not on the credit result here. No independent out-of-sample test of this paper was opened.
 - [[fama-2014-two-pillars]] holds that price declines are not predictable.
 
 ## What it changes in the map
 It gives the mania anatomy a base rate: joint credit and price booms move crisis risk from rare to likely, without dating it. This describes probabilities and is no instruction to buy or sell.
 
 ## Cards that depend on it
-Minsky-Kindleberger anatomy of a mania; bubble identification; credit cycles.
+As of 2026-12-27 these files cite the note: card [[minsky-kindleberger-anatomy]]; case [[us-housing-bubble-2008]]; application file [[crowd-patterns-in-markets]].

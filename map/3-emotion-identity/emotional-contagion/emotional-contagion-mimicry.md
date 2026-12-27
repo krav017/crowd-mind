@@ -4,13 +4,14 @@ type: model-card
 title: Emotional contagion by mimicry
 branch: 3
 grade: contested
-sources: [hatfield-1994-emotional-contagion, coles-2022-many-smiles, wagenmakers-2016-facial-feedback-rrr, holland-2021-facial-mimicry-meta, hess-2013-emotional-mimicry-social-regulation, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, dezecache-2015-contagion-limits]
+sources: [hatfield-1994-emotional-contagion, coles-2022-many-smiles, wagenmakers-2016-facial-feedback-rrr, holland-2021-facial-mimicry-meta, hess-2013-emotional-mimicry-social-regulation, parkinson-2011-interpersonal-emotion-transfer, dezecache-2015-contagion-limits]
 related: [emotional-contagion-appraisal, digital-emotion-contagion, collective-effervescence, mcdougall-group-emotion, le-bon-group-mind, collective-fear, collective-euphoria, ingroup-and-outgroup, self-categorization-theory, sport-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-26, added: [dezecache-2015-contagion-limits], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: dezecache-2015 (opinion article, no data, abstract only), the 2018 camera paper as recorded in wagenmakers-2016, the 2019 meta-analysis of 138 studies as recorded in coles-2022. All match; both second-hand studies are worded as recorded and carry no weight. Absence lines re-tried by library grep for mimicry, facial feedback and emotional contagion (21 notes): none follows mimicry, feedback and convergence through a crowd. carryback.py at min-score 5: only the 2018 camera paper, already carried. cracco-2018 (reaction-time copying of movements, not faces or moods) weighed and left out as a neighbour. Wording check: one hit, a figure string in the Evidence section.", fix: "parkinson-2009-affecting-others stood in sources but is cited nowhere in the body, before and after the sweep; removed from sources. It shares a lab with parkinson-2011, so no unit is lost.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Mechanism, the absence line scoped to the library). Search rerun today: library grep for mimicry among notes that mention a crowd, audience or gathering gives 6 notes (coles-2022, holland-2021, cracco-2018, hatfield-1994, parkinson-2011, hess-2013): two meta-analyses, one multi-lab study, a book, a review and a theory paper, all laboratory or conceptual. A wider grep (mimic, facial feedback, synchrony with crowd or ritual terms, 22 notes) adds field studies of synchrony and effervescence; none measures mimicry, feedback and convergence together in a crowd. No note contradicts the line. Grade labels: no mislabelled link. wording_check --offline --cross --paths: one hit, a figure with its unit in the Evidence section (triage class fact-string), not on the changed line.", fix: "The absence line did not end with its search; the search bracket was added in the body from my own rerun. No claim changed.", verdict: minor}
 glossary:
   primitive emotional contagion: Catching another person's mood by copying their expression without intending to.

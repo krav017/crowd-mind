@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [prentice-1993-pluralistic-ignorance, ogorman-1986-discovery-pluralistic-ignorance, sparkman-2022-false-social-reality, andre-2024-climate-action-support, bursztyn-2022-misperceptions-about-others, bursztyn-2020-misperceived-norms, schroeder-1998-exposing-pluralistic-ignorance, foxcroft-2015-social-norms-alcohol]
 related: [descriptive-and-injunctive-norms, preference-falsification, spiral-of-silence-model, bystander-intervention, normative-conformity, threshold-models, synthetic-consensus, dynamic-norms]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence. The two climate correction tests compared with the andre-2024 and sparkman-2022 notes and with the abstracts opened (Andre and colleagues, doi 10.1162/rest_a_01468; Geiger and colleagues, doi 10.1177/09567976251335585: 11 countries, 3,653 adults). The two 2024 reproduction records compared with the bursztyn-2020 note. The red-team C1 finding on this card is cured. Candidate rhodes-2020 is not a test of correcting a misperception. Grade contested, level with claim pluralistic-ignorance-is-common-and-correctable.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, correction bullet, the follow-up sentence). Compared with the Method and Key findings of the bursztyn-2020-misperceived-norms note (verified): months later, in the corrected group, the men's wives had more often applied for work and interviewed; no effect sizes read. Direction, comparison group, the no-effect-sizes caveat and the link are kept; no number in the sentence. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass

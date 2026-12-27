@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [festinger-1952-deindividuation, zimbardo-1969-human-choice, reicher-1995-side-model, postmes-1998-deindividuation, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, johnson-1979-valence-of-cues, diener-1976-halloween-deindividuation, spears-2016-deindividuation, rost-2016-online-firestorms]
 related: [le-bon-group-mind, what-died-and-why, self-categorization-theory, social-identity-model-of-crowds, mcphail-critique, pile-ons, descriptive-and-injunctive-norms, normative-conformity]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 skeptic_recheck_4_p8: {date: 2026-12-26, checked: "git diff a466cc7: one bullet changed, Best counter-evidence, last bullet; it is the replacement text of work/recheck-r4-cards-A-fails.md, word for word. Compared with the three notes as they stand. huang-2016-anonymity-conformity-meta (verified true; status draft for an owed signature): points the same way as the 1998 pooling, online conformity only, no test for publication bias in the full text, bias named as a limit on p. 412. chu-2026-anonymity-cyber-aggression (verified): pooled correlations between anonymity and cyber aggression, read by its authors as support for deindividuation theory, abstract only, and the note records no test for publication bias. postmes-1998-deindividuation (verified): predates modern bias correction. Huang and Chu share no author with the 1998 paper or with each other. The Chu figures in the first bullet of the section match its note. Search re-run today: 11 library notes name both deindividuation and anonymity; three are typed meta-analysis, replication or large-preregistered, the 1998 paper, Huang 2016 and Chu 2026; neither later one re-pools the 1998 set. A looser grep for either word gives 27 notes and four more typed ones (becker-2019, bouwmeester-2017, lalancette-1990, blair-2020); each uses anonymous only to describe its own procedure and none pools deindividuation studies, so the absence line holds on both searches. Grade contested, unchanged. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["Wording only, in the search bracket: 'library grep for deindividuation and anonymity' now reads 'library grep for notes that name both deindividuation and anonymity' and gives the count, 11 notes. The count of three typed notes is exact for that search and not for a grep on either word. No claim changed."]}
 skeptic_recheck_p8:
   date: 2026-12-26
@@ -49,6 +49,7 @@ theorist_fix_p8:
   run_check: 'Copied-run check, new sentences, 7 words, against the Huang abstract: no shared run.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 carryback_p8: {date: 2026-12-26, added: [spears-2016-deindividuation, rost-2016-online-firestorms], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the two added notes: spears-2016 (handbook review by a builder of the model, mixed support for the classic account, no data beyond 1998, the 2017 outside review) and rost-2016 (one petition platform, named users harsher, anonymity chosen; the laboratory experiment of another team worded as recorded in the note, no link, no weight). All match. Thin lines re-run: the 11-note search holds with the same three typed notes; no replication of the 1976 Halloween study is held. carryback.py at min-score 5: only vanzomeren-2008 is left, on who joins, not on anonymity. Ledger sibling agrees on grade and content; it does not yet name rost-2016. Grade contested unchanged. wording_check: 0 prose hits.", verdict: pass}
 ---
 ## Claim
 Anonymity in a group does not remove self-control; it changes which norm controls, so anonymous members follow the local group norm more closely, for better or worse.
