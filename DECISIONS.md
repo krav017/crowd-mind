@@ -146,3 +146,10 @@ Every judgment call, dated, newest last.
 - **`tools/dependents.py` accepted and run.** It rewrote the first line of "Cards that depend on it" in all 1,200 source notes from the repo's links (2 notes have no citer). Two calls on the modeler's open questions: (1) citers are printed as code spans, not live links, because a live back-link would make the validator warn whenever a citing file drops to draft, and a back-link is not a dependence; (2) the loader patch in `tools/absence_check.py` is accepted, because without it the generated line would blind the no-critique check and `carryback.py`. The run changed no status and needs no second key (ruling of 2026-12-27). The tool is run after every batch and at the close; `--check` must report 0 stale.
 - **Count bug fixed.** `tools/build_index.py` counted the generated `cases/CASES.md` as a case; `cases/README.md` now says 40.
 - **Dates.** The work crossed midnight UTC. Files signed in R6 and R6t carry 2026-12-27 or 2026-12-28; briefs from here on use 2026-12-28.
+
+## 2026-12-28: red-team round 2, the sample and how it is scored (orchestrator)
+
+- **Sample.** `python3 tools/redteam_sample.py --seed 20261225 --frac 0.2 --out work/redteam-r2`: 347 of 1,711 units (the seed was fixed on 2026-12-26, before the fix sweep). Split into 32 parts by `work/split_redteam.py`; one skeptic per part, at most 8 at a time. Every file was at `verified` when the sample was drawn (commit `ff13b4b`).
+- **Auditors edit nothing.** Each writes `work/redteam-r2-<part>.md`. Briefs: `work/brief-redteam.md` and the addendum `work/brief-redteam-r2.md`.
+- **Second look.** A second skeptic checks every fail and minor against the evidence and rules it confirmed, downgraded or refuted. Call: the gate is judged on the auditors' own verdicts, the same instrument as round 1, and the confirmed rate is reported beside it. A refuted fail gets no fix; every other fail and minor is fixed.
+- **Last round.** By owner decision of 2026-12-27 there is no round 3. If the rate is above 10%, every failed unit is fixed and signed, the rates are recorded, and gate 8 is marked "closed by owner decision with residual defects".
