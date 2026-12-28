@@ -38,6 +38,8 @@ analyst_fix_p8:
   - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
   - 'R5 line 40, Timeline, after the peak: second clause reworded; late April 2018 and para 10 kept.'
   run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
+r6t_p8: {date: 2026-12-27, changed: "Timeline, token-sale bullet: the dating of the 2,390 sales and the 12 billion dollars is left open between the money, the sales or both, as the working-paper abstract allows and as the source note now has it (Crossref record of 10.2139/ssrn.3182169 re-opened)"}
+skeptic_r6t_p8: {date: 2026-12-27, checked: "git diff HEAD read: 1 Timeline bullet changed (token sales), checked at its location; 0 who-moved-first claims changed, so this is a check of the diff and its neighbours, not a fresh procedure-2 audit of every bullet. Crossref record of 10.2139/ssrn.3182169 re-opened: 2390 completed ICOs, a total of 12 billion dollars raised, then the dating phrase, which follows the sum and can date the money, the sales or both. The bullet gives the count and the sum and leaves the dating open, as the note now does: match; full text not opened is true of the note. Lead cured. Neighbours: the absence line on money per calendar year still holds; no other line dates the money. Fixed in place, wording only: a who-moved-first sentence held an 8-word run from the same abstract (the 179% return and the 16-day holding period); reworded from the abstract, figures and locator unchanged. procedure 2 is set. wording_check offline cross: 0 prose hits; 7-word run test of the body against the abstract: 0 after the fix. Not compared for wording: the San Francisco Fed letter, the CFTC release and the BIS bulletin. Page opened on 2026-12-28 UTC.", verdict: minor}
 ---
 ## Timeline
 
@@ -45,7 +47,7 @@ Paragraph numbers for the San Francisco Fed letter count the text paragraphs of 
 
 - From at least 1 June 2016. Per the CFTC release, the Tether order finds that the issuer told customers and the market that every token in circulation was backed by fiat currency held in its bank accounts ([[cftc-2021-tether-bitfinex-order]], para 6).
 - Until 22 February 2017. The San Francisco Fed letter says the price of one bitcoin stayed under 1,150 US dollars; its Figure 1 gives Bloomberg as the data source ([[hale-2018-futures-bitcoin-prices]], para 2; Figure 1 source line).
-- From January 2017. The working-paper abstract of Benedetti and Kostovetsky counts 2,390 completed token sales (ICOs) that raised 12 billion US dollars, almost all of that money from January 2017 onward ([[benedetti-2021-digital-tulips]], abstract).
+- From January 2017. The working-paper abstract of Benedetti and Kostovetsky counts 2,390 completed token sales (ICOs) that raised 12 billion US dollars in total. The abstract dates nearly all of this to January 2017 or later, in a phrase that can apply to the money, the sales or both; the full text was not opened ([[benedetti-2021-digital-tulips]], abstract).
 - February to December 2017. Per the San Francisco Fed letter, the price rises for about ten months ([[hale-2018-futures-bitcoin-prices]], para 2). The letter's Figure 2 compares the three largest falls of 2017; the two earlier ones regained their pre-fall level in about a month ([[hale-2018-futures-bitcoin-prices]], para 10).
 - 10 December 2017. Per the letter, bitcoin futures open on the Chicago Board Options Exchange, and trading is thin ([[hale-2018-futures-bitcoin-prices]], para 8).
 - 17 December 2017. Per the letter, futures open on the Chicago Mercantile Exchange, and bitcoin peaks the same day at 19,511 US dollars ([[hale-2018-futures-bitcoin-prices]], para 2; para 8). The letter gives about 12,000 bitcoins of average futures volume in the first week against an estimated 200,000 bitcoins of spot turnover ([[hale-2018-futures-bitcoin-prices]], para 12).
@@ -60,7 +62,7 @@ None of the sources read says which group of buyers entered first in 2017 (searc
 
 Two partial answers exist.
 
-- In token sales, sale-stage buyers came before market buyers by construction. Per the Benedetti and Kostovetsky working-paper abstract, they earned on average 179% from sale price to first opening market price, over a holding period that averaged 16 days ([[benedetti-2021-digital-tulips]], abstract). The journal version may report different figures; it was not checked.
+- In token sales, sale-stage buyers came before market buyers by construction. Per the Benedetti and Kostovetsky working-paper abstract, they earned on average 179% between the sale price and the first opening price in the market, with a holding period of 16 days on average ([[benedetti-2021-digital-tulips]], abstract). The journal version may report different figures; it was not checked.
 - In Bitcoin itself, the Griffin and Shams abstract says Tether-funded buying arrived after the market dropped, that large Bitcoin price gains followed it, and that the flow traces to one entity ([[griffin-2020-bitcoin-untethered]], abstract). Per that abstract, the pattern fits unbacked issuance better than demand from cash investors. The entity attribution rests on the authors' blockchain algorithms and is contested; see the source note's critique section.
 
 ## Mechanisms that fired

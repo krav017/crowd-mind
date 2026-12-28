@@ -16,6 +16,7 @@ import yaml
 TOOLS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOLS))
 
+import build_index  # noqa: E402
 import redteam_sample  # noqa: E402
 import stats  # noqa: E402
 import validate as V  # noqa: E402
@@ -286,6 +287,37 @@ def test_synthesis_and_free_form_folders_are_counted(repo):
     table = stats.render(s)
     for t in stats.TARGETS:
         assert f"| {t} |" in table
+
+
+# ---------------------------------------------------------------- README counts
+
+def test_folder_count_leaves_out_generated_indexes_and_readmes(tmp_path):
+    """The count bug of 2026-12-27: cases/README.md said 41 for 40 cases because the
+    generated cases/CASES.md was counted. The same held for LEDGER and BIBLIOGRAPHY."""
+    for rel in ("cases/README.md", "cases/CASES.md", "cases/physical/README.md",
+                "cases/physical/case-a.md", "cases/markets/case-b.md",
+                "ledger/README.md", "ledger/LEDGER.md", "ledger/changelog.md", "ledger/claims/claim-a.md",
+                "library/README.md", "library/BIBLIOGRAPHY.md", "library/bench/note-a.md",
+                "library/open-texts/text-a.txt", "library/bench/__pycache__/x.py", "library/bench/figure.png",
+                "INDEX.md", "GLOSSARY.md", "mind/00-identity.md"):
+        write(tmp_path, rel, "x\n")
+    count = lambda rel: build_index.folder_count(tmp_path / rel, tmp_path)  # noqa: E731
+    assert count("cases") == 2                 # two cases; not CASES.md, not the READMEs
+    assert count("cases/physical") == 1
+    assert count("ledger") == 2                # the claim and the hand-kept changelog; not LEDGER.md
+    assert count("ledger/claims") == 1
+    assert count("library") == 2               # the note and the open text; not BIBLIOGRAPHY.md
+    assert count("mind") == 1
+    # A file that only shares a generated file's name, in another folder, still counts.
+    write(tmp_path, "mind/CASES.md", "x\n")
+    assert count("mind") == 2
+
+
+def test_every_generated_index_is_left_out_of_the_counts(tmp_path):
+    for rel in build_index.GENERATED:
+        write(tmp_path, rel, "x\n")
+    write(tmp_path, "cases/physical/case-a.md", "x\n")
+    assert build_index.folder_count(tmp_path, tmp_path) == 1
 
 
 # ---------------------------------------------------------------- red-team sample

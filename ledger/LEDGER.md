@@ -14,7 +14,7 @@
 | [[untrustworthy-source-volume-is-concentrated]] | In United States data from 2016 and 2020, a minority of users accounted for most exposure to listed untrustworthy sources: about a fifth or fewer of users on Facebook and Instagram, and 1% or fewer of accounts for exposure and sharing on Twitter | solid | 5 | 1 | verified | 2026-12-27 |
 | [[ai-dialogue-reduces-conspiracy-belief]] | Conversations with a large language model durably reduce conspiracy beliefs | contested | 6 | 2 | verified | 2026-12-27 |
 | [[algorithms-drive-polarization]] | Feed algorithms drive political polarization | contested | 7 | 17 | verified | 2026-12-27 |
-| [[analysts-herd-for-career-reasons]] | Security analysts herd toward consensus for career reasons | contested | 7 | 4 | verified | 2026-12-27 |
+| [[analysts-herd-for-career-reasons]] | Security analysts herd toward consensus for career reasons | contested | 7 | 4 | verified | 2026-12-28 |
 | [[anomaly-returns-persist-where-arbitrage-is-costly]] | Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short | contested | 5 | 3 | verified | 2026-12-27 |
 | [[anonymity-makes-crowds-antisocial]] | Anonymity in a crowd makes people antisocial | contested | 3 | 6 | verified | 2026-12-27 |
 | [[automatic-obedience]] | People obey authority automatically | contested | 4 | 6 | verified | 2026-12-27 |
@@ -22,9 +22,9 @@
 | [[bystander-apathy]] | Bystanders in groups do not help | contested | 4 | 7 | verified | 2026-12-27 |
 | [[collective-effervescence-bonds-ritual-crowds]] | Synchronized ritual gatherings raise bonding and wellbeing among participants | contested | 10 | 1 | verified | 2026-12-27 |
 | [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 4 | 4 | verified | 2026-12-27 |
-| [[complex-contagion]] | Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better | contested | 8 | 7 | verified | 2026-12-27 |
+| [[complex-contagion]] | Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better | contested | 8 | 7 | verified | 2026-12-28 |
 | [[conformist-and-prestige-biased-learning]] | People copy the majority and the prestigious more than chance or payoff alone would predict | contested | 13 | 3 | verified | 2026-12-27 |
-| [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 6 | 4 | verified | 2026-12-27 |
+| [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 6 | 4 | verified | 2026-12-28 |
 | [[consistent-minorities-convert-private-judgment]] | A consistent minority changes what people privately think more than what they say in public | contested | 2 | 1 | verified | 2026-12-27 |
 | [[crowd-crushes-come-from-density-not-panic]] | Crowd disasters come from density and design failures, not from stampeding panic | contested | 19 | 4 | verified | 2026-12-27 |
 | [[crowd-wisdom-needs-independence]] | Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge | contested | 9 | 10 | verified | 2026-12-27 |
@@ -58,13 +58,13 @@
 | [[preference-falsification-and-sudden-cascades]] | Hidden private preferences make regimes look stable until a sudden cascade | contested | 7 | 4 | verified | 2026-12-27 |
 | [[rational-herding-and-fragile-cascades]] | Rational people can herd on thin information, and the resulting cascades are fragile | contested | 6 | 5 | verified | 2026-12-27 |
 | [[retail-attention-herds-predict-poor-returns]] | Stocks bought in retail attention herds earn poor subsequent returns | contested | 5 | 4 | verified | 2026-12-27 |
-| [[social-influence-makes-hits-unpredictable]] | Visible popularity makes cultural hits more unequal and less predictable | contested | 8 | 2 | verified | 2026-12-27 |
+| [[social-influence-makes-hits-unpredictable]] | Visible popularity makes cultural hits more unequal and less predictable | contested | 9 | 2 | verified | 2026-12-28 |
 | [[social-media-harms-teen-mental-health]] | Social media harms adolescent mental health at population scale | contested | 10 | 6 | verified | 2026-12-27 |
 | [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 12 | 5 | verified | 2026-12-27 |
 | [[social-proof-messaging-effects]] | Social-proof messages reliably shift behaviour | contested | 11 | 8 | verified | 2026-12-27 |
 | [[spiral-of-silence]] | People who think they hold a minority view fall silent, which makes the view look rarer | contested | 3 | 2 | verified | 2026-12-27 |
 | [[time-ordered-feed-leaves-affective-polarization-unchanged]] | In two US field experiments (Facebook and Instagram in 2020, X in 2023), moving users from the platform's ranked feed to a time-ordered feed for 7 weeks to 3 months produced no statistically significant change in affective polarization | contested | 2 | 5 | verified | 2026-12-27 |
-| [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-27 |
+| [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-28 |
 | [[two-systems-fast-and-slow]] | The mind runs on two systems: a fast, automatic one that produces errors and a slow, deliberate one that corrects them | contested | 3 | 2 | verified | 2026-12-27 |
 | [[unstructured-like-minded-talk-polarizes]] | Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules | contested | 3 | 1 | verified | 2026-12-27 |
 | [[us-elite-outparty-posts-draw-more-engagement]] | Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises | contested | 3 | 3 | verified | 2026-12-27 |
@@ -83,7 +83,7 @@
 | [[the-group-mind]] | A crowd has a primitive group mind that replaces individual minds | dead | 3 | 11 | verified | 2026-12-27 |
 | [[tulip-mania-as-economic-catastrophe]] | Tulip mania ruined the Dutch economy | dead | 1 | 1 | verified | 2026-12-27 |
 | [[war-of-the-worlds-mass-panic]] | The 1938 War of the Worlds broadcast caused nationwide mass panic | dead | 1 | 7 | verified | 2026-12-27 |
-| [[identity-first-sorting-by-feeds]] | Recommendation feeds sort people by identity first and information second | hypothesis | 12 | 5 | verified | 2026-12-27 |
+| [[identity-first-sorting-by-feeds]] | Recommendation feeds sort people by identity first and information second | hypothesis | 12 | 5 | verified | 2026-12-28 |
 | [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 6 | 3 | verified | 2026-12-27 |
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 5 | 4 | verified | 2026-12-27 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 2 | verified | 2026-12-27 |

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`validate.py` checks the tree, frontmatter, links, required fields and grade rules. `build_index.py` regenerates INDEX, LEDGER, BIBLIOGRAPHY, CASES, GLOSSARY and README counts. `stats.py` prints counts for PROGRESS.md. `score_forecasts.py` checks `forecasts/log.csv`, fills the Brier score of resolved rows and regenerates `forecasts/calibration.md`.
+`validate.py` checks the tree, frontmatter, links, required fields and grade rules. `build_index.py` regenerates INDEX, LEDGER, BIBLIOGRAPHY, CASES, GLOSSARY and README counts. `dependents.py` regenerates the generated "Cited by" line in the "Cards that depend on it" section of every source note from the repo's links (`--check` writes nothing and exits 1 if any note is stale). `stats.py` prints counts for PROGRESS.md. `score_forecasts.py` checks `forecasts/log.csv`, fills the Brier score of resolved rows and regenerates `forecasts/calibration.md`.
 
 ```
 python3 tools/build_index.py
@@ -36,4 +36,4 @@ Requires Python 3.10+ and PyYAML. `score_forecasts.py` uses the standard library
 
 Python scripts. Shared helpers live in `validate.py`.
 
-Current count: 14
+Current count: 16

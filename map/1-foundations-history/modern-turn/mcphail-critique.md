@@ -9,9 +9,11 @@ related: [le-bon-group-mind, what-died-and-why, social-identity-model-of-crowds,
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
+r6t_p8: {date: 2026-12-28, changed: "Evidence, the 1983 review: described as a review of research on behaviour inside gatherings, with the statement that the abstract names no kinds of study and that the full text was not read; the numbers line limited to the abstract (OpenAlex abstract re-opened)"}
+skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read: one Evidence line. OpenAlex record and abstract of 10.1146/annurev.so.09.080183.003051 opened: the authors review the past 15 years of research on behaviour in the middle phase of gatherings; the abstract names no kinds of study and gives no numbers, and it does list elementary forms that recur across gatherings, demonstrations and riots. The line matches the abstract and the mcphail-1983 note (Method). Both copies of the lead are cured; a repo grep finds the old phrase only in fix records. Grade unchanged. Own 7-word run test against the abstract: 0 hits. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: both changed lines against the da-costa-2023 note and the full text (PMC10162496): the text is open, and the review averages earlier meta-analyses weighted by N, with one small calculation of its own on four studies, so mostly is the right word. Grade unchanged; sources verified and cited; carryback.py at score 5 read. wording_check --cross: 0 prose hits.", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: huang-2016 (r = .16, 13 articles, no publication-bias test), chu-2026 (.463, 80 studies, 57,725 people), da-costa-2023 (16 reviews, two gatherings in ten violent), baudains-2013, nassauer-2019, bonnasse-gahot-2018. The absence line on tests of perception control was tried by grep over library/ and holds. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: pass}
-last_checked: 2026-12-27
+last_checked: 2026-12-28
 glossary:
   gathering: "Two or more people in one place at one time; McPhail's neutral replacement for 'the crowd'."
   perception control theory: "McPhail's account of the purposive actor: people act to bring what they perceive into line with goals they hold."
@@ -42,7 +44,7 @@ Negative half: the mindless crowd is a myth. Positive half: individual purpose e
 - The approach describes better than it predicts. It gives no rule for which gathering turns violent.
 
 ## Evidence
-- [[mcphail-1983-gatherings]]: narrative review of about 15 years of field and archival work. It finds recurring elementary forms of behaviour across gatherings, demonstrations and riots. No pooled numbers.
+- [[mcphail-1983-gatherings]]: narrative review of about 15 years of research on behaviour inside gatherings. The abstract does not say what kinds of studies it covered, and the full text was not read. It finds recurring elementary forms of behaviour across gatherings, demonstrations and riots. The abstract gives no numbers.
 - [[mcphail-1991-madding-crowd]]: the book-length critique of earlier theories, plus a taxonomy of behaviour in gatherings. The text was not opened; no statistics are verified.
 - [[mcphail-1994-dark-side-purpose]]: review arguing that strain and the frustration-aggression chain fail as accounts of riot participation. These three are one author's line and count once.
 - [[couch-1968-collective-behavior-stereotypes]]: an earlier conceptual critique. Many traits assigned to crowds lack evidence, or apply equally to ordinary organised groups.

@@ -50,6 +50,18 @@ def write(rel: str, text: str) -> None:
     (ROOT / rel).write_text(text, encoding="utf-8")
 
 
+def folder_count(d: Path, root: Path | None = None) -> int:
+    """The `Current count` of a folder README: files in the folder and all its
+    sub-folders with suffix .md, .py, .csv or .txt. Not counted: README.md files,
+    cache folders, and the generated indexes (`GENERATED`), which this script writes
+    itself: cases/CASES.md is not a case and ledger/LEDGER.md is not a claim."""
+    root = ROOT if root is None else root
+    return sum(1 for p in d.rglob("*")
+               if p.is_file() and p.name != "README.md" and "__pycache__" not in p.parts
+               and ".pytest_cache" not in p.parts and p.suffix in {".md", ".py", ".csv", ".txt"}
+               and p.relative_to(root).as_posix() not in GENERATED)
+
+
 def main() -> int:
     notes = [n for n in load_notes()
              if not n.rel.startswith(".claude/") and n.path.name != "README.md"
@@ -173,9 +185,7 @@ def main() -> int:
         readme = d / "README.md"
         if not readme.is_file():
             continue
-        n = sum(1 for p in d.rglob("*")
-                if p.is_file() and p.name != "README.md" and "__pycache__" not in p.parts
-                and ".pytest_cache" not in p.parts and p.suffix in {".md", ".py", ".csv", ".txt"})
+        n = folder_count(d)
         text = readme.read_text(encoding="utf-8")
         line = f"Current count: {n}"
         new = re.sub(r"^Current count: .*$", line, text, flags=re.M) if re.search(r"^Current count: ", text, re.M) \

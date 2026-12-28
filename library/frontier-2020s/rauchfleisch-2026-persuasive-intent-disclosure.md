@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-28
 review:
   verdict: pass
   date: 2026-12-13
@@ -65,6 +65,8 @@ redteam_r7:
   checked:
     - "evidence_type, access open and independence_group fit. 7-word shingle check against the full text: no shared run. Citing files consistent: frontier/review.md:607; frontier/hypothesis-synthetic-majority-perception.md:120; frontier/frontier-generative-ai-and-synthetic-crowds.md:247 and :277; frontier/hypothesis-ai-persuasion-attention-cap.md:128, :165, :184; boissin-2025, go-2026 and chen-2026 notes, which describe the label result the same way (line numbers on 2026-12-20; other auditors were editing those files)."
   fixes: []
+r6t_p8: {date: 2026-12-28, changed: "Replication and critique: cross-reference added to the Overt arm of the held Costello 2025 preprint (told beforehand that the AI would try to persuade; no detectable weakening; coarse power), with its figures from the arXiv full text opened 2026-12-28 and the design differences between the two studies; arXiv version line re-dated after re-opening the record"}
+skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read. arXiv PDF 2611.05572v1 opened: Table 1, p. 4 (Overt: told beforehand that the AI will try to change their minds); p. 6, Overt n = 132, US adults; p. 9, baseline drop 10.9 points; p. 11, a positive gap is a larger drop than baseline; p. 12, Overt gap -1.79 (95% CrI -6.11 to 2.48), raw drop 9.10 (5.74 to 12.45), 80% power for 6 to 7 points or 53% to 63% of the baseline effect; p. 13, post hoc probability of at least .97. arXiv HTML 2608.11794v1 re-opened: the intent arm quotes the chatbot's instructions, with the instruction to conceal its goal, and the authors call it a package. arXiv API: both records still version 1, no journal reference. All figures, signs and the design differences match; the lead is cured and rightly corrected to a similar, not the same, manipulation. Fixed in place: the baseline figure now carries its page (p. 9); the absence line's search was widened to covert, stealth, undisclosed and hidden, which finds the held velez-2026 note, now named and scoped out because its covert and overt arms differ in length and setting; the map line that intent disclosure works like a forewarning now carries the hedge of the paragraph above. The costello-2025 note has no link back (handed on). Own check for shared runs of 6 or more tokens against the Costello text: 0. wording_check --offline --cross: 0 hits.", verdict: minor}
 ---
 ## Thesis
 In a direct chat, a prominent label saying the partner is an AI did not change how much the chatbot persuaded. Adding a statement of what the chatbot was trying to do cut its effect by about half. The first result has a narrow reach: almost everyone in the unlabelled arm already took the partner for an AI, so the label told them nothing new.
@@ -99,7 +101,7 @@ Added 2026-12-19 from the full text:
 - **Process measures.** Persuasion knowledge rose by 0.71 points, on a scale with seven steps, in T2 against T1 (exploratory). Counterarguing and perceived manipulation rose; anger did not.
 
 ## Replication and critique
-Preprint, not peer reviewed; no replication found (checked 2026-12-13; the arXiv record still shows one version on 2026-12-19). One short conversation, UK sample, attitudes measured right after the chat.
+Preprint, not peer reviewed; no replication found (checked 2026-12-13; the arXiv record still shows one version and no journal reference on 2026-12-28). One short conversation, UK sample, attitudes measured right after the chat.
 
 Caveats the authors state (discussion and results):
 
@@ -113,8 +115,18 @@ What this means for the label result: 98% of the control arm already took the pa
 
 It is in line with [[boissin-2025-ai-perceived-human]], which found no label effect in a debunking chat, though in that study the alternative label was "expert" and only 45% of that arm wrote as if to a human. [[ballot-2026-chatbots-conspiracy-ai-label]] is a partial counterpoint: there, a human label made a debunking chat stronger, so labels are not always inert. The design follows [[hackenburg-2025-levers-political-persuasion]]; the authors are a different team.
 
+One other held study of an AI dialogue varied a disclosure of intent, and it found no detectable loss (searched: library grep for forewarn, persuasive intent, disclosure of a goal or aim, told beforehand, covert, stealth, undisclosed and hidden, 2026-12-28). [[velez-2026-stealth-ai-persuasion]] sets a covert chatbot in daily use beside one openly persuasive chat, but those arms also differ in length and setting, so it does not isolate a disclosure and is not counted here. It is the Overt arm of [[costello-2025-just-the-facts]], a preprint from another team (Study 1, n = 132; full text at arXiv 2611.05572v1, Table 1 on p. 4, arm sizes on p. 6, the baseline figure on p. 9 and results on p. 12, opened 2026-12-28). US adults who held a conspiracy belief were told beforehand that the AI would try to change their minds. Belief then fell by 9.10 points on a 0 to 100 scale (95% interval 5.74 to 12.45), against 10.9 in the baseline dialogue. The modelled gap to the baseline was 1.79 points in the weaker direction, with a 95% credible interval from 6.11 points weaker to 2.48 points stronger. That test was coarse: it had 80% power only for a gap of about 6 to 7 points, 53% to 63% of its baseline effect (p. 12). Its authors add a post hoc figure, a posterior probability of at least .97 that each variant other than the one without facts kept half or more of the baseline effect (p. 13). So the two preprints lean different ways. Here a disclosure of intent took away about half the effect; there a loss that large is judged unlikely. The designs differ in ways that could explain it, and neither study tested the other's conditions:
+
+- **Topic and task.** There the chatbot rebutted a conspiracy belief with evidence. Here it campaigned for a policy.
+- **The disclosure.** There it was one notice in advance that the AI would try to change the person's mind. Here it was a label plus the instructions the chatbot had been given, including the instruction to hide its goal.
+- **Sample.** US adults there, UK adults here.
+
+Until one design varies both kinds of disclosure, read the halving as the result of one preprint on political persuasion, not as a general rule for AI dialogue.
+
 ## What it changes in the map
-It moves the regulatory lever from what a system is to what it is trying to do. Intent disclosure works like a forewarning of persuasion. The identity-label null holds for a chat that people already recognise as AI. It should not be carried over to feeds, comment sections or personas that pass as human, and it says nothing about whether a label changes who chooses to engage.
+It moves the regulatory lever from what a system is to what it is trying to do. In this study intent disclosure worked like a forewarning of persuasion. That is one preprint on political persuasion; the plain advance notice in [[costello-2025-just-the-facts]] showed no detectable loss (see above). The identity-label null holds for a chat that people already recognise as AI. It should not be carried over to feeds, comment sections or personas that pass as human, and it says nothing about whether a label changes who chooses to engage.
 
 ## Cards that depend on it
+Cited by (generated by tools/dependents.py from the repo's links): cards: `[[ai-persuasion]]`, `[[source-credibility]]`; frontier: `[[frontier-generative-ai-and-synthetic-crowds]]`, `[[hypothesis-ai-persuasion-attention-cap]]`, `[[hypothesis-synthetic-majority-perception]]`, `[[review]]`; mind: `[[06-intervention-design]]`, `[[08-ethics-line]]`, `[[design-a-social-proof-message]]`; synthesis: `[[unified-model]]`; other notes: `[[boissin-2025-ai-perceived-human]]`, `[[chen-2026-persuasion-risks-framework]]`, `[[go-2026-coordinated-llm-comments]]`, `[[rauchfleisch-2020-bot-detection-false-positives]]`.
+
 AI persuasion. Forewarning and persuasion knowledge. Disclosure and transparency rules.

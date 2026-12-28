@@ -11,6 +11,8 @@ author_agent: theorist
 reviewer_agent: skeptic
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: scheibehenne-2016 (failed point, cured in the towel bullet and in the any-reminder rival), lederrey-2018 beside godinho-de-matos-2016, dellavigna-2022, szaszi-2022, allcott-2011 and 2015, cai-2009 (13 to 20 percent; no restaurant repeat), macy-2019 (4,581), van-de-rijt-2014, fox-2021 (215 users, preprint), epstein-2021 (549 users, 16 worlds), salganik-2008 and 2009, krumme-2012, tucker-2011, glenski-2017, muchnik-2013, and the 2012 street repetition in the milgram-1969 note. Grade equals the ledger claim. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: pass}
 last_checked: 2026-12-27
+r6t_p8: {date: 2026-12-27, changed: "Claim: the comparison with a plain request is stated as unsettled and tied to the three held towel sources (original, one replication, disputed pooling); grade untouched"}
+skeptic_r6t_p8: {date: 2026-12-27, checked: "git diff HEAD read: one sentence, the Claim. Against the OpenAlex abstracts opened on 2026-12-28 UTC: 10.1086/586910 (norm signs beat the standard environmental appeal), 10.1371/journal.pone.0104086 (norm signs not more effective than the standard message; both beat no message) and the reply 10.1177/0956797617724426 (the critics' random-effects model with changed priors leaves the evidence inconclusive); the scheibehenne-2016 note for the seven pooled studies. Bohner is the only held towel note typed replication (library grep for towel, 7 notes). The Claim now agrees with the card's towel bullet and its any-reminder rival. Music Lab lead already done here: epstein-2021, fox-2021 and macy-2019 are named one by one with no count, as the fox-2021 note has it. Grade equals the ledger claim (contested). wording_check --offline --cross: 0 prose hits; own 7-word run test: 0.", verdict: pass}
 glossary:
   social proof: Using what other people visibly do as evidence of what is correct or worth doing.
   popularity signal: A displayed count of prior choices, such as downloads, votes or buyers.
@@ -29,7 +31,7 @@ carryback_p8: {date: 2026-12-26, added: [glenski-2017-rating-effects-reddit, van
 skeptic_twin_r7: {date: 2026-12-27, checked: "Publication-bias bullet against the maier-2022, mertens-2021, szaszi-2022 and dellavigna-2022 notes and the reply PMC9351449: 0.43 to 0.04, 0.08 to 0.31, 1.4 and 8.7 points. Rule 6 holds; contested stands. Sources, links and grade labels by script; wording_check offline: 0 prose hits", verdict: pass}
 ---
 ## Claim
-People treat the visible choices of others as evidence about what to do, so showing that many others act raises the share who follow, by an amount that is usually small and often no larger than a plain request.
+People treat the visible choices of others as evidence about what to do, so showing that many others act raises the share who follow, by an amount that is usually small; whether it beats a plain request is not settled, since the original hotel towel test says yes, the one held replication says no, and a pooling of seven such studies is disputed.
 
 ## Mechanism
 1. A person is unsure which option is good or appropriate.

@@ -267,6 +267,7 @@ Open at least one of these and read the returned record before setting `verified
 ```
 python3 tools/build_index.py     # regenerate INDEX, GLOSSARY, LEDGER, BIBLIOGRAPHY, CASES, README counts
 python3 tools/validate.py        # must print 0 errors before any gate commit
+python3 tools/dependents.py      # regenerate the "Cited by" line of every source note (run before build_index.py)
 python3 tools/stats.py           # counts for PROGRESS.md
 python3 -m pytest simulations -q # simulation tests
 ```
