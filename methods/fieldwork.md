@@ -2,9 +2,9 @@
 id: fieldwork
 type: note
 title: "Fieldwork: how crowds are studied on the ground"
-status: draft
+status: verified
 author_agent: modeler
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -67,6 +67,7 @@ skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7 read in full (38 li
 r6t_p8: {date: 2026-12-28, changed: "section 4: the design role of the Euro 2004 evaluators is given as not confirmed, with what the corrected stott-2008 note does record (two authors shared with both guideline papers, Euro 2004 used as an example in the later one), checked against the 2008 and 2007 abstracts at OpenAlex (opened 2026-12-28); the McPhail lead needed no change; no grade label changed"}
 skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read (one bullet in section 4 rewritten). Compared with the note stott-2008 as it stands (Replication and critique: design role not confirmed, abstract silent, full text not opened, Stott and Adang on both guideline papers, the 2007 one uses Euro 2004 as an example) and with the author lists of the notes reicher-2004 and reicher-2007. Abstracts re-fetched at OpenAlex: 10.1037/a0013419 (no design role stated) and 10.1093/police/pam067 (names Euro 2004 as an example of its guidelines applied); both 200, not retracted. The claim indiscriminate-policing-escalates-crowd-conflict does treat the design role as unconfirmed. McPhail lead: already cured here; the 1983 abstract (OpenAlex, 200) says 15 years of research and names no study types, and a grep of map, mind, exams, synthesis, cases, frontier, ledger and applications finds no live copy of the old phrase. No grade label changed. wording_check --offline --cross --paths: 0 prose hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "section 3: the metro drills are no longer called unannounced, and what the paper does and does not say about forewarning is stated; the same fact followed in the opening paragraph and the section 7 table row"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "commit diff read whole. Section 3, the opening paragraph and the section 7 row against the notes proulx-1991 (Method: silent on forewarning, the two staff of drill 2 knew; five drills, 12 cameras, one run each) and forssberg-2019 (unannounced drills, six kinds of premises, 2,486 times): match; no other line in methods/ calls the metro drills unannounced. wording_check --offline --cross: 1 prose hit of 7 tokens, in untouched text", verdict: pass}
 ---
 # Fieldwork: how crowds are studied on the ground
 

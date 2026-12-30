@@ -33,3 +33,18 @@ All three listed files changed: 2 fails, 1 twin. No grade touched. Each file is 
 ## Checks
 
 `python3 tools/validate.py`: 0 errors. `wording_check.py --offline --cross`: forecasting 0 hits; computational-social-science 2 hits and fieldwork 1 hit, all of 7 tokens and all in text this fix did not touch (the audit cleared the first two).
+
+## Second key (skeptic, 2026-12-30)
+
+No fails. All four files signed `verified`.
+
+| file | verdict | findings |
+|---|---|---|
+| `methods/computational-social-science.md` | minor | Bots bullet, five added trials and the AEA status match their sources. Fixed in place: the closing contrast set `jaidka-2026-elite-effect` against Levy and Rathje as if all three scored the same thing. Its thermometer score is in-party minus out-party warmth (Research Square PDF, Methods, "Affective polarization"), so the sentence now says so. On that kind of gap Rathje was not significant either, as the guide states |
+| `methods/forecasting.md` | minor | Third extremizing record matches arXiv 2412.10981v1, pp. 7, 10 and 11. Absence line is now the right width. Hypothesis grade still fits. Fixed in place: "the backcast" appeared without introduction and is now explained |
+| `methods/fieldwork.md` | pass | Matches the `proulx-1991-underground-evacuation-messages` and `forssberg-2019-pre-movement-time` notes. No stale "unannounced" line left in `methods/` |
+| `library/frontier-2020s/benjamin-2023-hybrid-forecasting.md` | pass | The one changed sentence matches section 3.5, p. 7 |
+
+The owner's four departures from the auditor's wording are right against the sources: no size for the bots gap, Study 4 of Liu kept to policy views, Rathje's non-significant party gap added, Levy added.
+
+Not blocking: the `benjamin-2023-hybrid-forecasting` note does not carry the season pattern of its best slot (section 5.1, pp. 10-11). The guide cites those pages directly, so nothing rests on the gap.

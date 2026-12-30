@@ -18,7 +18,7 @@
 > | CASES | 10 | yes | yes |
 > | CLAIMS | 15 | yes | yes |
 > | MINDEX | 8 | yes | yes |
-> | METH | 4 | yes | no |
+> | METH | 4 | yes | yes |
 > | CARD3 | 23 | yes | yes |
 > | LIB5 | 17 | yes | yes |
 > | TAIL | 10 | yes | yes |

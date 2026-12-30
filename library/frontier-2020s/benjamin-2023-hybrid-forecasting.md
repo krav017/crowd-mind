@@ -18,7 +18,7 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD. arXiv 2412.10981v1 PDF, pp. 8 and 14, sections 3.6, 5.5 and 5.6, and reference 34: random assignment, about 30 minutes, once in the second active week, reading control without tips, d = 0.56, t(410) = 3.55, up to 7% against an order by closing date and popularity: all match; the passage gives no group sizes and no preregistration for the main contrast. Deps line equals a fresh grep. wording_check offline and a 6-word check against the PDF: 0 hits.", verdict: pass}
-last_checked: 2026-12-27
+last_checked: 2026-12-30
 review:
   verdict: minor
   date: 2026-12-13
@@ -36,6 +36,8 @@ skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read: only
 librarian_twin_r5: {date: 2026-12-27, changed: "training result given its design: random assignment, one session of about 30 minutes, reading control, what the passage leaves out; deps line lists the citing files"}
 r6t_p8: {date: 2026-12-27, changed: "Replication and critique: one line added that Atanasov is also an author of mellers-2014-forecasting-tournament (Crossref author lists of both DOIs opened; one shared name of 29 and 13), stated and not linked under the rule on shared authors"}
 skeptic_r6t_p8: {date: 2026-12-27, checked: "git diff HEAD read. Crossref author lists re-opened for 10.1002/aaai.12085 (29 names) and 10.1177/0956797614524255 (13 names): the one shared surname is Atanasov, in neither first nor last place: match. The rule on shared authors read in DECISIONS.md (2026-12-27): one shared name among many on other data is stated and not linked; independence_group unchanged, rightly. The mellers-2014 note is verified true. Lead cured. No neighbour line claims separate authors. wording_check offline cross: 0 prose hits. Pages opened on 2026-12-28 UTC.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "By the orchestrator, from the METH report: Method, the recalibration step works in opposite directions for single and pooled forecasts (section 3.5, p. 7)"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "git diff HEAD: one sentence in Method, Aggregation, against arXiv 2412.10981v1, section 3.5, p. 7, opened today: individual forecasts made less extreme, aggregate forecasts more extreme (closer to 0% or 100%): match; the neighbouring items (recency, weights by accuracy and update habits, model forecasts weighted as several forecasters) sit on the same page. wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 A forecasting system that shows people machine forecasts and then blends human and machine forecasts can beat a human-only crowd on real geopolitical questions. The gains were consistent but small. The bigger payoff was scale: machine forecasts kept the blend accurate when fewer people answered each question.
@@ -46,7 +48,7 @@ Record opened at Crossref (title, 29 authors, AI Magazine 44(1), pages 112-128, 
 - Setting (p. 9): the SAGE system built by a USC-led team for IARPA's Hybrid Forecasting Competition, second trial (RCT-B), April to November 2019. 398 questions on politics, health, economics and science; 205 had two answer options and 193 had more (154 ordered, 39 unordered); mean open period about 87 days.
 - People (pp. 6, 9-11): 547 SAGE forecasters recruited on Amazon Mechanical Turk, paid $20 per weekly task of at least 5 forecasts, plus small accuracy prizes. A separate control of 538 forecasters from the same pool used a different platform run by the competition's test team, with no charts or machine forecasts. 1,085 users in total.
 - Within SAGE, random assignment to three arms (p. 6): B, historical data charts; C, charts plus an ARIMA machine forecast; D, C plus controls to adjust the model. Charts and model forecasts existed for 177 of the 398 questions.
-- Aggregation (pp. 7-8): recent forecasts only, weights by past accuracy and update habits, recalibration for overconfidence, and machine forecasts entered with the weight of several average forecasters.
+- Aggregation (pp. 7-8): recent forecasts only, weights by past accuracy and update habits, a recalibration step that made single forecasts less extreme and pooled forecasts more extreme (section 3.5, p. 7), and machine forecasts entered with the weight of several average forecasters.
 - Scoring (pp. 9-10): a Brier score variant from 0 (perfect) to 2, averaged over each question's open days. Up to 40 official and 60 experimental submission slots per team.
 
 ## Key findings
