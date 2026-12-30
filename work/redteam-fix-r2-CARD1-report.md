@@ -42,3 +42,22 @@ None. All six stay contested: no added item is a new supporting unit.
 ## Checks
 
 `tools/validate.py`: 0 errors. `tools/wording_check.py --offline --cross`: two hits, both inside older skeptic records in the frontmatter, none in a changed line. Own 7-word run test of the changed lines against the opened texts: names and numbers only.
+
+## Second key
+
+Skeptic, 2026-12-30. All 6 cards signed: 5 pass, 1 minor, 0 fail. Every finding is cured from its source. No grade changed.
+
+| card | verdict | compared with |
+|---|---|---|
+| `elaborated-social-identity-model` | pass | `stott-2008-tackling-hooliganism`; OpenAlex abstract and Crossref funder list of 10.1037/a0013419 |
+| `committed-minorities` | pass | `mlakar-2026-consistent-minorities-tipping`; full text PMC13032008 by NCBI efetch |
+| `dynamic-norms` | minor | OpenAlex abstract of 10.1016/j.jenvp.2021.101573; open PDF at pure.rug.nl, sections 4.2.1 and 5.7 |
+| `collective-narcissism` | pass | OpenAlex abstract; the auditor's saved copy of the full text from 2026-12-28 (Hypotheses, Study 3 Measures, General Discussion). PMC was not re-opened (captcha) |
+| `cumulative-advantage` | pass | OpenAlex abstracts of Bol 2018 and DiPrete 2006; the DiPrete note |
+| `agent-based-models` | pass | OpenAlex abstracts of Chacoma 2015 and Jayles 2017; `flache-2017-models-social-influence` |
+
+- Minor, fixed in place (`dynamic-norms`, theory-base bullet): the card gave its own reading of the reversed litter result but not the authors' pointer in the same abstract, that the injunctive norm seems to weaken as litter accumulates. One sentence added.
+- Both narrowings by the owner are right. The replication's abstract reports higher salience in the follow-up, so the auditor's clause on salience would have been wrong. The published-only limit belongs beside the bias tests.
+- Twins: the four in the owner's list are confirmed. No further twin was found (grep of the repo for each corrected fact).
+- Outside find, not a twin: `library/frontier-2020s/fatfouta-2021-collective-narcissism-replication.md`:42 cites `sternisko-2021-national-narcissism` as support for the link to outgroup hostility. That study measured conspiracy belief, sharing intentions and health attitudes, not hostility.
+- `tools/wording_check.py --offline --cross`: two hits, both in older frontmatter records, none in prose.

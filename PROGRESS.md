@@ -13,7 +13,7 @@
 > | LIB3 | 15 | yes | yes |
 > | LIB4 | 15 | yes | yes |
 > | CARD1 | 6 | yes | no |
-> | CARD2 | 6 | no | no |
+> | CARD2 | 6 | yes | no |
 > | SYNFRONT | 12 | no | no |
 > | CASES | 10 | no | no |
 > | CLAIMS | 14 | no | no |
