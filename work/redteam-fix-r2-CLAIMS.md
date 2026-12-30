@@ -31,3 +31,44 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 - **MINOR, wrong fact only**; audit part `work/redteam-r2-K1.md` (the block on this unit has the full evidence). Class: scope
 - Finding: Line 42 scopes the proposed narrow claim to "ambiguous, low-danger situations" but names as its second source the Copenhagen camera study, which coded 764 bystanders in 81 violent incidents (note liebst-2019-cctv-bystander; abstract at https://api.openalex.org/works/doi:10.1002/ab.21853). Grade and every other fact hold.
 - Auditor's correction: Reword to: "A narrow claim, that added bystanders lower each person's chance of helping, would meet the rule for solid: the meta-analysis (fischer-2011-bystander-meta-analysis) is independent of the founding laboratory work, and the Copenhagen camera study finds the same individual-level effect in real violence (liebst-2019-cctv-bystander)." Drop the "ambiguous, low-danger" scope or rest it on the meta-analysis and laboratory line only.
+
+
+# Twins: other places that repeat a wrong fact corrected today
+
+The corrected library note is the source for each (its report is named). Correct that statement only; same record and same signing as the rest of the part.
+
+## ledger/claims/automatic-obedience.md
+
+- Line 57: directions called unknown are now in the note `haslam-2014-meta-milgram` (full text Table 5).
+
+## ledger/claims/two-systems-fast-and-slow.md
+
+- Line 42: neither critique detail (separate dimensions; unintentional yet controllable) is in the abstract; there is a 2018 comment by Pennycook and colleagues and an authors' rejoinder, bodies not opened, side not stated (`melnikoff-2018-mythical-number-two`).
+
+## ledger/claims/indiscriminate-policing-escalates-crowd-conflict.md
+
+- Line 21: says the source note states that the Euro 2004 evaluators helped design the policing. The note `stott-2008-tackling-hooliganism` records that this role is not confirmed, and gives the co-authorship of the guideline papers and the funder instead. Line 23: "not out of prior motives": the Nassauer abstract says situations can override motives and strategies; it does not rank or exclude them (`nassauer-2019-situational-breakdowns`).
+
+## ledger/claims/mass-panic-in-disasters-is-rare.md
+
+- Line 22: says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).
+
+## ledger/claims/group-polarization-in-deliberation.md
+
+- Line 47: the 2002 abstract shows changed views and leaves the cause open; the 2022 article PDF is open and was read in part (pp. 1214-1215) (`luskin-2002-considered-opinions`).
+
+## ledger/claims/llms-persuade-as-well-as-humans.md
+
+- Line 232: gives three experiments and N = 4,829 as the base for parity with lay writers. Only Studies 1 and 2 (N = 1,203 and 2,016, all arms) had a human arm (`bai-2025-llm-messages-policy`).
+
+## ledger/claims/investor-sentiment-predicts-returns.md
+
+- Line 54: it is the only meta-analysis held in the library, not the only one that exists (`gric-2023-sentiment-meta-analysis`).
+
+## ledger/claims/committed-minorities-flip-conventions.md
+
+- Line 175: 3 bots of 12 holds for the consistent arm of Mlakar 2026 only; the inconsistent arm had 4 bots (2 fixed, 2 random) with the same 25% average (`mlakar-2026` note, Method).
+
+## ledger/claims/trust-migration-from-institutions-to-in-groups.md
+
+- Line 103: the rise in trust in government covers the 88 same-mode countries where the item was asked, not all 95 (`ireland-2026` note, Key findings).

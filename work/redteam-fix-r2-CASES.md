@@ -59,3 +59,12 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 ## Also in cases/markets/south-sea-bubble-1720.md (twin of a wrong fact corrected in a library note today)
 
 - Line 82: the note `mackay-1841-delusions` no longer says that no source checks the South Sea chapter; it names Hoppit 2002 and Garber 2000 (read as abstracts; neither checks Mackay's text line by line).
+
+
+# Twins: other places that repeat a wrong fact corrected today
+
+The corrected library note is the source for each (its report is named). Correct that statement only; same record and same signing as the rest of the part.
+
+## cases/physical/world-trade-center-evacuation-2001.md
+
+- Line 89: says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).

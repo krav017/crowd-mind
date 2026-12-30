@@ -44,4 +44,4 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 
 ## Also in map/5-judgment-uncertainty/heuristics-prospect/dual-process-thinking.md (twin of a wrong fact corrected in a library note today)
 
-- Line 70: neither detail given from the critique (separate dimensions; unintentional yet controllable) is in its abstract; the defenders replied directly in 2018 (Pennycook and colleagues; body not opened) and the authors answered. See the corrected note `melnikoff-2018-mythical-number-two`.
+- Line 70: neither detail given from the critique (separate dimensions; unintentional yet controllable) is in its abstract; there is a 2018 comment by Pennycook and colleagues and an authors' rejoinder, bodies not opened (do not say which side they take). See the corrected note `melnikoff-2018-mythical-number-two`.

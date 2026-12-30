@@ -109,7 +109,13 @@
    "frontier/hypothesis-superspreader-supply-substitution.md",
    "frontier/hypothesis-synthetic-majority-perception.md",
    "frontier/review.md",
-   "synthesis/unified-model.md"
+   "synthesis/unified-model.md",
+   "frontier/frontier-generative-ai-and-synthetic-crowds.md",
+   "frontier/frontier-collective-intelligence-and-forecasting.md",
+   "frontier/frontier-retail-investors-and-social-finance.md",
+   "frontier/frontier-crowd-safety-and-dynamics.md",
+   "frontier/hypothesis-staff-guidance-cuts-delay.md",
+   "frontier/frontier-pandemic-collective-behaviour.md"
   ]
  },
  "CASES": {
@@ -123,7 +129,8 @@
    "cases/movements/freedom-summer-1964.md",
    "cases/movements/hong-kong-protests-2019.md",
    "cases/physical/mina-hajj-crush-2015.md",
-   "cases/physical/the-who-cincinnati-1979.md"
+   "cases/physical/the-who-cincinnati-1979.md",
+   "cases/physical/world-trade-center-evacuation-2001.md"
   ]
  },
  "CLAIMS": {
@@ -133,7 +140,16 @@
    "ledger/claims/collective-effervescence-bonds-ritual-crowds.md",
    "ledger/claims/identity-first-sorting-by-feeds.md",
    "ledger/claims/lasting-isolation-residue.md",
-   "ledger/claims/outrage-is-socially-reinforced-online.md"
+   "ledger/claims/outrage-is-socially-reinforced-online.md",
+   "ledger/claims/automatic-obedience.md",
+   "ledger/claims/two-systems-fast-and-slow.md",
+   "ledger/claims/indiscriminate-policing-escalates-crowd-conflict.md",
+   "ledger/claims/mass-panic-in-disasters-is-rare.md",
+   "ledger/claims/group-polarization-in-deliberation.md",
+   "ledger/claims/llms-persuade-as-well-as-humans.md",
+   "ledger/claims/investor-sentiment-predicts-returns.md",
+   "ledger/claims/committed-minorities-flip-conventions.md",
+   "ledger/claims/trust-migration-from-institutions-to-in-groups.md"
   ]
  },
  "MINDEX": {
@@ -152,7 +168,40 @@
   "owner": "modeler",
   "files": [
    "methods/computational-social-science.md",
-   "methods/forecasting.md"
+   "methods/forecasting.md",
+   "methods/fieldwork.md"
+  ]
+ },
+ "CARD3": {
+  "owner": "theorist",
+  "files": [
+   "map/7-media-digital-crowds/propaganda-agenda-framing/agenda-setting.md",
+   "map/5-judgment-uncertainty/cultural-learning/conformist-transmission.md",
+   "map/2-social-influence/persuasion/elaboration-likelihood-model.md",
+   "map/2-social-influence/obedience/engaged-followership.md",
+   "map/2-social-influence/obedience/obedience-to-authority.md",
+   "map/1-foundations-history/modern-turn/deindividuation-and-side.md",
+   "map/1-foundations-history/classical-crowd-theory/tarde-imitation.md",
+   "map/3-emotion-identity/emotional-contagion/emotional-contagion-appraisal.md",
+   "map/1-foundations-history/classical-crowd-theory/mcdougall-group-emotion.md",
+   "map/8-movements-physical-crowds/ritual-crowds/festival-crowds.md",
+   "map/3-emotion-identity/collective-emotion/collective-euphoria.md",
+   "map/8-movements-physical-crowds/riots/riot-escalation.md",
+   "map/1-foundations-history/modern-turn/social-identity-model-of-crowds.md",
+   "map/8-movements-physical-crowds/emergencies/panic-myth.md",
+   "map/3-emotion-identity/collective-emotion/collective-fear.md",
+   "map/7-media-digital-crowds/ai/ai-persuasion.md",
+   "map/8-movements-physical-crowds/ritual-crowds/sport-crowds.md"
+  ]
+ },
+ "LIB5": {
+  "owner": "librarian",
+  "files": [
+   "library/bench/mark-2008-cost-interrupted-work.md",
+   "library/frontier-2020s/luskin-2022-deliberative-distortions.md",
+   "library/bench/cialdini-1990-focus-theory.md",
+   "library/frontier-2020s/ashery-2025-llm-conventions.md",
+   "library/bench/ruck-2019-ira-twitter-polls.md"
   ]
  }
 }

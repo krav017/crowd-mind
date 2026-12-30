@@ -13,3 +13,12 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 - **FAIL (firm)**; audit part `work/redteam-r2-M2.md` (the block on this unit has the full evidence). Class: W53, W52
 - Finding: L189 says 'Two records come near it. Both are by the first tournament's own team' and L194 'No test by an outside team is held'. The guide's own search term (recalibrat) hits library/frontier-2020s/benjamin-2023-hybrid-forecasting.md (Method, Aggregation), a note the guide cites twice; its open full text (https://arxiv.org/pdf/2412.10981v1, section 3.5 p. 7 and section 5.1 pp. 10-11, opened today) reports pooled forecasts pushed toward 0% or 100% and a backcast in which the best model 'extremized aggregate forecasts less'.
 - Auditor's correction: Three records come near extremizing. The third is held: in the 2019 Hybrid Forecasting Competition another team (one author shared with the first project) pulled single forecasts in and pushed the pooled forecast out toward 0% or 100% (benjamin-2023, arXiv v1, section 3.5, p. 7); its best entry de-extremized early in the season, extremized lightly by the end, and the authors judge in retrospect that extremizing less set it apart (section 5.1, pp. 10-11); a backcast with no test printed. L194 should read: no controlled test of an extremized against a plain mean by an outside team is held. The benjamin-2023 note needs the two passages added first.
+
+
+# Twins: other places that repeat a wrong fact corrected today
+
+The corrected library note is the source for each (its report is named). Correct that statement only; same record and same signing as the rest of the part.
+
+## methods/fieldwork.md
+
+- Line 127: says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).

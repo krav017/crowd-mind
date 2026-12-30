@@ -55,3 +55,12 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 - **MINOR, wrong fact only**; audit part `work/redteam-r2-A2.md` (the block on this unit has the full evidence). Class: W44
 - Finding: Line 176 says 'a trained student network'. cases/digital/kony-2012.md and library/bench/gregory-2012-kony-video-advocacy.md say only a student base built through school screenings; a repo grep finds 'trained' for this topic nowhere else, and the Gregory text could not be re-opened. All other figures (66,000; over 9 million; 9.6 million followers; awareness traced to one account) confirmed on the Pew report page.
 - Auditor's correction: an organization with a film and a student base built over about seven years of school screenings launched the push.
+
+
+# Twins: other places that repeat a wrong fact corrected today
+
+The corrected library note is the source for each (its report is named). Correct that statement only; same record and same signing as the rest of the part.
+
+## exams/exam-intervene-ethically.md, line 155
+
+- says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).

@@ -43,3 +43,37 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 ## Also in frontier/review.md (twin of a wrong fact corrected in a library note today)
 
 - Line 749: Hasso 2022 is no longer unread. Its abstract is open at IDEAS/RePEc and is summarised in the corrected note `lucchini-2022-reddit-committed-minorities`.
+- Lines 788 and 949: "on-platform behaviour" after troll contact rests on one uncontrolled association (dutta-2021). Say "posting behaviour", and add that whom users follow showed no significant change (`bail-2020-ira-twitter-attitudes`).
+
+
+# Twins: other places that repeat a wrong fact corrected today
+
+The corrected library note is the source for each (its report is named). Correct that statement only; same record and same signing as the rest of the part.
+
+## frontier/frontier-generative-ai-and-synthetic-crowds.md
+
+- Line 341: gives three experiments and N = 4,829 as the base for parity with lay writers. Only Studies 1 and 2 (N = 1,203 and 2,016, all arms) had a human arm (`bai-2025-llm-messages-policy`). Line 364: in `mehdizadeh-2026-llm-naming-topology`, centralised networks settle faster only at long memory (190 against 615 rounds); at memory 2 they are slower (926 against 419), and the speed-up depends on the model. Line 388: "on-platform behaviour" should read posting behaviour (one uncontrolled association, dutta-2021); whom users follow showed no significant change (`bail-2020-ira-twitter-attitudes`).
+
+## frontier/frontier-collective-intelligence-and-forecasting.md
+
+- Line 210: in `mehdizadeh-2026-llm-naming-topology`, centralised networks settle faster only at long memory (190 against 615 rounds); at memory 2 they are slower (926 against 419), and the speed-up depends on the model.
+
+## frontier/frontier-retail-investors-and-social-finance.md
+
+- Line 193: Hasso 2022 is not unread; its abstract is open at IDEAS/RePEc and summarised in `lucchini-2022-reddit-committed-minorities`.
+
+## frontier/frontier-crowd-safety-and-dynamics.md
+
+- Line 196: says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).
+
+## frontier/hypothesis-staff-guidance-cuts-delay.md
+
+- Line 126: says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).
+
+## frontier/frontier-pandemic-collective-behaviour.md
+
+- Line 288: the three Pew reports share panel and question, not the same authors; Brian Kennedy is an author of all three (see the entry for hypothesis-science-trust-fall-is-partisan above).
+
+## frontier/review.md, line 761
+
+- gives three experiments and N = 4,829 as the base for parity with lay writers. Only Studies 1 and 2 (N = 1,203 and 2,016, all arms) had a human arm (`bai-2025-llm-messages-policy`).

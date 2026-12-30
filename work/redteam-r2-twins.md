@@ -37,3 +37,18 @@ From LIB4 (see `work/redteam-fix-r2-LIB4-report.md`):
 - `ledger/claims/investor-sentiment-predicts-returns.md`:54: "The only meta-analysis held in the library", not the only one that exists.
 - `frontier/frontier-retail-investors-and-social-finance.md`:193 and `frontier/review.md`:749 (review given to SYNFRONT): Hasso 2022 is not unread; its abstract is open at IDEAS/RePEc.
 - `library/frontier-2020s/ashery-2025-llm-conventions.md`:123, `frontier/frontier-generative-ai-and-synthetic-crowds.md`:364, `frontier/frontier-collective-intelligence-and-forecasting.md`:210: in mehdizadeh-2026 centralised networks settle faster only at long memory (190 against 615 rounds); at memory 2 they are slower (926 against 419).
+
+Second key LIB2 (these rulings win over the LIB2 table above):
+- `map/1-foundations-history/modern-turn/social-identity-model-of-crowds.md`:92: the Nassauer abstract compares situations with motives and strategies; it does not "put the weight" on situations.
+- `ledger/claims/group-polarization-in-deliberation.md`:47: the 2002 abstract shows changed views, cause undecided; the 2022 article PDF is open and was read in part (pp. 1214-1215).
+- `dual-process-thinking`:70 (given to CARD2) and `two-systems-fast-and-slow`:42: write "a 2018 comment by Pennycook and colleagues and an authors' rejoinder, bodies not opened"; not "the defenders replied".
+
+From CARD1:
+- `map/8-movements-physical-crowds/ritual-crowds/sport-crowds.md`:61 and `ledger/claims/indiscriminate-policing-escalates-crowd-conflict.md`:21: the stott-2008 note does not say the evaluators helped design the policing; it records that the role is not confirmed.
+- `ledger/claims/committed-minorities-flip-conventions.md`:175: 3 bots of 12 holds for Mlakar's consistent arm only; the inconsistent arm had 4 bots (2 fixed, 2 random), same 25% average.
+- `library/bench/cialdini-1990-focus-theory.md`:34: the replication's follow-up did raise the norm's salience; the littering effect is what reversed.
+
+Second key LIB4:
+- `frontier/review.md`:788, 949 (given to SYNFRONT) and `frontier/frontier-generative-ai-and-synthetic-crowds.md`:388: "on-platform behaviour" should read "posting behaviour"; whom users follow showed no significant change (bail-2020).
+- `library/bench/ruck-2019-ira-twitter-polls.md`:102: softer form of the same.
+- `ledger/claims/trust-migration-from-institutions-to-in-groups.md`:103: the government rise covers 88 of the 95 countries (ireland-2026 note).
