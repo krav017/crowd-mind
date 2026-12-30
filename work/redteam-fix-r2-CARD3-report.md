@@ -56,3 +56,24 @@ None raised by these corrections.
 ## Checks
 
 `tools/validate.py`: 0 errors. `tools/wording_check.py --offline --cross` on all 21 files: one hit, `panic-myth` line 84 (8 tokens, mostly names, the Station nightclub fire), in a line not changed here.
+
+## Second key (skeptic, 2026-12-30)
+
+All 23 files signed: 20 pass, 3 minor, 0 fail. Every changed sentence was read against its library note. Opened again today on OpenAlex: Miller and Rowold 1979, Beaman and colleagues 1979, Tunçgenç and colleagues 2023, Voigtländer and Voth 2015, Mehrvarz and colleagues 2021. The Salamati letter was read in the saved full text; its references 3 and 4 are an Associated Press and a Reuters count, as the card says. No correction was over-applied and no grade changed.
+
+Minor, fixed in place:
+
+- `collective-effervescence`, Rival explanations: the festival survey's limit added (98 people, link only through closeness, total effects not significant), from `neville-2011-experience-collective-participation`, Key findings.
+- `panic-myth`, Real example: first sentence reworded; the wording hit is gone.
+- `pilgrimage-crowds`, Mina 2015 bullet: "official" is credited to the clinical paper's abstract, the only part read.
+
+`review` (frontier) already carried a `skeptic_redteam_r2` record from today; the later edit was added to that record.
+
+Twins not in the owner's report, both incomplete more than wrong:
+
+- `map/1-foundations-history/mass-society-propaganda/lippmann-pseudo-environment.md`:55 gives the legislator result of `barbera-2019-who-leads-who-follows` without the media result: in the same models 36 news outlets led legislators and every public sample. The LIB1 owner's report already names this line.
+- `ledger/claims/network-contagion-of-obesity-and-happiness.md`:31 says the diary in `parkinson-2009-affecting-others` sets feeling against the other person's emotion as the diarist saw it. For 49 decisions the other person rated their own emotion in private, and the link held, except for anxiety at the second time point.
+
+Open point, seconded from the owner's "Unsettled": `engaged-followership` says bare orders lower compliance, while the pooled Milgram data show lower obedience with a non-directive experimenter (B = -2.79, `haslam-2014-meta-milgram`, Key findings). The card only links to the list of directions. One clause under Best counter-evidence would state it in the open. Not part of this list, so not added.
+
+A second open point, also not edited: the Markets line of `obedience-to-authority` says the model predicts weaker following when a voice looks inconsistent or its legitimacy is questioned. It is worded as a prediction and stands, but the pooled data in the corrected bullet back only the inconsistency half (B = -2.01); the legitimacy result ran the other way and may be unreliable.

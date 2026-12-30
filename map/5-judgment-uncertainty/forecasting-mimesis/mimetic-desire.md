@@ -9,7 +9,9 @@ related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulati
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-27
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Evidence, Corcoran line: the null on pursuit rests on Study 2 only (twin of the corrected girard-1961 note; edit made by the orchestrator)"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Corcoran bullet against its note, Method and Key findings: 840 students, pursuit measured in Study 2 only, no uptake: match. Grade hypothesis unchanged, proposed test present", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: van-de-rijt-2019 (gap between popularity and quality usually closes; new experiment with a clear quality ranking), salganik-2009 (same team, 2,930 new participants, similar results), epstein-2021 (another lab, images, 16 worlds, some analyses called underpowered). All match. Abstracts of Lebreton 2012 and Ticini 2017 re-opened on OpenAlex; the outside study found an effect for tools only and calls itself preliminary. Absence line on steps 5 and 6 tried by library grep for rivalry, scapegoat, envy and goal contagion: no held test. No ledger claim exists. Grade hypothesis unchanged, proposed test present. Sources all verified and cited; wording check clean.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Real example, the quality sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified), which holds the abstract sentence as its one quotation: the best songs seldom did badly and the worst seldom did well. The card paraphrases it, says no more than it (the triage wording about the bottom and the top was correctly not used), and does not quote it. Grade hypothesis unchanged, proposed test still present. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
@@ -69,7 +71,7 @@ Proposed test: a preregistered, multi-site direct replication of the object-rati
 
 ## Best counter-evidence
 - [[brohmer-2021-goal-contagion-meta]]: meta-analysis of 48 effects and 4,751 participants. The pooled effect was g = 0.30, 95% CI 0.21 to 0.40. A selection model that corrects for publication bias gave g = 0.15, 95% CI -0.02 to 0.32. That interval includes zero. Goal contagion is a neighbour of Girard's claim, not the same thing.
-- [[corcoran-2020-goal-contagion-null]]: three experiments, 840 students. Observers inferred the other person's goal but did not adopt it. Same team as the meta-analysis, so one source. The null used text stories and one goal.
+- [[corcoran-2020-goal-contagion-null]]: three experiments, 840 students. Observers inferred the other person's goal. In the one study that measured pursuit (Study 2), they did not take it up. Same team as the meta-analysis, so one source. The null used text stories and one goal.
 - Critics summarised in the Girard note call the full system unfalsifiable: the scapegoat thesis absorbs counter-examples.
 
 ## Rival explanations

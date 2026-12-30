@@ -6,11 +6,12 @@ branch: 3
 grade: contested
 sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris, dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr, eisenberg-2013-roommate-mental-health-contagion]
 related: [emotional-contagion-mimicry, digital-emotion-contagion, informational-conformity, collective-fear, moral-outrage, ingroup-and-outgroup, self-categorization-theory, source-credibility, affect-heuristic, panic-myth, shared-fate]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Evidence and Best counter-evidence, diary study: the check on 49 decisions with the other person's own private ratings added, with its correlations, its two nulls and what it means for the appraisal route; grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "both diary bullets against the Parkinson 2009 note: 49 decisions, 19 participants, four correlations, null for anxiety at the second time point, null for appraisals: match. Grade sentence (one lab, contested) still true", verdict: pass}
 o3_p8: {date: 2026-12-27, added: [eisenberg-2013-roommate-mental-health-contagion], changed: "Best counter-evidence: the held assigned-roommate study added, with the anxiety and happiness figures, the overall null and its limits for this route; Rival explanations: held evidence of selection inside an assigned tie; grade paragraph and grade untouched"}
 skeptic_o3_p8: {date: 2026-12-27, checked: "git diff HEAD read whole. The new counter-evidence bullet and the selection line against the Eisenberg note and the author manuscript (PMC4381550): 1,641 first-year students, anxiety 0.053 (p = 0.05; 0.15 after correction for three tests), happiness -0.020 (SE 0.028), composite null not rejected, no appraisal measure in the study, closeness worded somewhat more likely. Impact bullets: cured; limits stated (transfer and not the route, months and not a decision moment). Grade paragraph left as ruled; library grep for appraisal: only the two Parkinson notes and the Hess theory paper bear on the route, so the one-group line and the no-replication line hold. Grade rule: contested stands. Sources all cited and verified. wording_check --offline --cross: 0 prose hits; own 7-word run test: 0 hits.", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr], thin_lines_changed: 0}

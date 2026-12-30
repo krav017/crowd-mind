@@ -6,9 +6,9 @@ branch: 1
 grade: contested
 sources: [tarde-1890-laws-of-imitation, katz-2006-rediscovering-tarde, cracco-2018-automatic-imitation, shalizi-2011-homophily-contagion, van-den-bulte-2001-medical-innovation-revisited, muthukrishna-2016-conformist-transmission, acerbi-2016-conformity-signatures, jimenez-2019-prestige-bias-review, morgan-2012-social-learning, efferson-2008-conformists-mavericks, atkisson-2012-prestige-arrowheads, brand-2020-prestige-online, brand-2021-domain-specific-prestige, van-den-bulte-2004-contagion-income-heterogeneity, eriksson-2007-conformist-critique, chellappoo-2020-rethinking-prestige, st-onge-2023-nonlinear-bias, aral-2009-influence-homophily, centola-2010-online-network-experiment, lee-2025-complex-contagion-field-experiment, aral-2012-influential-susceptible, deffner-2020-dynamic-social-learning, toyokawa-2019-wisdom-madness-crowds, sultan-1990-meta-analysis-diffusion-models, van-den-bulte-1997-bass-estimation-bias, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null]
 related: [le-bon-group-mind, mcdougall-group-emotion, freud-leader-identification, diffusion-of-innovations, conformist-transmission, prestige-bias, homophily, simple-versus-complex-contagion, informational-cascades, mimetic-desire, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: aral-2009, centola-2010, lee-2025, aral-2012, deffner-2020, toyokawa-2019, sultan-1990, van-den-bulte-1997, brohmer-2021, corcoran-2020, the Watson 2021 null in the atkisson and brand-2021 notes, and the author lists of the five conformity studies. Three direct prestige tests and four meta-analyses recounted. Fixed in place, two slips: aral-2012 found that influence as well as susceptibility differs by age, sex and marital status (its sex result is about influence); the five conformity studies fall into two author clusters that do not overlap each other. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: minor}
 review:
   verdict: pass
@@ -20,6 +20,7 @@ review:
     - "fix: softened the marketing sentence to match the abstract, which says marketing may have played an important role"
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Evidence, goal-contagion bullet: the null on goal pursuit tied to the one experiment of three that tested it"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "goal-contagion bullet against the Corcoran note, Method and Key findings: two inference studies, one pursuit study, 840 in all, null on pursuit: match. Grade untouched", verdict: pass}
 glossary:
   somnambulism: "Tarde's word for the hypnotic state, which he took as the model of everyday influence."
   extra-logical laws: "Tarde's rules for copying that depend on who the model is, not on the merit of the idea."

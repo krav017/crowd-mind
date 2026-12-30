@@ -6,11 +6,12 @@ branch: 1
 grade: contested
 sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects, straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta, dechene-2010-truth-effect-meta]
 related: [lippmann-pseudo-environment, bernays-engineering-consent, arendt-mass-atomization, hoffer-true-believer, propaganda, preference-falsification, spiral-of-silence-model, pluralistic-ignorance, descriptive-and-injunctive-norms, epistemic-vigilance, obedience-to-authority, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Claim and Boundary conditions: the German exposure given as school, youth organisation and state media together, from the study's abstract; only the Chinese one was schooling; grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "claim and boundary sentences against the OpenAlex abstract of 10.1073/pnas.1414822112, opened today (schools, Hitler Youth, radio, print, film), and the Cantoni note: match; agrees with the propaganda card", verdict: pass}
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
   agitation propaganda: "Ellul's term for short, intense messaging that pushes people toward revolt or attack."

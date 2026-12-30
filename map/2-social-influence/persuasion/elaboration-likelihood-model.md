@@ -6,11 +6,12 @@ branch: 2
 grade: contested
 sources: [petty-1986-elaboration-likelihood-model, carpenter-2014-elm-argument-quality-meta, kitchen-2014-elm-review-critique, kumkale-2004-sleeper-effect-meta, wilson-1993-source-effects-meta, kalla-2020-exclusionary-attitudes, martin-2003-source-status-processing]
 related: [source-credibility, cialdini-principles, inoculation-theory, dual-process-thinking, heuristics-and-biases, epistemic-vigilance, framing-effects, attention-economy, ai-persuasion, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, argument-quality bullet: the 2014 critique credited only with what its abstract says; the circularity point marked as the library's own reading"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "argument-quality bullet against the Kitchen and Carpenter notes: the critique asks for a clearer definition, the circularity point is the library's reading: match; line on an outcome-independent measure carries no citation and stands", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the martin-2003 note (Method, both experiments, Replication and critique); carpenter-2014, kitchen-2014 and petty-1986 notes re-read. Thin line tried by grep: elaboration likelihood or argument quality occurs in eight notes, none a preregistered test of the interaction, so the line is true of the library. Outside the library such tests exist: Many Labs 3 failed to replicate the 1983 result and a nine-site follow-up (Ebersole and colleagues 2017, doi 10.1016/j.jesp.2016.12.005, 1,219 people) found the interaction much smaller. Notes are owed; then the line and the counter-evidence need a rewrite. Candidates chen-2026, kalla-2018 and wood-1994 do not test the Claim. Grade contested; no ledger claim covers the model.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one clause changed (Evidence, outside meta-analysis bullet, after the colon). Compared with the Method and Key findings of the carpenter-2014-elm-argument-quality-meta note (verified): 134 cases unchanged; on the whole the pooled results fit the predicted interaction; no pooled effect size in the abstract. The hedge (mostly, for on the whole), the caveat and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:

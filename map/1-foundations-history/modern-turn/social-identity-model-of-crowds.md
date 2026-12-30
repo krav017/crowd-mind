@@ -6,13 +6,14 @@ branch: 1
 grade: contested
 sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob, postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, da-costa-2023-collective-behavior-review, stott-2018-normative-dimensions-riot, drury-2020-riot-diffusion, baudains-2013-target-choice-london-riots, nassauer-2019-situational-breakdowns]
 related: [self-categorization-theory, social-identity-theory, elaborated-social-identity-model, mcphail-critique, deindividuation-and-side, le-bon-group-mind, riot-escalation, shared-fate, collective-effervescence]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: the da-costa-2023 bullet against its note and against the abstract and full text (PMC10162496, sections 3.10 to 3.12, Tables 5 and 7): 0.44, 0.36, 0.34 in the abstract, 0.41 in the body, which gives identity the greatest strength. Fixed: emotions (r = 0.35) also stand above 0.34 in the abstract and were left out of the ranking. Grade unchanged; sources verified and cited; carryback.py at score 5 read. wording_check --cross: 0 prose hits.", verdict: minor}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: stott-2018 (41 accounts), drury-2020 (68 interviews, three places), huang-2016, chu-2026, da-costa-2023 (identity .34 behind .44 and .36), baudains-2013, nassauer-2019. The absence line on physical crowds was tried over the typed notes in library/ and holds. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: pass}
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Rival explanations, multi-level bullet: the comparative protest study described as a comparison of factors that its abstract does not rank"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "multi-level bullet against the Nassauer note: two countries, factors compared, no ranking in the abstract: match", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body bullet changed (Rival explanations, multi-level accounts), now two sentences; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the waddington-2008-madness-mob note (verified): a multivariate account in place of any single psychological cause; a loose version of the Flashpoints Model of Public Disorder. Both points, the word multivariate and the link are kept; no number in the sentence. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   physical crowd: "People who share a space without sharing an identity."

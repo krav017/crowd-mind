@@ -6,11 +6,12 @@ branch: 5
 grade: contested
 sources: [henrich-1998-conformist-transmission, efferson-2008-conformists-mavericks, muthukrishna-2016-conformist-transmission, deffner-2020-dynamic-social-learning, toyokawa-2019-wisdom-madness-crowds, morgan-2012-social-learning, eriksson-2007-conformist-critique, acerbi-2016-conformity-signatures, mcelreath-2008-payoff-frequency-strategies, molleman-2014-learning-strategy-differences]
 related: [informational-conformity, normative-conformity, social-proof, informational-cascades, payoff-biased-learning, prestige-bias, wisdom-of-crowds, descriptive-and-injunctive-norms, threshold-models]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, last bullet: the result of the 2007 re-examination given from its abstract, agreement on social learning and contradiction on the strength of the bias"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "last counter-evidence bullet against the Henrich note, Replication and critique: agreement on social learning, contradiction on bias strength, abstract-only status: match. No grade word or absence line made stale", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f. Sign-5 fail cured. Abstracts of McElreath 2008 (OpenAlex), Molleman 2014 and Toyokawa 2019 (Europe PMC) opened today and compared with the two new bullets, the Real example, the payoff rival and question 3. Author overlap behind the cluster count checked in the notes' author lists (McElreath, Morgan, Laland). acerbi-2016 line matches its note. Carryback at score 3 and the claim conformist-and-prestige-biased-learning (contested) read. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["Evidence, count paragraph: 'it did not test copying above the majority's share' now reads 'its abstract reports no test of' it; only the Molleman abstract was read."]}
 glossary:
   conformist transmission: Copying the most common behaviour with a probability higher than its share of the population.

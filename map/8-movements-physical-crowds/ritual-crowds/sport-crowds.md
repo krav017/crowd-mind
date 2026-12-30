@@ -6,11 +6,12 @@ branch: 8
 grade: contested
 sources: [cialdini-1976-basking-reflected-glory, sigelman-1986-birg-replication, kwon-2022-team-identification-meta-analysis, leitner-2022-ghost-games-home-advantage, card-2011-family-violence-football, ivandic-2024-football-alcohol-domestic-abuse, newson-2018-football-warriors, stott-2008-tackling-hooliganism, stott-1998-how-conflict-escalates, edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report]
 related: [social-identity-theory, identity-fusion, fandoms, collective-effervescence, elaborated-social-identity-model, policing-legitimacy, riot-escalation, normative-conformity, loss-aversion-model, crowd-crush, festival-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, Euro 2004 bullet: a design role given as not confirmed, with the co-authorship and funder that the note does record; grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Euro 2004 bullet against the Stott 2008 note, Replication and critique: design role unconfirmed, Stott and Adang on both guideline papers, Home Office one of two funders: match", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note. The red-team fail is cured: the boundary line, the Cialdini bullet and the yard-sign bullet equal the sigelman-1986 and cialdini-1976 notes as they stand today (one null, two teams with the effect, the 2016 re-creation for clothing and not pronouns). The two other pooled estimates match kwon-2022, the World Cup study matches card-2011, and the policing design role is attributed to the stott-2008 note. carryback.py at score 3 and the critique sections of all cited notes read for missing items. Two ledger labels equal the linked grades. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [stott-1998-how-conflict-escalates, edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report], thin_lines_changed: 1, note: "red-team C2 fail fixed from the sigelman-1986 and kwon-2022 notes as they stand today; edmans-2007 and the 2012 panel report were already linked in the body and are now in sources", r2_handon: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "2016 re-creation of the football studies added from the cialdini-1976 note (clothing yes, pronouns no)"}}
 glossary:

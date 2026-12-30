@@ -6,11 +6,12 @@ branch: 8
 grade: contested
 sources: [quarantelli-1954-panic, dezecache-2021-mass-shooting, fahy-2012-panic-fire, aguirre-2011-station-fire, drury-2013-disaster-myths, alkalai-tavori-2026-disaster-myths-responders, haghani-2019-panic-irrationality-herding, fletcher-2024-understanding-mass-panic, cocking-2013-talking-hillsborough, proulx-1991-underground-evacuation-messages, johnson-1987-who-concert, averill-2005-wtc-occupant-behavior, sheppard-2006-panic-prone-public, drury-2009-everyone-for-themselves, drury-2018-emergency-identity, grimm-2013-european-disasters, van-der-wal-2021-incident-videos, dezecache-2015-contagion-limits, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, helbing-2000-escape-panic]
 related: [collective-resilience, le-bon-group-mind, what-died-and-why, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, threshold-models, collective-fear, emotional-contagion-mimicry]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Mechanism step 7: what the metro paper does and does not say about forewarning stated; grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "mechanism step 7 against the Proulx note, Method and table: forewarning not stated, staff in drill 2 knew, all times: match. Fixed in place: opening sentence of the Real example reworded to clear the one wording hit; second scan clean", verdict: minor}
 r6t_p8: {date: 2026-12-28, changed: "Mechanism step 7: the 60 to 90 seconds is limited to the two directive control-room announcements, and the short announcement and the staff drill are given with their own start times (Table 1 of the open PDF re-opened)"}
 skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read. The open PDF (publications.iafss.org, fss_3-843.pdf) opened: the list of five procedures, Table 1 and the results text. Every time in step 7 matches Table 1: bell only 8:15 and 9:00; staff with a local announcement 2:15 and 3:00; short announcement 1:15 and 7:40; the two directive control-room drills 1:15 and 1:30, and 1:30 and 1:00. The lead is cured. Fixed in place: one of the two directive drills also had two staff on the station (procedure 4), and the line now says so. Twins read against the same table: collective-fear and the intervention exam speak of the announcement that named the fire and are exact. Own 7-word run test against the paper's text: 0 hits. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note, the 13 added sources included; drill times (proulx-1991), video shares of 48% and 35% (van-der-wal-2021), 803 interviews (averill-2005) and the shared author Proulx on three notes all match. carryback.py at score 3, the critique sections of all cited notes and the lists of the ledger claim read for missing items; moussaid-2016 (avatars crowding under induced stress) opened and left as an advisory. Absence lines on a replication and on a panic frequency tried by grep over library/ and hold. Three ledger labels equal the linked grades. wording_check --offline --cross: 1 hit, the name of the nightclub, exempt.", verdict: pass}
@@ -81,7 +82,7 @@ These lines come from separate fields. Survivor studies by a Sussex group ([[dru
 
 ## Real example
 
-A fire at The Station nightclub in Rhode Island killed 100 people and injured nearly 200. Official and press records were coded for everyone present. Who lived and who died followed group ties and escape route length. Close ties stopped being protective in a fire this severe [[aguirre-2011-station-fire]].
+In Rhode Island, a fire at a nightclub called The Station killed 100 people and injured nearly 200. Official and press records were coded for everyone present. Who lived and who died followed group ties and escape route length. Close ties stopped being protective in a fire this severe [[aguirre-2011-station-fire]].
 
 ## How to use it
 

@@ -6,11 +6,12 @@ branch: 7
 grade: contested
 sources: [mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, lippmann-1922-public-opinion, guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention, dellavigna-2007-fox-news, peisakhin-2018-russian-television-ukraine]
 related: [lippmann-pseudo-environment, framing-effects, propaganda, attention-economy, engagement-ranking, attention-driven-trading, narrative-economics]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, direction bullet: the study's 36 news outlets and their lead over legislators and public samples added, with the authors' descriptive limit; the upward reading kept to politicians"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Direction bullet against the Barbera note (Method; Key findings; Replication and critique): 36 outlets, media lead over legislators and every public sample, descriptive reading: match. Reverse-causation rival and grade paragraph not made stale", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f read in full. Failed points cured. King 2017 read in the article PDF (p. 4) and the supplement (sections 2.3 and 2.4, printed pp. 12-13) at gking.harvard.edu: 2.3 points toward the articles, a test the study was not powered for, significant only when five or six days are tested jointly, and not necessarily a change in any one person. The card says so. peisakhin-2018 and dellavigna-2007 lines match their notes. The absence line on obtrusive issues was tried by grep and holds. Grade kept. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   agenda setting: the transfer of issue prominence from news coverage to what the public treats as important
