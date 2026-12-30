@@ -5,10 +5,11 @@ claim: Asset bubbles can be identified before they burst
 grade: contested
 supporting: [greenwood-2019-bubbles-for-fama, phillips-2011-explosive-behavior, shiller-2015-irrational-exuberance, sornette-2003-stock-markets-crash, brunnermeier-2004-hedge-funds-bubble, griffin-2011-tech-bubble, temin-2004-riding-south-sea-bubble, greenwood-2022-predictable-financial-crises]
 opposing: [fama-2014-two-pillars, goetzmann-2015-bubble-investing, goetzmann-2026-bubbles-booms-crashes, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic, pastor-2006-nasdaq-bubble, cheng-2014-wall-street-housing-bubble]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "For the claim, hedge fund bullet: the second hedge fund study is described as a separate team on the same kind of holdings record, with both sample sizes"}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
   - {date: 2026-12-27, grade: contested, reason: "re-checked after the goetzmann-2026 note was added: a working paper read in abstract only, one unit with goetzmann-2015 (same first author); its abstract claims both a repeat of the 2019 industry findings, without naming them, and no reliable prediction of crashes; filed under opposing by its stated conclusions, opposing stays 6 units; the supporting side still holds no replication, meta-analysis or large preregistered study; grade unchanged"}
@@ -27,7 +28,7 @@ For the claim:
 - [[phillips-2011-explosive-behavior]] dated the start of explosive Nasdaq prices to mid-1995. That was done after the event. The abstract read gives no date for the collapse and no false-alarm rate. The note records a critique by another team, Harvey and colleagues 2016: when volatility shifts for good, this kind of test can signal bubbles that are not there.
 - [[shiller-2015-irrational-exuberance]] argues from valuation ratios over horizons of ten to twenty years. The book was not opened; the horizon comes from a secondary summary recorded in the note. The note also records a 2022 paper reporting that the ratio has forecast less well lately.
 - [[sornette-2003-stock-markets-crash]] claims a log-periodic signature before crashes. Its support comes from one research group.
-- [[brunnermeier-2004-hedge-funds-bubble]] found hedge funds rode technology stocks up and cut positions before the falls. A second team, with separate data, also found hedge funds the most aggressive buyers, then a broad sell-off by institutions in March 2000 ([[griffin-2011-tech-bubble]]). A London bank traded South Sea stock at a profit in 1720 while, its historians argue, judging it a bubble ([[temin-2004-riding-south-sea-bubble]]). Some participants seem to have known. All three studies look back at one bubble each.
+- [[brunnermeier-2004-hedge-funds-bubble]] found hedge funds rode technology stocks up and cut positions before the falls. A second team also found hedge funds the most aggressive buyers, then a broad sell-off by institutions in March 2000 ([[griffin-2011-tech-bubble]]). On hedge fund buying its data are not separate: both studies read holdings from 13F filings in Thomson Financial databases, 53 managers in the first and 688 firms in the second. A London bank traded South Sea stock at a profit in 1720 while, its historians argue, judging it a bubble ([[temin-2004-riding-south-sea-bubble]]). Some participants seem to have known. All three studies look back at one bubble each.
 - [[greenwood-2022-predictable-financial-crises]], from the same group as the 2019 paper, covers crises and not bubbles. After three years of fast growth in both credit and asset prices, a financial crisis followed within three years about 40% of the time, against about 7% in normal times.
 
 Against:

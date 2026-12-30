@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [stein-2009-sophisticated-investors, brown-2022-crowded-trades, barroso-2022-crowding-momentum, brunnermeier-2004-hedge-funds-bubble, brunnermeier-2005-predatory-trading, coval-2007-asset-fire-sales, sias-2004-institutional-herding, dasgupta-2011-trade-persistence, griffin-2011-tech-bubble, wardlaw-2020-flow-pressure]
 related: [forced-selling, liquidity-cascades, short-squeezes, limits-to-arbitrage, institutional-herding, reputational-herding, informational-cascades, sentiment-measures, homophily, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Evidence, hedge fund bullet: the second hedge fund study is described as a separate team on the same kind of holdings record, with both sample sizes, and the clearing records named as its only separate source"}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: griffin-2011 (separate team and data on the technology bubble) and wardlaw-2020 (the flow-pressure measure behind coval-2007 is mechanically tied to returns), beside the older brown-2022 and barroso-2022 pair, which the card states as a conflict. Replication and critique sections of all 10 notes, carryback at score 3, the sibling microstructure and institutional-herding cards and the linked ledger claim (contested today) read. Absence line on meta-analysis tried by library grep for crowding and crowded trade. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   crowded trade: A position held by many similar investors who would exit under the same conditions.
@@ -47,7 +48,7 @@ A position held by many similar, leveraged investors carries a hidden exit risk,
 ## Evidence
 - [[stein-2009-sophisticated-investors]]: the founding statement. Two parts: traders cannot know the size of the crowd, and private leverage creates a fire-sale externality. Theory, no data.
 - [[brown-2022-crowded-trades]]: a crowdedness score for each security from hedge fund holdings. The return gap between high and low crowdedness portfolios is sizable and distinct from standard risk factors. Funds with more exposure have larger drawdowns when the industry is in distress. The abstract gives no magnitudes.
-- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the bubble, rode the rise and cut before the falls. Skilled money joined the crowd. [[griffin-2011-tech-bubble]], a separate team with separate data, agrees and adds the exit: hedge funds were the most aggressive buyers up to March 2000, and the turn came with a broad sell-off by institutions. The authors read it as rational traders riding a bubble until they sell together. Abstracts only.
+- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the bubble, rode the rise and cut before the falls. Skilled money joined the crowd. [[griffin-2011-tech-bubble]], a separate team, agrees and adds the exit: hedge funds were the most aggressive buyers up to March 2000, and the turn came with a broad sell-off by institutions. The authors read it as rational traders riding a bubble until they sell together. On hedge fund buying the two studies do not have separate data: both read 13F filings in Thomson Financial databases, 53 managers in the first and 688 firms in the second. Only the second also used Nasdaq clearing records, for trading around the peak. Beyond these data sources, abstracts only.
 - [[sias-2004-institutional-herding]]: institutions buy what other institutions bought the quarter before. Momentum trading explains little of it.
 - [[dasgupta-2011-trade-persistence]]: stocks bought by institutions for several quarters in a row later underperform stocks sold persistently. The effect is concentrated in smaller stocks.
 - [[coval-2007-asset-fire-sales]]: stocks shared by funds under flow pressure come under price pressure. [[wardlaw-2020-flow-pressure]] disputes the size: the usual measure contains the stock's own return, and once that is removed the fall is very small and does not reverse.

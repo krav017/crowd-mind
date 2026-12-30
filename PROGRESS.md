@@ -21,7 +21,7 @@
 > | METH | 3 | no | no |
 > | CARD3 | 23 | yes | yes |
 > | LIB5 | 14 | no | no |
-> | TAIL | 8 | no | no |
+> | TAIL | 8 | yes | no |
 >
 > Earlier order, kept for the record:
 > 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.

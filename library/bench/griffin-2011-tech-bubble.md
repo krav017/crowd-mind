@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Method: the two data sources and the number of hedge fund firms, from the data section of the manuscript; Replication and critique: agreement with the earlier hedge fund study described as a second team on the same kind of holdings record"}
 review:
   verdict: pass
   date: 2026-12-13
@@ -30,7 +31,7 @@ skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the ske
 Institutions, not small investors, were the main buyers of technology stocks on the way up. When prices turned in March 2000, institutions sold broadly and individuals bought more.
 
 ## Method
-The authors classify trading in technology stocks by investor type: hedge funds, independent investment advisors, mutual funds and individuals, including clients of discount brokers. They follow each group's net buying through the rise and through the reversal. Only the abstract was read. Data source and sample size not verified.
+The authors classify trading in technology stocks by investor type: hedge funds, independent investment advisors, mutual funds and individuals, including clients of discount brokers. They follow each group's net buying through the rise and through the reversal. The findings below are from the abstract. The data sources are from section I of the accepted manuscript in an open repository (https://ndownloader.figshare.com/files/41888757, opened 2026-12-28; the link answered 403 on 2026-12-30, when the copy saved on the first date was read). Quarterly institutional holdings, hedge funds included, come from the Thomson Financial database of 13F filings, in which the authors identify 688 hedge fund firms. Daily trading by investor group, used around the March 2000 peak, comes from Nasdaq clearing records.
 
 ## Key findings
 From the abstract:
@@ -44,7 +45,7 @@ From the abstract:
 ## Replication and critique
 - No retraction (OpenAlex record).
 - The finding contests the popular account that naive day traders inflated the bubble.
-- It agrees with [[brunnermeier-2004-hedge-funds-bubble]], a separate team with separate data on hedge fund holdings. That is independent support.
+- It agrees with [[brunnermeier-2004-hedge-funds-bubble]], a separate team. The data on hedge fund holdings are not separate: that study also reads 13F filings from a Thomson Financial database, for 53 managers (its section I.B, opened 2026-12-30 at https://www.princeton.edu/~markus/research/papers/hedgefunds_bubble.pdf). So this is a second team with a larger sample from one kind of record. Only the Nasdaq clearing records are a source the earlier study did not use.
 - [[ofek-2003-dotcom-mania]] puts the trigger in lockup expirations and insider selling, a different seller.
 - Who traded does not settle whether prices were wrong. See [[pastor-2006-nasdaq-bubble]].
 
