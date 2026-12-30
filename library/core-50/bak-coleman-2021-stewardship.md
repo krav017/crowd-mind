@@ -14,12 +14,13 @@ access: open
 tier: G
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: what Crossref and OpenAlex each show for the letter and the authors' reply"}
 ---
 ## Thesis
 Human collective behavior now runs on communication technology that nobody designed for the health of the whole system. The authors say the functional effects of this change are poorly understood. They argue the field should work as a "crisis discipline", like medicine, conservation and climate science: give regulators usable guidance before the science is complete.
@@ -35,7 +36,7 @@ No new measurements. The main claims, as stated in the abstract opened via Cross
 - The authors treat that ignorance as a danger to science, to democratic government and to the handling of global emergencies.
 
 ## Replication and critique
-OpenAlex and Crossref show no retraction or correction (checked 2026-12-13). A published PNAS letter by Cheong and Jones, "Swarm intelligence begins now or never" (10.1073/pnas.2113678118, record opened at https://api.crossref.org/works/10.1073/pnas.2113678118), responded to the paper. Bak-Coleman and Bergstrom replied (10.1073/pnas.2114477118). Neither record carries an abstract and I did not read the letter text, so its argument is not summarised here. A search of OpenAlex (2026-12-13) found no other published critique or empirical test of the paper's central claim. The paper is a call to action. It is not evidence that any named platform feature causes harm. Treat its causal statements as hypotheses.
+OpenAlex and Crossref show no retraction or correction (checked 2026-12-13). A published PNAS letter by Cheong and Jones, "Swarm intelligence begins now or never" (10.1073/pnas.2113678118, record opened at https://api.crossref.org/works/10.1073/pnas.2113678118), responded to the paper. Bak-Coleman and Bergstrom replied (10.1073/pnas.2114477118). Neither Crossref record carries an abstract. The OpenAlex record of the reply (https://api.openalex.org/works/doi:10.1073/pnas.2114477118, opened 2026-12-30) shows its opening paragraph, which restates the paper's concern about technology built to hold attention. The abstract OpenAlex gives for the letter belongs to an unrelated paper on patents. The letter text was not read, so its argument is not summarised here. A search of OpenAlex (2026-12-13) found no other published critique or empirical test of the paper's central claim. The paper is a call to action. It is not evidence that any named platform feature causes harm. Treat its causal statements as hypotheses.
 
 ## What it changes in the map
 It supplies the systems frame for the digital branch: a crowd is an information-processing network, and changing the network's size, speed and wiring can change what the crowd does. It also justifies acting under uncertainty, which the map must balance against the weak causal evidence in the platform experiments.

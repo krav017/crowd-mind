@@ -14,15 +14,16 @@ access: open
 tier: G
 evidence_type: review
 independence_group: van-bavel-covid-claims
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: record re-fetched at Crossref and OpenAlex (42 authors, volume 4, issue 5, pages 460-471, online 30 April 2020, no retraction); abstract re-opened on PubMed. The list of section topics repeated a 10-word run from the abstract; reworded. The 19 claims and the shared authorship with the 2024 synthesis confirmed in the Crossref record of 10.1038/s41586-023-06840-9."
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the 2026 field-level critique graso-2026 added; the IJzerman paper now called the main early critique"}
 ---
 ## Thesis
 A pandemic demands mass behavior change. Existing social and behavioral science can help bring public behavior in line with what epidemiologists recommend. The paper collects that knowledge and flags where it is thin.
@@ -38,7 +39,7 @@ From the abstract opened on PubMed (PMID 32355299):
 The later evaluation [[ruggeri-2024-covid-synthesis]] counted 19 policy claims in this paper and tested them against pandemic-era studies.
 
 ## Replication and critique
-No retraction or correction appears in Crossref or OpenAlex (checked 2026-12-13). The main critique is IJzerman and ten co-authors, "Use caution when applying behavioural science to policy", Nature Human Behaviour 2020 (10.1038/s41562-020-00990-w, record opened at https://api.openalex.org/works/doi:10.1038/s41562-020-00990-w). The record carries no abstract, so I state only its titled position: caution about moving this kind of evidence into policy. The strongest follow-up is [[ruggeri-2024-covid-synthesis]], which found support for most claims but null or mixed results for some message-framing advice. That review shares many authors with this paper, so the two are one evidence group, not independent confirmation.
+No retraction or correction appears in Crossref or OpenAlex (checked 2026-12-13). The main early critique is IJzerman and ten co-authors, "Use caution when applying behavioural science to policy", Nature Human Behaviour 2020 (10.1038/s41562-020-00990-w, record opened at https://api.openalex.org/works/doi:10.1038/s41562-020-00990-w). The record carries no abstract, so I state only its titled position: caution about moving this kind of evidence into policy. A Perspective of 2026, [[graso-2026-behavioural-science-pandemic-response]], cites this paper (reference 1 in its Crossref list). It argues that pandemic research treated worry and compliance as the rational response, although people could reasonably have judged the risks differently. Only its abstract was read, and that names no paper, so treat it as a critique of the field. The strongest follow-up is [[ruggeri-2024-covid-synthesis]], which found support for most claims but null or mixed results for some message-framing advice. That review shares many authors with this paper, so the two are one evidence group, not independent confirmation.
 
 ## What it changes in the map
 It is the reference list of crowd-relevant mechanisms that experts bet on before the data came in: social norms, trusted leaders, shared identity, polarization, misinformation. Read with the 2024 scorecard, it shows which bets held up under a real mass event.

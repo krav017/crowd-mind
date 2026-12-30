@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: social-identity-leadership
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "flagged that the 'review' label is inferred from the title; note is record-verified only and must not be cited for findings"
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the authorship overlap with haslam-2020-leadership corrected to two of its three authors, from the OpenAlex author list of steffens-2021"}
 ---
 ## Thesis
 From the title and record: the article reviews the idea that a leader's effectiveness depends on how far the leader is seen to embody the identity of the group, here called leader group prototypicality.
@@ -36,7 +37,7 @@ An article in The Leadership Quarterly, volume 22, issue 6, pages 1078 to 1091. 
 - For quantitative summaries of the same literature use [[steffens-2021-leader-prototypicality]] and [[barreto-2017-prototypical-leaders]], whose abstracts were read.
 
 ## Replication and critique
-The author is a co-author of the later meta-analysis [[steffens-2021-leader-prototypicality]], which he wrote with the authors of [[haslam-2020-leadership]]. This review is therefore inside the same research tradition and adds no independent evidence. A narrative review by a proponent can show how the theory's supporters read the evidence. It cannot show that the evidence is unbiased. No critique of this specific article was found in the searches run on 2026-12-13.
+The author is a co-author of the later meta-analysis [[steffens-2021-leader-prototypicality]], which he wrote with two others and two of the three authors of [[haslam-2020-leadership]] (Platow and Haslam, not Reicher). This review is therefore inside the same research tradition and adds no independent evidence. A narrative review by a proponent can show how the theory's supporters read the evidence. It cannot show that the evidence is unbiased. No critique of this specific article was found in the searches run on 2026-12-13.
 
 ## What it changes in the map
 Little on its own. It documents that the prototypicality idea had a recognised review literature by 2011, a decade before the main meta-analysis. Until the full text is read, treat it as a pointer and not as support for a grade.

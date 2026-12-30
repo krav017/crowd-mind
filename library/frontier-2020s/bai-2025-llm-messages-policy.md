@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,16 +39,17 @@ librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared 
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. One stored old wording replaced by a pointer: nothing to check.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the Hölbling fix: the sentence on the pooled estimate now says this paper is inside that pool, from the meta-analysis table opened today."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. The included-studies table of the meta-analysis opened at Europe PMC (PMC12705996): this paper is S_7, two of 12 effect sizes, n = 600 and n = 1,008, as the note now says; the abstract of this paper re-read. No run of 7 or more words shared with either.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "Method: the arms, sample sizes and topics of each study corrected from the open full text (PMC12215518); Key findings: the parity result scoped to Studies 1 and 2"}
 ---
 ## Thesis
 Openly available language models can write policy messages that change attitudes about as much as messages written by ordinary people.
 
 ## Method
-The paper reports three experiments, all preregistered, with 4,829 people in total. Each participant read one of three texts: a persuasive message from a model, a persuasive message that a lay human wrote, or a neutral control message. Policies included polarized ones: a carbon tax, paid parental leave and an assault weapons ban. Participants also rated how they perceived the author. Abstract read at Crossref.
+The paper reports three experiments, all preregistered, with 4,829 people in total. Studies 1 and 2 (N = 1,203 and 2,016) had four arms: a persuasive message from a model, one that a lay human wrote, a model message that earlier participants had picked out of five (Human-in-the-Loop), and a neutral control message. Study 3 (N = 1,610) had only the model arm and the control arm. So the comparison of model with human rests on Studies 1 and 2, on two topics: a public smoking ban and an assault weapons ban. Study 3 gave each person one of four policies: a carbon tax, a larger child tax credit, paid parental leave or automatic voter registration. Participants also rated how they perceived the author. Abstract read at Crossref; design read in the open full text (https://pmc.ncbi.nlm.nih.gov/articles/PMC12215518/, opened 2026-12-30).
 
 ## Key findings
 - Model-written messages produced more attitude change than the neutral control.
-- Model-written and lay-human messages were similarly effective.
+- Model-written and lay-human messages were similarly effective (Studies 1 and 2, the only ones with a human arm).
 - The routes differed. Model messages persuaded when the author seemed factual, logical and dispassionate. Human messages persuaded when the author seemed unique and original.
 
 ## Replication and critique

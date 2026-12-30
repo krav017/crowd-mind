@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: romano-2021-national-parochialism added as a result that fits a pure reputation account less easily, with the design differences"}
 ---
 ## Thesis
 People favour in-group members because they expect the group to work as a system of mutual help. Generosity is the entry ticket. Take away the chance of being recognised as a member and the favouritism goes.
@@ -38,7 +39,7 @@ A dictator game experiment run under two conditions. Under common knowledge both
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction found. This is a single experiment. Its pattern is backed by [[balliet-2014-ingroup-favoritism-meta]], where favouritism was stronger under common than under unilateral knowledge. That meta-analysis still found a small bias with no interdependence, so reciprocity does not explain everything. The classic allocation result in [[tajfel-1971-social-categorization]] is read by identity theorists as bias without any reciprocity motive. The dispute is about mechanism, not about whether bias occurs.
+No retraction found. This is a single experiment. Its pattern is backed by [[balliet-2014-ingroup-favoritism-meta]], where favouritism was stronger under common than under unilateral knowledge. That meta-analysis still found a small bias with no interdependence, so reciprocity does not explain everything. A later experiment in 42 nations, which shares an author with this paper, found in-group favouritism under private as well as public choice ([[romano-2021-national-parochialism]]). That fits a pure reputation account less easily. It used a prisoner's dilemma and real nations, not a dictator game, so it does not repeat this test. The classic allocation result in [[tajfel-1971-social-categorization]] is read by identity theorists as bias without any reciprocity motive. The dispute is about mechanism, not about whether bias occurs.
 
 ## What it changes in the map
 Main rival mechanism to pure social identity: bounded generalised reciprocity. Favouritism toward arbitrary groups is partly a bet on being repaid by one's own side.
