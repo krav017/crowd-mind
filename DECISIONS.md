@@ -153,3 +153,37 @@ Every judgment call, dated, newest last.
 - **Auditors edit nothing.** Each writes `work/redteam-r2-<part>.md`. Briefs: `work/brief-redteam.md` and the addendum `work/brief-redteam-r2.md`.
 - **Second look.** A second skeptic checks every fail and minor against the evidence and rules it confirmed, downgraded or refuted. Call: the gate is judged on the auditors' own verdicts, the same instrument as round 1, and the confirmed rate is reported beside it. A refuted fail gets no fix; every other fail and minor is fixed.
 - **Last round.** By owner decision of 2026-12-27 there is no round 3. If the rate is above 10%, every failed unit is fixed and signed, the rates are recorded, and gate 8 is marked "closed by owner decision with residual defects".
+
+## 2026-12-30: owner rules for the finish, and the state after the interruption
+
+**Owner rules (binding).**
+- At most **4 agents in parallel** (replaces the limit of 8). Commit and push after every finished part.
+- Run only the round 2 parts whose results are missing. Fix every failed unit and get it signed. For minor units, fix only wrong facts; list the rest in HANDOFF.md.
+- Record the fail rates and close gate 8 as already decided. No round 3, no new sweeps, no new notes. Then `FINAL.md`, step 6, push, stop.
+
+**State found on disk (orchestrator).**
+- The run of 2026-12-28 hit a usage limit. Nothing was lost: 32 of 32 audit files, the fix brief and the `FINAL.md` draft were in the working tree. They are committed (`0c05b14`), and the structured verdicts are in `work/redteam-r2-results.json`.
+- **All 32 audit parts are complete**: 347 of 347 units have a verdict. No part is re-run.
+- **Which part ran on which model** (read from the run's own transcripts, at the owner's request): all 32 audit parts (L1 to L12, C1 to C4, K1 to K3, S1 to S4, F1 to F4, M1, M2, A1 to A3) ran on Fable 5.2. The fixes and second keys from 2026-12-30 on run on Opus 5.6.
+- **The second look is dropped.** It was an extra of the orchestrator, not part of the gate. It finished for F1, F2, L1 and L3 (Fable 5.2); L2, L4, L5 and L10 hold part of one; the other 24 have none. Call: do not finish it. Fixers start from the source and may decline a wrong finding with evidence, which does the same job. Of the 9 fails it reached in finished parts, it confirmed all 9 (F2, L1: 1, L3: 6 and the synthesis, which it raised from minor to a fail on a strict reading) and it refuted one minor (`aronson-2018-social-animal`).
+- **Four units were audited in part** (page not reachable, no workaround used): `wilson-1993-source-effects-meta`, `brady-2026-redesigning-algorithms-norms` (supplement figures), `kony-2012` (lines on the Gregory and Drumbl texts); L4's cross-check of wording over the whole library was replaced by the auditor's own run check. Listed in HANDOFF.
+
+**Fail rates, round 2** (seed 20261225; auditors' own verdicts, same instrument as round 1): **61 of 347 units failed, 17.6%**, above the 10% bar. 29 fails are firm (8.4%), 32 are judgement calls (a held study not carried, where the omission misleads only on a strict reading). 97 minor, 189 pass.
+
+| type | units | fail | rate | firm |
+|---|---|---|---|---|
+| source notes | 240 | 35 | 14.6% | 13 |
+| model cards | 28 | 8 | 28.6% | 3 |
+| claims | 17 | 3 | 17.6% | 1 |
+| cases | 8 | 4 | 50.0% | 4 |
+| frontier files | 8 | 3 | 37.5% | 2 |
+| mind, playbooks, methods | 7 | 5 | 71.4% | 5 |
+| application rows | 18 | 1 | 5.6% | 0 |
+| exam questions | 20 | 2 | 10.0% | 1 |
+| synthesis | 1 | 0 | 0% | 0 |
+
+**How the fix is scoped (orchestrator).**
+- Fails: the 61, plus the synthesis (62 units). Minors: 40 of the other 96 carry a wrong fact. "Wrong fact" means a statement that an opened page or a repo file contradicts, or that misstates what a cited source found. One minor was refuted. The other 55 (wording, hedge, missing cross-reference, provenance) are listed in `work/redteam-r2-minors-left.md` and go to HANDOFF.
+- The leads in `work/r6t-twins.md` are not acted on (no new sweeps); they go to HANDOFF.
+- A second place that repeats the same wrong fact is corrected once, at the end; nothing else is hunted.
+- 11 parts (`work/redteam-fix-r2-<part>.md`), each fixed by its owner role and signed by another agent.

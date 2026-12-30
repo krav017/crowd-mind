@@ -45,7 +45,7 @@
 
 - Evidence. L39: "Its direction disagrees with the laboratory record", citing weizsacker-2010 and kubler-2004 only. Held `library/bench/ziegelmeyer-2010-fragility-cascades.md` (Key findings) reports that only about one third of cascades were broken, 15% after five or more matching guesses, and that stated beliefs moved further with every extra matching guess, unlike in equilibrium. That is the direction the model predicts. The note does not link it.
 - Second point. L40 says the authors' own experiment was named but its results were not read. OpenAlex record W4301508684 (2018 version, found by title search) serves an abstract: 75% follow the Bayesian benchmark in single file and 25% show redundancy neglect; with four movers at a time correct anti-imitation falls to 35% and 16%, and participants would have earned more by ignoring predecessors.
-- Correction. Replace L39 with: "This is a model, not a test. The laboratory record is mixed: [[weizsacker-2010-do-we-follow-others]] and [[kubler-2004-limited-depth-reasoning]] find too little weight on others; [[ziegelmeyer-2010-fragility-cascades]] finds beliefs that keep moving with each matching guess, as this model predicts." Add the 2018 abstract result at L40 with the record URL.
+- Correction. Replace L39 with: "This is a model, not a test. The laboratory record is mixed: `weizsacker-2010-do-we-follow-others` and [[kubler-2004-limited-depth-reasoning]] find too little weight on others; [[ziegelmeyer-2010-fragility-cascades]] finds beliefs that keep moving with each matching guess, as this model predicts." Add the 2018 abstract result at L40 with the record URL.
 
 ### 5. frye-2017-putin-popularity: fail, JC (W49, W50)
 
