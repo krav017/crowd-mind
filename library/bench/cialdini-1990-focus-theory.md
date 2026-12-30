@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "the replication's follow-up did raise the salience of the norm; what reversed is the effect on littering"}
 ---
 ## Thesis
 Earlier research gave mixed results on whether norms explain behaviour. The authors argue that the confusion came from lumping two different norms together. A descriptive norm is what most people do. An injunctive norm is what most people approve or disapprove of. The two can pull in opposite directions in one setting. A norm guides action only when attention is on it.
@@ -31,7 +32,7 @@ Five field experiments in natural public settings, all on littering. Each experi
 - The paper is the origin of the descriptive versus injunctive vocabulary used in later norm research.
 
 ## Replication and critique
-OpenAlex lists no retraction. A preregistered replication (Bergquist and colleagues, 2021, Journal of Environmental Psychology, DOI 10.1016/j.jenvp.2021.101573; abstract read on OpenAlex, no source note yet) ran two field experiments and one online experiment, total n = 1,798. It confirmed less littering in clean than in littered settings. It reversed the single-piece-of-litter result: one piece of litter in a clean setting went with as much littering as a fully littered one. So the descriptive-norm finding held and the salience manipulation did not. The distinction was later tested in large field trials. [[schultz-2007-power-social-norms]] showed that a descriptive message alone can pull low users upward, and that adding an approval signal removes this. Pooled evidence in [[bergquist-2019-social-norms-field-meta]] and [[rhodes-2020-changing-norms]] finds norm appeals work but with modest average effects. [[foxcroft-2015-social-norms-alcohol]] finds little practical benefit for alcohol norm feedback. The hotel towel studies that build on this theory had mixed replications, summarised in [[scheibehenne-2016-towel-reuse-synthesis]].
+OpenAlex lists no retraction. A preregistered replication (Bergquist and colleagues, 2021, Journal of Environmental Psychology, DOI 10.1016/j.jenvp.2021.101573; abstract read on OpenAlex, no source note yet) ran two field experiments and one online experiment, total n = 1,798. It confirmed less littering in clean than in littered settings. It reversed the single-piece-of-litter result: one piece of litter in a clean setting went with as much littering as a fully littered one. So the clean-setting finding held and the effect of the single piece on littering did not. A follow-up experiment found the anti-littering norm more salient with the single piece than in a clean setting. On this note's reading, attention did move to the norm and behaviour did not follow. The authors point to an injunctive norm that seems to weaken as litter builds up. The distinction was later tested in large field trials. [[schultz-2007-power-social-norms]] showed that a descriptive message alone can pull low users upward, and that adding an approval signal removes this. Pooled evidence in [[bergquist-2019-social-norms-field-meta]] and [[rhodes-2020-changing-norms]] finds norm appeals work but with modest average effects. [[foxcroft-2015-social-norms-alcohol]] finds little practical benefit for alcohol norm feedback. The hotel towel studies that build on this theory had mixed replications, summarised in [[scheibehenne-2016-towel-reuse-synthesis]].
 
 ## What it changes in the map
 It is the founding source for the card on descriptive and injunctive norms. It supplies the two-norm split and the salience condition: a norm that nobody is attending to does little. All studies concern one behaviour, littering, so breadth comes from later work.

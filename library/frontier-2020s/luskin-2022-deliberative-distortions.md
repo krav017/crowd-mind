@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: deliberative-polling
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,12 +28,13 @@ review:
     - "First Key findings bullet repeated an eight-word run from the abstract; reworded."
     - "Moderators and balanced briefings are not in this abstract or in any opened page in the library; the sentence now says so."
     - "Added the authors' own causal interpretation as an unchecked claim."
+redteam_fix_r2: {date: 2026-12-30, changed: "the open article PDF was read in part; the design features, the authors' standing on their own interpretation and the three features they think matter now carry page numbers"}
 ---
 ## Thesis
 Critics say small-group discussion distorts opinion in three ways: it shrinks the spread of views (homogenization), pushes the group mean to the nearer extreme (polarization), or pulls it toward the views of advantaged members (domination). The authors test all three on a large pool of Deliberative Polls and find none of them is routine.
 
 ## Method
-A pooled analysis of 2,601 group-issue pairs drawn from 21 Deliberative Polls. Each pair is one small group's attitudes on one policy issue, measured before and after deliberation. Record and abstract read via OpenAlex; published online 7 April 2022. The abstract does not say the analysis was preregistered. Full text not read.
+A pooled analysis of 2,601 group-issue pairs drawn from 21 Deliberative Polls. Each pair is one small group's attitudes on one policy issue, measured before and after deliberation. Record and abstract read via OpenAlex; published online 7 April 2022. The abstract does not say the analysis was preregistered. The open article PDF at cambridge.org was read in part on 2026-12-30: the Data section and Table 1 (pp. 1214-1215) and the section on other designs with the closing remarks (pp. 1221-1223).
 
 ## Key findings
 - None of the three distortions appeared as a regular or large effect.
@@ -42,10 +43,10 @@ A pooled analysis of 2,601 group-issue pairs drawn from 21 Deliberative Polls. E
 - The abstract gives no effect sizes, so none are recorded here.
 
 ## Replication and critique
-No retraction is flagged in OpenAlex. The authors created and promote Deliberative Polling, so this is not independent of [[luskin-2002-considered-opinions]] or [[fishkin-2021-america-one-room]]. Deliberative Polls are usually described as random samples with moderators and balanced briefings. That detail is not in this abstract and is also unverified in [[luskin-2002-considered-opinions]]. The groups are not self-selected like-minded groups, so the result limits the polarization claim; it does not refute the laboratory effect in [[isenberg-1986-group-polarization-meta]] or the like-minded field result in [[schkade-2010-deliberation-extremism]]. The authors themselves attribute the faint moderation to outside-world forces on starting attitudes, an interpretation the abstract asserts and that was not checked in the full text. An independent test with similar results is [[gronlund-2015-enclave-deliberation]].
+No retraction is flagged in OpenAlex. The authors created and promote Deliberative Polling, so this is not independent of [[luskin-2002-considered-opinions]] or [[fishkin-2021-america-one-room]]. The Data section lists the design: participants sampled at random and assigned at random to small groups, balanced briefing materials sent beforehand, and light moderation (p. 1214, which cites [[luskin-2002-considered-opinions]] for the design). The groups are not self-selected like-minded groups, so the result limits the polarization claim; it does not refute the laboratory effect in [[isenberg-1986-group-polarization-meta]] or the like-minded field result in [[schkade-2010-deliberation-extremism]]. The authors themselves attribute the faint moderation to outside-world forces on starting attitudes, an interpretation they call plausible for differences they also call faint (p. 1223). An independent test with similar results is [[gronlund-2015-enclave-deliberation]].
 
 ## What it changes in the map
-The strongest counter-evidence for the group polarization card. It sets a boundary: polarization is not routine in Deliberative Polls, and the abstract ties any distortion to deliberative design. Which design features matter was not read.
+The strongest counter-evidence for the group polarization card. It sets a boundary: polarization is not routine in Deliberative Polls, and the abstract ties any distortion to deliberative design. The authors argue that three features matter: whether the group must reach a joint decision or consensus, whether views are declared in public along the way, and how people are sampled and assigned (pp. 1221-1222). They leave the separate effect of each to later tests (p. 1223).
 
 ## Cards that depend on it
 Cited by (generated by tools/dependents.py from the repo's links): cards: `[[group-polarization]]`; claims: `[[group-polarization-in-deliberation]]`, `[[unstructured-like-minded-talk-polarizes]]`; frontier: `[[frontier-collective-intelligence-and-forecasting]]`; other notes: `[[moscovici-1969-group-polarizer]]`, `[[sieber-2019-processing-effort]]`.

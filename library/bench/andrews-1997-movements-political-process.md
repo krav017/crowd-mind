@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,9 +28,10 @@ review:
     - "2001 article confirmed in Crossref search; DOI added."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "White counter-strategies are described as essential to the analysis, with no result claimed on how far they changed the outcome"}
 ---
 ## Thesis
-Local movement organisation, not a single season of protest, explains later Black political gains in Mississippi. Movements matter long after their peak, and opponents' counter-moves shape how much they matter.
+Local movement organisation, not a single season of protest, explains later Black political gains in Mississippi. Movements matter long after their peak, and the analysis has to take in what opponents did to beat or blunt them.
 
 ## Method
 Per the abstract, a study of Mississippi that starts with the mobilisation of the early 1960s and runs to the early 1980s. Andrews relates local movement activity to four outcomes: Black voter registration, votes for Black candidates in statewide races, how many Black officials were elected, and the number of Black candidates during the late 1960s and the early 1970s. White strategies to defeat or blunt the movement are part of the analysis. Only the abstract was read; the unit of analysis and sample size are not verified.
@@ -38,7 +39,7 @@ Per the abstract, a study of Mississippi that starts with the mobilisation of th
 ## Key findings
 - Local movements kept a central role in changing local politics well after the movement's peak.
 - The abstract calls that role complex, not uniform.
-- White resistance strategies were a critical part of the outcome.
+- The abstract treats White counter-strategies as essential to the analysis. It reports no result on how far they changed the outcome.
 - Mobilisation matters in the short run, but long-run effects need separate study.
 - No numbers appear in the abstract.
 

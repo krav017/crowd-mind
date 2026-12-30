@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: minor
   date: 2026-12-14
@@ -94,6 +94,7 @@ review_r6_fix:
     - "The count in the reply-search bullet (23 and 22) is dated 2026-12-14; the cites filter returns 30 on 2026-12-19, with the same result."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "the settling-time result of the independent network study is given by memory length from its version 2, with the dependence on the model"}
 ---
 ## Thesis
 In a naming game played only by language-model agents, each population settled on one shared name with no central control. The population as a whole also favoured some names that single agents, tested alone, did not favour. A block of agents that never switched could then move the population to a new name. The authors read this as emergent convention formation. A reply posted as an arXiv preprint, version 1 only and with no journal version ([[barrie-2025-llm-data-leakage]]), argues that the same output is what one would see if the models were recalling known results about coordination games from their training data, so emergence is not shown. Read the results as the observed behaviour of these models under this prompt, not as proof that machine conventions form the way human ones do.
@@ -120,7 +121,7 @@ Records opened 2026-12-14: Crossref (https://api.crossref.org/works/10.1126/scia
 - **The authors' earlier defence.** The full text says the results hold across prompt wording, name labels, and also in models that were not fine-tuned (Results, Supplementary Text cited there). Barrie and Tornberg answer the supplement's argument that no winning strategy is fixed in advance and judge it insufficient (p. 3).
 - **Reply by the original authors.** None found (searched 2026-12-14: OpenAlex works citing Barrie and Tornberg, W4414855135, cited_by_count 23 with 22 returned by the cites filter; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026).
 - **Same-group follow-up.** Passaro and colleagues 2026 ([[passaro-2026-network-llm-tipping]]), an arXiv preprint, shares Flint (the same person as Ashery, Ariel Flint), Aiello and Baronchelli. It does not query live models: it runs simulations of 1,000 to 100,000 agents driven by choice rules extracted from four LLMs. On the most heterogeneous network, the median committed share needed to overturn a convention was 3% when committed agents sat on hubs, 16% when placed at random and 35% when placed on low-degree nodes (abstract). It is not independent of this paper, and its text does not mention leakage, contamination or memorisation (searched the arXiv PDF v1 text for those words, 2026-12-14).
-- **Independent groups.** Mehdizadeh and Hilbert 2026 ([[mehdizadeh-2026-llm-naming-topology]]), an arXiv preprint from an unrelated group, ran 432 networked naming-game simulations with Gemini 2.0 Flash agents on eight fixed 16-agent networks. Centralised networks settled quickly onto a split state rather than full agreement (abstract). It extends the design to networks and memory length; it is not a direct re-run, and its text does not mention leakage (searched the arXiv PDF v1 text, 2026-12-14). De Marzo, Castellano and Garcia 2026 (Science Advances, doi 10.1126/sciadv.aea6091; abstract read at OpenAlex; no note, not cited as support) used a two-option majority-following task, not a naming game; they report that coordination fails above a critical group size that grows with model capability.
+- **Independent groups.** Mehdizadeh and Hilbert 2026 ([[mehdizadeh-2026-llm-naming-topology]]), an arXiv preprint from an unrelated group, ran 432 networked naming-game simulations with Gemini 2.0 Flash agents on eight fixed 16-agent networks. Most runs on centralised networks settled onto a split state, not full agreement (arXiv PDF v2, 3.16). They settled sooner than decentralised ones only with longer memory: 284 rounds against 482 at memory 5 and 190 against 615 at memory 10, but 926 against 419 at memory 2 (v2, 3.17 and Table 4). In two of the three other models tried, the speed-up was uncertain or absent (v2, abstract). It extends the design to networks and memory length; it is not a direct re-run, and its text does not mention leakage (searched the arXiv PDF v1 text, 2026-12-14). De Marzo, Castellano and Garcia 2026 (Science Advances, doi 10.1126/sciadv.aea6091; abstract read at OpenAlex; no note, not cited as support) used a two-option majority-following task, not a naming game; they report that coordination fails above a critical group size that grows with model capability.
 - **Unreviewed rebuttal attempt.** A Zenodo deposit, Quadri 2026 (doi 10.5281/zenodo.22111945; abstract read at OpenAlex; no note), describes contamination probes aimed at the leakage critique in small open-weight models. It is not peer reviewed and its results were not read; not cited as support.
 - **Independence from the human work.** This is not a human replication of [[centola-2018-tipping-points]]. It shares an author, Baronchelli, with that paper and with [[iacopini-2022-critical-mass-groups]], so it is not independent of that group.
 - **Transfer to people.** LLM agents face no social cost, identity or sanction, which are the conditions [[andreoni-2021-social-tipping]] found decisive for people. Results depend on the models and prompts used, as the 2% to 67% range shows.

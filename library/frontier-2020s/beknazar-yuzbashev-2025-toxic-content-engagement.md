@@ -4,7 +4,7 @@ type: source-note
 title: "Toxic Content and User Engagement on Social Media: Evidence from a Field Experiment"
 authors: ["Beknazar-Yuzbashev, George", "Jiménez-Durán, Rafael", "McCrosky, Jesse", "Stalinski, Mateusz"]
 year: 2025
-venue: "SSRN working paper; also Warwick Economics Research Papers No. 1543 (January 2025)"
+venue: "SSRN working paper; also Warwick Economics Research Papers No. 1543 (January 2025); forthcoming in the American Economic Review"
 doi_or_url: 10.2139/ssrn.5130929
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.2139/ssrn.5130929
@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: beknazar-stalinski-toxicity-extension
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,6 +31,7 @@ review:
     - "Wrong label on a number: 0.054 s.d. is the authors' preferred index, which adds outcomes they did not preregister (section 3.1.5). The preregistered original index fell by 0.032 s.d., significant at 5% (Table 6). The note called 0.054 preregistered; corrected and the preregistered figure added."
 librarian_twin_r7: {date: 2026-12-27, changed: "deps line lists the citing files; Key findings says that the note holds no YouTube result for users' own posts; the Warwick copy did not answer today"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "The new line is true of the note: it gives figures for users own posts on Facebook and Twitter and none on YouTube. The Warwick copy was not re-opened. Dependents list equals a fresh grep. wording_check offline: 0 prose hits", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "the paper is listed as forthcoming in the American Economic Review; the figures here stay tied to the working paper"}
 ---
 ## Thesis
 Hiding toxic posts and comments from users for six weeks made them engage less with social media and post less toxic content themselves. Platforms that curb toxicity may give up some engagement.
@@ -51,7 +52,7 @@ From the abstract and the Introduction of the Warwick version.
 - The survey experiment suggests toxic posts spark curiosity, and that what raises engagement need not raise welfare (abstract).
 
 ## Replication and critique
-Working paper, not peer reviewed as of 2026-12-13. No retraction. Among 99 citing works in OpenAlex, none has a title marking it as a comment, reply or replication (searched 2026-12-13).
+Forthcoming in the American Economic Review (journal page for doi 10.1257/aer.20250068, https://www.aeaweb.org/articles?id=10.1257/aer.20250068, opened 2026-12-30). The accepted text was not opened, so every figure here is from the working paper of January 2025. No retraction. Among 99 citing works in OpenAlex, none has a title marking it as a comment, reply or replication (searched 2026-12-13).
 
 Limits. Desktop browser only, while much use is on phones; the authors check mobile substitution only on Twitter. Recruits are heavy desktop users who chose to install an extension. Toxicity is defined by one classifier at one threshold. Outcomes are engagement and posting, not political attitudes; the paper reports no polarization outcome in the parts read.
 

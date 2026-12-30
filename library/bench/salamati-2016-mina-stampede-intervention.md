@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,15 +25,16 @@ review:
     - "Abstract re-fetched on OpenAlex; Crossref and Europe PMC records opened. Volume 5, issue 2, e36308 and the letter type come from Europe PMC (PMC5038153); Crossref and OpenAlex say In Press."
     - "More than two thousand deaths, about 30 countries, the eight earlier tolls and the 70% estimate are in the abstract. The 70% refers to human stampedes."
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
+redteam_fix_r2: {date: 2026-12-30, changed: "the full letter was read; its toll is credited to the two news agencies it cites"}
 ---
 ## Thesis
 The 2015 Mina crush was the deadliest Hajj crowd disaster in recent decades, and it repeats a known pattern. Prevention needs a structured injury-prevention framework and real data, not news reports.
 
 ## Method
-A letter to the editor by two Tehran trauma researchers. It reviews earlier Hajj death tolls and general figures on crowd disasters, then proposes the Haddon matrix as a planning frame. No new data. Abstract read on OpenAlex; record also checked on Crossref and Europe PMC (PMC5038153, indexed as a letter).
+A letter to the editor by two Tehran trauma researchers. It reviews earlier Hajj death tolls and general figures on crowd disasters, then proposes the Haddon matrix as a planning frame. No new data. Abstract read on OpenAlex; record also checked on Crossref and Europe PMC (PMC5038153, indexed as a letter). The full letter was read in a copy of the Europe PMC text saved on 2026-12-28; the site answered with error 500 on 2026-12-30.
 
 ## Key findings
-- The letter puts the 2015 Mina toll at more than two thousand deaths.
+- The letter puts the 2015 Mina toll at more than two thousand deaths. The count is not its own: it cites an Associated Press report of at least 2,177 dead and a Reuters tally of at least 2,070 (para 2, salutation not counted; references 3 and 4).
 - Victims came from about 30 countries; Iranians were the largest group.
 - Earlier Hajj tolls listed: 1,426 in 1990, 270 in 1994, 118 in 1998, 35 in 2001, 14 in 2003, 251 in 2004, 3 in 2005 and 360 in 2006.
 - It cites an estimate that 70% of human stampedes occur at religious gatherings.

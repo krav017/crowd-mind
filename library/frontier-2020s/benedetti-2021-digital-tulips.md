@@ -14,10 +14,10 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,12 +28,13 @@ review:
     - "Replaced an untraceable statement about the sample's end date with what the opened record supports."
 r6t_p8: {date: 2026-12-27, changed: "Method: the dating phrase of the working-paper abstract is given in its own five words and left open between the money and the sales (Crossref record of the SSRN version re-opened; SSRN page answered 403, not opened)"}
 skeptic_r6t_p8: {date: 2026-12-27, checked: "git diff HEAD read. Crossref abstract of 10.2139/ssrn.3182169 re-opened: 2390 completed ICOs, 12 billion dollars raised, then the five quoted words, then 179%, 16 days, 48%, 30 trading days. The dating phrase follows the sum and can be read either way, so leaving it open is right. One quote, 5 words. wording_check offline cross: 0 prose hits; 7-word run test against the abstract: 0 hits", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "the abstract of the journal version was read and gives the same figures"}
 ---
 ## Thesis
 Buyers in token sales earned very large early returns on average. The pattern looks like extreme underpricing at issue, followed by further gains once trading began.
 
 ## Method
-Archival study of completed token sales. The abstract sets the words "nearly all since January 2017" directly after the sum raised, so they may date the money, the sales or both. This note does not choose between those readings. The journal record was confirmed on Crossref, which carries no abstract. The numbers below come from the abstract of the 2018 working-paper version (SSRN, DOI 10.2139/ssrn.3182169), opened at https://api.crossref.org/works/10.2139/ssrn.3182169. The published article may report revised figures; that was not checked.
+Archival study of completed token sales. The abstract sets the words "nearly all since January 2017" directly after the sum raised, so they may date the money, the sales or both. This note does not choose between those readings. The journal record was confirmed on Crossref, which carries no abstract. The numbers below come from the abstract of the 2018 working-paper version (SSRN, DOI 10.2139/ssrn.3182169), opened at https://api.crossref.org/works/10.2139/ssrn.3182169. The abstract of the journal version, read at IDEAS on 2026-12-30 (https://ideas.repec.org/a/eee/corfin/v66y2021ics0929119920302303.html), gives the same figures. The article itself was not read.
 
 ## Key findings
 From the working-paper abstract:

@@ -14,16 +14,17 @@ access: paywalled
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Abstract re-fetched on Semantic Scholar; record on Crossref and OpenAlex. N = 481, preregistered, Study 4 target and the null result match. Not retracted."
     - "evidence_type replication is honest. Independence means only that no 2009 author is on the paper."
+redteam_fix_r2: {date: 2026-12-30, changed: "the link to outgroup hostility now rests on the founding paper; the 2021 pandemic study is cited for what it measured"}
 ---
 ## Thesis
 The founding paper on collective narcissism reported that people high on the trait praise their group openly but hold a less positive view of it implicitly. This is the mask model: loud pride covering hidden doubt. The authors test whether that single result holds.
@@ -39,7 +40,7 @@ A preregistered replication and extension of Study 4 in [[golec-de-zavala-2009-c
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction found (OpenAlex flag checked). This is one replication in one sample, and implicit association measures have known reliability limits, so the null is evidence against the mask model, not final proof. It does not test the link between collective narcissism and outgroup hostility, which larger data still support, see [[sternisko-2021-national-narcissism]]. The team is independent of the original authors.
+No retraction found (OpenAlex flag checked). This is one replication in one sample, and implicit association measures have known reliability limits, so the null is evidence against the mask model, not final proof. It does not test the link between collective narcissism and outgroup hostility, which the founding paper reports ([[golec-de-zavala-2009-collective-narcissism]]). [[sternisko-2021-national-narcissism]] has larger data but on other outcomes: conspiracy belief, readiness to share it, and health behaviour and policy support. It did not measure hostility. The team is independent of the original authors.
 
 ## What it changes in the map
 The card should keep the trait and its correlates but drop hidden insecurity about the group as an established mechanism. Grade that sub-claim no higher than contested.
