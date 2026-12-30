@@ -6,11 +6,12 @@ branch: 2
 grade: contested
 sources: [sparkman-2017-dynamic-norms, aldoh-2021-dynamic-norms-replication, reintgen-kamphuisen-2026-dynamic-norms-meta, andreoni-2021-social-tipping, cialdini-1990-focus-theory]
 related: [descriptive-and-injunctive-norms, social-proof, threshold-models, critical-mass, committed-minorities, diffusion-of-innovations, pluralistic-ignorance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Evidence, theory-base bullet: the preregistered replication of the focus-theory littering studies added, with its reversed result and its follow-up on salience (abstract opened at OpenAlex); Rival explanations, publication bias: the meta-analysis's own bias tests and its published-only pool added from its open full text (sections 4.2.1 and 5.7); grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Replication sentences against the OpenAlex abstract of 10.1016/j.jenvp.2021.101573 (n = 1,798, both results, the follow-up on salience); bias tests and the published-only pool against the open PDF at pure.rug.nl (sections 4.2.1 and 5.7). Narrowing the auditor's salience clause is right. Fixed in place: the authors' own pointer to a weakening approval norm added before the card's reading. Grade contested holds", verdict: minor}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the sparkman-2017, aldoh-2021 and reintgen-kamphuisen-2026 notes; abstracts opened for Sparkman and Walton 2017, Aldoh 2024 (N = 1,294), Weikertova and Urban 2023 (d = 0.07) and Reintgen Kamphuisen 2026. All numbers match; the two studies without a note are worded as recorded in the notes and not counted. Thin line on transfer to other domains holds: the four library notes that mention dynamic norms are pro-environmental or theory. Candidates bergquist-2019, rhodes-2020 and foxcroft-2015 concern static norms.", verdict: pass}
 review:
   verdict: pass
@@ -46,7 +47,7 @@ Telling people that a minority behaviour is growing can move them toward it even
 ## Evidence
 - Founding paper: five experiments, three online and two in the field. A message that Americans were starting to eat less meat raised stated interest in eating less. In a cafe, the abstract reports that meatless orders doubled. Sample sizes were not verified. [[sparkman-2017-dynamic-norms]]
 - Meta-analysis: 49 articles supplied 79 studies. The overall effect on pro-environmental behaviour is r = .03 to .10. Wording choices moderate it. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
-- Theory base: a norm guides action only when attention is on it. A trend message is one way to direct that attention. [[cialdini-1990-focus-theory]] The attention step is in doubt. The note records a preregistered replication of the littering studies behind the theory (total n = 1,798, no note of its own). People again littered less in clean settings. But one piece of litter in a clean setting, meant to draw attention to the norm, went with as much littering as a fully littered one, the reverse of the original result. The replication's abstract (opened 2026-12-30) adds a follow-up experiment in which the single piece did make the norm more salient. Our reading: noticing a norm may not be enough to move behaviour.
+- Theory base: a norm guides action only when attention is on it. A trend message is one way to direct that attention. [[cialdini-1990-focus-theory]] The attention step is in doubt. The note records a preregistered replication of the littering studies behind the theory (total n = 1,798, no note of its own). People again littered less in clean settings. But one piece of litter in a clean setting, meant to draw attention to the norm, went with as much littering as a fully littered one, the reverse of the original result. The replication's abstract (opened 2026-12-30) adds a follow-up experiment in which the single piece did make the norm more salient. Its authors point instead to approval: the sense that littering is wrong seems to fade as litter builds up. Our reading: noticing a norm may not be enough to move behaviour.
 
 Grade: contested. One positive founding paper, one null direct replication, and a meta-analysis that finds an effect close to zero. No ledger claim exists for dynamic norms yet.
 

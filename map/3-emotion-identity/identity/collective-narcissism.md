@@ -6,11 +6,12 @@ branch: 3
 grade: contested
 sources: [golec-de-zavala-2009-collective-narcissism, sternisko-2021-national-narcissism, fatfouta-2021-collective-narcissism-replication, brewer-1999-ingroup-love, balliet-2014-ingroup-favoritism-meta]
 related: [ingroup-and-outgroup, identity-fusion, social-identity-theory, conspiracy-belief, misinformation-spread, moral-outrage, demagoguery, affective-polarization, significance-quest, status-seeking, propaganda]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Real example and the matching Evidence bullet: readiness to share conspiracy theories is tied to the two national surveys that measured it, and the 56-country data to belief only (full text of Sternisko 2021, Study 3 Measures and General Discussion); grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Evidence and Real example against the OpenAlex abstract and the full text of Sternisko 2021 in the auditor's saved copy of 2026-12-28 (PMC answered with a captcha on 2026-12-30): Hypotheses, Study 3 Measures, General Discussion. Belief was linked in Studies 1 to 3; sharing was measured and linked in Studies 1 and 2 only", verdict: pass}
 carryback_p8: {date: 2026-12-26, added: [balliet-2014-ingroup-favoritism-meta], thin_lines_changed: 1}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the balliet-2014 sentence matches its note (favouring the in-group, not harming the out-group); the 2022 review by the founding author is worded as the golec-de-zavala-2009 note records it, in-house and with no pooled number (abstract re-opened on OpenAlex). Absence lines tried by library grep for narcissism: no independent meta-analysis is held and the only replication is the failed one. Two outside meta-analyses of conspiracy belief (Psychological Bulletin 2023 and 2025, abstracts opened on OpenAlex) do not name collective narcissism in the abstract, so they do not change the line. Same-network line holds: one author sits on both supporting papers. Sources all verified and cited; wording check clean.", verdict: pass}
 glossary:

@@ -12,14 +12,14 @@
 > | LIB2 | 15 | yes | yes |
 > | LIB3 | 15 | yes | yes |
 > | LIB4 | 15 | yes | yes |
-> | CARD1 | 6 | yes | no |
+> | CARD1 | 6 | yes | yes |
 > | CARD2 | 6 | yes | no |
-> | SYNFRONT | 12 | no | no |
+> | SYNFRONT | 13 | no | no |
 > | CASES | 10 | no | no |
 > | CLAIMS | 14 | no | no |
 > | MINDEX | 7 | no | no |
 > | METH | 3 | no | no |
-> | CARD3 | 17 | no | no |
+> | CARD3 | 18 | no | no |
 > | LIB5 | 5 | no | no |
 >
 > Earlier order, kept for the record:
