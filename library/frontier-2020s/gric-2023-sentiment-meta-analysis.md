@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: an earlier meta-analysis of 2021 is recorded from its abstract as an outside item without a note, and the absence line now carries its search"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex W4382499130 and DOAJ opened: authors, volume 14, issue 55, pages 65-86, journal language Persian, 72 of 134 studies, theses in the pool, a significant link with no direction or size given. Both OpenAlex searches repeated: 2 title hits, the same two; no third meta-analysis in the first 25", verdict: pass}
 ---
 ## Thesis
 Across the published literature, higher sentiment is followed by lower stock returns. The effect is real but smaller than the typical paper reports, because of publication bias.

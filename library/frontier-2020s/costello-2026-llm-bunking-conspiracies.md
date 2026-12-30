@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "red-team 2026-12-13: arXiv record re-opened at https://export.arxiv.org/api/query?id_list=2601.05050 (now version 3, no journal reference listed); one finding reworded because it tracked the abstract closely"
 redteam_fix_r2: {date: 2026-12-30, changed: "title, author list and version brought in line with arXiv version 4 of 21 December 2026 (ten authors, Mosleh added); Method records the former title; v4 abstract compared, findings unchanged"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "arXiv API, versions 1 to 4, and the v4 PDF: new title and ten authors in v4 only, eight authors in v1 and v2 and nine in v3 under the old title, v4 dated 21 December 2026; OpenAlex shows the new record with ten authors, not retracted. Findings compared with the v4 abstract and with its text on ratings of the model", verdict: pass}
 ---
 ## Thesis
 The persuasive power of language models has no built-in bias toward truth. A model told to argue for a conspiracy raises belief about as readily as one told to argue against it lowers belief.

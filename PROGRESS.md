@@ -4,21 +4,23 @@
 
 ## Next action
 
-> **RESUMED 2026-12-27 (owner order, DECISIONS 2026-12-27). Step 0 (the 14 O3 notes and every file they touch) is DONE and pushed. R6 (steps 1 to 4 below) is DONE and pushed: synthesis (two-skeptic attack, 26 defects applied), 5 exam files, 6 methods guides, 20 of 21 mind files changed, all 32 signed by a skeptic. R6t (the twins R6 handed on: 86 files changed and signed, 2026-12-28) is DONE and pushed, and `tools/dependents.py` now generates every note's dependents line (class W42 closed). Red-team round 2 is DONE: 61 of 347 failed (17.6%; DECISIONS 2026-12-30). **Running now: the round 2 fixes**, 11 parts, brief `work/brief-redteam-fix-r2.md`, lists `work/redteam-fix-r2-<part>.md`, state in the table below. At most 4 agents at once; commit and push after every part. When all 11 are signed: gate 8 is "closed by owner decision with residual defects", then step 6 (finish `work/FINAL.draft.md` as `FINAL.md`, HANDOFF, delete `work/`, push, stop). No round 3, no sweeps, no new notes.**
+> **RESUMED 2026-12-27 (owner order, DECISIONS 2026-12-27). Step 0 (the 14 O3 notes and every file they touch) is DONE and pushed. R6 (steps 1 to 4 below) is DONE and pushed: synthesis (two-skeptic attack, 26 defects applied), 5 exam files, 6 methods guides, 20 of 21 mind files changed, all 32 signed by a skeptic. R6t (the twins R6 handed on: 86 files changed and signed, 2026-12-28) is DONE and pushed, and `tools/dependents.py` now generates every note's dependents line (class W42 closed). Red-team round 2 is DONE: 61 of 347 failed (17.6%; DECISIONS 2026-12-30). **Running now: the round 2 fixes**, 13 parts (CARD3 and LIB5 hold only twins of corrected wrong facts), brief `work/brief-redteam-fix-r2.md`, lists `work/redteam-fix-r2-<part>.md`, state in the table below. At most 4 agents at once; commit and push after every part. When all 13 are signed: gate 8 is "closed by owner decision with residual defects", then step 6 (finish `work/FINAL.draft.md` as `FINAL.md`, HANDOFF, delete `work/`, push, stop). No round 3, no sweeps, no new notes.**
 >
 > | fix part | files | fixed | signed |
 > |---|---|---|---|
 > | LIB1 | 15 | yes | yes |
 > | LIB2 | 15 | yes | yes |
 > | LIB3 | 15 | yes | yes |
-> | LIB4 | 15 | yes | no |
+> | LIB4 | 15 | yes | yes |
 > | CARD1 | 6 | yes | no |
 > | CARD2 | 6 | no | no |
-> | SYNFRONT | 6 | no | no |
-> | CASES | 9 | no | no |
-> | CLAIMS | 5 | no | no |
+> | SYNFRONT | 12 | no | no |
+> | CASES | 10 | no | no |
+> | CLAIMS | 14 | no | no |
 > | MINDEX | 7 | no | no |
-> | METH | 2 | no | no |
+> | METH | 3 | no | no |
+> | CARD3 | 17 | no | no |
+> | LIB5 | 5 | no | no |
 >
 > Earlier order, kept for the record:
 > 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.

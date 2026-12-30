@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_wording_r6:
   date: 2026-12-19
@@ -53,7 +53,8 @@ review_r6sign:
     - "What it changes in the map named parliaments, parties and governments as the falling institutions. The abstract names no institutions, and Key findings says so. Narrowed to 'trust in representative institutions is falling; trust in implementing institutions is not'."
 redteam_fix_r1: {date: 2026-12-26, changed: "The scope word for the global trend is narrowed to the 89 democracies of the pooled models, and the six institutions and the size of the trends are filled in from the full text, opened today at the publisher page; dependents line regenerated."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Cambridge full-text PDF opened: country trends on the whole dataset; regional and global trends on 2,799 surveys in 89 countries, each a democracy (liberal or electoral) for most of the period on the Varieties of Democracy measure; six institutions split as the note has them; multi-level models 1990 to 2019: parliament -8.4 points, government -7.3, police +12.5, civil service +5.2; Stimson's algorithm: parliament about 18 points lower, police about 15 higher. All match. The legal system, which the paper calls broadly trendless worldwide, fits stable or rising. OpenAlex and Crossref records re-opened. Dependents line compared with grep.", verdict: pass}
-redteam_fix_r2: {date: 2026-12-30, changed: "in the skeptic record of 2026-12-27 one clause is reworded, because it shared a run of words with the paper, and its closing statement on shared runs is removed; Replication and critique links the held series for 2018 to 2025"}
+redteam_fix_r2: {date: 2026-12-30, changed: "in the skeptic record of 2026-12-27 one clause is reworded, because it shared a run of words with the paper, and its closing statement on shared runs is removed; Replication and critique links the held series for 2018 to 2025; after the second key, the country count for its government item is set to 88 and the interval is added, from the ireland-2026 note"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "first pass failed the country count in the ireland-2026 sentence; the corrected one matches that note, Key findings: up 3.6 points (1.4 to 5.7), government item asked in 88 of the 95 same-mode countries, unreviewed preprint. The edit to the record of 2026-12-27 rewords one copied run and drops the untrue closing sentence on shared runs; no figure or verdict changed", verdict: pass}
 ---
 ## Thesis
 Whether trust is falling depends on which institution, which country and which years are examined. The authors argue that the quarrel between a crisis of trust and trendless fluctuation comes from mixing these up.
@@ -70,7 +71,7 @@ A pooled analysis of survey data in volume 55, article e15. It combines 3,377 su
 
 ## Replication and critique
 - No retraction on the OpenAlex record.
-- The series ends in 2019. It says nothing about the pandemic years or after. For 2018 to 2025 see [[ireland-2026-science-versus-scientists-trust]], an unreviewed preprint with another trust question; in the average of its 95 countries, strong trust in the national government rose by 3.6 points.
+- The series ends in 2019. It says nothing about the pandemic years or after. For 2018 to 2025 see [[ireland-2026-science-versus-scientists-trust]], an unreviewed preprint with another trust question; in the average of the 88 same-mode countries where the item was asked, strong trust in the national government rose by 3.6 points (1.4 to 5.7).
 - It confirms the United States pattern in [[brady-2022-declining-confidence-institutions]] for elected bodies, and contradicts any claim of a general collapse of institutional trust.
 - Survey questions differ between projects. The latent-trait model smooths over that, which adds model dependence.
 - A separate global survey finds trust in scientists is moderately high: [[cologna-2025-trust-scientists-68-countries]].

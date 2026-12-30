@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Fixed in place: image count 4.5 million corrected to 4.6 million (the manuscript says 4.6 million of 42.6 million tweets contain an image); a 7-word run shared with the manuscript (the squared-term sentence) reworded."
     - "Critique search: OpenAlex citing works searched for replication, critique, comment and reanalysis. Nearest: a 2021 PLOS One simulation by Shane and Zachary Steinert-Threlkeld (doi 10.1371/journal.pone.0250784, abstract opened) showing that sampling alone can make repression look mobilizing, demobilizing or neutral; same author, not a replication. Librarian may add it under Replication and critique. No retraction or failed replication found."
 redteam_fix_r2: {date: 2026-12-30, changed: "Key findings: the weaker robustness of the protester-violence result is stated from the Robustness checks section; the line on country splits says the main text summarises them"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "manuscript PMC10722884 opened, Robustness checks, Tables 6 and 7: protester violence not significant in model 3 (duplicate images removed), significant again when weighted by tweets, not significant in time models 1 and 4, at times close to zero in the country splits; Figure 3 supports the Thesis line", verdict: pass}
 ---
 ## Thesis
 How state violence at a protest changes the next day's protest depends on how severe it is. Mild state violence is followed by bigger protests; severe state violence by smaller ones. The shape is an upside-down U (the authors call it n-shaped). Violence by protesters is followed by smaller protests at every level.

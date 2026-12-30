@@ -45,3 +45,25 @@ None in full. `steinert-threlkeld-2021`: "at every level" in the Thesis kept, si
 None that move a grade. `robertson-2023` and `corcoran-2020` now carry an evidence type that can support `solid`. They are cited by `virality-drivers` (contested), `mimetic-desire` (hypothesis), `tarde-imitation` (contested) and the claim `moral-outgroup-content-spreads-further` (contested, not in its lists). Corcoran shares its team with `brohmer-2021-goal-contagion-meta`; Robertson measures clicks, not shares.
 
 For the orchestrator: titles in `INDEX.md` and `library/BIBLIOGRAPHY.md` for `costello-2026` and the "Cited by" lines need the usual regeneration.
+
+## Second key (skeptic, 2026-12-30)
+
+Every source named in the unit table was opened again, except the OSF page (not opened by the owner either) and the held notes, which were read in the repo. Verdicts: 13 pass (one of them on the second check), 2 minor, 0 open fails.
+
+| unit | verdict | note |
+|---|---|---|
+| `chiossi-2023`, `coppock-2020`, `corcoran-2020`, `cornelli-2023`, `costello-2026`, `dutta-2021`, `gric-2023`, `lucchini-2022`, `mehdizadeh-2026`, `robertson-2023`, `steinert-threlkeld-2021`, `katsagounos-2021` | pass | cured from the source; figures compared at the place cited |
+| `liu-2025-llm-incentivized-humans` | minor | the pooled result is the Claude edge of the earlier version only; one clause reworded in place |
+| `pew-2025-public-trust-government` | minor | Thesis reworded in place: 8-word run shared with the survey question |
+| `valgardsson-2025-crisis-political-trust` | fail, then pass | corrected by the owner and signed on the second check; see below |
+
+**Fail on the first check, now cured.** The owner wrote the 88 countries and the interval as asked; the sentence matches the `ireland-2026` note and the file is signed. The correction given was: `library/frontier-2020s/valgardsson-2025-crisis-political-trust.md`, Replication and critique, second bullet, added in this round: "in the average of its 95 countries, strong trust in the national government rose by 3.6 points". The government item was asked in 88 of the 95. Write: "in the average of the 88 same-mode countries where the item was asked, strong trust in the national government rose by 3.6 points (1.4 to 5.7)". Source: `ireland-2026-science-versus-scientists-trust`, Key findings (government and journalist items cover 88 and 94 countries; Figure 1 note, p. 14; Table S16). The claim `trust-migration-from-institutions-to-in-groups` line 97 already has it right. The rest of the unit is cured: the copied run is gone from the old record.
+
+**Evidence types.** `corcoran-2020` to replication (conceptual) and `robertson-2023` to large-preregistered both hold in the full texts. No card or claim graded `solid` cites either note. The four files that do are `mimetic-desire` (hypothesis), `tarde-imitation`, `virality-drivers` and `moral-outgroup-content-spreads-further` (contested).
+
+**Older review records.** Three were edited (`lucchini-2022` skeptic_twin_r7, `mehdizadeh-2026` review, `valgardsson-2025` skeptic_redteam_fix_r1). Each edit rewords one copied run. No verdict, date or figure changed. In the valgardsson record the closing sentence on shared runs was also removed, as the work list asked, because it was untrue.
+
+**Twins.** The owner's list was checked against the files and the sources and is right. Found in addition:
+
+- `frontier/review.md:788`, `frontier/review.md:949`, `frontier/frontier-generative-ai-and-synthetic-crowds.md:388`: on-platform behaviour is said to rest on one uncontrolled before-and-after association. That is true of posting only. Write "posting behaviour" and add: whom users follow showed no significant change over one month (two of the six outcomes in `bail-2020-ira-twitter-attitudes`; full text PMC6955293). `library/bench/ruck-2019-ira-twitter-polls.md:102` has a softer form ("less settled").
+- `ledger/claims/trust-migration-from-institutions-to-in-groups.md:103`: the 3.6-point rise in trust in the national government is set beside "the 95 countries" without saying that the item was asked in 88 of them. Line 97 of the same file has it right.

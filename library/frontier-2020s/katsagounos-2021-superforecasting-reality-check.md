@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -101,6 +101,7 @@ librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared 
 redteam_fix_r1: {date: 2026-12-26, changed: "The line that called this the single outside test now names the second outside test held in the library, with its figures and its stated limits on independence, written from that note; dependents line regenerated."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. Crossref and OpenAlex: EJOR 289(1) 107-117, four authors, not retracted, 28 citing titles, none a reply. Full text opened (PMC7333631, NCBI efetch): 314 and 195; 86 and 109 against 89 in section 4.3; 14 questions as 6 and 8; 40 minutes of training plus 20; 1 superforecaster per group; 9 against 7 and 24 against 14, not significant on four metrics; Fig. 4 medians; dominance tests; section 5 inconclusive; 2, 8, 16 and 38 confirmed. Himmelstein 2021 opened at Cambridge: 0.29 to 0.41 (Table 2, 326 forecasters) and 0.49 to 0.66 (Table 8, 547 forecasters). Library grep for superforecast: 12 notes, only these two are outside tests. Citing works of hauenstein-2024 (4) screened: none bears on this study. Type replication kept as conceptual. Dependents line compared with grep. No shared run of 7 words with either full text.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the second outside test of training held in the library, which favours training, is named with its figures and limits from the benjamin-2023 note, and the first project's training studies are linked; the map line on trainability is scoped to this study and names both tests"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "benjamin-2023 note, Method, Key findings (section 5.5) and critique: one session of about 30 minutes, reading control, d = 0.56, no group sizes or test statistic, 29 authors, one shared with mellers-2014, same competition as himmelstein-2021; chang-2016 and mellers-2014 notes for the first project. The claim forecasting-skill-is-real-and-trainable counts the same two outside tests and stays contested", verdict: pass}
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.

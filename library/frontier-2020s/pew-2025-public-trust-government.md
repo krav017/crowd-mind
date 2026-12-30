@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: us-confidence-surveys
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -26,9 +26,10 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: both halves of the valgardsson-2025 finding are stated, so the fall in trust in government across 89 democracies is no longer left out"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "both halves of the finding match the valgardsson-2025 note (89 democracies; three representative and three implementing institutions). Fixed in place, wording: the Thesis shared an 8-word run with the survey question", verdict: minor}
 ---
 ## Thesis
-A data series, not an argument. It tracks, from 1958 to 2025, the share of Americans who say the government in Washington can be trusted to do what is right most of the time or always.
+A data series, not an argument. It tracks, from 1958 to 2025, the share of Americans who trust the government in Washington to do the right thing most of the time or always.
 
 ## Method
 A compilation of individual polls from the National Election Studies, Gallup, ABC and Washington Post, CBS and New York Times, CNN and Pew itself. From 1976 the trend line is a moving average of three surveys. The page was opened on 2026-12-13. The older 2024 address redirects to this fact sheet, dated 4 December 2025; its data run to September 2025. From 1976 to February 2025 the line is smoothed; earlier points and the September 2025 point are single polls.

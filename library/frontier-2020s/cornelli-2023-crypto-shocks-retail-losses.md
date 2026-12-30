@@ -14,9 +14,9 @@ independence_group: bis-crypto-app-data
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -57,6 +57,7 @@ review_r6sign:
 librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: price range, daily users and the numbers of new users in late 2017 and early 2021 added from p. 2 of the bulletin; deps line regenerated"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "BIS Bulletin 69 PDF opened, p. 2; the new sentences match. wording_check offline: 0 prose hits", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: how the working-paper page words its loss figure, from the page; journal version of the working paper recorded from Crossref"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "BIS work1049 page opened: 73-81% worded as an estimate and the losses as likely; about 40% of new users are men under 35. Crossref 10.1057/s41308-025-00275-0: five authors, IMF Economic Review 74(2), 425-460, online 23 April 2025", verdict: pass}
 ---
 ## Thesis
 In the days after each of the two big crypto shocks of 2022, the largest bitcoin wallets shrank while small ones grew, and retail trading apps got busier. Over the longer run most retail app users probably lost money on bitcoin, yet the damage stayed inside the crypto sector.

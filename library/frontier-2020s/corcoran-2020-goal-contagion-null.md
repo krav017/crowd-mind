@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: graz-goal-contagion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -28,6 +28,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "full text opened (PMC7909217): Method states preregistration of all three studies, Registered Report status and the link to Aarts et al. 2004; evidence_type set to replication"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC7909217 opened: the Method of Study 1a says this and the next two studies were preregistered at osf.io/ef59b; the introduction calls the paper a Registered Report built on Aarts 2004, Study 1; the reference list gives the OSF title as a conceptual replication and extension. evidence_type replication holds, of the conceptual kind. Cited by mimetic-desire (hypothesis) and tarde-imitation (contested) and by no claim, so nothing counts it toward solid; both cards treat it as one team with brohmer-2021 or name the overlap", verdict: pass}
 ---
 ## Thesis
 The team set out to locate two moderators of goal contagion: how much effort the observed person shows, and how much the observer values the goal. They found neither the moderators nor the basic effect. Observers inferred the other person's goal but did not take it up.

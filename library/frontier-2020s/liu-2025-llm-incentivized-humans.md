@@ -15,9 +15,9 @@ tier: frontier
 evidence_type: primary-study
 independence_group: liu-2025-incentivized-persuasion
 shares_authors_with: [hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2025-scaling-diminishing-returns]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_round5:
   date: 2026-12-14
@@ -51,6 +51,7 @@ librarian_independence_p8:
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line: frontmatter only, body unchanged. shares_authors_with checked today: Hewitt and Tappin are on the arXiv author lists of 2505.09662 and 2606.16475 and on the Crossref list of doi 10.1126/science.aea3884; Tappin is on doi 10.1073/pnas.2413443122. The new independence_group keeps this note apart from two unrelated notes whose first author shares the surname. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the held meta-analysis that pools an earlier version of this preprint, and its null overall estimate, are named from the holbling-2025 note"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "compared with the holbling-2025 note, Method (S_1, n = 708, Claude 3.5 Sonnet, earlier version) and Key findings (g = 0.02, p = .530). Fixed in place, wording: the result inside the pool is the Claude edge of the earlier version, not all of what this note reports", verdict: minor}
 ---
 ## Thesis
 A language model can out-persuade people who are paid to persuade, but the advantage depends on the model, on whether the push is toward truth or falsehood, and it fades with repeated contact.
@@ -66,7 +67,7 @@ A preprint with 40 authors. The arXiv record (version 4, August 2026) lists Liu 
 - Text analysis suggests models express more conviction.
 
 ## Replication and critique
-Not peer reviewed in the record opened. Author Salvi also led [[salvi-2025-conversational-persuasiveness-gpt4]], so the two are not fully independent. The meta-analysis in [[holbling-2025-llm-persuasion-meta-analysis]] pools an earlier version of this preprint (its study S_1, n = 708) with six other studies and finds no overall gap between models and humans (g = 0.02, p = .530). The two are not separate lines of evidence, and the edge reported here is one result inside a null pooled estimate. Quiz answers with a right response differ from political attitudes. The fading advantage is a caution against projecting a one-off lab edge onto long campaigns.
+Not peer reviewed in the record opened. Author Salvi also led [[salvi-2025-conversational-persuasiveness-gpt4]], so the two are not fully independent. The meta-analysis in [[holbling-2025-llm-persuasion-meta-analysis]] pools an earlier version of this preprint (its study S_1, n = 708) with six other studies and finds no overall gap between models and humans (g = 0.02, p = .530). The two are not separate lines of evidence, and the Claude edge, as measured in that earlier version, is one result inside a null pooled estimate. The DeepSeek study is not in the pool. Quiz answers with a right response differ from political attitudes. The fading advantage is a caution against projecting a one-off lab edge onto long campaigns.
 
 ## What it changes in the map
 It adds the strongest human benchmark so far, paid persuaders, and still finds a model edge, with stated limits.

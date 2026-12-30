@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 opened:
   - 'https://api.crossref.org/works/10.1145/3449164 (200): title, seven authors, volume 5, issue CSCW1, pages 1-24, issued 2021-04-13, type journal-article, no update-to entry. The Crossref title reads "by the Russia''s"; the paper''s own title line reads "by Russia''s".'
@@ -36,6 +36,7 @@ librarian_fix_p8:
   - 'Cards that depend on it: the line that no card cites the note is replaced by the files that cite it now.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "New note, checked from scratch on 2026-12-26. Record: Crossref 10.1145/3449164 (title, seven authors, volume 5, issue CSCW1, pages 1-24, issued 2021-04-13, no update-to) and OpenAlex W3047455070 (not retracted). Full text: arXiv 2008.01273v2 fetched (5,933,487 bytes, 24 pages) and read from the title to the Conclusions. Every count, mean, percentage, P value and page locator in Method and Key findings matches the text; the three sums marked as the librarian's arithmetic were recomputed (1,839; 3,056 before and 2,698 after the 358 removals; 4,895; 34.9%). Design statements confirmed: baseline users have no before-and-after values and are compared by Kolmogorov-Smirnov test over January 2009 to December 2016 and 2014 to 2016 only (pp. 90:9, 90:17); no step that checks the baseline for IRA contact is described; no correction for multiple tests is mentioned; the authors disclaim causality (p. 90:4; Limitations, p. 90:21). The quote is exact, 13 words, the only one. Later items: Crossref updates filter 0 results; OpenAlex 27 citing works, titles screened, no replication, critique or correction; the Wang 2021 abstract (10.1145/3487351.3492718) says what the note reports and shares four authors. Statements about bail-2020 and eady-2023 match those notes. Cards line matches a grep of map, ledger and cases. wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "What it changes in the map: the count is scoped to posting behaviour; the two follow-behaviour outcomes of bail-2020, both null, are named from its full text and added to the safe statement"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "bail-2020 full text PMC6955293 opened: two behavioural outcomes read from Twitter accounts (number of political accounts followed; percentage of them that share the party of the user), no significant association with any of the 6 outcomes, about one month between waves. The narrowed count and the safe statement match", verdict: pass}
 ---
 ## Thesis
 Twitter users whom Internet Research Agency (IRA) accounts had retweeted, replied to and mentioned posted more, and named the two 2016 candidates more, in the months after first contact than in the months before. The authors present this as a correlation and say the study cannot show that contact caused the change (p. 90:4; Limitations, p. 90:21).

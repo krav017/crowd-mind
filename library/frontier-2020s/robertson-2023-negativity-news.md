@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "full text opened (PMC10202797): Method states Registered Report status, date of the Stage 1 acceptance, and the confirmatory and filtered samples; the line that left this open is gone; evidence_type set to large-preregistered"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC10202797 opened: Registered Report, Stage 1 accepted in principle on 11 March 2022, confirmatory sample released only after acceptance, 22,743 trials and 12,448 after the preregistered filter, trials run 24 January 2013 to 14 April 2015. evidence_type large-preregistered holds, with the note saying that the analysis and not the trials was registered. Cited by virality-drivers (contested) and, in the body only, by moral-outgroup-content-spreads-further (contested); nothing counts it toward solid, and both keep clicks apart from shares", verdict: pass}
 ---
 ## Thesis
 Negative words in a headline cause more people to click on a news story. Positive words cause fewer clicks. The claim is causal because the headlines were randomly assigned.

@@ -15,9 +15,9 @@ tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
 shares_authors_with: [ashery-2025-llm-conventions, passaro-2026-network-llm-tipping, iacopini-2022-critical-mass-groups, centola-2018-tipping-points]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 previous_review:
   verdict: pass
@@ -64,6 +64,7 @@ skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by li
 librarian_twin_r7: {date: 2026-12-27, changed: "full text read (Europe PMC PMC8984357): daily counts of commitment against price, sample, definition of commitment and the authors' limits added; Thesis and first finding corrected, since the jump in commitment fell on the day of the first spike; deps line lists the citing files"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "Full text PMC8984357 opened: 36,128 events by 30,133 users, the tenfold rise on 14 January, the same day as the first jump in price, 11 days, the second surge, core and edge, and no hypothesis validated all match. Fixed in place: one playbook added to the dependents list. wording_check offline: 0 prose hits", verdict: minor}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the Hasso 2022 brokerage study is summarised from its abstract at IDEAS/RePEc, with its bearing on the note's reading"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "IDEAS/RePEc page of Hasso 2022 opened: record of speculative and lottery-type trading, more likely to close before the peak, many retail investors short at the onset, speculation and not purely a protest; all match, and the bearing on this note is marked as a reading. The edit to skeptic_twin_r7 rewords one clause; date, figures and verdict unchanged", verdict: pass}
 ---
 ## Thesis
 The authors read the GameStop squeeze of January 2021 as a cascade started by a small committed group. They say commitment on Reddit came before the surge in price. Their daily counts show less than that for the first price spike: commitment jumped on the same day (see Key findings).

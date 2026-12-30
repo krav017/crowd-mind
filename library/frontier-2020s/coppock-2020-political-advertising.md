@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -38,6 +38,7 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 redteam_fix_r2: {date: 2026-12-30, changed: "Limits: exposure described as one viewing session, with two ads in one arm of the primary weeks; point estimates for favourability and vote choice filled in from the full text (PMC7467695)"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC7467695 opened: one ad, the other, both or neither from 14 March to 6 June; 0.049 scale points on favourability, significant; 0.7 percentage points on vote choice, not significant; no statement on preregistration in the text", verdict: pass}
 ---
 ## Thesis
 Persuasive messages have small effects on average. A common defence is that averages hide big effects for the right ad, audience or moment. The authors test that defence and reject it.

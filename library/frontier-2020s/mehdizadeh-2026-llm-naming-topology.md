@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: minor
@@ -33,6 +33,7 @@ review:
     - "Replication and critique: added the page locator (Passaro p. 2) for the 'only earlier networked study' statement."
     - "Method: memory depth is counted in each agent's own past interactions, not in global rounds (one round is one edge interaction); wording corrected (section 2.1)."
 redteam_fix_r2: {date: 2026-12-30, changed: "brought in line with arXiv version 2 (18 December 2026), read in full where cited: settling, agreement and diversity figures; clustering benefit small once betweenness is controlled; learning rules as benchmarks of fit; three further models; agreement check on 210 decisions with the inertia caveat; leakage search repeated on version 2"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "arXiv v2 PDF (27 pages) opened and every paragraph cited in the note read: 419, 615, 926 and 190 rounds; 97% and at most 24%; r = -0.72 and +0.16; 10 and 15 runs per cell; 94.8%, 93.3%, 95.4% and 94.2%; 210, 240 and 574; 97.1%; chance 11.1%; learning rules as benchmarks only. Word search on v2 repeated, 0 hits. v1 PDF: no complete runs with other models. The edit to the review record of 2026-12-14 rewords one clause; no fact or verdict changed", verdict: pass}
 ---
 ## Thesis
 How much an LLM agent remembers and how agents are connected interact when a group forms a convention. In the main runs, longer memory made centralised networks settle sooner and decentralised ones later. Settling is not agreement: most of those centralised runs ended with several names still in use, whatever the memory.

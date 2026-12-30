@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "marked the per-cell size as an inference, not a reported number"
     - "added a null experiment on sustained attention (Meng 2026, no note)"
 redteam_fix_r2: {date: 2026-12-30, changed: "full text opened (arXiv 2302.03714): Method now states that each person was randomized only between their own most-used app and rest; Thesis scoped to one small experiment; size of the drop and the TikTok group size added from pp. 7 and 9; Replication and critique and the map section say the platform contrast is confounded with habit"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "arXiv 2302.03714 PDF opened: p. 3, assignment to the app with the most screen time or to rest, and one YouTube video chosen out of ten; p. 7, all 15 TikTok participants; p. 9, Figure 6 and text, error 20.00% before and 50.98% after, so 80% and 49% correct. The confounding lines follow from p. 3", verdict: pass}
 ---
 ## Thesis
 In one small laboratory experiment, people did worse at remembering to carry out a planned action after ten minutes on a short-video feed. People who used Twitter or YouTube, or who rested, showed no such drop.
