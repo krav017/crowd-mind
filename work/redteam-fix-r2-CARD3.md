@@ -78,3 +78,23 @@ The corrected library note is the source for each (its report is named). Correct
 ## map/1-foundations-history/mass-society-propaganda/ellul-total-propaganda.md
 
 - Lines 34 and 49: the German exposure in `voigtlander-2015` mixed school, the Hitler Youth and state media; it was not schooling alone (see the corrected card `propaganda`).
+
+## Also: map/8-movements-physical-crowds/ritual-crowds/pilgrimage-crowds.md
+
+- Line 76: "Both later sources come from Iran" as the reason the count is disputed. The Salamati letter credits its toll to Associated Press and Reuters tallies; the Mehrvarz abstract (2,431) names no issuer (`work/redteam-fix-r2-CASES-report.md` has the evidence).
+
+## Also: frontier/frontier-movements-and-mobilization.md
+
+- Line 226: "a formal coalition"; the source says formal organization (Cheng, p. 639) (`work/redteam-fix-r2-CASES-report.md` has the evidence).
+
+## Also: map/3-emotion-identity/collective-emotion/collective-effervescence.md
+
+- Line 53: the critique is not unanswered; a 2023 reply exists (doi 10.1162/opmi_a_00103, no library note, body not opened). See `work/redteam-fix-r2-CLAIMS-report.md`.
+
+## Also: map/5-judgment-uncertainty/forecasting-mimesis/mimetic-desire.md
+
+- Line 72: only Study 2 tested goal pursuit. Edited by the orchestrator; needs the second key.
+
+## Also: frontier/review.md
+
+- "a formal coalition" to "a formal organization" (Cheng, p. 639). Edited by the orchestrator; needs the second key.

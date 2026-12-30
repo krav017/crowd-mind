@@ -150,7 +150,8 @@
    "ledger/claims/llms-persuade-as-well-as-humans.md",
    "ledger/claims/investor-sentiment-predicts-returns.md",
    "ledger/claims/committed-minorities-flip-conventions.md",
-   "ledger/claims/trust-migration-from-institutions-to-in-groups.md"
+   "ledger/claims/trust-migration-from-institutions-to-in-groups.md",
+   "ledger/claims/mass-persuasion-is-easy.md"
   ]
  },
  "MINDEX": {
@@ -162,7 +163,8 @@
    "exams/exam-predict-and-forecast.md",
    "mind/06-intervention-design.md",
    "mind/playbooks/detect-a-late-stage-mania.md",
-   "mind/playbooks/detect-synthetic-consensus.md"
+   "mind/playbooks/detect-synthetic-consensus.md",
+   "mind/playbooks/design-a-social-proof-message.md"
   ]
  },
  "METH": {
@@ -170,7 +172,8 @@
   "files": [
    "methods/computational-social-science.md",
    "methods/forecasting.md",
-   "methods/fieldwork.md"
+   "methods/fieldwork.md",
+   "library/frontier-2020s/benjamin-2023-hybrid-forecasting.md"
   ]
  },
  "CARD3": {
@@ -193,7 +196,12 @@
    "map/3-emotion-identity/collective-emotion/collective-fear.md",
    "map/7-media-digital-crowds/ai/ai-persuasion.md",
    "map/8-movements-physical-crowds/ritual-crowds/sport-crowds.md",
-   "map/1-foundations-history/mass-society-propaganda/ellul-total-propaganda.md"
+   "map/1-foundations-history/mass-society-propaganda/ellul-total-propaganda.md",
+   "map/8-movements-physical-crowds/ritual-crowds/pilgrimage-crowds.md",
+   "frontier/frontier-movements-and-mobilization.md",
+   "map/3-emotion-identity/collective-emotion/collective-effervescence.md",
+   "map/5-judgment-uncertainty/forecasting-mimesis/mimetic-desire.md",
+   "frontier/review.md"
   ]
  },
  "LIB5": {
@@ -204,7 +212,33 @@
    "library/bench/cialdini-1990-focus-theory.md",
    "library/frontier-2020s/ashery-2025-llm-conventions.md",
    "library/bench/ruck-2019-ira-twitter-polls.md",
-   "library/frontier-2020s/fatfouta-2021-collective-narcissism-replication.md"
+   "library/frontier-2020s/fatfouta-2021-collective-narcissism-replication.md",
+   "library/frontier-2020s/enikolopov-2020-social-media-protest.md",
+   "library/bench/evans-2013-dual-process-theories.md",
+   "library/bench/johnson-1987-who-concert.md",
+   "library/bench/andrews-1997-movements-political-process.md",
+   "library/frontier-2020s/benedetti-2021-digital-tulips.md",
+   "library/bench/henein-2008-crowds-made-of-people.md",
+   "library/bench/salamati-2016-mina-stampede-intervention.md",
+   "library/frontier-2020s/beknazar-yuzbashev-2025-toxic-content-engagement.md",
+   "library/bench/golec-de-zavala-2009-collective-narcissism.md",
+   "cases/movements/freedom-summer-1964.md",
+   "frontier/hypothesis-protest-news-not-calls.md"
+  ]
+ },
+ "TAIL": {
+  "owner": "theorist",
+  "files": [
+   "ledger/claims/bubbles-are-identifiable-in-advance.md",
+   "map/6-markets/mania-anatomy/market-reflexivity.md",
+   "map/6-markets/microstructure/positioning-and-crowding.md",
+   "library/bench/griffin-2011-tech-bubble.md",
+   "map/7-media-digital-crowds/ai/synthetic-consensus.md",
+   "library/bench/monsted-2017-twitter-bots.md",
+   "cases/movements/gezi-park-2013.md",
+   "frontier/frontier-movements-and-mobilization.md",
+   "map/6-markets/sentiment/limits-to-arbitrage.md",
+   "map/4-collective-dynamics/networks/simple-versus-complex-contagion.md"
   ]
  }
 }

@@ -64,3 +64,15 @@ The corrected library note is the source for each (its report is named). Correct
 ## exams/exam-intervene-ethically.md, line 155
 
 - says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).
+
+## Also: exams/exam-explain-physical-and-movements.md
+
+- Line 102: "Each toll comes from a party to a dispute": Salamati credits Associated Press and Reuters; the 2,431 has no named issuer (`work/redteam-fix-r2-CASES-report.md` has the evidence).
+
+## Also: exams/exam-explain-markets-and-digital.md
+
+- Line 159: "one primary study without replication": scope it to the library, which holds no replication (`work/redteam-fix-r2-CASES-report.md` has the evidence).
+
+## Also: mind/playbooks/design-a-social-proof-message.md
+
+- Line 29: a norm message "often no larger than a plain request": the card says the comparison is not settled (`work/redteam-fix-r2-CASES-report.md` has the evidence).

@@ -76,3 +76,7 @@ The corrected library note is the source for each (its report is named). Correct
 ## ledger/claims/two-systems-fast-and-slow.md
 
 - Also lines 58 and 63: "separate dimensions" is not in the Melnikoff abstract. PubMed lists three comments plus the authors' rejoinder, not four comments (`work/redteam-fix-r2-CARD2-report.md`).
+
+## ledger/claims/mass-persuasion-is-easy.md
+
+- Line 39 gives the German exposure as school and youth organisation only; the `voigtlander-2015-nazi-indoctrination` abstract adds radio, print and film, as line 29 already says.

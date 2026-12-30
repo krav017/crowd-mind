@@ -22,3 +22,7 @@ The corrected library note is the source for each (its report is named). Correct
 ## methods/fieldwork.md
 
 - Line 127: says the five Newcastle metro drills were unannounced. The 1991 paper does not say whether users were warned; the two staff in drill 2 knew (`proulx-1991-underground-evacuation-messages`).
+
+## library/frontier-2020s/benjamin-2023-hybrid-forecasting.md
+
+- Line 49, edited by the orchestrator from the METH report (recalibration, arXiv v1 section 3.5, p. 7). Needs the second key.
