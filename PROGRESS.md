@@ -8,7 +8,7 @@
 >
 > | fix part | files | fixed | signed |
 > |---|---|---|---|
-> | LIB1 | 15 | no | no |
+> | LIB1 | 15 | yes | no |
 > | LIB2 | 15 | no | no |
 > | LIB3 | 15 | no | no |
 > | LIB4 | 14 | no | no |

@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: garber-tulips
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the held critique by French added, with the disputed bulb, its second-hand price figures and the limits of what was read"}
 ---
 ## Thesis
 Most of the Dutch tulip episode was not madness. High prices for rare bulbs, falling fast over time, are normal in the bulb trade. Only the final month, in common bulbs, is left as a possible bubble.
@@ -32,7 +33,7 @@ Economic history. The author builds price series for single tulip varieties and 
 - The abstract makes no claim about damage to the Dutch economy. No price figures are given in it.
 
 ## Replication and critique
-No retraction on the Crossref or OpenAlex record. The author extended the argument in [[garber-2000-famous-first-bubbles]]; the two are one line of evidence. The historian's archive study [[goldgar-2007-tulipmania]] is independent and agrees that the damage was limited. [[thompson-2007-tulipmania-artifact]] goes further and denies any bubble, with a contract-law explanation. [[mcclure-2017-tulipmania-timing]] still calls the episode a bubble and explains its timing. So economists disagree on "bubble or not". The abstract does not describe the sources or coverage of the price series, so data quality is not verified here.
+No retraction on the Crossref or OpenAlex record. The author extended the argument in [[garber-2000-famous-first-bubbles]]; the two are one line of evidence. The historian's archive study [[goldgar-2007-tulipmania]] is independent and agrees that the damage was limited. [[thompson-2007-tulipmania-artifact]] goes further and denies any bubble, with a contract-law explanation. [[mcclure-2017-tulipmania-timing]] still calls the episode a bubble and explains its timing. [[french-2006-dutch-monetary-tulipmania]] reviews this account by name. It grants the supply-and-demand reading for rare bulbs and says that reading leaves one common bulb, Witte Croonen, unexplained. French cites this paper (p. 556) for a 26-fold rise in that bulb's price in January 1637 and a fall to one twentieth of the peak a week later. Page 556 was not opened for this note, so the figures are second-hand. His title points to Dutch monetary conditions as the missing cause. That is an argued position, and only the opening of his article was read. So economists disagree on "bubble or not". The abstract does not describe the sources or coverage of the price series, so data quality is not verified here.
 
 ## What it changes in the map
 It breaks the link between [[mackay-1841-delusions]] and economic fact. The debate that survives is about one month of trading in common bulbs, not about national ruin.

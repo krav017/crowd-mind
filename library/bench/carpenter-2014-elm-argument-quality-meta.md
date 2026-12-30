@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, volume, issue and pages match; no retraction flag. Crossref issue date is 2014-12-05."
     - "Abstract opened via OpenAlex: k = 134, generally consistent interaction, smaller pre-post effects, induction strength unrelated to effect size all match. The publication-bias and independence remarks are the librarian's inferences and are marked as such."
     - "Red-team pass 2026-12-13: record and abstract re-fetched at OpenAlex and Crossref; all checks hold. One Key findings bullet sat too close to the abstract's wording and was rewritten. Print issue is dated October 2015 at Crossref; the note already discloses the 2014 online date."
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the Kitchen paper is credited only with what its abstract says, and the circularity point is marked as this note's own reading"}
 ---
 ## Thesis
 Dual-process models predict that strong arguments beat weak ones, and that the gap widens when the audience processes centrally. The pooled record is broadly in line with that prediction.
@@ -39,7 +40,7 @@ A series of meta-analyses covering 134 cases (k = 134) that crossed argument qua
 - No pooled effect size is recorded here, because none appears in the abstract.
 
 ## Replication and critique
-No retraction is flagged. Two of the findings cut against a simple reading. Smaller effects in pre-post designs suggest that the usual post-test-only design overstates the interaction. The missing link between induction strength and effect size is awkward for a causal account: a stronger push toward central processing should produce a bigger gap. Whether publication bias was corrected was not verified. [[kitchen-2014-elm-review-critique]] argues that argument quality is defined by pretesting what persuades, which risks circularity; that problem would affect every study pooled here. The author is independent of the lab behind [[petty-1986-elaboration-likelihood-model]].
+No retraction is flagged. Two of the findings cut against a simple reading. Smaller effects in pre-post designs suggest that the usual post-test-only design overstates the interaction. The missing link between induction strength and effect size is awkward for a causal account: a stronger push toward central processing should produce a bigger gap. Whether publication bias was corrected was not verified. [[kitchen-2014-elm-review-critique]] asks for a clearer conception of argument quality (abstract; full text not read). If argument quality is loosely defined, that affects every study pooled here. One form of the problem is circularity: an argument counts as strong because a pretest showed that it persuades. That point is this note's own reading and was not read in that paper. The author is independent of the lab behind [[petty-1986-elaboration-likelihood-model]].
 
 ## What it changes in the map
 It is the best modern evidence for the model's central prediction and the source that lets the card rise above a single-lab theory. It also supplies the model's limits in design terms.

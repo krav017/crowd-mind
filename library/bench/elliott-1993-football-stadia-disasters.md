@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_twin_r7: {date: 2026-12-27, changed: "Thesis now speaks of disasters that involved British fans, as the abstract does, and the Method says that Heysel is in Brussels; deps line lists the citing files"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract re-opened at OpenAlex: disasters that involved British fans; the new wording follows it. wording_check offline: 0 prose hits", verdict: pass}
 review:
@@ -25,6 +25,7 @@ review:
   date: 2026-12-13
   fixes:
     - "OpenAlex and Crossref records re-fetched: metadata, the four cases, 'about 250' deaths and the Mexico City and Bastia mentions match the abstract. No change needed."
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: de-almeida-2019 described as a literature review, and the pointer for a list of events now goes to feliciani-2023"}
 ---
 ## Thesis
 Stadium disasters that involved British fans were not isolated accidents. They were symptoms of one long management crisis in the football industry: stadiums and crowds were run badly for decades.
@@ -40,7 +41,7 @@ From the abstract:
 - The title's question is whether the industry learned between events.
 
 ## Replication and critique
-OpenAlex flags no retraction. This is an interpretive review of four cases chosen because they ended in disaster, so it cannot estimate how often poor management leads to deaths. It was written before the documents released in [[hillsborough-independent-panel-2012-report]], which later confirmed that earlier crushing at the same ground had signalled the risk. A wider count of events is in [[de-almeida-2019-human-stampedes]], and a systems reading of a later case is in [[helbing-2012-love-parade]].
+OpenAlex flags no retraction. This is an interpretive review of four cases chosen because they ended in disaster, so it cannot estimate how often poor management leads to deaths. It was written before the documents released in [[hillsborough-independent-panel-2012-report]], which later confirmed that earlier crushing at the same ground had signalled the risk. A wider review of the literature (64 publications) is in [[de-almeida-2019-human-stampedes]], a press-based list of 281 crowd accidents from 1900 to 2019 is in [[feliciani-2023-crowd-accident-trends]], and a systems reading of a later case is in [[helbing-2012-love-parade]].
 
 ## What it changes in the map
 It places Hillsborough in a series. An analyst should ask what earlier near-misses and disasters the organisers had already seen, not treat the day as a surprise.

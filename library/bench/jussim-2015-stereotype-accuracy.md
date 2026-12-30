@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Evidence type review is honest; the note says it is narrative and disputed."
   fixes:
     - "Bian and Cimpian line: the abstract was opened on Crossref; the description now follows it and states that the commentary answers the 2012 book, not this article."
+redteam_fix_r2: {date: 2026-12-30, changed: "Key findings: the question of rational use of group information stated as a dispute the abstract lists without an answer; Replication and critique: the Bian and Cimpian sentence rewritten in own words"}
 ---
 ## Thesis
 Stereotypes are often accurate. The authors argue that social psychology has stressed stereotype error for decades without good grounds, and that beliefs about groups frequently match measured group differences.
@@ -36,12 +37,12 @@ A short narrative review of studies that compare beliefs about groups with measu
 ## Key findings
 - The authors call stereotype accuracy "one of the largest and most replicable findings in social psychology".
 - They discuss how accuracy should be defined and measured.
-- They argue that using group information when judging a person can be rational when individual information is thin.
+- They take up the dispute over whether it can be rational to judge a person from group information instead of information about that person. The abstract lists the dispute and does not give their answer.
 - The abstract gives no pooled effect size, so none is reported here.
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- The claim is disputed. A Crossref record shows a commentary by Bian and Cimpian (2017, Behavioral and Brain Sciences, DOI 10.1017/s0140525x15002307) that responds to Jussim's 2012 book. Its abstract, read on Crossref, separates generic from statistical beliefs about groups and concludes that doubt remains about the rationality of social judgments either way. Only that abstract was read and it has no library note yet.
+- The claim is disputed. A Crossref record shows a commentary by Bian and Cimpian (2017, Behavioral and Brain Sciences, DOI 10.1017/s0140525x15002307) that responds to Jussim's 2012 book. Its abstract, read on Crossref, separates generic from statistical beliefs about groups and holds that, on either reading, there is still reason to doubt that people judge others rationally. Only that abstract was read and it has no library note yet.
 - Accuracy about a group average says nothing about fairness when the belief is applied to one person.
 - The evidence is strongest for demographic stereotypes with clear criteria. Political and national stereotypes are less well covered; this limit is the librarian's reading, not a number from the abstract.
 

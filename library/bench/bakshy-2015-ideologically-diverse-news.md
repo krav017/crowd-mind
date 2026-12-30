@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: the Lazer 2015 commentary (record only)"
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the two 2023 Facebook studies are now described one by one from their abstracts, the first as observational and the second as an experiment with no measurable attitude effect"}
 ---
 ## Thesis
 On Facebook, people's own choices of friends and clicks limit their exposure to opposing views more than the feed-ranking algorithm does.
@@ -38,7 +39,7 @@ Observational analysis of de-identified data on 10.1 million United States Faceb
 - The abstract gives no percentages.
 
 ## Replication and critique
-No retraction (OpenAlex). The study covers one platform. The abstract does not say how the 10.1 million users were selected, so how far it speaks for all users is not verified; a reviewer should check the sampling in the full text. Later platform-wide work, [[gonzalez-bailon-2023-ideological-segregation]] and [[nyhan-2023-like-minded-sources]], found substantial like-minded exposure but small effects of changing it. Added by the skeptic: Science printed a commentary beside the paper, Lazer (2015, Science 348(6239), 1090, doi 10.1126/science.aab1422, record opened at https://api.openalex.org/works/doi:10.1126/science.aab1422). It asks whether Facebook's curation introduces ideological bias. Only the record and its one-line summary were opened, so its argument is not summarised here. The study was run by the platform's own staff on data outsiders cannot check.
+No retraction (OpenAlex). The study covers one platform. The abstract does not say how the 10.1 million users were selected, so how far it speaks for all users is not verified; a reviewer should check the sampling in the full text. Two later studies came from one collaboration. [[gonzalez-bailon-2023-ideological-segregation]] is observational and covers 208 million United States users. It found high ideological segregation, which rose from what users could have seen, to what they saw, to what they engaged with. [[nyhan-2023-like-minded-sources]] found that like-minded sources supplied most of what users saw. Its experiment cut that content by about one third for 23,377 users and found no measurable effect on eight preregistered attitude measures. Added by the skeptic: Science printed a commentary beside the paper, Lazer (2015, Science 348(6239), 1090, doi 10.1126/science.aab1422, record opened at https://api.openalex.org/works/doi:10.1126/science.aab1422). It asks whether Facebook's curation introduces ideological bias. Only the record and its one-line summary were opened, so its argument is not summarised here. The study was run by the platform's own staff on data outsiders cannot check.
 
 ## What it changes in the map
 It cuts both ways for the echo chamber claim. Homophily is real, but people still see opposing content, and choice outweighs the algorithm.

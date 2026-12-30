@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: kent-conspiracy-motives
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the held dialogue experiment by Costello and colleagues added, with its limit on motives and its correction history"}
 ---
 ## Thesis
 People are drawn to conspiracy theories by three kinds of motive: epistemic (to understand what is happening), existential (to feel safe and in control) and social (to keep a good image of oneself and one's group). The theories attract more than they satisfy.
@@ -32,7 +33,7 @@ A short narrative review of the psychological literature to 2017. It sorts earli
 - The abstract gives no numbers.
 
 ## Replication and critique
-Not retracted. The framework was tested quantitatively by two later meta-analyses. [[bowes-2023-conspiratorial-mind-meta]], by a different team, finds threat perception, intuitive thinking and antagonism to be the strongest correlates, with wide heterogeneity. A 2025 meta-analysis from the framework's own group (Biddlestone and colleagues, Psychological Bulletin, doi 10.1037/bul0000463, abstract opened via OpenAlex) reports small links for all three motives, r = .14 to .16, weaker in experiments than in correlational studies. So the motives are real but modest, and mostly correlational. The taxonomy is broad enough to absorb almost any finding, which limits its predictive use.
+Not retracted. The framework was tested quantitatively by two later meta-analyses. [[bowes-2023-conspiratorial-mind-meta]], by a different team, finds threat perception, intuitive thinking and antagonism to be the strongest correlates, with wide heterogeneity. A 2025 meta-analysis from the framework's own group (Biddlestone and colleagues, Psychological Bulletin, doi 10.1037/bul0000463, abstract opened via OpenAlex) reports small links for all three motives, r = .14 to .16, weaker in experiments than in correlational studies. So the motives are real but modest, and mostly correlational. A later held experiment bears on the framework. [[costello-2024-ai-conspiracy-dialogues]] (one lab; about 2,000 believers) found that a tailored, evidence-based dialogue with an AI model lowered belief in the chosen theory by roughly 20%, and the drop was still there 2 months later. Its abstract sets the result against the view that such beliefs resist evidence because they serve psychological needs, and its reference list includes this paper (Crossref, opened 2026-12-30). The abstract reports no measure of the three motives. See that note for the 2026 expression of concern, now marked rescinded, and the erratum. The taxonomy is broad enough to absorb almost any finding, which limits its predictive use.
 
 ## What it changes in the map
 It is the standard framing source for why conspiracy belief appeals. It should be cited as theory, with effect sizes taken from the meta-analyses.

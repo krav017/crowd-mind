@@ -14,18 +14,19 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "second-hand design description checked against the full text of spears-2016-deindividuation (https://pure.rug.nl/ws/files/168782560/oxfordhb_9780199859870_e_25_1_.pdf); percentages stay out"
+redteam_fix_r2: {date: 2026-12-30, changed: "Thesis: the unsourced ranking of the study among its citations removed"}
 ---
 ## Thesis
-A field experiment that is the most cited support for the claim that anonymity and group presence raise rule-breaking. Children who were anonymous and in groups took more than they were told to.
+A field experiment cited in support of the claim that anonymity and group presence raise rule-breaking. Children who were anonymous and in groups took more than they were told to.
 
 ## Method
 Field experiment on Halloween. The Crossref record confirms title, authors, journal, volume and pages. Neither Crossref, OpenAlex, PubMed nor Semantic Scholar holds an abstract, and the publisher page blocked access. The design below comes from the Wikipedia article on deindividuation, not from the paper. In that account, children arriving at homes were either asked identifying questions or left anonymous, came alone or in groups, and were told to take one sweet while the adult left the room. A hidden observer recorded what they took.

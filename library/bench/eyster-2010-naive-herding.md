@@ -14,12 +14,13 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the laboratory record is described as mixed, with ziegelmeyer-2010 linked; the results of the authors' own later experiment added from the abstract of its 2018 version"}
 ---
 ## Thesis
 The rational cascade model assumes each person works out how much of a predecessor's choice is copied. This paper drops that assumption. People instead read every earlier action as if it showed only that person's own private signal. The result is herding that is worse than the rational kind.
@@ -36,9 +37,9 @@ Theory paper. The authors define naive inference in a social-learning model and 
 
 ## Replication and critique
 - No retraction (OpenAlex record, opened 2026-12-13).
-- This is a model, not a test. Its direction disagrees with the laboratory record: [[weizsacker-2010-follow-others]] and [[kubler-2004-limited-depth-reasoning]] find that subjects lean too much on their own signal and follow others too little.
-- A later working paper by Eyster, Rabin and Weizsäcker, "An Experiment on Social Mislearning" (2015, doi 10.2139/ssrn.2704746), tests the idea. Its record was seen on OpenAlex, which returns no abstract. Its results were not read. Not verified.
-- Skeptic addition: a direct test went against the model. Angrisani, Guarino, Jéhiel and Kitagawa (2021, American Economic Journal: Microeconomics, 13(3), 163-197, doi 10.1257/mic.20180394; abstract opened at https://api.openalex.org/works/doi:10.1257/mic.20180394) ran a sequential belief-statement experiment. They compared the rational benchmark, a redundancy-neglect model of this kind and an overconfidence model. The data fitted overconfidence and not the other two. That paper has no note yet.
+- This is a model, not a test. The laboratory record is mixed. [[weizsacker-2010-follow-others]] and [[kubler-2004-limited-depth-reasoning]], which share an author, find that subjects lean too much on their own signal and follow others too little. [[ziegelmeyer-2010-fragility-cascades]] points the other way. Stated beliefs moved further with every extra matching guess, unlike in equilibrium, and better-informed subjects broke only about one third of the cascades their own signal contradicted. That is the direction this model predicts, but that paper does not test the model.
+- A later working paper by the two authors with Weizsäcker, "An Experiment on Social Mislearning", tests the idea. OpenAlex returns no abstract for the 2015 SSRN version (doi 10.2139/ssrn.2704746) but does for a 2018 version (https://api.openalex.org/works/W4301508684, opened 2026-12-30). Moving one at a time, 75% of participants did what the equilibrium benchmark predicts; the other 25% tended to neglect redundancy, which caused some excess imitation. Moving four at a time, most players should go against some of the entries they see. They did so 16% of the time overall and 35% where the need was plainest. Late entries were far too extreme, and participants would on average have earned more had they ignored those before them. So the test finds the predicted error, weakly in the simple setting and strongly in the complex one. It comes from the model's own authors. Abstract only; no note yet.
+- Skeptic addition: an outside direct test went against the model. Angrisani, Guarino, Jéhiel and Kitagawa (2021, American Economic Journal: Microeconomics, 13(3), 163-197, doi 10.1257/mic.20180394; abstract opened at https://api.openalex.org/works/doi:10.1257/mic.20180394) ran a sequential belief-statement experiment. They compared the rational benchmark, a redundancy-neglect model of this kind and an overconfidence model. The data fitted overconfidence and not the other two. That paper has no note yet.
 - The rational benchmark it departs from is [[bikhchandani-1992-informational-cascades]] and [[banerjee-1992-herd-behavior]].
 
 ## What it changes in the map
