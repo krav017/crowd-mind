@@ -39,3 +39,27 @@ None. All six stay contested. The added items are primary studies, a model and c
 ## Unsettled
 
 `dutta-2021-ira-contact-behavior` is `verified: true` but its note was in `status: draft` (another part's fix) when cited. The sentences used here rest on its Method, Key findings and Limitations.
+
+## Second key (skeptic, 2026-12-30)
+
+All six cards signed `verified`. No fail. Nothing over-corrected. All six grades stay contested. Every listed finding is cured from its source; the owner's three narrowings hold. `python3 tools/wording_check.py --offline --cross`: 0 prose hits in each card (run before the two small wording fixes below).
+
+| card | verdict | opened and compared |
+|---|---|---|
+| `dual-process-thinking` | pass | PubMed 29571664, 29571662, 29571665, 29937319, 29937320; `kahneman-2011-thinking-fast-slow`, Method |
+| `minsky-kindleberger-anatomy` | minor | abstracts of Phillips 2011, Saqib 2001, Harvey 2016, Thompson 2007; `greenwood-2019-bubbles-for-fama` |
+| `narrative-economics` | minor | Cipriani abstract; Kelly PDF, printed pp. 28 to 30 |
+| `pile-ons` | pass | Johnen abstract; the card's own Evidence |
+| `propaganda` | pass | abstracts of Voigtlander 2015, Cantoni 2017, Ruck 2019, Dutta 2021, and their notes |
+| `networked-protest` | pass | abstracts of Enikolopov 2020 and St-Onge 2023, and their notes |
+
+Fixed in place:
+
+- `minsky-kindleberger-anatomy`, Boundary conditions: the count of two groups now concerns the price series alone. `greenwood-2019-bubbles-for-fama` also uses the shape of the price path, beside turnover and issuance, so the wider wording miscounted.
+- `narrative-economics`, Evidence, last bullet: the deposit effect is "real but small". The critique (p. 29) grants the effect before it calls it minor.
+
+Twins not in the owner's list:
+
+- `library/frontier-2020s/enikolopov-2020-social-media-protest.md`:45 (Thesis): states the coordination channel flatly. The abstract says additional results suggest it; the note's own last Key finding (line 56) already says so.
+- `library/bench/evans-2013-dual-process-theories.md`:42: says the 2018 critique holds that the attribute clusters do not hold together. The abstract says the two-type scheme lacks empirical support, contradicts established findings and is internally incoherent; it says nothing on whether the attributes cluster.
+- `ledger/claims/mass-persuasion-is-easy.md`:39: gives the German exposure as school and a youth organisation. The abstract adds radio, print and film. Line 29 has it right. An omission inside one claim; its conclusion stands.

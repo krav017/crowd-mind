@@ -6,12 +6,13 @@ branch: 7
 grade: contested
 sources: [rost-2016-online-firestorms, sawaoka-2018-paradox-viral-outrage, marwick-2021-networked-harassment, johnen-2018-digital-outcry, brady-2021-social-learning-outrage, postmes-1998-deindividuation, brady-2023-overperception-outrage, huang-2016-anonymity-conformity-meta, lindstrom-2021-reward-learning-social-media, chu-2026-anonymity-cyber-aggression]
 related: [moral-outrage, deindividuation-and-side, descriptive-and-injunctive-norms, normative-conformity, status-seeking, engagement-ranking, virality-drivers, spiral-of-silence-model, threshold-models, pluralistic-ignorance, fandoms]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD: the reward bullet against the brady-2021 note and the abstract opened at OpenAlex: two preregistered observational studies, 7,331 users, 12.7 million tweets, positive social feedback and later outrage, experiments with 240 people: match, and the causal wording is gone. Grade contested unchanged. All 10 sources verified and cited, 9 units. carryback.py at score 3 read. wording_check offline cross: 0 prose hits.", verdict: pass}
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Boundary conditions: the content analysis of user comments in johnen-2018 counted among the quantitative evidence (abstract opened); grade untouched"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "the changed boundary line against the Johnen abstract (OpenAlex: one experiment and one content analysis of user comments) and the card's own Evidence, rost-2016 and sawaoka-2018 included; the scope words on pile-ons keep the general outrage and anonymity studies outside it; grade contested unchanged; wording_check --offline --cross: 0 prose hits", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. The ten cited notes opened; the added sentences (huang-2016 r = 0.16, 13 articles; lindstrom-2021; chu-2026 r = .463, 80 studies, 57,725 people) compared with the notes. Carryback list from score 3, replication sections, sibling cards and claims, and absence lines tried. wording_check --offline --cross: 0 prose hits. Fixed in place, to agree with the chu-2026 bullet the card already carried: the rival-explanation line on anonymous disinhibition and the community-design line on removing anonymity; the line that no note tests slower spread or hidden counts now says against pile-ons, because guess-2023-reshares tested removing reshares on other outcomes.", verdict: minor}
 glossary:
   pile-on: a burst of hostile messages from many accounts at one target after a perceived norm violation

@@ -13,14 +13,14 @@
 > | LIB3 | 15 | yes | yes |
 > | LIB4 | 15 | yes | yes |
 > | CARD1 | 6 | yes | yes |
-> | CARD2 | 6 | yes | no |
+> | CARD2 | 6 | yes | yes |
 > | SYNFRONT | 13 | yes | no |
 > | CASES | 10 | no | no |
 > | CLAIMS | 14 | no | no |
 > | MINDEX | 7 | no | no |
 > | METH | 3 | no | no |
 > | CARD3 | 18 | no | no |
-> | LIB5 | 6 | no | no |
+> | LIB5 | 7 | no | no |
 >
 > Earlier order, kept for the record:
 > 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.
