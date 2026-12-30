@@ -74,3 +74,7 @@ The corrected library note is the source for each (its report is named). Correct
 ## map/8-movements-physical-crowds/ritual-crowds/sport-crowds.md
 
 - Line 61: says the source note states that the Euro 2004 evaluators helped design the policing. The note `stott-2008-tackling-hooliganism` records that this role is not confirmed, and gives the co-authorship of the guideline papers and the funder instead.
+
+## map/1-foundations-history/mass-society-propaganda/ellul-total-propaganda.md
+
+- Lines 34 and 49: the German exposure in `voigtlander-2015` mixed school, the Hitler Youth and state media; it was not schooling alone (see the corrected card `propaganda`).

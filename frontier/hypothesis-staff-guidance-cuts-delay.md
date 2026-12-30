@@ -2,10 +2,11 @@
 id: hypothesis-staff-guidance-cuts-delay
 type: note
 title: "Hypothesis: staff giving directive guidance in person shorten evacuation delay more than the same directive announcement"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "The metro drills: the paper is silent on whether passengers were warned, and two staff knew"}
 carryback_p8: {date: 2026-12-27, added: [national-commission-2004-911-report], thin_lines_changed: 1}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read in full, and the whole body. Changed lines match van-der-wal-2021 (0.68, 0.87, 1.68 and 27.97 minutes, some at second hand) and national-commission-2004 (p. 289: 20 people, 19 went back, 18 died, the advice also given in person). No held study separates staff from message content, tried by grep. Still a hypothesis with a dated, checkable rule", verdict: pass}
 review:
@@ -123,7 +124,7 @@ No randomised test was found that compares staff with the same directive script 
 
 ### The one field test of messages
 
-One field test, five unannounced drills on real passengers in one underground station, one run per condition, no statistical test ([[proulx-1991-underground-evacuation-messages]], sections Method and Replication and critique). Times from the first bell, minutes:seconds, for the moment half or more of a waiting crowd began to move ([[proulx-1991-underground-evacuation-messages]], section Key findings, table from the paper's Table 1):
+One field test, five drills on real passengers in one underground station, one run per condition, no statistical test. The paper does not say whether passengers were warned beforehand; the two staff in drill 2 knew a drill was coming ([[proulx-1991-underground-evacuation-messages]], sections Method and Replication and critique). Times from the first bell, minutes:seconds, for the moment half or more of a waiting crowd began to move ([[proulx-1991-underground-evacuation-messages]], section Key findings, table from the paper's Table 1):
 
 - Bell only: 8:15 on the concourse, 9:00 at the foot of a blocked escalator. The crowds moved only when the fire brigade told them to.
 - Bell plus two staff with a local PA: 2:15 and 3:00. Staff knew a drill was coming, which the authors say likely sped them up. Staff also sent platform passengers up to the concourse, the most dangerous area in the scenario.

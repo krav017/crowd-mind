@@ -77,3 +77,7 @@ The corrected library note is the source for each (its report is named). Correct
 ## frontier/review.md, line 761
 
 - gives three experiments and N = 4,829 as the base for parity with lay writers. Only Studies 1 and 2 (N = 1,203 and 2,016, all arms) had a human arm (`bai-2025-llm-messages-policy`).
+
+## frontier/hypothesis-protest-news-not-calls.md
+
+- Line 126: the coordination channel in the Russian study (`enikolopov-2020`) is only suggested by further results; it is not separately identified (see the corrected card `networked-protest`).

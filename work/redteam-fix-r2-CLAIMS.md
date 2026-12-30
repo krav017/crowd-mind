@@ -72,3 +72,7 @@ The corrected library note is the source for each (its report is named). Correct
 ## ledger/claims/trust-migration-from-institutions-to-in-groups.md
 
 - Line 103: the rise in trust in government covers the 88 same-mode countries where the item was asked, not all 95 (`ireland-2026` note, Key findings).
+
+## ledger/claims/two-systems-fast-and-slow.md
+
+- Also lines 58 and 63: "separate dimensions" is not in the Melnikoff abstract. PubMed lists three comments plus the authors' rejoinder, not four comments (`work/redteam-fix-r2-CARD2-report.md`).

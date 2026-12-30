@@ -26,3 +26,7 @@ The corrected library note is the source for each (its report is named). Correct
 ## library/bench/ruck-2019-ira-twitter-polls.md
 
 - Line 102: the behaviour that changed after troll contact is posting, from one uncontrolled association; whom users follow showed no significant change (`bail-2020-ira-twitter-attitudes`).
+
+## library/frontier-2020s/fatfouta-2021-collective-narcissism-replication.md
+
+- Line 42 cites `sternisko-2021-national-narcissism` for the link to outgroup hostility. That study measured conspiracy belief, sharing intentions and health attitudes, not hostility (see its note).

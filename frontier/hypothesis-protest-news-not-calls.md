@@ -2,10 +2,11 @@
 id: hypothesis-protest-news-not-calls
 type: note
 title: "Hypothesis: within 7 days, reports of protest elsewhere predict a place's first protest more strongly than calls to act"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "The coordination channel of the Russian study given as suggested, not separately identified, in two places"}
 carryback_p8: {date: 2026-12-27, added: [clarke-2018-launching-revolution, tufekci-2012-tahrir-participation], thin_lines_changed: 0, changed: "two Egypt studies that lean toward organizing are added to what would count against the claim; the count of studies is worded as the closest ones; prediction, test, dates and grade not touched; no held study codes reports and calls and compares them", r8_twins: {date: 2026-12-27, changed: "What would count against it: the two Egypt papers share one participant survey and count as one source (clarke-2018 and tufekci-2012 notes); claim, test, dates and grade not touched"}}
 skeptic_twin_r8: {date: 2026-12-27, checked: "git diff HEAD: one sentence against the clarke-2018 and tufekci-2012 notes: same Tahrir participant survey, linked, one unit. Claim and test untouched. wording_check offline: 0 prose hits", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and the whole file. The Egypt bullet compared with clarke-2018 and tufekci-2012; the Iran, Belarus, India, Chile and China items compared with their notes. No held study codes posts as reports or calls and compares them (grep over library/). Prediction, test, precondition, dates and grade unchanged.", fixes: ["What would count against it: the note on tufekci-2012 reports how people heard (personal contact), not organizing, so 'Both lean toward organizing' now applies to the first study only"], verdict: minor}
@@ -123,7 +124,7 @@ Why the claim was re-scoped, and why the new scope is still open:
 ## Why it is plausible
 
 - In China, protests and strikes spread between cities although the platform carried very little openly organizing content ([[qin-2024-social-media-china]]).
-- The Russian study names cheaper coordination as the channel ([[enikolopov-2020-social-media-protest]]). The two designs agree on direction and disagree on channel.
+- The Russian study suggests another channel, cheaper coordination. That reading comes from additional results in the paper, not from a separate estimate of the channel ([[enikolopov-2020-social-media-protest]], Key findings). The two designs agree on direction and point to different channels.
 - Riot interviews from England in 2011 describe the same route: earlier rioting elsewhere made the events self-relevant or showed police could be beaten ([[drury-2020-riot-diffusion]]).
 - Egypt's 2011 blackout dispersed protest instead of stopping it ([[hassanpour-2014-media-disruption]]). Coordination tools were not necessary to keep it going.
 - Neighbour protest raised local protest in India, and people backed close protest more ([[miner-2026-farmers-protest-diffusion]], abstract). News of nearby events is one way that can work.
@@ -170,4 +171,4 @@ Searched for a study that codes protest posts as reports or calls and compares b
 
 ## Current grade
 
-`hypothesis`. The parent ledger claim [[social-media-lowers-protest-coordination-costs]] is contested. It records that the Chinese study finds news of events elsewhere doing the work and the Russian study finds coordination, and it suggests restating the claim as diffusion if spread keeps appearing without higher turnout. No ledger claim grades the channel itself. What each near-test changes: the Iran study leans against the claim, because calls went with larger same-day crowds while the nearby-video term, treated as a control, was weak ([[kadivar-2024-online-calls-iran]], Key findings, Table 1, pp. 20-21); it does not decide it, because its outcome is crowd size, not first protest, and its report term is not posts reaching the place. The Chile result supports the 7-day window but is about news of repression, not protest elsewhere ([[castro-2022-deterrence-or-defiance]], Key findings, Table 3). The two Belarus studies and the India study bear on the rivals and on who posted or how near the protest was, not on reports against calls ([[grechanaya-2026-belarus-telegram-leaders]]; [[mateo-2022-belarus-pre-existing-networks]]; [[miner-2026-farmers-protest-diffusion]]). None codes posts as reports or calls, so the grade stays `hypothesis`.
+`hypothesis`. The parent ledger claim [[social-media-lowers-protest-coordination-costs]] is contested. It records that the Chinese study finds news of events elsewhere doing the work and that the Russian study points to coordination, and it suggests restating the claim as diffusion if spread keeps appearing without higher turnout. No ledger claim grades the channel itself. What each near-test changes: the Iran study leans against the claim, because calls went with larger same-day crowds while the nearby-video term, treated as a control, was weak ([[kadivar-2024-online-calls-iran]], Key findings, Table 1, pp. 20-21); it does not decide it, because its outcome is crowd size, not first protest, and its report term is not posts reaching the place. The Chile result supports the 7-day window but is about news of repression, not protest elsewhere ([[castro-2022-deterrence-or-defiance]], Key findings, Table 3). The two Belarus studies and the India study bear on the rivals and on who posted or how near the protest was, not on reports against calls ([[grechanaya-2026-belarus-telegram-leaders]]; [[mateo-2022-belarus-pre-existing-networks]]; [[miner-2026-farmers-protest-diffusion]]). None codes posts as reports or calls, so the grade stays `hypothesis`.
