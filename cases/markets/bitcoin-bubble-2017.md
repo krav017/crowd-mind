@@ -7,11 +7,12 @@ event_date: 2017-12-17
 mechanisms: [crypto-cycles, attention-driven-trading, limits-to-arbitrage, market-reflexivity, minsky-kindleberger-anatomy]
 sources: [hale-2018-futures-bitcoin-prices, howell-2020-initial-coin-offerings, benedetti-2021-digital-tulips, cftc-2021-tether-bitfinex-order, griffin-2020-bitcoin-untethered, liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, aliber-2023-manias-panics-crashes, cornelli-2023-crypto-shocks-retail-losses]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "beliefs line and replication line scoped with searched lists; the late-2017 user count credited to the paper the bulletin cites; journal abstract of the token-sale study checked; an inference marked as this case's own"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "BIS Bulletin 69 pp. 2-3 (the 100 million cites Auer 2022), the IDEAS journal abstract (179%, 16 days), the Griffin, Kogan, Liu and Howell abstracts, and the library search repeated today (only the Howell and Benedetti notes): match; both absence lines fit their searched lists; 2 of 2 changed who-moved-first claims checked; wording_check --offline --cross: 0 prose hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-27, changed: "Token-sale bullet: the share belongs to the money raised; peak day located at para 2 and 8; the Fed letter named as staff research; BIS app data added to who moved first and crypto-cycles; fraud marked as Aliber's chapter subject, not a card step."}
 carryback_p8: {date: 2026-12-27, added: [cornelli-2023-crypto-shocks-retail-losses], thin_lines_changed: 3, changed: "the two direct tests of the futures account, Lyons and Grobys-Shahzad carried from the cited notes."}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. Every changed line at its place: San Francisco Fed letter paras 2, 7-10, 12 and 17, BIS Bulletin 69 pp. 2-3, CFTC release 8450-21 paras 1-10 and the Benedetti abstract, all opened today. Red-team S1 firm minors 1-3 and judgment items J1 and J2 cured, not over-corrected. Library grep for Tether finds no issuer document, so that absence line holds. Grades equal today's cards and claims.", verdict: pass}

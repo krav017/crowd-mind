@@ -7,11 +7,12 @@ event_date: 2019-06-09
 mechanisms: [networked-protest, elaborated-social-identity-model, policing-legitimacy, shared-fate, resource-mobilization]
 sources: [ipcc-2020-thematic-study-public-order-events, cheng-2022-total-mobilization-from-below, urman-2021-telegram-hong-kong, stott-2020-patterns-disorder-hong-kong, stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, bennett-2012-connective-action, tufekci-2017-twitter-tear-gas]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "one line on police strategy rewritten in own words; third set of June crowd counts added with its author's doubt; Telegram months stated; CHRF called a formal organization; what the Tufekci note confirms, and the author's reply, stated"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "IPCC study Chapter 1 para 1.15; Cheng full text pp. 629, 636, 639, 642 and note 48; Urman abstract and p. 8; the Tufekci note: 755,000, 1.44 million, the author's doubt, the eight months, the formal organization and the factor of six hold; no shared wording left with para 1.15; fixed in place: the locator for the 9 June date (p. 636 dates the surveys, pp. 629 and 642 the march); 1 of 1 changed who-moved-first claim checked; wording_check --offline --cross: 0 prose hits", verdict: minor}
 review:
   verdict: minor
   date: 2026-12-13
@@ -51,7 +52,7 @@ Dates and counts below come from the police watchdog's study, [[ipcc-2020-themat
 - March 2020. The IPCC study's month-by-month overview ends ([[ipcc-2020-thematic-study-public-order-events]], para 1.14; para 16.5).
 - July 2020. The National Security Law takes effect. Activity on protest Telegram channels cools ([[urman-2021-telegram-hong-kong]], abstract).
 
-Totals differ by source. For the two big June marches Cheng and colleagues add a third set of counts, estimates built on large data sets: up to 755,000 for the first and up to 1.44 million for the second. Their note 48 says that the author of these estimates thought the second might be too low ([[cheng-2022-total-mobilization-from-below]], p. 642 and note 48). That page dates the first march to 6 June; the paper elsewhere has 9 June ([[cheng-2022-total-mobilization-from-below]], p. 636). Cheng and colleagues, citing Stott and colleagues, give 21,000 rounds of tear gas, 10,000 arrests and more than 3,000 injuries up to 30 January 2020 ([[cheng-2022-total-mobilization-from-below]], p. 644). The IPCC study gives 7,613 arrests to the end of February 2020 (para 4.15), and its November share implies about 16,000 rounds. A total number of deaths is not in what was read (searched: [[ipcc-2020-thematic-study-public-order-events]], Chapter 1 paras 1.14-1.18, Chapter 4 paras 4.5, 4.15-4.28, 4.104, 4.171, 4.208, 4.279 and a keyword search of Chapter 4, Chapter 15 paras 15.24-15.43, Chapter 16 in full; [[cheng-2022-total-mobilization-from-below]], full text; [[urman-2021-telegram-hong-kong]], abstract; [[stott-2020-patterns-disorder-hong-kong]], abstract).
+Totals differ by source. For the two big June marches Cheng and colleagues add a third set of counts, estimates built on large data sets: up to 755,000 for the first and up to 1.44 million for the second. Their note 48 says that the author of these estimates thought the second might be too low ([[cheng-2022-total-mobilization-from-below]], p. 642 and note 48). One sentence on that page dates the first march to 6 June; lower on the same page, and on the paper's first page, it is 9 June ([[cheng-2022-total-mobilization-from-below]], pp. 629 and 642). Cheng and colleagues, citing Stott and colleagues, give 21,000 rounds of tear gas, 10,000 arrests and more than 3,000 injuries up to 30 January 2020 ([[cheng-2022-total-mobilization-from-below]], p. 644). The IPCC study gives 7,613 arrests to the end of February 2020 (para 4.15), and its November share implies about 16,000 rounds. A total number of deaths is not in what was read (searched: [[ipcc-2020-thematic-study-public-order-events]], Chapter 1 paras 1.14-1.18, Chapter 4 paras 4.5, 4.15-4.28, 4.104, 4.171, 4.208, 4.279 and a keyword search of Chapter 4, Chapter 15 paras 15.24-15.43, Chapter 16 in full; [[cheng-2022-total-mobilization-from-below]], full text; [[urman-2021-telegram-hong-kong]], abstract; [[stott-2020-patterns-disorder-hong-kong]], abstract).
 
 ## Who moved first
 

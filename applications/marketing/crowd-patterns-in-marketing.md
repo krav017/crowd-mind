@@ -2,11 +2,12 @@
 id: crowd-patterns-in-marketing
 type: note
 title: "Crowd patterns in marketing: a field manual"
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "first social-proof row: comparison with a plain request stated as unsettled, as on the card; the UK exposure study added to the Ice Bucket cell with its limits"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "row t01-r01 against the social-proof card (Claim, Best counter-evidence), the Goldstein, Bohner and Fazio abstracts (OpenAlex, today), and the four held Ice Bucket notes: the unsettled comparison, donating raised for under a year and no source on the videos alone hold; the other rows are unchanged; wording_check --offline --cross: 0 prose hits", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

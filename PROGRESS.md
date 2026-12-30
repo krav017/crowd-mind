@@ -15,11 +15,11 @@
 > | CARD1 | 6 | yes | yes |
 > | CARD2 | 6 | yes | yes |
 > | SYNFRONT | 13 | yes | yes |
-> | CASES | 10 | yes | no |
+> | CASES | 10 | yes | yes |
 > | CLAIMS | 15 | yes | no |
 > | MINDEX | 8 | no | no |
 > | METH | 3 | no | no |
-> | CARD3 | 21 | yes | no |
+> | CARD3 | 23 | yes | no |
 > | LIB5 | 14 | no | no |
 >
 > Earlier order, kept for the record:

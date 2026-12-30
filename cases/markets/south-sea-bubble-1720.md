@@ -7,11 +7,12 @@ event_date: 1720
 mechanisms: [market-reflexivity, noise-traders, limits-to-arbitrage, minsky-kindleberger-anatomy, lippmann-pseudo-environment]
 sources: [house-of-commons-1721-committee-of-secrecy, temin-2004-riding-south-sea-bubble, dale-2005-south-sea-irrational, hoppit-2002-myths-south-sea-bubble, garber-2000-famous-first-bubbles, sornette-2003-stock-markets-crash, mackay-1841-delusions, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "the two Shea papers told apart, one on legal terms and one on prices; Mackay line follows his corrected note; outside tests of the crash signature described as partial support at best; an unsourced sentence on the report's mood cut; one searched list completed"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "both Shea 2007 abstracts (OpenAlex, today) and the Dale, Temin, Mackay, Bree and Chang notes: default options in law, prices close to theory, Hoppit and Garber against Mackay's chapter with neither checking his text, partial support at best: match; the unsourced mood sentence is gone; the declined point is rightly declined, since Shea's argument is recorded in the Dale note; fixed in place: the noise-trader sentence now says the gap can be explained without them; wording_check --offline --cross: 0 prose hits", verdict: minor}
 carryback_p8: {date: 2026-12-27, added: [bree-2013-lppl-testing, chang-2006-bayesian-log-periodic], thin_lines_changed: 1, changed: "the Dale authors' reply and a second Shea paper are carried from the notes; the Mackay line no longer says more than its note; page 4 and 5 locators of the 1721 report marked as placed by position, OCR re-opened."}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. 1721 report re-opened at the Internet Archive, OCR text and the scanned heads of pp. 4 and 5: both changed who-moved-first lines (Craggs's denial, p. 4; the Countess of Platen, the Duchess of Kendal and two nieces, p. 5) stand where cited. Both Shea abstracts, Temin, Dale, Bree and Chang opened today and match. Fixed in place: the page numbers of pp. 4 and 5 are printed and were seen, so 'placed by position' is gone.", verdict: minor}
 review:
@@ -76,7 +77,7 @@ Where it agrees:
 - Insiders moved first, before the Act, with a free option on the price ([[house-of-commons-1721-committee-of-secrecy]], p. 2). The case's rival 3 (incentives) is the report's own reading.
 - It is silent on why outsiders paid high prices: pp. 1-6 of Report No. 1 do not examine outside buyers (searched: [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1). That gap is where the case's market mechanisms do their work.
 
-The strongest scholarly rival runs the other way. Garber treats the South Sea episode, its financial manipulation included, as part of the fundamentals that set prices ([[garber-2000-famous-first-bubbles]], abstract). His library note adds that a fundamentals reading wide enough to hold manipulation is hard to prove wrong. The two Shea papers of 2007 read the receipts as options. The rebuttal recorded in the Dale note says the contracts carried a default option set in law ([[dale-2005-south-sea-irrational]], section Replication and critique (library note)). The paper recorded in the Temin note says their prices fit simple option theory ([[temin-2004-riding-south-sea-bubble]], section Replication and critique (library note)). If both are right, the price gap is no evidence for noise traders. Garber agrees with the case that the scheme was engineered; he disagrees that the prices need a crowd error to explain them.
+The strongest scholarly rival runs the other way. Garber treats the South Sea episode, its financial manipulation included, as part of the fundamentals that set prices ([[garber-2000-famous-first-bubbles]], abstract). His library note adds that a fundamentals reading wide enough to hold manipulation is hard to prove wrong. The two Shea papers of 2007 read the receipts as options. The rebuttal recorded in the Dale note says the contracts carried a default option set in law ([[dale-2005-south-sea-irrational]], section Replication and critique (library note)). The paper recorded in the Temin note says their prices fit simple option theory ([[temin-2004-riding-south-sea-bubble]], section Replication and critique (library note)). If both are right, the price gap can be explained without noise traders. Garber agrees with the case that the scheme was engineered; he disagrees that the prices need a crowd error to explain them.
 
 ## Rival explanations
 

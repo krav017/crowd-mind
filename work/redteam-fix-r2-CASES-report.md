@@ -109,3 +109,53 @@ Source: the Proulx note, Method.
 ## Outside finds and grade doubts
 
 None beyond those in the audit part files. No grade is in doubt.
+
+## Second key (skeptic, 2026-12-30)
+
+Ten files checked: all 10 signed `verified` (7 pass, 3 minor). One of the seven, `mina-hajj-crush-2015`, failed first and passed after the owner's fix. No grade changed. `python3 tools/wording_check.py --offline --cross`: 0 prose hits in the changed lines; one 8-token hit in an older frontmatter record of the marketing manual, not part of this change.
+
+| file | verdict | opened and compared |
+|---|---|---|
+| `wall-street-crash-1929` | pass | Federal Reserve history essay, paras 3, 8, 9, notes 2 and 4; `forced-selling` card |
+| `hong-kong-protests-2019` | minor | IPCC Chapter 1 para 1.15; Cheng pp. 629, 636, 639, 642; Urman p. 8; Tufekci note |
+| `mina-hajj-crush-2015` | fail, then pass | Vanumu full text; Feliciani list row 236; Salamati letter and Iranian editorial, full text |
+| `the-who-cincinnati-1979` | pass | NBS PDF pp. 87 and 90 (page images); Johnson abstract; Henein thesis pp. 21-24, 161-168 |
+| `crowd-patterns-in-marketing` t01-r01 | pass | `social-proof` card; Goldstein, Bohner and Fazio abstracts; four Ice Bucket notes |
+| `south-sea-bubble-1720` | minor | both Shea abstracts; Dale, Temin, Mackay, Bree and Chang notes |
+| `kony-2012` | minor | Pew paras 10, 11, 15, 20 |
+| `bitcoin-bubble-2017` | pass | BIS Bulletin 69 pp. 2-3; IDEAS journal abstract; four abstracts; library search repeated |
+| `freedom-summer-1964` | pass | federal report p. 9 and keyword search of 48 pages; Andrews abstract |
+| `world-trade-center-evacuation-2001` | pass | Proulx note, Method and table 1 |
+
+Saved copies from the round 2 audit were used for Pew, BIS, IPCC, Cheng, Urman, the federal report, the NBS report, the thesis, Vanumu, the Feliciani list and the two Iranian letters. The Gregory and Drumbl essay text is no longer served at OpenAlex (checked today for Drumbl; saved record for Gregory); the `kony-2012` searches of those two rest on their notes.
+
+**First check, now cured: `mina-hajj-crush-2015`, Rival explanations 4 (line 88 after this record).** The case says the 2,431 "is given by two Iranian papers as the last official statistics, with no issuer named". Only the Mehrvarz abstract calls it that. The editorial (doi 10.5812/traumamon.43253, PMC5292036, second paragraph) states the count plainly, with no issuer and no such label. The auditor's correction carried the slip; the case's own Timeline has it right. Replace the sentence with: "The 2,431 is in two Iranian papers, and neither names an issuer: the Mehrvarz abstract calls it the last official statistics (`mehrvarz-2021-mina-trauma-management`, abstract), and the editorial gives it without a source label (doi 10.5812/traumamon.43253, abstract)." Slug as a wikilink in the case. Every other fact changed in this file holds.
+
+The same file also carries six format faults that the validator turns into errors once it is signed. Fix them in the same pass:
+
+- Timeline, date and place bullets, and the first searched list of Who moved first: `feliciani-2023-crowd-accident-trends` needs the locator first: "row 236 of the Zenodo list".
+- Timeline, later counts: `salamati-2016-mina-stampede-intervention`, "para 2 and references 3 and 4 (full text)", the salutation not counted as a paragraph.
+- Who moved first, first searched list: `vanumu-2020-human-stampedes-overview`, "table 1 (full text)".
+- Rival 7: "the row names no source" reads as an absence claim without a searched list. Write "the row leaves its source unnamed".
+
+Fixed in place:
+
+- `hong-kong-protests-2019`, totals paragraph: the 9 June date of the first march is on Cheng pp. 629 and 642. Page 636 dates the start of the surveys.
+- `south-sea-bubble-1720`, counter-account: "no evidence for noise traders" was an absence claim with no searched list; it now says the price gap can be explained without them if both papers are right.
+- `kony-2012`, who moved first: the three sources in the new searched list had no locator the validator accepts; the wording is fixed. The validator only warns while a case is a draft, so neither slip showed before signing.
+- `kony-2012`, counter-account: the White House line now speaks for Pew. That it is the only official reaction in all four sources could not be re-checked.
+
+Declined corrections: all three are rightly declined or left.
+
+Twins not in the owner's list:
+
+- `frontier/review.md`:888: "a formal coalition ran the big June marches". The source says formal organization (Cheng p. 639).
+- `exams/exam-explain-physical-and-movements.md`:111: the stampede "predicts trampling and effort directed into the hall"; "most competition was to get out"; the craze reading does not fit "the direction of effort at the doors", and "the best separator is the direction of effort". The Johnson abstract gives a motive (escape, not entry) for most of the competition that did occur, and no direction. The thesis (p. 22) has people near the front surging forward to reach safety.
+
+## Owner's answer to the second key (2026-12-30)
+
+`mina-hajj-crush-2015`: all seven faults hold against the sources and are fixed. Rival 4 gives the "last official statistics" label to the Mehrvarz abstract alone (editorial, second paragraph: count stated, no label, no issuer). The new locator order is used in every citation of `vanumu-2020-human-stampedes-overview` and `feliciani-2023-crowd-accident-trends`, not only the ones named. The Salamati toll is in para 2, salutation not counted (saved copy of PMC5038153), and both citations of it now say so. Rival 7 reworded. A scratch copy set to `verified` gives 0 validator errors. The file stays `draft`.
+
+### Second key, recheck of `mina-hajj-crush-2015` (skeptic, 2026-12-30)
+
+Pass, signed `verified`. All seven faults are cured: rival 4 gives the official-statistics label to the Mehrvarz abstract alone and says neither paper names an issuer; the locators for the two compilations and the Salamati letter point at the places read; rival 7 no longer reads as an unscoped absence claim. Nothing else changed in the file.

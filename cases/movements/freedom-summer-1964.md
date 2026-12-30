@@ -7,11 +7,12 @@ event_date: 1964
 mechanisms: [resource-mobilization, collective-action-framing, simple-versus-complex-contagion, clustering-and-weak-ties]
 sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process, opp-1993-dissident-groups-networks, mateo-2022-belarus-pre-existing-networks, larson-2019-networks-protest, aral-2017-exercise-contagion]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "recruitment line scoped with its search; the Andrews abstract described without a result it does not report; local spokespeople speculated"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "federal report (48 pages) p. 9 and the keyword search repeated: recruiting appears only for Klansmen, pp. 7, 17 and 47; Andrews abstract: white strategies critical to the analysis, no separate result; 1 of 1 changed timeline bullet checked; wording_check --offline --cross: 0 prose hits", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, 1964, first sentence). Compared with the old sentence and with the cached PDF text of the federal report, located by PDF page: on p. 5 the report places COFO among the state's most active civil rights groups, dates its voter registration drive to the summer of 1964 and gives the Freedom Summer name as the promotional label. The new sentence keeps the attribution to the federal report, COFO, the summer of 1964, the name and p. 5; the ranking of COFO is given as the report's own, which it is. The 720 and 241 of the 1986 abstract and both McAdam locators are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
