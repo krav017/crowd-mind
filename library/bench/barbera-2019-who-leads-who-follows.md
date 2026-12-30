@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "No numbers beyond the 113th Congress, which is in the abstract. Dataverse record 10.7910/dvn/aa96d2 opened and is the replication data."
     - "The stated limits (prediction in time is not cause; tests legislators, not newsrooms) are the right ones. No published critique found."
 redteam_fix_r2: {date: 2026-12-30, changed: "written from the open full text: samples, media accounts and lags in Method; thesis limited to politicians; weak response to the general public and the lead of the media added to Key findings; the media result with its descriptive limit in Replication and critique and in the map section"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC7672368 re-opened by NCBI efetch: Data section, Table 1 (36 outlets, 273,121 tweets), 100 topics and 46 issues, seven lags, 15-day responses, section The Role of the Media and Figure 6 text, Discussion, the descriptive-not-causal statement; every new sentence matches. The 2026-12-13 record above that calls the newsroom limit right is superseded", verdict: pass}
 ---
 ## Thesis
 Politicians follow public attention more than they lead it. On this evidence politicians do not hand the agenda down to a passive public. The media are a separate matter: in the same models they lead.

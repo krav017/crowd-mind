@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: the Lazer 2015 commentary (record only)"
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the two 2023 Facebook studies are now described one by one from their abstracts, the first as observational and the second as an experiment with no measurable attitude effect"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstracts of 10.1126/science.ade7138 (observational, 208 million users, segregation rises at each step) and 10.1038/s41586-023-06297-w (23,377 users, cut of about one third, eight preregistered measures, no measurable effect) re-opened; both sentences match", verdict: pass}
 ---
 ## Thesis
 On Facebook, people's own choices of friends and clicks limit their exposure to opposing views more than the feed-ranking algorithm does.

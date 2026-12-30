@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
   fixes:
     - "Bian and Cimpian line: the abstract was opened on Crossref; the description now follows it and states that the commentary answers the 2012 book, not this article."
 redteam_fix_r2: {date: 2026-12-30, changed: "Key findings: the question of rational use of group information stated as a dispute the abstract lists without an answer; Replication and critique: the Bian and Cimpian sentence rewritten in own words"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1177/0963721415605257 and Crossref abstract of 10.1017/s0140525x15002307 re-opened: the dispute is listed without an answer; the rewritten sentence keeps the meaning and the shared run is gone", verdict: pass}
 ---
 ## Thesis
 Stereotypes are often accurate. The authors argue that social psychology has stressed stereotype error for decades without good grounds, and that beliefs about groups frequently match measured group differences.

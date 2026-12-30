@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_twin_r7: {date: 2026-12-27, changed: "Thesis now speaks of disasters that involved British fans, as the abstract does, and the Method says that Heysel is in Brussels; deps line lists the citing files"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "Abstract re-opened at OpenAlex: disasters that involved British fans; the new wording follows it. wording_check offline: 0 prose hits", verdict: pass}
@@ -26,6 +26,7 @@ review:
   fixes:
     - "OpenAlex and Crossref records re-fetched: metadata, the four cases, 'about 250' deaths and the Mexico City and Bastia mentions match the abstract. No change needed."
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: de-almeida-2019 described as a literature review, and the pointer for a list of events now goes to feliciani-2023"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "notes de-almeida-2019 (64 publications) and feliciani-2023 (281 events, 1900 to 2019, press reports) read, OpenAlex abstract of the latter re-opened; both match", verdict: pass}
 ---
 ## Thesis
 Stadium disasters that involved British fans were not isolated accidents. They were symptoms of one long management crisis in the football industry: stadiums and crowds were run badly for decades.

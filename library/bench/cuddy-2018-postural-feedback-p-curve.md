@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: carney-cuddy-power-posing
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "no change; passes on title and index links only, outcomes and study counts stay unverified"
 redteam_fix_r2: {date: 2026-12-30, changed: "the outdated line about a planned claim removed; the claim exists"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "the removed line was out of date: ledger/claims/power-posing.md exists and cites this note; nothing else changed", verdict: pass}
 ---
 ## Thesis
 A p-curve of a wider set of posture studies shows real evidential value for power-posing effects. This is the second original author's reply to the sceptical p-curve.

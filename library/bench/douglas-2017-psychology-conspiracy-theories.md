@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: kent-conspiracy-motives
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the held dialogue experiment by Costello and colleagues added, with its limit on motives and its correction history"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1126/science.adq1814 and its Crossref record re-opened (this paper is in the reference list; expression of concern and correction listed); the costello-2024 note read for the sample figure, the lab and the rescinded title; all match", verdict: pass}
 ---
 ## Thesis
 People are drawn to conspiracy theories by three kinds of motive: epistemic (to understand what is happening), existential (to feel safe and in control) and social (to keep a good image of oneself and one's group). The theories attract more than they satisfy.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "second-hand design description checked against the full text of spears-2016-deindividuation (https://pure.rug.nl/ws/files/168782560/oxfordhb_9780199859870_e_25_1_.pdf); percentages stay out"
 redteam_fix_r2: {date: 2026-12-30, changed: "Thesis: the unsourced ranking of the study among its citations removed"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "the ranking is gone and the new Thesis line claims no rank; the dated line on direct replication is scoped to its search and stays", verdict: pass}
 ---
 ## Thesis
 A field experiment cited in support of the claim that anonymity and group presence raise rule-breaking. Children who were anonymous and in groups took more than they were told to.

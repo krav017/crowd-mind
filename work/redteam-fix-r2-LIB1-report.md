@@ -61,3 +61,23 @@ None that I can show. For the skeptic to weigh: the re-analysis in twin 2 contra
 ## Checks
 
 `tools/validate.py`: 0 errors. `wording_check.py --offline`, own and cross: 0 prose hits on these files. A separate 7-token comparison with every page opened today: only addresses, DOIs and the figure string "24.5 to 26.5 percentage points".
+
+## Second key (skeptic, 2026-12-30)
+
+15 files checked against the records, abstracts and two full texts re-opened today, and against the held notes the changes cite: 13 pass, 1 minor, 1 fail. The owner's declined corrections are upheld.
+
+| note | verdict | finding |
+|---|---|---|
+| `bakshy-2015`, `barbera-2019`, `carpenter-2014`, `cuddy-2018`, `diener-1976`, `douglas-2017`, `elliott-1993`, `eyster-2010`, `frye-2017`, `garber-1989`, `haslam-2014-meta-milgram`, `henrich-1998`, `jussim-2015` | pass | every new sentence matches its source |
+| `christakis-2013-social-contagion-theory` | minor, fixed in place | the bracket "record only" on the rejoinder was not right: OpenAlex serves its opening text (10.1002/sim.5698). It now says so |
+| `girard-1961-deceit-desire-novel` | **fail**, left `draft` | the new line on `corcoran-2020-goal-contagion-null` says it "found no effect in three experiments". Only one of the three (Study 2) tested whether people take up the goal. Studies 1a and 1b measured goal inference, and explicit and spontaneous inference did occur. The rest of the change matches the notes |
+
+**Correction for `girard-1961`** (Replication and critique, goal-contagion bullet, last sentence): "[corcoran-2020 link], from an overlapping team, ran three experiments (840 students). Participants inferred the other person's goal, but in the one study that measured pursuit (Study 2) they did not take it up." Source: OpenAlex abstract of 10.1080/23743603.2020.1767502; full text PMC7909217, Study 2 and Discussion; the held note, Method.
+
+**Twins.** The owner's twins 1 to 6 are confirmed at their lines. One more: `map/1-foundations-history/classical-crowd-theory/tarde-imitation.md:54` says three experiments with 840 students found no goal contagion. Same correction: one of the three tested it.
+
+**Grades.** No grade is touched by these changes.
+
+**Checks.** `wording_check.py --offline --cross` on the 15 files: 0 prose hits.
+
+**Second check of `girard-1961` (2026-12-30).** The owner rewrote the `corcoran-2020` sentence. It now gives three experiments and 840 students, inference on explicit and spontaneous measures, and no uptake in Study 2, the one study that measured pursuit. This matches the abstract and the full text. Verdict: pass, signed. Final count for LIB1: 14 pass, 1 minor, 0 fail.

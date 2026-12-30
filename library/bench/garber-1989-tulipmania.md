@@ -14,11 +14,12 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: garber-tulips
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the held critique by French added, with the disputed bulb, its second-hand price figures and the limits of what was read"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex text of 10.1007/s12113-006-1000-6 re-opened: rare bulbs granted, Witte Croonen, twenty-six times, one twentieth, p. 556; the figures are given for one bulb and marked second-hand; the french-2006 note agrees", verdict: pass}
 ---
 ## Thesis
 Most of the Dutch tulip episode was not madness. High prices for rare bulbs, falling fast over time, are normal in the bulb trade. Only the final month, in common bulbs, is left as a possible bubble.

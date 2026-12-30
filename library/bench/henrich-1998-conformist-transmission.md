@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
     - "Wakano and Aoki 2007 record re-fetched on Crossref and matches."
     - "Added by skeptic: measurement critique by Morgan, Acerbi and van Leeuwen 2019 and the null conformity result of Watson et al. 2021, both from opened abstracts."
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the result of the Wakano and Aoki re-examination, which contradicts this paper on the strength of the bias, added from its PubMed abstract"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "PubMed abstract 17561216 re-opened: agreement on social learning, contradiction on the strength of the bias, the authors' reason and their conclusion all match", verdict: pass}
 ---
 ## Thesis
 As the title states, the paper argues that a tendency to copy the most common behaviour can evolve, and that this tendency helps explain why human groups differ from each other. It is the standard founding reference for conformist transmission as a formal model.

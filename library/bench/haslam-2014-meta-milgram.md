@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: milgram-yale-data
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
     - "red-team 2026-12-13: evidence_type changed from meta-analysis to primary-study. The paper pools conditions from one laboratory's own series, not independent studies, so it must not count as the strong source a solid grade requires (same ruling as packer-2008-systematic-disobedience)"
     - "red-team 2026-12-13: the sentence on perry-2019 said belief varied by condition, which that note does not report; reworded to what it reports. Added that Gina Perry is an author of both papers"
 redteam_fix_r2: {date: 2026-12-30, changed: "written from the open full text: direction and coefficient of each of the eight predictors, the unexpected and unstable legitimacy result, the count behind the pooled rate, and the authors' own limits; map section states the list with its directions"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC3976349 re-opened by NCBI efetch: 323 of 740, Tables 4 and 5 (all eight coefficients and signs, R-squared 0.30, illegitimacy p = .004 and .420), the code definitions, the caveat on that result and the belief limit in the Discussion; all match", verdict: pass}
 ---
 ## Thesis
 Milgram ran many small conditions, and the rate of going to the end differs sharply between them. Pooling the conditions shows which features of the situation move that rate. Obedience in this paradigm is conditional, not constant.

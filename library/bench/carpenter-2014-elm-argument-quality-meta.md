@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Abstract opened via OpenAlex: k = 134, generally consistent interaction, smaller pre-post effects, induction strength unrelated to effect size all match. The publication-bias and independence remarks are the librarian's inferences and are marked as such."
     - "Red-team pass 2026-12-13: record and abstract re-fetched at OpenAlex and Crossref; all checks hold. One Key findings bullet sat too close to the abstract's wording and was rewritten. Print issue is dated October 2015 at Crossref; the note already discloses the 2014 online date."
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the Kitchen paper is credited only with what its abstract says, and the circularity point is marked as this note's own reading"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1108/EJM-12-2011-0776 re-opened: it asks for a better conception of argument quality and names neither pretests nor circularity; the note now says so", verdict: pass}
 ---
 ## Thesis
 Dual-process models predict that strong arguments beat weak ones, and that the gap widens when the audience processes centrally. The pooled record is broadly in line with that prediction.

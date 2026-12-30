@@ -14,11 +14,12 @@ access: book
 tier: bench
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
-redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the no-replication line limited to the book; the held laboratory test and the neighbouring goal-contagion evidence added with their limits; map section links the experiment"}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the no-replication line limited to the book; the held laboratory test and the neighbouring goal-contagion evidence added with their limits; map section links the experiment; after the second key, the corcoran-2020 line says that only one of its three studies measured goal pursuit"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "first pass failed the corcoran-2020 sentence; the corrected one matches the OpenAlex abstract of 10.1080/23743603.2020.1767502 and the full text PMC7909217 (840 students, inference on explicit and spontaneous measures, pursuit measured in Study 2 only, no uptake). The lebreton-2012 and brohmer-2021 sentences compared with the held notes: design, limits, g and intervals match", verdict: pass}
 ---
 ## Thesis
 Desire is copied. A person wants an object because a model, the mediator, wants it or seems to. Desire is therefore a triangle of subject, model and object, not a straight line from person to thing.
@@ -36,7 +37,7 @@ Literary criticism. Girard reads major European novels and argues that the great
 - Nothing to replicate or retract in the book itself: it is not empirical.
 - The Internet Encyclopedia of Philosophy entry on Girard (https://iep.utm.edu/girard/) lists the main objections. The theory was built from fiction, not from tested observation. It grew into a system that claims to explain all of culture. Its later scapegoat thesis absorbs any counter-example, so critics call it unfalsifiable in Popper's sense. Critics also say rival explanations for the same behaviour are ignored.
 - Girard did not state the idea as a testable prediction. Later laboratory work tested its narrow core. [[lebreton-2012-mimetic-desires-brain]] found that people rated objects as more desirable once they had seen them as another agent's goal. The same lab found the effect again; that note records no independent direct replication. The study does not test rivalry, envy or scapegoating.
-- The neighbouring goal-contagion literature is a cousin of the idea, not a direct test. The meta-analysis [[brohmer-2021-goal-contagion-meta]] gives g = 0.30 (95% interval 0.21 to 0.40) and, after a correction for publication bias, 0.15 (-0.02 to 0.32). [[corcoran-2020-goal-contagion-null]], from an overlapping team, found no effect in three experiments.
+- The neighbouring goal-contagion literature is a cousin of the idea, not a direct test. The meta-analysis [[brohmer-2021-goal-contagion-meta]] gives g = 0.30 (95% interval 0.21 to 0.40) and, after a correction for publication bias, 0.15 (-0.02 to 0.32). [[corcoran-2020-goal-contagion-null]], from an overlapping team, ran three experiments (840 students). Participants inferred the other person's goal, at least on explicit and spontaneous measures. In the one study that measured pursuit (Study 2), they did not take it up.
 - Status: history and hypothesis source. Never cite it as evidence that a specific desire was copied.
 
 ## What it changes in the map

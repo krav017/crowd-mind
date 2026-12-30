@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the laboratory record is described as mixed, with ziegelmeyer-2010 linked; the results of the authors' own later experiment added from the abstract of its 2018 version"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstracts of 10.1007/s10683-009-9232-x, 10.1257/aer.100.5.2340 and W4301508684 re-opened: beliefs, one third, 75%, 25%, 35%, 16% and the late-entry result match, and 10.2139/ssrn.2704746 serves no abstract; the claim rational-herding-and-fragile-cascades agrees", verdict: pass}
 ---
 ## Thesis
 The rational cascade model assumes each person works out how much of a predecessor's choice is copied. This paper drops that assumption. People instead read every earlier action as if it showed only that person's own private signal. The result is herding that is worse than the rational kind.
