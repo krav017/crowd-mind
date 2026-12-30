@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -35,6 +35,7 @@ librarian_fix_p8:
   - 'Method: the year 1979 is cut; no opened page behind this note gives it.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; OpenAlex abstract names the Who concert at Riverfront Coliseum, no year.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 redteam_fix_r2: {date: 2026-12-30, changed: "the open full text was read at pp. 21-24 and 161-168; the account of the night and the result of the plaza reconstruction are added from those pages"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Thesis PDF downloaded today from the Carleton repository; every added sentence and figure read on printed pp. 21-24, 161 and 163-168. Fixed in place: the match with Johnson's interviews is not independent, since the thesis draws on that paper (p. 21). wording_check --offline --cross: 1 chance hit of 7 words, older sentence, unrelated report", verdict: minor}
 ---
 ## Thesis
 Crowd simulations that model only physics miss what people know, intend and tell each other. Putting simple human behaviours inside a microscopic movement model reproduces how crushes build.
@@ -57,7 +58,7 @@ From the thesis text, by printed page:
 - Front-to-back signalling cut the number of injuries substantially in this scenario (pp. 165-168).
 
 ## Replication and critique
-OpenAlex flags no retraction. A thesis is examined but is not a journal article; a related conference chapter exists (Henein and White, 2009, DOI 10.1007/978-3-642-04504-2_28). A simulation shows that a mechanism is sufficient, not that it operated on the night. The model's rules were set by the author. Its picture matches the interviews in [[johnson-1987-who-concert]]: people at the back could not know what was happening at the doors. Compare the panic-driven model in [[helbing-2000-escape-panic]].
+OpenAlex flags no retraction. A thesis is examined but is not a journal article; a related conference chapter exists (Henein and White, 2009, DOI 10.1007/978-3-642-04504-2_28). A simulation shows that a mechanism is sufficient, not that it operated on the night. The model's rules were set by the author. Its picture matches the interviews in [[johnson-1987-who-concert]], which the thesis itself draws on, so the match is not independent support: people at the back could not know what was happening at the doors. Compare the panic-driven model in [[helbing-2000-escape-panic]].
 
 ## What it changes in the map
 It gives the Cincinnati case a mechanism other than panic: missing front-to-back information in a dense queue.

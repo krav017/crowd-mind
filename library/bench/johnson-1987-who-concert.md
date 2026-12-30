@@ -14,11 +14,12 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "the lesson for other cases now asks about motive, which the abstract reports, not direction"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1525/sp.1987.34.4.03a00040: most competition reflected efforts to escape the crush, not to enter; no direction given; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The deaths outside The Who concert in Cincinnati in late 1979 were not caused by a panicking, trampling crowd. The stampede story came from the media, not from the evidence.

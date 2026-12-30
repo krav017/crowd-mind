@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: beknazar-stalinski-toxicity-extension
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: minor
@@ -32,6 +32,7 @@ review:
 librarian_twin_r7: {date: 2026-12-27, changed: "deps line lists the citing files; Key findings says that the note holds no YouTube result for users' own posts; the Warwick copy did not answer today"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "The new line is true of the note: it gives figures for users own posts on Facebook and Twitter and none on YouTube. The Warwick copy was not re-opened. Dependents list equals a fresh grep. wording_check offline: 0 prose hits", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the paper is listed as forthcoming in the American Economic Review; the figures here stay tied to the working paper"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "AEA page for 10.1257/aer.20250068 opened: same title, listed under Forthcoming Articles of the American Economic Review; figures stay tied to the working paper; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Hiding toxic posts and comments from users for six weeks made them engage less with social media and post less toxic content themselves. Platforms that curb toxicity may give up some engagement.

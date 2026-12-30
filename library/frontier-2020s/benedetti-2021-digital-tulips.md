@@ -14,9 +14,9 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -29,6 +29,7 @@ review:
 r6t_p8: {date: 2026-12-27, changed: "Method: the dating phrase of the working-paper abstract is given in its own five words and left open between the money and the sales (Crossref record of the SSRN version re-opened; SSRN page answered 403, not opened)"}
 skeptic_r6t_p8: {date: 2026-12-27, checked: "git diff HEAD read. Crossref abstract of 10.2139/ssrn.3182169 re-opened: 2390 completed ICOs, 12 billion dollars raised, then the five quoted words, then 179%, 16 days, 48%, 30 trading days. The dating phrase follows the sum and can be read either way, so leaving it open is right. One quote, 5 words. wording_check offline cross: 0 prose hits; 7-word run test against the abstract: 0 hits", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the abstract of the journal version was read and gives the same figures"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "IDEAS page of the journal article opened: 2,390 sales, 12 billion dollars, 179%, 16 days, 48%, 30 trading days, as in the working paper; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Buyers in token sales earned very large early returns on average. The pattern looks like extreme underpricing at issue, followed by further gains once trading began.

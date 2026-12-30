@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: deliberative-polling
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -29,6 +29,7 @@ review:
     - "Moderators and balanced briefings are not in this abstract or in any opened page in the library; the sentence now says so."
     - "Added the authors' own causal interpretation as an unchecked claim."
 redteam_fix_r2: {date: 2026-12-30, changed: "the open article PDF was read in part; the design features, the authors' standing on their own interpretation and the three features they think matter now carry page numbers"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Article PDF, pp. 1214, 1221-1223: design features, the three argued features, faint and plausible as the authors' words for the pattern, effects of single features left to later tests; all as stated; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Critics say small-group discussion distorts opinion in three ways: it shrinks the spread of views (homogenization), pushes the group mean to the nearer extreme (polarization), or pulls it toward the views of advantaged members (domination). The authors test all three on a large pool of Deliberative Polls and find none of them is routine.

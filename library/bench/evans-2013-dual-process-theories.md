@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "fix: the last sentence of 'What it changes' named one defining feature; the abstract names two"
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "the 2018 critique is described by the three charges in its abstract"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "PubMed 29571664 abstract: the three charges are there and stand as the abstract's own case; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Critics treat all dual-process theories as one theory and attack that. The authors defend a narrower version. Fast autonomous processes (Type 1) supply a default answer. Slower reasoning (Type 2) may step in and replace it. Only two features define the difference: Type 2 supports hypothetical thinking and draws heavily on working memory.

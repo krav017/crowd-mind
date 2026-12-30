@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "More than two thousand deaths, about 30 countries, the eight earlier tolls and the 70% estimate are in the abstract. The 70% refers to human stampedes."
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 redteam_fix_r2: {date: 2026-12-30, changed: "the full letter was read; its toll is credited to the two news agencies it cites"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Full letter PMC5038153 opened at NCBI: para 2 gives more than two thousand deaths citing references 3 (Associated Press, at least 2,177) and 4 (Reuters, at least 2,070); wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 The 2015 Mina crush was the deadliest Hajj crowd disaster in recent decades, and it repeats a known pattern. Prevention needs a structured injury-prevention framework and real data, not news reports.

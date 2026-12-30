@@ -20,7 +20,7 @@
 > | MINDEX | 8 | yes | yes |
 > | METH | 4 | yes | no |
 > | CARD3 | 23 | yes | yes |
-> | LIB5 | 17 | yes | no |
+> | LIB5 | 17 | yes | yes |
 > | TAIL | 10 | yes | yes |
 >
 > Earlier order, kept for the record:

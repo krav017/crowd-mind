@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: minor
@@ -95,6 +95,7 @@ review_r6_fix:
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the settling-time result of the independent network study is given by memory length from its version 2, with the dependence on the model"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "arXiv 2606.04197v2 PDF: abstract, paragraphs 3.16 and 3.17, Table 4. All six settling times match by group and memory; at most 24% of centralised runs end on one convention; two of three other models uncertain or absent. Version 2 searched for leak, contamin and memoris: no hit; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 In a naming game played only by language-model agents, each population settled on one shared name with no central control. The population as a whole also favoured some names that single agents, tested alone, did not favour. A block of agents that never switched could then move the population to a new name. The authors read this as emergent convention formation. A reply posted as an arXiv preprint, version 1 only and with no journal version ([[barrie-2025-llm-data-leakage]]), argues that the same output is what one would see if the models were recalling known results about coordination games from their training data, so emergence is not shown. Read the results as the observed behaviour of these models under this prompt, not as proof that machine conventions form the way human ones do.

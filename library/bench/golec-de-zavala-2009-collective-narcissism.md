@@ -17,7 +17,7 @@ independence_group: golec-cichocka-collective-narcissism
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,8 @@ review:
     - "Holtzman 2024 (Collabra, DOI 10.1525/collabra.117048) was opened and left out: it criticises a different measure, not this scale."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+redteam_fix_r2: {date: 2026-12-30, changed: "By the orchestrator: sternisko-2021 cited for conspiracy belief only, it did not measure hostility"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1177/01461672211054947: conspiracy belief and spread, 56 countries. Fixed in place: the line on hostility is limited to the abstract, the only part read; wording_check --offline --cross: 0 prose hits", verdict: minor}
 ---
 ## Thesis
 Some people hold an inflated belief in their group's greatness and are emotionally invested in it. The paper names this collective narcissism. It claims that this, not narcissism about the self, explains hostility toward other groups.
@@ -42,7 +44,7 @@ Five studies introduce and validate a scale. They relate it to individual narcis
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction found (OpenAlex flag checked). The low implicit group esteem result came from one study. A preregistered replication with N = 481 did not reproduce it, see [[fatfouta-2021-collective-narcissism-replication]]. The link to hostile and conspiratorial beliefs about outsiders has held in much larger data, see [[sternisko-2021-national-narcissism]], though that team includes an author of this paper. A 2022 review led by the founding author reports meta-analytic evidence that the link to conspiracy belief is robust and varies with the content of the theory (DOI 10.1016/j.copsyc.2022.101360, abstract read on OpenAlex, no note yet). It is in-house, and its abstract gives no pooled number. The evidence is correlational throughout.
+No retraction found (OpenAlex flag checked). The low implicit group esteem result came from one study. A preregistered replication with N = 481 did not reproduce it, see [[fatfouta-2021-collective-narcissism-replication]]. The link to conspiracy beliefs has held in much larger data, see [[sternisko-2021-national-narcissism]] (its abstract reports no measure of hostility to outsiders), though that team includes an author of this paper. A 2022 review led by the founding author reports meta-analytic evidence that the link to conspiracy belief is robust and varies with the content of the theory (DOI 10.1016/j.copsyc.2022.101360, abstract read on OpenAlex, no note yet). It is in-house, and its abstract gives no pooled number. The evidence is correlational throughout.
 
 ## What it changes in the map
 It founds the construct and separates defensive group pride from plain group attachment. The idea that the pride masks hidden doubt about the group is not supported and should be marked as such.

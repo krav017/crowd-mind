@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -83,6 +83,7 @@ librarian_fix_p8:
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Dutta sentences checked against the note dutta-2021-ira-contact-behavior and the arXiv v2 full text (pdftotext copy read today): six months each side (p. 90:10), 8,023 baseline users with no before-and-after values, compared by KS test (p. 90:9), larger change among users who engaged back on most count measures (p. 90:20), no claim of cause and effect (Limitations, p. 90:21). Fixed in place: the calendar spans are stated on p. 90:17, not p. 90:9, so that locator was added. Stored old wording replaced by a pointer: not checked, as the brief allows.", verdict: minor}
 redteam_fix_r2: {date: 2026-12-30, changed: "the less settled behaviour is narrowed to posting, from one uncontrolled association; the null on whom users follow is added"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "PMC6955293 full text: two of six outcomes come from the political accounts users follow, no significant effect on any of the six; dutta-2021 note, Thesis and Results: a rise in posting, no control for the calendar; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Week-to-week success of Russian troll tweets came before matching moves in one candidate's poll numbers in 2016, which the authors take as a sign of possible influence.

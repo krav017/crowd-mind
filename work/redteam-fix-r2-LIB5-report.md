@@ -43,3 +43,29 @@
 ## Unsettled
 
 - `andrews-1997`, Thesis: "not a single season of protest, explains" is stronger than the abstract, which gives local movements "a central, though complex, role" and does not name Freedom Summer. The note marks the contrast as its own reading further down. Not on the list, left alone.
+
+## Second key (skeptic, 2026-12-30)
+
+17 files checked, 0 fail: 10 pass, 7 minor (fixed in place). All are signed `verified`. Sources were opened again today: the OpenAlex and PubMed abstracts, arXiv 2606.04197v2, PMC6955293 and PMC5038153 at NCBI, the Carleton thesis PDF, the AEA and IDEAS pages. The Luskin article PDF was read from the copy saved by an earlier part.
+
+| file | verdict | note |
+|---|---|---|
+| `mark-2008-cost-interrupted-work` | minor | The cost was laid on "the situation". The abstract says personality predicts it too, so the line now says that it arises under interruption and differs between people |
+| `luskin-2022-deliberative-distortions` | pass | pp. 1214 and 1221-1223 carry every statement |
+| `cialdini-1990-focus-theory` | pass | |
+| `ashery-2025-llm-conventions` | pass | All six settling times match Table 4 |
+| `ruck-2019-ira-twitter-polls` | pass | |
+| `fatfouta-2021-collective-narcissism-replication` | minor | "Did not measure hostility" was wider than what was read; limited to the abstract |
+| `enikolopov-2020-social-media-protest` | pass | |
+| `evans-2013-dual-process-theories` | pass | |
+| `johnson-1987-who-concert` | pass | |
+| `andrews-1997-movements-political-process` | minor | Thesis was stronger than the abstract (10.2307/2657361). It now gives local movements a major but complex part long after the peak, and drops "not a single season of protest, explains" |
+| `benedetti-2021-digital-tulips` | pass | |
+| `henein-2008-crowds-made-of-people` | minor | The match with Johnson's interviews is not independent: the thesis draws on that paper (p. 21). Said so |
+| `salamati-2016-mina-stampede-intervention` | pass | |
+| `beknazar-yuzbashev-2025-toxic-content-engagement` | pass | |
+| `golec-de-zavala-2009-collective-narcissism` | minor | Same narrowing as in `fatfouta-2021-collective-narcissism-replication` |
+| `freedom-summer-1964` | minor | Sources line: the abstract studies local movements, so "local organization" was replaced. Existing record extended |
+| `hypothesis-protest-news-not-calls` | minor | The new line is right as written; the word minor comes from the earlier check in the same record, which was extended |
+
+The `andrews-1997` item under "Unsettled" is closed. `wording_check --offline --cross`: one hit, the older sentence in `henein-2008-crowds-made-of-people`. The twins in files outside the list were not touched.

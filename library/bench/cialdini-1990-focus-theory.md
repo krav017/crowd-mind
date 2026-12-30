@@ -14,11 +14,12 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "the replication's follow-up did raise the salience of the norm; what reversed is the effect on littering"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1016/j.jenvp.2021.101573: follow-up salience higher with a single piece than in a clean setting, littering effect contrary to 1990, injunctive norm appears to weaken; the inference on attention is marked as the note's; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Earlier research gave mixed results on whether norms explain behaviour. The authors argue that the confusion came from lumping two different norms together. A descriptive norm is what most people do. An injunctive norm is what most people approve or disapprove of. The two can pull in opposite directions in one setting. A norm guides action only when attention is on it.

@@ -11,8 +11,8 @@ status: verified
 author_agent: analyst
 reviewer_agent: skeptic
 last_checked: 2026-12-30
-redteam_fix_r2: {date: 2026-12-30, changed: "recruitment line scoped with its search; the Andrews abstract described without a result it does not report; local spokespeople speculated"}
-skeptic_redteam_r2: {date: 2026-12-30, checked: "federal report (48 pages) p. 9 and the keyword search repeated: recruiting appears only for Klansmen, pp. 7, 17 and 47; Andrews abstract: white strategies critical to the analysis, no separate result; 1 of 1 changed timeline bullet checked; wording_check --offline --cross: 0 prose hits", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "recruitment line scoped with its search; the Andrews abstract described without a result it does not report; local spokespeople speculated. Then, by the orchestrator: Sources line on Andrews 1997 aligned with the abstract"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "federal report (48 pages) p. 9 and the keyword search repeated: recruiting appears only for Klansmen, pp. 7, 17 and 47; Andrews abstract: white strategies critical to the analysis, no separate result; 1 of 1 changed timeline bullet checked; wording_check --offline --cross: 0 prose hits. Then the Sources line on Andrews 1997 against the same abstract, by a second skeptic run: the study is of local movements, so organization was replaced in place; no timeline or who-moved-first line changed, wording_check repeated: 0 prose hits", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, 1964, first sentence). Compared with the old sentence and with the cached PDF text of the federal report, located by PDF page: on p. 5 the report places COFO among the state's most active civil rights groups, dates its voter registration drive to the summer of 1964 and gives the Freedom Summer name as the promotional label. The new sentence keeps the attribution to the federal report, COFO, the summer of 1964, the name and p. 5; the ranking of COFO is given as the report's own, which it is. The 720 and 241 of the 1986 abstract and both McAdam locators are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
@@ -153,6 +153,6 @@ No independent critique or re-analysis of the Freedom Summer data is in the libr
 - [[mcadam-1993-social-ties-activism]]: the claim that tie studies must specify which ties matter and allow for competing ties; abstract only, no results read.
 - [[mcadam-1989-biographical-consequences]]: the 1983-84 follow-up of 212 volunteers and 118 no-shows; abstract.
 - [[us-doj-2016-neshoba-murders-report]]: the dated record of the church attack, the murders, the search and the convictions; contents page (p. 2) and pp. 3-12 read.
-- [[andrews-1997-movements-political-process]]: local organization and white counter-strategy as drivers of long-run outcomes; abstract.
+- [[andrews-1997-movements-political-process]]: local movements and later Black political outcomes, with white counter-strategy as part of the analysis; abstract.
 - [[opp-1993-dissident-groups-networks]], [[mateo-2022-belarus-pre-existing-networks]], [[larson-2019-networks-protest]]: ties and turnout in three other protests, by unrelated teams; abstracts.
 - [[aral-2017-exercise-contagion]]: a limit on counting contacts; about running, not protest.

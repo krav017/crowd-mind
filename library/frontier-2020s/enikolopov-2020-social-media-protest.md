@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: enikolopov-petrova
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_round5:
   date: 2026-12-14
@@ -41,6 +41,7 @@ review:
       checks:
         - "Edited channel bullet re-checked against the OpenAlex abstract: the coordination-cost reading is presented there as a suggestion from additional results, as the note says. 4.6% and 19% re-confirmed. Corrigendum record 10.3982/ecta20824 re-fetched on OpenAlex (erratum, 2023); its text remains unread, as the note says."
 redteam_fix_r2: {date: 2026-12-30, changed: "the coordination channel is stated as a suggestion in the thesis, and the map line ties the causal estimate to protest, not to the channel"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.3982/ecta14281: channel given as a suggestion from additional results; causal estimate is for protest; both changed lines agree with Key findings; wording_check --offline --cross: 0 prose hits", verdict: pass}
 ---
 ## Thesis
 Wider use of the social network VK caused more protest in Russian cities in 2011. The paper's further results suggest that the channel was cheaper coordination, not exposure to criticism of the government; the channel is not separately identified.
