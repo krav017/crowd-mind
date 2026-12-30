@@ -5,9 +5,9 @@ claim: Like-minded groups move to more extreme positions after discussion
 grade: contested
 supporting: [sunstein-2009-going-to-extremes, schkade-2010-deliberation-extremism, isenberg-1986-group-polarization-meta, hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms]
 opposing: [gronlund-2015-enclave-deliberation, fishkin-2021-america-one-room, luskin-2002-considered-opinions, luskin-2022-deliberative-distortions]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; five changed passages and two list entries. Strandberg sentences against the strandberg-2017 note (Key findings; Replication and critique): like-minded groups polarized under free discussion and did not under deliberative norms, no sample or effect size in the abstract, shares authors with gronlund-2015 and counts with it as one group, independent of schkade-2010: match. Hobolt sentence against the hobolt-2023 note: preregistered, 724 partisans in England, same-party against mixed discussion: match (the note adds that 658 of the 724 took part in discussions). The re-read sentence that the count for solid is now met for free discussion (three experiments from three teams, one large and preregistered) follows from the types: schkade-2010, strandberg-2017, hobolt-2023. Lists: 8 slugs exist, all verified true (gronlund-2015 reads draft pending the g-k signatures). Adding hobolt-2023 and strandberg-2017 to supporting is fair. Units: supporting 5, opposing 2. Grade contested is the lower grade and is justified: the sentence carries no condition and the deliberative-norms results run against it. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -36,6 +36,7 @@ skeptic_fix_p8:
 carryback_p8: {date: 2026-12-27, added: [luskin-2022-deliberative-distortions], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; luskin-2022 (2,601 pairs, 21 polls, faint drift to moderation, abstract only, authors built the method) matches; Luskin and Fishkin are on both the 2002 and the 2022 papers, so the Deliberative Polling papers are one unit. Units: 4 for (sunstein with schkade; isenberg; hobolt; strandberg, whose team also wrote gronlund), 2 against. Contested right. The card agrees. Carryback at score 3 read; bail-2018 is not about deliberation. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the 2002 poll is described without a cause for the change in views, and what was read of the 2022 article is stated"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "The 2002 sentences against the OpenAlex abstract of 10.1017/s0007123402000194 re-opened (weighs group influence against information gain, no verdict, no polarization test) and the luskin-2002 note; the pages read of the 2022 article (1214, 1215) as that note records. Grade contested holds", verdict: pass}
 ---
 ## Why this grade
 

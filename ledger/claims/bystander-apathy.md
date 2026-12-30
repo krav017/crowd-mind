@@ -5,9 +5,9 @@ claim: Bystanders in groups do not help
 grade: contested
 supporting: [darley-1968-bystander-intervention, latane-1981-group-size-helping, fischer-2011-bystander-meta-analysis, liebst-2019-cctv-bystander]
 opposing: [philpot-2020-cctv-intervention, levine-2008-responsive-bystander, manning-2007-kitty-genovese, kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -19,6 +19,7 @@ review:
 carryback_p8: {date: 2026-12-27, added: [kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; the 11 notes read, Dezecache abstract opened on OpenAlex. 7 author-linked units by hand (the camera, group-size and Genovese papers form one chain through Levine). Contested right. Fixed: only the Drury note speaks of strangers, so the lead sentence no longer does; the camera line now says what it counts, since the Itaewon study also counts victims helped. Carryback at 3: nothing left that bears.", verdict: minor}
 redteam_fix_r2: {date: 2026-12-30, changed: "What would change the grade: the narrow claim is scoped to what its two named sources tested"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "Up paragraph against the OpenAlex abstracts of 10.1037/a0023304 (pool from the 1960s to 2010, weaker under danger, non-negative effects in some dangerous emergencies) and 10.1002/ab.21853 (classical effect in violent incidents, no shared author) re-opened. The owner's refusal to call the pool independent of the founding studies is right. The narrow claim fits the rule for solid; grade contested holds for the claim as stated", verdict: pass}
 ---
 ## Why this grade
 

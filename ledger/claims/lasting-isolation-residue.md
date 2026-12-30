@@ -5,9 +5,9 @@ claim: "Lockdown isolation left a lasting residue in the social behaviour of som
 grade: hypothesis
 supporting: [sutin-2022-personality-change-pandemic, rebechi-2024-loneliness-five-countries, ernst-2022-loneliness-meta-analysis, orben-2020-social-deprivation-adolescence, madigan-2023-youth-depression-anxiety-meta, salanti-2024-mental-health-dose-response]
 opposing: [sun-2023-mental-health-134-cohorts, buecker-2021-loneliness-covid-review, prati-2021-lockdown-meta-analysis]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
@@ -61,6 +61,7 @@ countersign_2:
 carryback_p8: {date: 2026-12-27, added: [madigan-2023-youth-depression-anxiety-meta, salanti-2024-mental-health-dose-response, prati-2021-lockdown-meta-analysis], thin_lines_changed: 2}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 9 cited notes opened, with their Replication and critique sections. Abstracts of madigan-2023, salanti-2024, prati-2021 and sun-2023 opened at OpenAlex: 25 studies with g = 0.17 and loneliness not significant, 41 studies of low to very low confidence, 53 cohorts, 0.26, 0.32 in girls and a search to May 2022 match. Absence lines tried by library grep: hold for the notes named. Units: 5 separate teams with data and one theory paper for, 3 against; none measures behaviour after restrictions ended. Hypothesis stands, with its test. wording_check --offline --cross: 0 hits in the claim text, 2 in an older countersign record.", verdict: minor, fixes: ["the absence lines are scoped to nine notes; a pointer now names the two outside studies that the sibling frontier file already describes (doi 10.1001/jamanetworkopen.2025.32008 and 10.1016/j.epidem.2024.100778, abstracts opened), with no weight on the grade"]}
 redteam_fix_r2: {date: 2026-12-30, changed: "Cohort hints: the published letter on the Madigan pool and the authors' reply are named, both unread, and the two figures are marked as printed"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "Added sentences against the madigan-2023 note (Replication and critique) and both OpenAlex records re-opened (10.1001/jamapediatrics.2023.3046 and .3043): titles, authors, pages match, no abstract on either, so both unread is right. Neville and Madigan are on the pool's author list. 0.26 and 0.32 match the note. Grade hypothesis holds", verdict: pass}
 ---
 ## Why this grade
 The claim needs three things: an effect during lockdowns, persistence after them, and concentration in some cohorts. The sources show the first, hint at the third, and reach only to 2022 on the second, too soon to call any change lasting (searched: the nine evidence notes cited below, Method and Key findings).

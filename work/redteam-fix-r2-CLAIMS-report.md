@@ -52,3 +52,21 @@ Bodies of the Daly letter and its reply, of the 2018 comments and rejoinder on t
 ## Tools
 
 `validate.py`: 0 errors. `wording_check.py --offline --cross` over the 15 files: 2 hits, both in an older frontmatter record of `lasting-isolation-residue` (lines 38 and 39), none in new text. The Tunçgenç, arXiv, AEA and PubMed texts may be outside the cache; the new sentences were compared with them by eye.
+
+## Second key (librarian, 2026-12-30)
+
+15 claims checked: 13 pass, 2 minor (fixed in place), 0 fail. All five findings and all twins in the list are cured from their sources. The owner's change to the bystander correction is upheld: the pool runs from the 1960s to 2010, so it is not shown to be free of the founding studies.
+
+Opened again: OpenAlex records for the Daly letter and its reply, the Tunçgenç reply, Milli, Fischer, Liebst, Luskin 2002, Voigtländer, Reicher 2007, Stott 2008 and the Nassauer book; Crossref funders for Stott 2008; the five PubMed records on the two-types critique; the AEA page; the arXiv abstract and HTML v2 of the Nextdoor paper; Table 5 and the Discussion of the Milgram synthesis (PMC3976349). The other changes were checked against the held notes (`proulx-1991-underground-evacuation-messages`, `bai-2025-llm-messages-policy`, `gric-2023-sentiment-meta-analysis`, `mlakar-2026-consistent-minorities-tipping`, `ireland-2026-science-versus-scientists-trust`).
+
+| claim | verdict | finding |
+|---|---|---|
+| `outrage-is-socially-reinforced-online` | minor, fixed in place | the one result and the null also differ in what they measured: average toxicity of own posts, against counts of offensive posts and comments. Now said |
+| `committed-minorities-flip-conventions` | minor, fixed in place | the 3 consistent bots did not pick the alternative from round one; they sided with the majority until a status quo had formed (`mlakar-2026-consistent-minorities-tipping`, Method). Now said |
+| the other 13 | pass | every changed sentence matches its source |
+
+**Twin not in the owner's list.** `library/frontier-2020s/luskin-2022-deliberative-distortions.md`:45 says the random samples, moderators and balanced briefings are also unverified in `luskin-2002-considered-opinions`. That note now records them from the open 2022 full text, Data section, p. 1214. Line 36 of the same note ("Full text not read") should then say that only pp. 1214 and 1215 were read.
+
+**Grades.** All 15 stand. No list changed.
+
+**Checks.** `wording_check.py --offline --cross` over the 15 files, and again on the two edited files after the fix: 2 hits, both in the older frontmatter record of `lasting-isolation-residue` that the owner named; none in new text. `validate.py`: 0 errors.

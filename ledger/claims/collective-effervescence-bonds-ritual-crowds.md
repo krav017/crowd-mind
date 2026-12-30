@@ -5,9 +5,9 @@ claim: Synchronized ritual gatherings raise bonding and wellbeing among particip
 grade: contested
 supporting: [paez-2015-perceived-emotional-synchrony, pizarro-2022-collective-effervescence-meta, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, rennung-2016-synchrony-prosociality-meta, hopkins-2015-explaining-effervescence, neville-2011-experience-collective-participation, clingingsmith-2009-impact-hajj, liebst-2019-sources-effervescence, yudkin-2022-transformative-mass-gatherings]
 opposing: [atwood-2022-expectancy-synchrony]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed paragraph, one removed request and one list entry. Atwood paragraph against the atwood-2022 note (Method; Key findings; Replication and critique): most synchrony studies lack adequate controls for experimenter bias, several outside replications with such controls did not recover the effects, the abstract neither names nor counts them, preregistered expectation study with people who never moved in synchrony, expectations matched the published pattern including the nulls, designs cannot rule out expectancy, no proof of no effect: all match. Lists: 6 slugs exist, all verified true (khan-2016 reads draft pending the g-k signatures). atwood-2022 as opposing is fair. Units: supporting 4, opposing 1. Grade contested follows: the causal leg is challenged. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -30,6 +30,7 @@ skeptic_fix_p8:
 carryback_p8: {date: 2026-12-27, added: [hopkins-2015-explaining-effervescence, neville-2011-experience-collective-participation, clingingsmith-2009-impact-hajj, liebst-2019-sources-effervescence, yudkin-2022-transformative-mass-gatherings, eade-1991-contesting-the-sacred], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; all cited notes read, Hopkins abstract opened (10.1080/02699931.2015.1015969). Six groups recounted from author lists and right. Blinded and unblinded figures match the rennung and mogan notes. Contested right. Fixed: the Hopkins abstract is silent on synchrony, so the sentence no longer says it was ruled out.", verdict: minor}
 redteam_fix_r2: {date: 2026-12-30, changed: "Why not solid: the state of the expectancy dispute now includes the published 2023 reply, read as an abstract; grade unchanged"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "The reply sentence against the OpenAlex abstract of 10.1162/opmi_a_00103 re-opened: four authors, volume, pages, both lines of argument match; it reports no new experiment. Atwood paragraph still consistent. No line left that calls the critique unanswered. Grade contested holds", verdict: pass}
 ---
 ## Why this grade
 

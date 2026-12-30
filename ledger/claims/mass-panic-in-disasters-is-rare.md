@@ -5,9 +5,9 @@ claim: Mass panic in disasters is rare; cooperation is the common response
 grade: contested
 supporting: [quarantelli-1954-panic, johnson-1987-who-concert, mawson-2005-mass-panic, aguirre-2011-station-fire, fahy-2012-panic-fire, dezecache-2021-mass-shooting, drury-2018-emergency-identity, drury-2020-covid-emergencies, averill-2005-wtc-occupant-behavior, proulx-1991-underground-evacuation-messages, sieben-2023-love-parade-eyewitnesses, sheppard-2006-panic-prone-public, grimm-2013-european-disasters, da-costa-2023-collective-behavior-review, drury-2009-everyone-for-themselves, cocking-2013-talking-hillsborough, bartolucci-2021-costa-concordia, drury-2015-chile-earthquake]
 opposing: [haghani-2019-panic-irrationality-herding, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, fletcher-2024-understanding-mass-panic]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -15,6 +15,7 @@ grade_history:
 carryback_p8: {date: 2026-12-27, added: [averill-2005-wtc-occupant-behavior, proulx-1991-underground-evacuation-messages, sieben-2023-love-parade-eyewitnesses, sheppard-2006-panic-prone-public, drury-2009-everyone-for-themselves, cocking-2013-talking-hillsborough, fletcher-2024-understanding-mass-panic, grimm-2013-european-disasters, da-costa-2023-collective-behavior-review, bartolucci-2021-costa-concordia, drury-2015-chile-earthquake], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 22 cited notes opened, with their Replication and critique sections. Units, recounted from author lists: the 18 supporting notes are 11 lines (Quarantelli; Johnson; Aguirre; Fahy, Averill and Proulx as one; Mawson; Dezecache; Sieben; Sheppard; Grimm; da Costa; the six Sussex notes as one), and the 4 opposing notes are separate, as the claim says. None of the supporting notes is a replication, a meta-analysis or a large preregistered study, so solid is not met; contested stands. Card panic-myth agrees. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["only one of the five metro drills named the fire; the sentence had read as if all five did (proulx-1991 note, Method and Key findings, drill 5)"]}
 redteam_fix_r2: {date: 2026-12-30, changed: "the metro drills are described without a statement on forewarning that the paper does not make"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "Metro sentences against the proulx-1991 note (Method; Key findings): no statement on forewarning, drill 5 start times 1:30 and 1:00, no rushing. No other line calls the drills unannounced. Grade contested holds", verdict: pass}
 ---
 ## Why this grade
 

@@ -5,9 +5,9 @@ claim: Large language models persuade at least as well as humans
 grade: contested
 supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts, chen-2026-persuasion-risks-framework, goldstein-2024-ai-generated-propaganda, caffier-2026-llm-donation-appeals]
 opposing: [liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns, chen-2026-persuasion-risks-framework, goldstein-2024-ai-generated-propaganda]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read as a word diff; the changes are confined to the independence paragraph. Count re-run today with the validator functions over this claim: supporting 7 notes in 5 units, opposing 5 notes in 4 units, as the paragraph now says, with the Salvi, Liu and expert-preprint notes in one joined unit. The named members of each unit agree with the author overlaps the paragraph already listed (Salvi on the Salvi and Liu papers; Hewitt and Tappin on the Liu preprint and the expert preprint; Tappin on the scaling paper). Every opposing unit also sits on the supporting side, so five units across both lists is right. No evidence sentence, number or list changed. Lists: 8 distinct slugs exist, all verified true (hackenburg-2026 reads draft pending the g-k signatures). Grade contested is the lower grade: the count for solid can be met on paper and the four reasons for holding it lower do not rest on the count. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -223,6 +223,7 @@ skeptic_fix_p8:
 carryback_p8: {date: 2026-12-27, added: [goldstein-2024-ai-generated-propaganda, caffier-2026-llm-donation-appeals], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 12 cited notes opened, with their Replication and critique sections. 15,443 of 17,422 recomputed from the note's table; 24.4%, 47.4%, 43.5% and 8,221 (goldstein-2024), 14.2 against 12.7 and 13.3 against 10.5 with 658 and 642 people (caffier-2026), p = .018 and I2 of 75.97% match. Author list of arXiv 2505.09662 opened: 40 names, as in the note. Taking the meta-analysis out of opposing is right: it finds no overall difference. The line on delayed comparisons with humans tried by library grep, holds. Units, recounted from author lists: 6 for without the meta-analysis; every opposing unit also stands on the supporting side. Contested stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the Bai comparison with lay writers now rests on the two studies that had a human arm, with their sample sizes"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "Bai bullet against the bai-2025 note (Method; Key findings): human arm in Studies 1 and 2 only, N = 1,203, 2,016 and 1,610, both topics match. The other lines that cite it do not rest on the total. Grade contested holds", verdict: pass}
 ---
 ## Why this grade
 

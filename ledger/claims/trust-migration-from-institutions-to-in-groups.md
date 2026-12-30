@@ -5,9 +5,9 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries, ireland-2026-science-versus-scientists-trust]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-30
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
@@ -85,6 +85,7 @@ countersign_3:
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 0, note: "no slug added; the valgardsson-2025 bullet now separates the full data set from the pooled democracies and gives the sizes"}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. valgardsson, fazio and brady-2022 notes opened, abstracts of the first two re-opened: 3,377 and 2,799 surveys, 143 countries and 89 democracies, 8.4, 7.3, 12.5 and 5.2 points match. Absence line tried by library grep (interpersonal, social and generalised trust, neighbours): holds. No source shows the migration half, so hypothesis stands. Fixed in place: one line of my own record of 2026-12-14 in this file sat too close to the Pew page and is reworded. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 redteam_fix_r2: {date: 2026-12-30, changed: "migration paragraph: the rise in trust in government is tied to the countries where the item was asked"}
+librarian_redteam_r2: {date: 2026-12-30, checked: "Sentence against the ireland-2026 note (Key findings): neighbours down 1.7 points in 95 countries, national government up 3.6 points, asked in 88 of them; agrees with line 98 of the file. Grade hypothesis holds", verdict: pass}
 ---
 ## Why this grade
 The claim has two halves: trust in institutions is falling, and that trust is moving to peers and in-groups. The first half has partial support. The second half has no supporting source, and the nearest measure points the other way.
