@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: kruglanski-significance-quest
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -30,6 +30,7 @@ review:
 librarian_wording_p8: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): one body sentence shared a run with the text of another library source; reworded, no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read in full: the only phase 8 change to the body is today's sentence on Jasko and colleagues 2016 under Replication and critique; no other line differs. Old: 1,496 people who committed ideologically motivated crimes in the United States. New: 1,496 people whose crimes in the United States had an ideological motive. Checked against the Jasko abstract re-fetched at https://api.openalex.org/works/doi:10.1111/pops.12376 (200, not retracted): n = 1496, ideologically motivated crimes in the United States, economic and social loss of significance each a positive predictor of violence, radicalized friends but not family. Number, country, predictors and the same-group caveat unchanged. Kruglanski record re-fetched at https://api.openalex.org/works/doi:10.1111/pops.12163: not retracted; three-part model in the abstract. wording_check --offline --notes: 0 prose hits, 0 quote-rule hits; --cross: 0 prose hits. Frontmatter parses with every required field.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "added the outside meta-analysis of the theory with its pooled links and limits, and the 2022 restatement by the same group; the weak-prediction point now rests on the pooled result as well as the librarian's argument"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; OpenAlex abstract 10.1177/15248380231176056 re-fetched (17 reports, 42 studies, all links significant, strong for the quest, moderate for narrative and network, low for need); the four correlations, the intention-only outcome and the shared authorship compared with the held note; the 2022 restatement is same-group. The two offline wording hits are in an older review record, not in the body", verdict: pass}
 ---
 ## Thesis
 People turn to violent extremism when they seek to matter. The need for personal significance is the motive; an ideology and a network turn that motive into violence.

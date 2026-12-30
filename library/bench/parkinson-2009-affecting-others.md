@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: parkinson-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "red-team 2026-12-13: OpenAlex record and abstract re-fetched; 41 participants, 3 weeks, volume, issue and pages confirmed; one finding was near the abstract's wording and was rewritten"
 redteam_fix_r2: {date: 2026-12-30, changed: "added the analysis that uses the other person's own private ratings (49 decisions, 19 participants) with its coefficients, nulls and limits, and the sample details, from the open accepted manuscript"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; accepted manuscript text read at pp. 10 to 13 and 18 to 20: 15 and 26, 349, 232 from 39, 49 from 19; r .42, .57, .44, .44; betas .28, .57, .49, .44; the appraisal control and the perception control are separate steps; both nulls and the retrospective ratings match", verdict: pass}
 ---
 ## Thesis
 In daily decisions, another person's anxiety or excitement shifts one's own. Part of the shift runs through changed judgments of the situation, as social appraisal theory predicts. Part does not, which points to a more direct route as well.

@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (BBC page read: 2,000 surveyed, 112 with brain recording, Statistic Brain citation and the two untraceable sources confirmed; published 10 March 2017)"
 redteam_fix_r2: {date: 2026-12-30, changed: "the sentence on the 2008 interruption study now says what its abstract reports"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; OpenAlex abstract 10.1145/1357054.1357072 re-fetched: interrupted tasks finished in less time, more stress, no count of switching; experiment design from the held note", verdict: pass}
 ---
 ## Thesis
 The claim that human attention fell from 12 seconds to 8 seconds, below a goldfish, has no traceable research behind it.

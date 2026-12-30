@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -38,9 +38,10 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 redteam_fix_r2: {date: 2026-12-30, changed: "the count of held cases split by prior belief is corrected and sourced; added the held forced-exposure experiment that finds the reverse on who is moved, with why it does not test this result; the lesson on opponents is narrowed to match"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; abstracts 10.1111/ajps.12355, 10.1093/qje/qjv030, 10.1073/pnas.1414822112 and 10.1017/psrm.2025.10040 re-fetched and compared, with the held 2025 note for selectors, same-session outcome and the non-selector gain. Fixed in place: the thesis said the broadcasts failed on opponents; the abstract says less effective and to some degree counter-effective", verdict: minor}
 ---
 ## Thesis
-Openly partisan foreign television changed votes in Ukraine. It worked on viewers who already leaned its way and failed, or backfired, on those who leaned against it.
+Openly partisan foreign television changed votes in Ukraine. It moved most the voters who already leaned strongly its way. Among those who leaned strongly against it, it persuaded less and to some degree pushed the other way.
 
 ## Method
 A natural experiment. The reach of the Russian analog television signal inside Ukraine varied from place to place for reasons the authors treat as close to random. They compare places with and without reception, using fine-grained results from the 2014 presidential and parliamentary elections and a survey of their own. Only the abstract was read.

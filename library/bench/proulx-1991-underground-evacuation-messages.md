@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: minor
@@ -32,6 +32,7 @@ review:
       fixes:
         - "Key findings, drill 3: 'They did not know where to go' stated as fact. The paper offers two readings (waiting for the blocked route to reopen, or not knowing the alternative route) and reports people asking where to go. Reworded to match."
 redteam_fix_r2: {date: 2026-12-30, changed: "what the paper says about forewarning is stated as it stands; the comparison with the later video study now gives its two agreements and its null on announcements"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; open PDF text read at pp. 847 to 850: weekdays about mid-day, two staff in drill 2 knew, nothing on warning the public; Table 2 shares compared with the held 2021 note. Fixed in place: the comparison now says the shares are two-way, on the composite measure, and that only the staff link survives the joint model", verdict: minor}
 ---
 ## Thesis
 An alarm bell alone does not get people out of an underground station. People start to move much sooner when they are told what is happening, where, and what to do. Telling them that there is a fire did not cause disorder.
@@ -69,7 +70,7 @@ All numbers from Table 1 and the results text of the full PDF. Times are minutes
 ## Replication and critique
 - No retraction flag on OpenAlex. An OpenAlex search of citing works for comment, reply, replication, critique and failed (2026-12-13) found no critique.
 - Limits, from the full text: one station, one run per condition, no statistical test. Interview percentages do not always match the stated number interviewed (results section, drills 1, 2 and 5), so treat them as approximate. Conditions differ in more than one feature (staff, PA content, PA timing: the control-room PA in drills 3 and 5 began more than a minute after the bell by design). Fire officers on the escalators may have lowered the sense of threat.
-- Partly consistent with later video coding ([[van-der-wal-2021-incident-videos]], different team, different method). There, too, delay was more common in videos with an alarm sounding (48.8% against 28.2%) and less common with staff guidance (20.0% against 41.9%). Announcements showed no link with delay: prerecorded 35.0% against 34.9%, live 28.6% against 35.7%, not significant (Table 2 of that paper). [[forssberg-2019-pre-movement-time]] adds 2,486 pre-movement times from unannounced drills.
+- Partly consistent with later video coding ([[van-der-wal-2021-incident-videos]], different team, different method). There, too, delay was more common in videos with an alarm sounding (48.8% against 28.2%) and less common with staff guidance (20.0% against 41.9%). Announcements showed no link with delay: prerecorded 35.0% against 34.9%, live 28.6% against 35.7%, not significant (Table 2 of that paper; two-way comparisons on its composite measure of delay). With all predictors entered together only the staff link holds (Table 3). [[forssberg-2019-pre-movement-time]] adds 2,486 pre-movement times from unannounced drills.
 - Fits [[drury-2013-disaster-myths]]: the fear that truthful warnings cause panic was not borne out here.
 
 ## What it changes in the map

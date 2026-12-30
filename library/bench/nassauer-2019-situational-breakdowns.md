@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -39,6 +39,7 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 redteam_fix_r2: {date: 2026-12-30, changed: "the thesis sentence on motives and strategies now follows the abstract, which compares and does not rank"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; OpenAlex abstract 10.1093/oso/9780190922061.001.0001 re-fetched: situations can override motivations and strategies, their roles are compared, no ranking", verdict: pass}
 ---
 ## Thesis
 Protest violence is produced inside the event, when routine interaction between police and protesters breaks down. The abstract says that unfolding situations can override motivations and strategies, and that the book compares their roles. It does not rank them.

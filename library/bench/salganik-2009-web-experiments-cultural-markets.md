@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: music-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -28,6 +28,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the count of outside uses of the design now includes the larger one on political positions"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; compared with the three held notes: 549 and 215 users in the two product tests, 4,581 participants in two experiments on political positions, each by a different team", verdict: pass}
 ---
 ## Thesis
 The Music Lab result repeats with a different pool of participants.

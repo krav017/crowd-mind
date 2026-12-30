@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Added the missing counter-evidence: an independent experiment where anonymity had no direct effect and tended to strengthen norm conformity."
     - "Rost and Stahel 2022 DOI resolves at Crossref. Not retracted. No independent replication of the named-users result found."
 redteam_fix_r2: {date: 2026-12-30, changed: "added the 2026 meta-analysis that links anonymity with more online aggression, with its limits; the remedy line is now tied to these data and left open by that result"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; OpenAlex abstract 10.1177/15248380261476605 re-fetched: 80 studies, 57,725 participants, r = .463, 95% CI .342 to .568, no mention of group norms as a coded factor; the remedy line is hedged to match", verdict: pass}
 ---
 ## Thesis
 Online firestorms are norm enforcement. People attack a target to punish a perceived violation, and they gain from being seen doing so. Anonymity is not the main driver.

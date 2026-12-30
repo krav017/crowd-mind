@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "red-team 2026-12-13: record and abstract re-fetched at OpenAlex; 127 articles, 9%, 248 samples, 27,372 participants and d = 0.29 confirmed; not retracted. Kok 2018 abstract re-opened; one sentence repeated an 8-word run from it and was reworded."
 redteam_fix_r2: {date: 2026-12-30, changed: "the effect on behavior alone, the other two outcomes and the results by delay are now given from the open full text"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; PMC5789790 re-fetched by NCBI efetch: d 0.23, 0.31 and 0.27 with intervals, I-squared 92.37 for behavior, three delay bands, predictions on delay not supported, 1 to 14 days without mention of death -0.29 to 0.33, behavior by self-report or observation", verdict: pass}
 ---
 ## Thesis
 Messages that raise fear change attitudes, intentions and behavior on average. They rarely fail and were not found to backfire.

@@ -71,3 +71,28 @@ None. No `evidence_type`, `independence_group` or `verified` value changed.
 ## Checks
 
 `validate.py`: 0 errors. `wording_check.py --offline --cross`: 0 prose hits on the 15 files. The opened abstracts and full texts were also compared by script for 7-word runs: only the name of the body that commissioned the 1991 study, one run in an old sentence that crosses a full stop, and a statistic.
+
+## Second key (skeptic, 2026-12-30)
+
+15 of 15 signed: 11 pass, 4 minor (fixed in place), 0 fail. No grade, `evidence_type` or `independence_group` changed. Every finding in the work list is cured from its source; the declined corrections are rightly declined.
+
+Opened today: the OpenAlex abstracts behind the changed sentences, the Crossref record of the 2012 paper, five PubMed records, PMC5789790 by efetch. Read in the copies saved by the owner or the second look: the 2022 article PDF (pp. 1214, 1215), the 2009 and 2011 accepted manuscripts, the 1991 PDF (pp. 847 to 850).
+
+Fixed in place:
+
+- `peisakhin-2018-russian-television-ukraine`, Thesis: "failed" was stronger than the abstract. Now: the largest move among voters who leaned strongly toward Russia; less persuasion, and to some degree the opposite, among those who leaned strongly against (doi 10.1111/ajps.12355).
+- `luskin-2002-considered-opinions`, What it changes, last sentence: no longer credits learning. The abstract weighs group influence against information gain and gives no verdict (doi 10.1017/S0007123402000194).
+- `melnikoff-2018-mythical-number-two`: the comment by Pennycook and colleagues is described by its authors only. PubMed 29937320 has no abstract and its body was not opened, so which side it argues is not on record; its title itself calls the typology mythical. "Rules out the popular form" became "argues against", because the paper is an opinion article.
+- `proulx-1991-underground-evacuation-messages`: the video-study shares are two-way and on the composite delay measure. In the joint model only the staff link holds (held note of `van-der-wal-2021-incident-videos`, Table 3).
+
+Twins, added or changed:
+
+| place | wrong or stale | corrected fact |
+|---|---|---|
+| `map/1-foundations-history/modern-turn/social-identity-model-of-crowds.md:92` | The 2019 book "puts the weight on how the situation unfolds" | Abstract: it compares the role of unfolding situations with motives, strategies and context; situations can override motives and strategies; no ranking |
+| `ledger/claims/group-polarization-in-deliberation.md:47` | "opinion change through learning"; also "Only the abstract was read" of the 2022 paper | The 2002 abstract reports changed views and gives no verdict on the cause. The 2022 article PDF is open and was read at pp. 1214 and 1215 |
+| `map/5-judgment-uncertainty/heuristics-prospect/dual-process-thinking.md:70`; `ledger/claims/two-systems-fast-and-slow.md:42` (changes the owner's row) | The owner's row says the defenders replied directly | Write only: a 2018 comment by Pennycook, De Neys, Evans, Stanovich and Thompson, and a rejoinder by the authors; bodies not opened, arguments not on record |
+
+`tewari-2012-mass-gatherings-wellbeing:36` names only one of the two other papers of its project. That is a gap, not a wrong fact.
+
+Checks: `validate.py` 0 errors. `wording_check.py --offline --cross`: 0 body hits; two hits in an older review record of `kruglanski-2014-significance-quest`, not in the changed text.

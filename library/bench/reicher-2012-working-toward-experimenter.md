@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: haslam-reicher
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -37,6 +37,7 @@ skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by li
 librarian_twin_r4: {date: 2026-12-27, changed: "the absence line on outside tests replaced by the preregistered 2026 outside study, abstract opened on PubMed, with its limits; deps line lists the citing files"}
 skeptic_twin_r4: {date: 2026-12-27, checked: "Whole diff against HEAD. PubMed abstract 42174339 opened: orders to give real, mildly painful shocks; low and high groups by median split of the identification score; no effect on refusal; preregistered per its open practices statement; authors at East Anglia and Ghent, outside the group; journal, volume, issue, pages and DOI match. The birney-2022 note (verified) holds the sizes and the two further outside tests, one for and one against. Deps line equals a grep of the repo. wording_check 0 prose hits. Fix in place: outside support is now called mostly indirect, since birney-2022 lists one outside experiment in favour.", verdict: minor}
 redteam_fix_r2: {date: 2026-12-30, changed: "the line on how the two databases record the title is corrected"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; Crossref record re-fetched: title and subtitle in separate fields; OpenAlex title holds both", verdict: pass}
 ---
 ## Thesis
 Milgram's participants were followers, not order-takers. They went on to the extent that they identified with the experimenter and the scientific cause, and stopped when they identified with the learner.

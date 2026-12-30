@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: reicher-crowd-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "the sentence on the American law review article now says its text is unread; added the held Edinburgh field study as a caution on the remedy, with its limits"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; the 2015 note states its text is unread and not to be cited for a claim; the 2012 note gives the Edinburgh operation, the small protests, the fallback on containment and the two authors who published with Stott", verdict: pass}
 ---
 ## Thesis
 Wide crowd conflict grows out of the exchange between police and crowd. Policing built on the belief that crowds are dangerous can strengthen the people in the crowd who argue for violence.

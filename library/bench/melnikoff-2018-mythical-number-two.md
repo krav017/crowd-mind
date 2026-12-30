@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "evidence_type critique is honest: opinion article, no new data"
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "the four 2018 comments are named from PubMed, with the defenders' direct reply and the authors' rejoinder; thesis and two findings now hold only what the abstract says"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "diff read; PubMed records 29571664, 29571662, 29571665, 29937319 and 29937320 re-fetched: titles, authors, dois, the one short abstract and the comment links match; the paper abstract names no example and gives no reason for the incoherence. Fixed in place: the side the unread 2018 comment takes is no longer stated, only who wrote it; an opinion article argues against the popular form, it does not rule it out", verdict: minor}
 ---
 ## Thesis
 The belief that mental processes come in two types is a myth. One type is said to be intentional, controllable, conscious and inefficient, and the other the reverse on all four. The authors argue that the scheme lacks support, conflicts with established findings and is incoherent, so sorting processes into two bins is unjustified and slows research.
@@ -40,10 +41,10 @@ A theoretical opinion article. It reviews earlier objections and existing findin
 - The abstract ends by calling the typology a "convenient and seductive myth".
 
 ## Replication and critique
-No retraction (Crossref has no update record; OpenAlex `is_retracted` false). PubMed lists four published comments on the article in the same journal in 2018 (PMID 29571664; titles and authors read there on 2026-12-30, bodies not opened). Osman, "Persistent Maladies: The Case of Two-Mind Syndrome" (doi 10.1016/j.tics.2018.02.005), has no abstract. Chater, "Is the Type 1/Type 2 Distinction Important for Behavioral Policy?" (doi 10.1016/j.tics.2018.02.007), has a short one: it calls the critique strong as an attack on a typology of processes, and says the distinction may still serve public policy. Pennycook, De Neys, Evans, Stanovich and Thompson, "The Mythical Dual-Process Typology" (doi 10.1016/j.tics.2018.04.008), reply for the other side; two of them, Evans and Stanovich, wrote [[evans-2013-dual-process-theories]]. The authors' rejoinder is "The Insidious Number Two" (doi 10.1016/j.tics.2018.05.005). PubMed gives no abstract for the reply or the rejoinder, so their arguments are not described. The defenders' longer statement predates the paper: [[evans-2013-dual-process-theories]] had already dropped the long attribute lists and kept only working memory and hypothetical thinking as defining features. Against that slim version this critique has less force.
+No retraction (Crossref has no update record; OpenAlex `is_retracted` false). PubMed lists four published comments on the article in the same journal in 2018 (PMID 29571664; titles and authors read there on 2026-12-30, bodies not opened). Osman, "Persistent Maladies: The Case of Two-Mind Syndrome" (doi 10.1016/j.tics.2018.02.005), has no abstract. Chater, "Is the Type 1/Type 2 Distinction Important for Behavioral Policy?" (doi 10.1016/j.tics.2018.02.007), has a short one: it calls the critique strong as an attack on a typology of processes, and says the distinction may still serve public policy. Pennycook, De Neys, Evans, Stanovich and Thompson, "The Mythical Dual-Process Typology" (doi 10.1016/j.tics.2018.04.008), is a comment whose authors include two defenders of dual-process theory: Evans and Stanovich wrote [[evans-2013-dual-process-theories]]. The authors' rejoinder is "The Insidious Number Two" (doi 10.1016/j.tics.2018.05.005). PubMed gives no abstract for that comment or the rejoinder, so their arguments are not described. The longer defence by those two predates the paper: [[evans-2013-dual-process-theories]] had already dropped the long attribute lists and kept only working memory and hypothetical thinking as defining features. Against that slim version this critique has less force.
 
 ## What it changes in the map
-This is the strongest critique for the dual-process card. It rules out the popular form found in summaries of [[kahneman-2011-thinking-fast-slow]]: two systems, each with a fixed bundle of traits. The card should treat "fast" and "slow" as a rough description of a continuum and name which feature (speed, awareness, control, effort) it means in each use.
+This is the strongest critique for the dual-process card. It argues against the popular form found in summaries of [[kahneman-2011-thinking-fast-slow]]: two systems, each with a fixed bundle of traits. The card should treat "fast" and "slow" as a rough description of a continuum and name which feature (speed, awareness, control, effort) it means in each use.
 
 ## Cards that depend on it
 Cited by (generated by tools/dependents.py from the repo's links): cards: `[[dual-process-thinking]]`; claims: `[[two-systems-fast-and-slow]]`; other notes: `[[bouwmeester-2017-rrr-time-pressure-cooperation]]`, `[[evans-2013-dual-process-theories]]`.
