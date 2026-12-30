@@ -2,10 +2,10 @@
 id: fieldwork
 type: note
 title: "Fieldwork: how crowds are studied on the ground"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
-last_checked: 2026-12-28
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -66,10 +66,11 @@ r6_p8: {date: 2026-12-27, changed: "opening line scoped to riots and crushes, si
 skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7 read in full (38 lines added, 22 removed) and the whole body. Every changed or added sentence compared with the note, claim or card it rests on: tannenberg-2021, proulx-1991, forssberg-2019, stott-2025, baudains-2013, ball-2012, castro-2022, steinert-threlkeld-2021, kim-2026, jones-2017, gerlach-2021, ipcc-2020, edelmann-2026, drury-2009-london-bombings, van-der-wal-2021, philpot-2020, liebst-2019, stott-2008, aguirre-2011, ma-2013, hillsborough-independent-panel-2012-report, hsieh-2009, feliciani-2023, de-almeida-2019; the claims mass-panic-in-disasters-is-rare, bystander-apathy and indiscriminate-policing-escalates-crowd-conflict; the cards crowd-safety-engineering, elaborated-social-identity-model, sport-crowds and preference-falsification. Abstracts opened again at OpenAlex for nine of the newly linked studies (Kim, Tannenberg, Edelmann, Stott 2025, Baudains, Forssberg, Castro, Steinert-Threlkeld, Proulx, the last also on the IAFSS page): design, counts and direction match. The unchanged figures re-read in 18 more notes. All 68 body links resolve to verified files; every grade label equals the linked grade; no linked card, claim or note changed after e38ced7. Both leads in r6-o3-leads are cured; the file has no section in r6-leads and was not in the M1 sample. Absence and thinness lines tried by grep over library, map, ledger claims, cases and frontier: no held note states a safe density limit (the per-square-metre figures are in five notes, all single events or tests); no held prospective test of a warning indicator (the 2026 CCTV note is a record only); the camera count has no independent replication; seven solid claims, one on dense crowds. carryback.py at score 3: 29 candidates read, none contradicts a sentence here. wording_check --offline --cross: 0 hits. validate: 0 errors.", fixed_in_place: ["section 4: 'Two outside teams count events' now reads 'Two outside studies measure protest': the Chile study has one author and the image study estimates crowd size and violence per city and day, not a count of events", "section 4: the Chile panel figures marked as read in the preprint, as the castro-2022 note says"], advisories: ["section 6, Duisburg bullet: the held note landgericht-duisburg-2020-loveparade-einstellung says the court relied on the expert's written opinion when it ended the trial; 'never tested in a judgment' stays true and equals both notes", "section 4: the can-show line now sits under the paragraphs on archives and event counts, which do give frequencies"], verdict: minor}
 r6t_p8: {date: 2026-12-28, changed: "section 4: the design role of the Euro 2004 evaluators is given as not confirmed, with what the corrected stott-2008 note does record (two authors shared with both guideline papers, Euro 2004 used as an example in the later one), checked against the 2008 and 2007 abstracts at OpenAlex (opened 2026-12-28); the McPhail lead needed no change; no grade label changed"}
 skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read (one bullet in section 4 rewritten). Compared with the note stott-2008 as it stands (Replication and critique: design role not confirmed, abstract silent, full text not opened, Stott and Adang on both guideline papers, the 2007 one uses Euro 2004 as an example) and with the author lists of the notes reicher-2004 and reicher-2007. Abstracts re-fetched at OpenAlex: 10.1037/a0013419 (no design role stated) and 10.1093/police/pam067 (names Euro 2004 as an example of its guidelines applied); both 200, not retracted. The claim indiscriminate-policing-escalates-crowd-conflict does treat the design role as unconfirmed. McPhail lead: already cured here; the 1983 abstract (OpenAlex, 200) says 15 years of research and names no study types, and a grep of map, mind, exams, synthesis, cases, frontier, ledger and applications finds no live copy of the old phrase. No grade label changed. wording_check --offline --cross --paths: 0 prose hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "section 3: the metro drills are no longer called unannounced, and what the paper does and does not say about forewarning is stated; the same fact followed in the opening paragraph and the section 7 table row"}
 ---
 # Fieldwork: how crowds are studied on the ground
 
-A riot or a crush cannot be staged in a laboratory. It must be watched, filmed, measured or asked about. Volunteers can be walked through a test (section 5), and a drill can be sprung on real passengers (section 3). This guide lists the field methods behind the cards in branch 1 and branch 8, and what each can and cannot show. It follows [[evidence-literacy]].
+A riot or a crush cannot be staged in a laboratory. It must be watched, filmed, measured or asked about. Volunteers can be walked through a test (section 5), and a drill can be run on real passengers (section 3). This guide lists the field methods behind the cards in branch 1 and branch 8, and what each can and cannot show. It follows [[evidence-literacy]].
 
 Classic theory had no field method. [[lebon-1895-crowd]] argued from anecdotes. The card [[le-bon-group-mind]] and the claim [[the-group-mind]] are graded dead; see [[what-died-and-why]].
 
@@ -124,7 +125,7 @@ Limits to check in every video study:
 - **Selection.** Public videos are the ones somebody filmed and posted.
 - **No inner states.** Video shows a fall. It does not show fear. Pair it with statements, as the Duisburg work does with [[sieben-2023-love-parade-eyewitnesses]].
 
-**Unannounced drills** put a planned change in front of the cameras. [[proulx-1991-underground-evacuation-messages]] ran five drills on real passengers in one metro station, each with a different alarm or announcement. It timed, from 12 CCTV cameras, when half of a waiting crowd began to move. Each condition ran once, with no statistical test. [[forssberg-2019-pre-movement-time]] re-coded video from earlier unannounced drills in six kinds of premises and reports 2,486 pre-movement times, the delay between the alarm and a person starting to leave. A drill is not a real threat: after the bell-only metro drill, most of those interviewed said they had not thought it a real emergency.
+**Drills** put a planned change in front of the cameras, and some are unannounced. [[proulx-1991-underground-evacuation-messages]] ran five drills on real passengers in one metro station, each with a different alarm or announcement. It timed, from 12 CCTV cameras, when half of a waiting crowd began to move. The paper does not say whether passengers were warned beforehand; the two staff in the second drill knew one was coming. Each condition ran once, with no statistical test. [[forssberg-2019-pre-movement-time]] re-coded video from earlier unannounced drills in six kinds of premises and reports 2,486 pre-movement times, the delay between the alarm and a person starting to leave. A drill is not a real threat: after the bell-only metro drill, most of those interviewed said they had not thought it a real emergency.
 
 **Can show:** movement, timing, order of acts, density. **Cannot show:** motive or identity.
 
@@ -185,7 +186,7 @@ News under-counts old and remote events, and part of any rise over time is bette
 | systematic observation | acts, shares, sequence | motive, cause | observer position |
 | interviews, surveys | perception, motive, identity | behaviour rates, cause | recall, survivors only, who is thought to be asking |
 | video coding | movement, timing, density | inner states | which events were filmed |
-| unannounced drills | start of movement under a set alarm or message | conduct under real danger | few runs per condition, may not be taken as real |
+| drills | start of movement under a set alarm or message | conduct under real danger | few runs per condition, may not be taken as real, may be known in advance |
 | ethnography | meaning, shifting categories | frequency, counterfactual | one case, one team |
 | police records, event counts | where and when acts were recorded | conduct inside one crowd | who was detected, what was reported |
 | density measurement | physical state of the crowd | psychology | population and setting |
