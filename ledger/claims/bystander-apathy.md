@@ -5,10 +5,10 @@ claim: Bystanders in groups do not help
 grade: contested
 supporting: [darley-1968-bystander-intervention, latane-1981-group-size-helping, fischer-2011-bystander-meta-analysis, liebst-2019-cctv-bystander]
 opposing: [philpot-2020-cctv-intervention, levine-2008-responsive-bystander, manning-2007-kitty-genovese, kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 review:
@@ -18,6 +18,7 @@ review:
     - "noted that the three opposing sources share one author, so their independence is limited"
 carryback_p8: {date: 2026-12-27, added: [kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; the 11 notes read, Dezecache abstract opened on OpenAlex. 7 author-linked units by hand (the camera, group-size and Genovese papers form one chain through Levine). Contested right. Fixed: only the Drury note speaks of strangers, so the lead sentence no longer does; the camera line now says what it counts, since the Itaewon study also counts victims helped. Carryback at 3: nothing left that bears.", verdict: minor}
+redteam_fix_r2: {date: 2026-12-30, changed: "What would change the grade: the narrow claim is scoped to what its two named sources tested"}
 ---
 ## Why this grade
 
@@ -39,6 +40,6 @@ Down to dead:
 - A second team repeats the camera study on new footage, or on medical emergencies, and again finds help in most events.
 - A meta-analysis of field studies that reports the share of events in which nobody helps and finds it small.
 
-Up: not for the claim as stated. Split it instead. A narrow claim, that added strangers lower each person's chance of helping in ambiguous, low-danger situations, would meet the rule for solid with the meta-analysis and the independent field study.
+Up: not for the claim as stated. Split it instead. A narrow claim, that added bystanders lower each person's chance of helping, would meet the rule for solid. The meta-analysis ([[fischer-2011-bystander-meta-analysis]]) covers studies up to 2010, and the later Copenhagen camera study, by another team, finds the same individual-level effect in real violence ([[liebst-2019-cctv-bystander]]). The claim would have to carry its limit: the meta-analysis found the effect weaker in situations seen as dangerous, and absent or reversed in some dangerous emergencies.
 
 A change of direction would need field data showing that nobody helps in most group emergencies of some defined type.

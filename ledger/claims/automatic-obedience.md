@@ -5,10 +5,10 @@ claim: People obey authority automatically
 grade: contested
 supporting: [milgram-1974-obedience, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, milgram-1963-behavioral-study]
 opposing: [haslam-2012-contesting-conformity, haslam-2014-nothing-by-mere-authority, reicher-2012-working-toward-experimenter, packer-2008-systematic-disobedience, perry-2019-credibility-incredulity, haslam-2014-meta-milgram]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 15 cited notes opened, with their Replication and critique sections. 26 of 40, 70 adults, 0% to nearly 100%, 150 volts, 91 recordings, 18 of 23, 21 of 23 conditions, N = 740 and 43.6% match; the three outside tests match the birney-2022 note. Units: 3 for (Milgram, Burger, Dolinski), against: the Haslam and Reicher group, and reanalyses of one archive (Packer; Perry with the 2014 synthesis). None tests automaticity; contested stands. Sibling cards obedience-to-authority and engaged-followership compared. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["two clauses the sibling cards carry and this file lacked, both from cited notes: the 2018 answer to the interview study, and the outside result against the responsibility reading"]}
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; three changed passages and one list entry. Hollander sentences against the hollander-2017 note (Method; Key findings): 91 archived recordings of interviews held right after the sessions, obedient participants mostly did not explain themselves by identification with science, many treated the situation as harmless and trusted the experimenter, accounts varied, abstract only: match. Synthesis paragraph against the haslam-2014-meta-milgram note (Method; Key findings; Replication and critique): 21 of 23 conditions, N = 740, 43.6% to the maximum, eight predictors with no direction or size in the abstract, first author Nick Haslam, shares Gina Perry with perry-2019, reuses one laboratory's records: match. Dead test: the second bullet is met by the note and the first is not; reading it as both needed is consistent with the body. Lists: 9 slugs exist, all verified true (haslam-2012 reads draft pending the g-k signatures). Units: supporting 3, opposing 5. Grade contested follows. Not carried, and not wrong: the note also records a 2018 reply by Haslam and Reicher to the Hollander paper; see work/countersign-ledger-fails.md, last section. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -39,6 +39,7 @@ skeptic_fix_p8:
   twins: 'python3 tools/twins.py --slug haslam-2014-meta-milgram and --slug hollander-2017-normalizing-trust: copies in map/2-social-influence/obedience/ (obedience-to-authority, engaged-followership) agree; no other ledger copy.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 carryback_p8: {date: 2026-12-27, added: [milgram-1963-behavioral-study, birney-2022-toxic-science, caspar-2016-coercion-agency, haslam-2014-happy-service], thin_lines_changed: 1}
+redteam_fix_r2: {date: 2026-12-30, changed: "synthesis paragraph: the direction of each predictor added from the note's full-text reading, with the authors' caution on legitimacy; grade unchanged"}
 ---
 ## Why this grade
 
@@ -54,7 +55,7 @@ Limits of the opposition. The three Haslam and Reicher papers are one group, tog
 
 Not solid: nothing tests automaticity and finds it. Not dead: the rival accounts are not independently replicated either, outside tests of the leading one are split, and high compliance in the baseline condition holds.
 
-A synthesis from a team outside the Haslam and Reicher group, [[haslam-2014-meta-milgram]], pooled the 21 of Milgram's 23 conditions (N = 740) in which obedience meant going to the maximum voltage. The overall rate was 43.6%. Eight coded features of the set-up predicted the rate, among them how directive the experimenter was; the abstract gives no direction or size for each (note, Method; Key findings). Its first author is Nick Haslam, not S. Alexander Haslam. It reuses Milgram's own records and shares the author Gina Perry with [[perry-2019-credibility-incredulity]], so it is a second look at one laboratory's data, not new data (note, Replication and critique).
+A synthesis from a team outside the Haslam and Reicher group, [[haslam-2014-meta-milgram]], pooled the 21 of Milgram's 23 conditions (N = 740) in which obedience meant going to the maximum voltage. The overall rate was 43.6%. Eight of 14 coded features of the set-up predicted who went on to 450 volts (note, Key findings; full text, Table 5). Fewer did so when the experimenter was not directive, when experimenters were inconsistent, when a group pressed the teacher to disobey, when the experimenter left, and when the learner was physically closer or a friend or relative. More did so when someone else gave the shock. One result ran against expectation: more obeyed when a peer held the authority role. The authors suspect overlap among the predictors and say this one may be unreliable. Its first author is Nick Haslam, not S. Alexander Haslam. It reuses Milgram's own records and shares the author Gina Perry with [[perry-2019-credibility-incredulity]], so it is a second look at one laboratory's data, not new data (note, Replication and critique).
 
 ## What would change the grade
 

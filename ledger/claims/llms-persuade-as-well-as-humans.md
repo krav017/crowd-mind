@@ -5,10 +5,10 @@ claim: Large language models persuade at least as well as humans
 grade: contested
 supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts, chen-2026-persuasion-risks-framework, goldstein-2024-ai-generated-propaganda, caffier-2026-llm-donation-appeals]
 opposing: [liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns, chen-2026-persuasion-risks-framework, goldstein-2024-ai-generated-propaganda]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read as a word diff; the changes are confined to the independence paragraph. Count re-run today with the validator functions over this claim: supporting 7 notes in 5 units, opposing 5 notes in 4 units, as the paragraph now says, with the Salvi, Liu and expert-preprint notes in one joined unit. The named members of each unit agree with the author overlaps the paragraph already listed (Salvi on the Salvi and Liu papers; Hewitt and Tappin on the Liu preprint and the expert preprint; Tappin on the scaling paper). Every opposing unit also sits on the supporting side, so five units across both lists is right. No evidence sentence, number or list changed. Lists: 8 distinct slugs exist, all verified true (hackenburg-2026 reads draft pending the g-k signatures). Grade contested is the lower grade: the count for solid can be met on paper and the four reasons for holding it lower do not rest on the count. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -222,6 +222,7 @@ skeptic_fix_p8:
     status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 carryback_p8: {date: 2026-12-27, added: [goldstein-2024-ai-generated-propaganda, caffier-2026-llm-donation-appeals], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. All 12 cited notes opened, with their Replication and critique sections. 15,443 of 17,422 recomputed from the note's table; 24.4%, 47.4%, 43.5% and 8,221 (goldstein-2024), 14.2 against 12.7 and 13.3 against 10.5 with 658 and 642 people (caffier-2026), p = .018 and I2 of 75.97% match. Author list of arXiv 2505.09662 opened: 40 names, as in the note. Taking the meta-analysis out of opposing is right: it finds no overall difference. The line on delayed comparisons with humans tried by library grep, holds. Units, recounted from author lists: 6 for without the meta-analysis; every opposing unit also stands on the supporting side. Contested stands. wording_check --offline --cross: 0 prose hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "the Bai comparison with lay writers now rests on the two studies that had a human arm, with their sample sizes"}
 ---
 ## Why this grade
 
@@ -229,7 +230,7 @@ Parity with ordinary people on short-term attitude measures is well supported. T
 
 Direct comparisons:
 - [[holbling-2025-llm-persuasion-meta-analysis]] pooled 7 studies with 17,422 participants. Overall difference: g = 0.02, not significant. Five of the seven are held here and supply 15,443 of those participants: the Bai, Salvi and Goldstein papers below and earlier versions of the Liu and Chen papers (note, Method, from the full-text table).
-- [[bai-2025-llm-messages-policy]], three preregistered experiments, total N = 4,829: model messages moved policy attitudes about as much as messages by lay humans.
+- [[bai-2025-llm-messages-policy]], three preregistered experiments. Only Studies 1 and 2 (N = 1,203 and 2,016, all arms) had a human arm. In them, model messages moved policy attitudes about as much as messages by lay humans, on a smoking ban and an assault weapons ban. Study 3 (N = 1,610) set model messages against a control only (note, Method; Key findings).
 - [[salvi-2025-conversational-persuasiveness-gpt4]], N = 900: GPT-4 with personal data beat human debaters. A 2026 correction removed the claimed edge of personalized over plain GPT-4.
 - [[goldstein-2024-ai-generated-propaganda]], one preregistered experiment, 8,221 US adults: 24.4% agreed with a propaganda thesis after no article, 47.4% after the original foreign propaganda and 43.5% after unedited GPT-3 text. With a person editing the prompt or picking the outputs, the model text matched the original under some conditions. The model is old. It is listed on both sides.
 - [[caffier-2026-llm-donation-appeals]], a preprint from an outside team, two preregistered experiments (N = 658 and 642): model-written charity appeals drew 14.2% of a 10-cent bonus against 12.7% for trained student writers, and 13.3% against 10.5% for lay writers competing for a prize. The authors call the differences small.

@@ -5,10 +5,10 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries, ireland-2026-science-versus-scientists-trust]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
   skeptic_fix:
@@ -84,6 +84,7 @@ countersign_3:
     - "Not blocking. fazio-2023 studies exposure to a viral campaign in survey data, not an assigned treatment, so 'an outcome of an intervention' is loose for that note."
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 0, note: "no slug added; the valgardsson-2025 bullet now separates the full data set from the pooled democracies and gives the sizes"}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read. valgardsson, fazio and brady-2022 notes opened, abstracts of the first two re-opened: 3,377 and 2,799 surveys, 143 countries and 89 democracies, 8.4, 7.3, 12.5 and 5.2 points match. Absence line tried by library grep (interpersonal, social and generalised trust, neighbours): holds. No source shows the migration half, so hypothesis stands. Fixed in place: one line of my own record of 2026-12-14 in this file sat too close to the Pew page and is reworded. wording_check --offline --cross: 0 prose hits.", verdict: minor}
+redteam_fix_r2: {date: 2026-12-30, changed: "migration paragraph: the rise in trust in government is tied to the countries where the item was asked"}
 ---
 ## Why this grade
 The claim has two halves: trust in institutions is falling, and that trust is moving to peers and in-groups. The first half has partial support. The second half has no supporting source, and the nearest measure points the other way.
@@ -100,7 +101,7 @@ The limits are large.
 
 The migration half. None of the institutional sources above measures trust in friends, family, peers or in-groups (searched: brady-2022, gallup-2026, pew-2025, kennedy-2023, tyson-2024, kennedy-2026, valgardsson-2025 and cologna-2025 notes, Method and Key findings). A fall in one place does not show a rise in another.
 
-The nearest evidence is [[ireland-2026-science-versus-scientists-trust]], an unreviewed preprint on Wellcome Global Monitor data. Its trust battery asks about people in one's neighbourhood as well as about national government. Across the 95 countries where both waves, 2018 and 2025, used one interview mode, the share with strong trust in neighbours fell 1.7 points (95% CI -3.0 to -0.4), while strong trust in the national government rose 3.6 points (printed p. 14; Supplementary Table S16, supplement p. 10). That is the reverse of migration: the familiar local group lost trust and the national institution gained. It is listed under opposing. The limits are real. Each wave is a new sample, so these are repeated cross-sections and show no person moving trust from one place to another (printed p. 13). Neighbours are not friends, family or one's own political or social group. It is one item, an average over countries, in one preprint, from the same data family as [[gallup-2019-wellcome-global-monitor]].
+The nearest evidence is [[ireland-2026-science-versus-scientists-trust]], an unreviewed preprint on Wellcome Global Monitor data. Its trust battery asks about people in one's neighbourhood as well as about national government. Across the 95 countries where both waves, 2018 and 2025, used one interview mode, the share with strong trust in neighbours fell 1.7 points (95% CI -3.0 to -0.4), while strong trust in the national government rose 3.6 points across the 88 of them where that item was asked (printed p. 14 and Figure 1 note; Supplementary Table S16, supplement p. 10). That is the reverse of migration: the familiar local group lost trust and the national institution gained. It is listed under opposing. The limits are real. Each wave is a new sample, so these are repeated cross-sections and show no person moving trust from one place to another (printed p. 13). Neighbours are not friends, family or one's own political or social group. It is one item, an average over countries, in one preprint, from the same data family as [[gallup-2019-wellcome-global-monitor]].
 
 Other notes measure trust in people, but none tracks it over time beside institutional trust: [[petherick-2021-pandemic-fatigue-adherence]] uses trust between strangers as a country-level moderator, [[fazio-2023-ice-bucket-prosocial]] relates it to having met a viral campaign, in UK longitudinal data, [[stray-2026-prosocial-ranking-challenge]] reports it as an outcome of an intervention, and [[klein-2024-fusion-outgroup-trust]] relates it to identity fusion (searched: library/ for neighbour, interpersonal trust, generalised or social trust, trust in other people, friends, family, peers, Edelman and 'most people can be trusted', 2026-12-14). [[brady-2022-declining-confidence-institutions]] offers a rival reading: trust was re-sorted by party, and each side kept the institutions it sees as its own. The Edelman Trust Barometer is the usual source for the peer half. It could not be opened, so it is not cited (searched: library/ for 'Edelman', no note).
 

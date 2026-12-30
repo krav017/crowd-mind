@@ -5,10 +5,10 @@ claim: Synchronized ritual gatherings raise bonding and wellbeing among particip
 grade: contested
 supporting: [paez-2015-perceived-emotional-synchrony, pizarro-2022-collective-effervescence-meta, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, rennung-2016-synchrony-prosociality-meta, hopkins-2015-explaining-effervescence, neville-2011-experience-collective-participation, clingingsmith-2009-impact-hajj, liebst-2019-sources-effervescence, yudkin-2022-transformative-mass-gatherings]
 opposing: [atwood-2022-expectancy-synchrony]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed paragraph, one removed request and one list entry. Atwood paragraph against the atwood-2022 note (Method; Key findings; Replication and critique): most synchrony studies lack adequate controls for experimenter bias, several outside replications with such controls did not recover the effects, the abstract neither names nor counts them, preregistered expectation study with people who never moved in synchrony, expectations matched the published pattern including the nulls, designs cannot rule out expectancy, no proof of no effect: all match. Lists: 6 slugs exist, all verified true (khan-2016 reads draft pending the g-k signatures). atwood-2022 as opposing is fair. Units: supporting 4, opposing 1. Grade contested follows: the causal leg is challenged. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -29,6 +29,7 @@ skeptic_fix_p8:
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 carryback_p8: {date: 2026-12-27, added: [hopkins-2015-explaining-effervescence, neville-2011-experience-collective-participation, clingingsmith-2009-impact-hajj, liebst-2019-sources-effervescence, yudkin-2022-transformative-mass-gatherings, eade-1991-contesting-the-sacred], thin_lines_changed: 1}
 librarian_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7; all cited notes read, Hopkins abstract opened (10.1080/02699931.2015.1015969). Six groups recounted from author lists and right. Blinded and unblinded figures match the rennung and mogan notes. Contested right. Fixed: the Hopkins abstract is silent on synchrony, so the sentence no longer says it was ruled out.", verdict: minor}
+redteam_fix_r2: {date: 2026-12-30, changed: "Why not solid: the state of the expectancy dispute now includes the published 2023 reply, read as an abstract; grade unchanged"}
 ---
 ## Why this grade
 
@@ -55,7 +56,7 @@ Not counted: [[mogan-2017-synchrony-meta]] and [[xygalatas-2013-extreme-rituals]
 
 Independent lines: six groups. The three pilgrimage papers and the Neville paper share authors and count as one. The 2015 and 2022 effervescence papers count as one. The Hajj, festival-location, secular-gathering and synchrony teams are one each.
 
-Why not solid: on paper there are independent sources and a meta-analysis. But the meta-analysis of experiments does not cover gatherings and loses its gain in behaviour under blinding, the meta-analysis of gatherings is correlational, the lottery study does not isolate synchrony or a shared high, and the expectancy critique is unanswered. Why not dead: no held study shows gatherings fail to bond.
+Why not solid: on paper there are independent sources and a meta-analysis. But the meta-analysis of experiments does not cover gatherings and loses its gain in behaviour under blinding, the meta-analysis of gatherings is correlational, the lottery study does not isolate synchrony or a shared high, and the expectancy critique is disputed, not settled. A published reply (Tunçgenç, Bamford, Fawcett and Cohen 2023, Open Mind 7, 711-714, doi 10.1162/opmi_a_00103; abstract opened 2026-12-30, no source note) points to studies that rule out experimenter expectancy and still find the link, and draws on developmental research to answer the point about participants' expectations. It is an argument from existing studies, not a new experiment, and carries no weight in the grade. Why not dead: no held study shows gatherings fail to bond.
 
 ## What would change the grade
 
