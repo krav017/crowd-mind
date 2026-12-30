@@ -17,7 +17,7 @@
 > | SYNFRONT | 13 | yes | yes |
 > | CASES | 10 | yes | yes |
 > | CLAIMS | 15 | yes | no |
-> | MINDEX | 8 | no | no |
+> | MINDEX | 8 | yes | no |
 > | METH | 3 | no | no |
 > | CARD3 | 23 | yes | yes |
 > | LIB5 | 14 | no | no |

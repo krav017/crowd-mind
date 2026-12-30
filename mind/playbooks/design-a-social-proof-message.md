@@ -2,10 +2,11 @@
 id: design-a-social-proof-message
 type: playbook
 title: "Design a social-proof message with real evidence"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "When to use: the comparison of a norm message with a plain request is stated as unsettled, as the social-proof card and step 10 have it"}
 r6_p8: {date: 2026-12-27, changed: "Step 8: the motive line now follows the source-credibility card and the synthesis (a stated motive to persuade weakens the message; one preregistered preprint on a chatbot, effect about halved and not reversed; no human sender in that test); Step 10: the no-message comparison is scoped to the pooled field experiments, as the claim words it; Common errors, Expecting a large shift: the held evidence on published sizes added without figures (nudge-unit trials against journal trials, the bias-corrected re-analysis for information nudges), neither specific to norm messages"}
 skeptic_r6_p8: {date: 2026-12-27, checked: "git diff e38ced7, three changed places. Step 8 against the source-credibility card (Claim; How it fails) and the rauchfleisch-2026 note (preregistered, 1,500 UK adults, 12.6 to 6.3 points, not reversed, a chatbot, preprint); 'the card's one test' tried by grep of library, map, ledger/claims and frontier for a disclosed motive to persuade: no second held test. Step 10 against the claim social-proof-messaging-effects (Boundaries) and the goldstein-2008, bohner-2014 and scheibehenne-2016 notes: norm ahead of the standard sign in the original, not in the German replication, a disputed pooling of seven studies. Common errors against the dellavigna-2022 and maier-2022 notes: nudge-unit trials far below journal trials, evidence against an average effect for information nudges, overall evidence undecided, no figure for norm messages alone. Lead r6-leads lines 121 to 124 cured. Whole file: 10 grade labels equal today's grades (mass-persuasion-is-easy dead); kept lines on dynamic norms, the closer group, high baseline and the approval remedy tried against the cards. Agrees with synthesis section 7 rows 1 and 2. wording_check offline cross: 0 prose hits. Advisory, not a defect of this file: 'often no larger than a plain request' is the social-proof card's Claim sentence and rests on one held replication.", verdict: pass}
 r6t_p8: {date: 2026-12-27, changed: "Step 8: the motive line is now worded as open, with the two held chatbot preprints set side by side (the instruction disclosure that about halved a policy effect; the advance notice with no detectable loss in a coarse test whose interval still allows a loss of about half), how the two disclosures differed, the limits both share (no human sender, no norm message), the first study's lower rating of the campaign's methods, and a pointer to the source test of the ethics line"}
@@ -26,7 +27,7 @@ Use this when you want more people to do something that many comparable people a
 
 Do not use it when the behaviour is rare or the proof does not exist. Read [[08-ethics-line]] first. Fabricated or inflated proof is out of scope.
 
-Hold the tool loosely. The card [[social-proof]] is `contested`. So is the ledger claim [[social-proof-messaging-effects]]: norm messages move behaviour on average, but not reliably. The usual effect is small and often no larger than a plain request.
+Hold the tool loosely. The card [[social-proof]] is `contested`. So is the ledger claim [[social-proof-messaging-effects]]: norm messages move behaviour on average, but not reliably. The usual effect is small, and whether it beats a plain request is not settled (step 10).
 
 ## Inputs needed
 
