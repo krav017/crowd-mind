@@ -37,3 +37,11 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 - **FAIL (JC)**; audit part `work/redteam-r2-C4.md` (the block on this unit has the full evidence). Class: W49
 - Finding: Line 108 says "The identified channel was cheaper coordination"; the Enikolopov abstract (https://api.openalex.org/works/doi:10.3982/ecta14281) says "Additional results suggest" and the note calls it "not a separately identified estimate". Line 80 gives the complex-contagion reading of the Spanish study without the held critique st-onge-2023-nonlinear-bias (carryback top score 6), which the sibling claim social-media-lowers-protest-coordination-costs (line 63) sets against that same study.
 - Auditor's correction: Line 108: "The authors' further results suggest the channel was cheaper coordination, not exposure to criticism of the government; this is not a separately identified estimate." Line 80: add "The reading is open to a second confound beside homophily: in a model, simple spread looks like reinforcement when settings differ in how easily things pass on (`st-onge-2023-nonlinear-bias`; no protest data)" and add the slug to sources.
+
+## Also in map/6-markets/mania-anatomy/minsky-kindleberger-anatomy.md (twin of a wrong fact corrected in a library note today)
+
+- Line 22 (glossary) and any other line: the Saqib 2001 abstract lists five stages: displacement, boom, overtrading, revulsion, tranquility. Revulsion is the fourth, not the last. See the corrected note `aliber-2023-manias-panics-crashes`.
+
+## Also in map/5-judgment-uncertainty/heuristics-prospect/dual-process-thinking.md (twin of a wrong fact corrected in a library note today)
+
+- Line 70: neither detail given from the critique (separate dimensions; unintentional yet controllable) is in its abstract; the defenders replied directly in 2018 (Pennycook and colleagues; body not opened) and the authors answered. See the corrected note `melnikoff-2018-mythical-number-two`.

@@ -1,0 +1,158 @@
+{
+ "LIB1": {
+  "owner": "librarian",
+  "files": [
+   "library/bench/bakshy-2015-ideologically-diverse-news.md",
+   "library/bench/barbera-2019-who-leads-who-follows.md",
+   "library/bench/carpenter-2014-elm-argument-quality-meta.md",
+   "library/bench/christakis-2013-social-contagion-theory.md",
+   "library/bench/cuddy-2018-postural-feedback-p-curve.md",
+   "library/bench/diener-1976-halloween-deindividuation.md",
+   "library/bench/douglas-2017-psychology-conspiracy-theories.md",
+   "library/bench/elliott-1993-football-stadia-disasters.md",
+   "library/bench/eyster-2010-naive-herding.md",
+   "library/bench/frye-2017-putin-popularity.md",
+   "library/bench/garber-1989-tulipmania.md",
+   "library/bench/girard-1961-deceit-desire-novel.md",
+   "library/bench/haslam-2014-meta-milgram.md",
+   "library/bench/henrich-1998-conformist-transmission.md",
+   "library/bench/jussim-2015-stereotype-accuracy.md"
+  ]
+ },
+ "LIB2": {
+  "owner": "librarian",
+  "files": [
+   "library/bench/khan-2016-collective-participation-identity.md",
+   "library/bench/kruglanski-2014-significance-quest.md",
+   "library/bench/luskin-2002-considered-opinions.md",
+   "library/bench/maybin-2017-attention-span-myth.md",
+   "library/bench/melnikoff-2018-mythical-number-two.md",
+   "library/bench/nassauer-2019-situational-breakdowns.md",
+   "library/bench/neville-2011-experience-collective-participation.md",
+   "library/bench/parkinson-2009-affecting-others.md",
+   "library/bench/peisakhin-2018-russian-television-ukraine.md",
+   "library/bench/proulx-1991-underground-evacuation-messages.md",
+   "library/bench/reicher-2007-knowledge-based-policing.md",
+   "library/bench/reicher-2012-working-toward-experimenter.md",
+   "library/bench/rost-2016-online-firestorms.md",
+   "library/bench/salganik-2009-web-experiments-cultural-markets.md",
+   "library/bench/tannenbaum-2015-fear-appeals-meta.md"
+  ]
+ },
+ "LIB3": {
+  "owner": "librarian",
+  "files": [
+   "library/bench/van-de-rijt-2014-success-breeds-success.md",
+   "library/bench/van-knippenberg-2011-embodying.md",
+   "library/bench/walter-2019-continued-influence-meta.md",
+   "library/bench/wermers-1999-mutual-fund-herding.md",
+   "library/bench/yamagishi-2008-shared-group-membership.md",
+   "library/core-50/aliber-2023-manias-panics-crashes.md",
+   "library/core-50/asch-1956-minority-of-one.md",
+   "library/core-50/bak-coleman-2021-stewardship.md",
+   "library/core-50/bernays-1928-propaganda.md",
+   "library/core-50/brady-2017-moral-contagion.md",
+   "library/core-50/mackay-1841-delusions.md",
+   "library/core-50/van-bavel-2020-covid-response.md",
+   "library/frontier-2020s/bai-2025-llm-messages-policy.md",
+   "library/frontier-2020s/brown-2024-loss-aversion-meta-analysis.md",
+   "library/frontier-2020s/carrillo-2026-talk2ai-llm-persuasion.md"
+  ]
+ },
+ "LIB4": {
+  "owner": "librarian",
+  "files": [
+   "library/frontier-2020s/chiossi-2023-short-form-videos-prospective-memory.md",
+   "library/frontier-2020s/coppock-2020-political-advertising.md",
+   "library/frontier-2020s/corcoran-2020-goal-contagion-null.md",
+   "library/frontier-2020s/cornelli-2023-crypto-shocks-retail-losses.md",
+   "library/frontier-2020s/costello-2026-llm-bunking-conspiracies.md",
+   "library/frontier-2020s/dutta-2021-ira-contact-behavior.md",
+   "library/frontier-2020s/gric-2023-sentiment-meta-analysis.md",
+   "library/frontier-2020s/liu-2025-llm-incentivized-humans.md",
+   "library/frontier-2020s/lucchini-2022-reddit-committed-minorities.md",
+   "library/frontier-2020s/mehdizadeh-2026-llm-naming-topology.md",
+   "library/frontier-2020s/pew-2025-public-trust-government.md",
+   "library/frontier-2020s/robertson-2023-negativity-news.md",
+   "library/frontier-2020s/steinert-threlkeld-2021-state-protester-violence.md",
+   "library/frontier-2020s/valgardsson-2025-crisis-political-trust.md",
+   "library/frontier-2020s/katsagounos-2021-superforecasting-reality-check.md"
+  ]
+ },
+ "CARD1": {
+  "owner": "theorist",
+  "files": [
+   "map/1-foundations-history/modern-turn/elaborated-social-identity-model.md",
+   "map/2-social-influence/minority-influence/committed-minorities.md",
+   "map/2-social-influence/norms/dynamic-norms.md",
+   "map/3-emotion-identity/identity/collective-narcissism.md",
+   "map/4-collective-dynamics/diffusion/cumulative-advantage.md",
+   "map/4-collective-dynamics/simulation/agent-based-models.md"
+  ]
+ },
+ "CARD2": {
+  "owner": "theorist",
+  "files": [
+   "map/5-judgment-uncertainty/heuristics-prospect/dual-process-thinking.md",
+   "map/6-markets/mania-anatomy/minsky-kindleberger-anatomy.md",
+   "map/6-markets/mania-anatomy/narrative-economics.md",
+   "map/7-media-digital-crowds/online-collectives/pile-ons.md",
+   "map/7-media-digital-crowds/propaganda-agenda-framing/propaganda.md",
+   "map/8-movements-physical-crowds/mobilization/networked-protest.md"
+  ]
+ },
+ "SYNFRONT": {
+  "owner": "theorist",
+  "files": [
+   "frontier/frontier-feeds-and-polarization.md",
+   "frontier/hypothesis-science-trust-fall-is-partisan.md",
+   "frontier/hypothesis-superspreader-supply-substitution.md",
+   "frontier/hypothesis-synthetic-majority-perception.md",
+   "frontier/review.md",
+   "synthesis/unified-model.md"
+  ]
+ },
+ "CASES": {
+  "owner": "analyst",
+  "files": [
+   "applications/marketing/crowd-patterns-in-marketing.md",
+   "cases/digital/kony-2012.md",
+   "cases/markets/bitcoin-bubble-2017.md",
+   "cases/markets/south-sea-bubble-1720.md",
+   "cases/markets/wall-street-crash-1929.md",
+   "cases/movements/freedom-summer-1964.md",
+   "cases/movements/hong-kong-protests-2019.md",
+   "cases/physical/mina-hajj-crush-2015.md",
+   "cases/physical/the-who-cincinnati-1979.md"
+  ]
+ },
+ "CLAIMS": {
+  "owner": "skeptic",
+  "files": [
+   "ledger/claims/bystander-apathy.md",
+   "ledger/claims/collective-effervescence-bonds-ritual-crowds.md",
+   "ledger/claims/identity-first-sorting-by-feeds.md",
+   "ledger/claims/lasting-isolation-residue.md",
+   "ledger/claims/outrage-is-socially-reinforced-online.md"
+  ]
+ },
+ "MINDEX": {
+  "owner": "theorist",
+  "files": [
+   "exams/exam-explain-markets-and-digital.md",
+   "exams/exam-explain-physical-and-movements.md",
+   "exams/exam-intervene-ethically.md",
+   "exams/exam-predict-and-forecast.md",
+   "mind/06-intervention-design.md",
+   "mind/playbooks/detect-a-late-stage-mania.md",
+   "mind/playbooks/detect-synthetic-consensus.md"
+  ]
+ },
+ "METH": {
+  "owner": "modeler",
+  "files": [
+   "methods/computational-social-science.md",
+   "methods/forecasting.md"
+  ]
+ }
+}

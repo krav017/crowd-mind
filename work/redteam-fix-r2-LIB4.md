@@ -85,3 +85,14 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 - **FAIL (firm)**; audit part `work/redteam-r2-L12.md` (the block on this unit has the full evidence). Class: W54
 - Finding: tools/wording_check.py reports an 8-word run at line 55, frontmatter skeptic_redteam_fix_r1: 'countries that were liberal or electoral democracies in', also in the Cambridge PDF opened today. DECISIONS.md (2026-12-20) puts frontmatter records under the copied-run rule. Body figures all match the full text.
 - Auditor's correction: In the record write: '2,799 surveys in 89 countries, each a democracy (liberal or electoral) for most of the period on the Varieties of Democracy measure', and remove or re-run its closing 'No shared run of 7 words' sentence. Advisory: link the held ireland-2026-science-versus-scientists-trust for 2018 to 2025.
+
+## library/frontier-2020s/katsagounos-2021-superforecasting-reality-check.md
+
+- **FAIL (JC, raised from minor by the second look)**; audit part `work/redteam-r2-L10.md`, section "Second look".
+
+katsagounos-2021-superforecasting-reality-check: minor, W50-thin
+
+- The note's map section says the existence of consistent forecasters has an outside confirmation and that "Trainability does not". The library now holds a second outside test of training: `benjamin-2023-hybrid-forecasting` line 58 (random assignment, one session of about 30 minutes, d = 0.56; one shared author with the first project, same funder, no group sizes). The card `forecasting-and-calibration` line 127 cites it beside this note. This note does not name it. The held `chang-2016-forecasting-training` note (line 69) links here and is not linked back.
+- All of this note's own figures hold in the full text (PMC7333631): 314, 195, 86 and 109 against 89, 14 questions (6 and 8), 2 in the top 2% band, 8, 16 and 38, 1 superforecaster per arm, 9 against 7, 24 against 14, not significant on four metrics, stochastic dominance, "inconclusive".
+- Exact correction: add to "Replication and critique": "A second outside test of training is held: `benjamin-2023-hybrid-forecasting` reports d = 0.56 for one session of about 30 minutes, in one paragraph with no group sizes, from a team that shares one author and the funder with the first project. The first project's own training study is `chang-2016-forecasting-training`." Reword the map line to "This study does not confirm trainability".
+

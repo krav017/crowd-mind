@@ -39,3 +39,7 @@ Brief: `work/brief-redteam-fix-r2.md`. Edit only the files listed here.
 - **MINOR, wrong fact only**; audit part `work/redteam-r2-F4.md` (the block on this unit has the full evidence). Class: pointer to card
 - Finding: Lines 148 and 199 call the changed sense of the majority the "first link" of the synthetic-consensus chain; in map/7-media-digital-crowds/ai/synthetic-consensus.md (lines 108-115, 133) it is step 5 of 7 and step 1 is cheap machine text. Everything else holds: Go 2026 PDF (aclanthology.org/2026.emnlp-main.1862.pdf) and Monsted 2017 PLOS ONE full text opened today match every figure; eight near tests counted; power figures reproduced by simulation (0.994, 0.845, 0.959, joint 0.823); no held study tests the claim. Advisory only: held bond-2005-group-size-conformity and milgram-1969-drawing-power-crowds (dose of planted people) are not named.
 - Auditor's correction: Line 148: "Its fifth step, members counting voices and inferring a majority, has support from planted comments written by people". Line 199: "supports step 5 of the card's chain, a changed sense of what others think". Suggested, not required: one sentence on the held dose-of-confederates items under Why it is plausible, and narrow "Still untested" in line 144 to "no test found in these searches (outside searches from 2023)".
+
+## Also in frontier/review.md (twin of a wrong fact corrected in a library note today)
+
+- Line 749: Hasso 2022 is no longer unread. Its abstract is open at IDEAS/RePEc and is summarised in the corrected note `lucchini-2022-reddit-committed-minorities`.
