@@ -14,10 +14,10 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -38,9 +38,10 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+redteam_fix_r2: {date: 2026-12-30, changed: "the thesis sentence on motives and strategies now follows the abstract, which compares and does not rank"}
 ---
 ## Thesis
-Protest violence is produced inside the event, when routine interaction between police and protesters breaks down. Motives, strategies and prior plans explain less than events between a march's start and the first blow.
+Protest violence is produced inside the event, when routine interaction between police and protesters breaks down. The abstract says that unfolding situations can override motivations and strategies, and that the book compares their roles. It does not rank them.
 
 ## Method
 A book-length comparative study of protests in the United States and Germany from 1960 to 2010. It traces each event step by step and weighs situational dynamics against police strategy and culture, protester claims, violent motives, the black bloc and agents provocateurs. Later chapters test the pattern on the Ferguson 2014 and Baltimore 2015 uprisings and on failed armed robberies. Publisher abstract read on OpenAlex. Case counts were not on the opened page.

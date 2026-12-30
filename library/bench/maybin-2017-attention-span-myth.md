@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (BBC page read: 2,000 surveyed, 112 with brain recording, Statistic Brain citation and the two untraceable sources confirmed; published 10 March 2017)"
+redteam_fix_r2: {date: 2026-12-30, changed: "the sentence on the 2008 interruption study now says what its abstract reports"}
 ---
 ## Thesis
 The claim that human attention fell from 12 seconds to 8 seconds, below a goldfish, has no traceable research behind it.
@@ -38,7 +39,7 @@ A journalist's source trace for a BBC statistics programme. He followed the figu
 - A fish behaviour researcher said goldfish learn and remember well and are a standard model for memory research.
 
 ## Replication and critique
-No correction is shown on the page. This is journalism, not a study, and it tests the provenance of a number, not attention itself. It does not show that nothing about attention has changed. Faster turnover of public topics is documented in [[lorenz-spreen-2019-accelerating-attention]], and frequent task switching at work in [[mark-2008-cost-interrupted-work]]. Neither measures a shrinking individual span. Test data in [[andrzejewski-2024-flynn-effect-attention]] point the other way for adults.
+No correction is shown on the page. This is journalism, not a study, and it tests the provenance of a number, not attention itself. It does not show that nothing about attention has changed. Faster turnover of public topics is documented in [[lorenz-spreen-2019-accelerating-attention]]. An experiment found that people finished interrupted tasks sooner and reported more stress ([[mark-2008-cost-interrupted-work]]); it does not count how often people switch tasks at work. Neither measures a shrinking individual span. Test data in [[andrzejewski-2024-flynn-effect-attention]] point the other way for adults.
 
 ## What it changes in the map
 It is the direct debunk of the 8 second claim: the number has no source. The origin report is [[gausby-2015-microsoft-attention-spans]].

@@ -14,29 +14,30 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex record and abstract re-fetched: Contemporary Social Science 6(3), 377-396, two authors, not retracted. Three studies, two interview sets and one festival questionnaire, match. No numbers claimed."
     - "Same network as the Magh Mela and Sussex papers; the note says so. Not independent of them for grading."
+redteam_fix_r2: {date: 2026-12-30, changed: "sample sizes of the three studies and the questionnaire coefficients added from the accepted manuscript; the questionnaire finding now says the link ran only through relatedness, with total effects not significant"}
 ---
 ## Thesis
 The joy of a crowd comes from sensing that the people around you share your identity. That sense changes how strangers treat each other, and the changed relations produce the emotion. It is the opposite of the classic claim that crowd emotion comes from losing identity.
 
 ## Method
-Three studies. Two use semi-structured interviews, one with football supporters and one with student demonstrators. The third is a questionnaire collected at a music festival, used to test the pattern found in the interviews. Abstract read on OpenAlex. Sample sizes are not stated there.
+Three studies. Two use semi-structured interviews, one with football supporters and one with student demonstrators. The third is a questionnaire collected at a music festival, used to test the pattern found in the interviews. Abstract read on OpenAlex. Accepted manuscript read in the copy from the St Andrews repository (https://research-repository.st-andrews.ac.uk/bitstream/10023/6776/1/Neville_2011_CSS_Experience_AM.pdf, fetched 2026-12-28); page numbers are the manuscript's. Study 1: 23 Dundee United supporters, all men, interviewed on match days, and 3 later interviews with 4 people, 3 of them from the 23 (pp. 7-8). Study 2: 9 demonstrators interviewed on site and 14 in 4 later group interviews, 1 of them also interviewed on site (p. 8). Study 3: 98 questionnaires at a three-day music festival in 2009 (p. 24).
 
 ## Key findings
 - Interviewees described shared identity as transforming relations inside the crowd: more closeness, recognition and ease with strangers.
 - That relatedness went with a more intense and more positive experience.
-- The festival questionnaire confirmed the same links.
+- In the festival questionnaire, shared identity predicted relatedness (beta = .49, p < .01) with strength of social identity entered alongside (p. 28). It was linked to positivity and to emotional intensity only through relatedness. The indirect effects were significant (.25 and .49, both p < .01). The total effects were not (0.16, p = .10, and 0.22, p = .18) (pp. 28-29).
 - The authors separate shared identity, a perception about others, from self-categorisation, a perception about oneself.
-- Numbers: not verified.
+- Numbers are from the accepted manuscript, not the abstract.
 
 ## Replication and critique
 No retraction on the record. The design is qualitative plus one cross-sectional survey, so the causal order is argued, not shown. All measures are self-report. Later work from related teams found the same pattern at a pilgrimage, see [[hopkins-2015-explaining-effervescence]]; that is extension by connected authors, not independent replication. The pooled evidence in [[pizarro-2022-collective-effervescence-meta]] is also correlational.

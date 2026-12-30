@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: haslam-reicher
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,12 +36,13 @@ librarian_fix_p8:
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. New Hollander and Turowetz sentences checked against the abstract re-fetched at OpenAlex (doi 10.1111/bjso.12206): 91 archived recordings, interviews straight after the sessions, identification with science was not the usual reason obedient participants gave; both authors are outside the engaged-followership group.", verdict: pass}
 librarian_twin_r4: {date: 2026-12-27, changed: "the absence line on outside tests replaced by the preregistered 2026 outside study, abstract opened on PubMed, with its limits; deps line lists the citing files"}
 skeptic_twin_r4: {date: 2026-12-27, checked: "Whole diff against HEAD. PubMed abstract 42174339 opened: orders to give real, mildly painful shocks; low and high groups by median split of the identification score; no effect on refusal; preregistered per its open practices statement; authors at East Anglia and Ghent, outside the group; journal, volume, issue, pages and DOI match. The birney-2022 note (verified) holds the sizes and the two further outside tests, one for and one against. Deps line equals a grep of the repo. wording_check 0 prose hits. Fix in place: outside support is now called mostly indirect, since birney-2022 lists one outside experiment in favour.", verdict: minor}
+redteam_fix_r2: {date: 2026-12-30, changed: "the line on how the two databases record the title is corrected"}
 ---
 ## Thesis
 Milgram's participants were followers, not order-takers. They went on to the extent that they identified with the experimenter and the scientific cause, and stopped when they identified with the learner.
 
 ## Method
-A theoretical reinterpretation supported by reanalysis across Milgram's experimental variations. The authors relate the share of participants who went to 450 volts in each variation to how far that variation encouraged identification with the experimenter or with the learner. They draw on historical work about how agents of tyranny behave. Crossref gives only the short title; the subtitle is from the OpenAlex record. Abstract read on OpenAlex.
+A theoretical reinterpretation supported by reanalysis across Milgram's experimental variations. The authors relate the share of participants who went to 450 volts in each variation to how far that variation encouraged identification with the experimenter or with the learner. They draw on historical work about how agents of tyranny behave. Crossref gives the short title and the subtitle in separate fields; OpenAlex gives them as one title. Abstract read on OpenAlex.
 
 ## Key findings
 - Willingness to give the 450-volt shock changed sharply across variations.

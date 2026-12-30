@@ -14,12 +14,13 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "the sentence on the American law review article now says its text is unread; added the held Edinburgh field study as a caution on the remedy, with its limits"}
 ---
 ## Thesis
 Wide crowd conflict grows out of the exchange between police and crowd. Policing built on the belief that crowds are dangerous can strengthen the people in the crowd who argue for violence.
@@ -34,7 +35,9 @@ A principles paper for a police readership. It sets out guidelines and illustrat
 - The authors present crowd events as chances to repair relations between police and hostile groups.
 
 ## Replication and critique
-No retraction on the record. The examples are chosen by the authors and are not a test. The follow-up to [[reicher-2004-integrated-approach]], from the same network. See [[stott-2008-tackling-hooliganism]] for the Euro 2004 data and [[adang-2015-project-x-haren]] for a later Dutch case. The independent reviewer [[maguire-2015-protest-policing]] reaches a similar policy conclusion for the United States.
+No retraction on the record. The examples are chosen by the authors and are not a test. The follow-up to [[reicher-2004-integrated-approach]], from the same network. See [[stott-2008-tackling-hooliganism]] for the Euro 2004 data and [[adang-2015-project-x-haren]] for a later Dutch case. An American law review article by an author outside this network exists ([[maguire-2015-protest-policing]]). Its text has not been read, so its conclusion is not recorded here.
+
+A caution comes from outside the core authors, though two of its authors have also published with Stott: [[gorringe-2012-facilitating-ineffective-protest]] studied a police force that set out to facilitate protest in Edinburgh in 2009. The operation opened with negotiators and often fell back on containment. The protests were small, so the study cannot test escalation, and it does not show that tough policing calms crowds.
 
 ## What it changes in the map
 Adds the self-policing step to the mechanism: differentiated policing does not only avoid escalation, it recruits the crowd against its violent minority.

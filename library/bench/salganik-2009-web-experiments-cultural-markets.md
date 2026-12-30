@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: music-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
     - "evidence_type replication kept: same-lab replication, shares the music-lab independence_group"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "the count of outside uses of the design now includes the larger one on political positions"}
 ---
 ## Thesis
 The Music Lab result repeats with a different pool of participants.
@@ -40,7 +41,7 @@ A web-based multiple-worlds experiment by the original team. It had 2,930 partic
 - The abstract gives no inequality or unpredictability values.
 
 ## Replication and critique
-The OpenAlex record opened on 2026-12-13 carries no retraction flag. It is a replication, but by the same lab with the same design, so it shares the music-lab independence group and does not count as an independent source. Independent attempts are [[epstein-2021-local-trends]] and [[fox-2021-academic-literature-market]], both small. [[krumme-2012-quantifying-social-influence]] reanalyses the data.
+The OpenAlex record opened on 2026-12-13 carries no retraction flag. It is a replication, but by the same lab with the same design, so it shares the music-lab independence group and does not count as an independent source. Two small outside tests of the design on products are [[epstein-2021-local-trends]] and [[fox-2021-academic-literature-market]]. A larger outside reuse, on political positions, is [[macy-2019-opinion-cascades]] (4,581 participants). [[krumme-2012-quantifying-social-influence]] reanalyses the data.
 
 ## What it changes in the map
 It shows the original pattern is not tied to one recruitment wave. It does not answer the demand for a large replication by another team.

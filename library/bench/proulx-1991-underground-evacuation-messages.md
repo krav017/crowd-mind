@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,12 +31,13 @@ review:
         - "The flagged percentage mismatch is real and is kept flagged: drill 1, 26 (93%) and 19 (76%) of 29; drill 2, 22 (76%) of 31; drill 5, 13 (57%) of 22. Drills 3 and 4 percentages match their totals."
       fixes:
         - "Key findings, drill 3: 'They did not know where to go' stated as fact. The paper offers two readings (waiting for the blocked route to reopen, or not knowing the alternative route) and reports people asking where to go. Reworded to match."
+redteam_fix_r2: {date: 2026-12-30, changed: "what the paper says about forewarning is stated as it stands; the comparison with the later video study now gives its two agreements and its null on announcements"}
 ---
 ## Thesis
 An alarm bell alone does not get people out of an underground station. People start to move much sooner when they are told what is happening, where, and what to do. Telling them that there is a fire did not cause disorder.
 
 ## Method
-Field experiment commissioned by the Tyne and Wear Passenger Transport Executive (Newcastle, UK). Stage 1 appraised wayfinding and information in the Metro's sub-surface stations. Stage 2 ran five unannounced drills, on real passengers, in one complex station (Monument). A fire scenario was set on one escalator, and uniformed fire officers blocked it. Each drill used a different communication condition:
+Field experiment commissioned by the Tyne and Wear Passenger Transport Executive (Newcastle, UK). Stage 1 appraised wayfinding and information in the Metro's sub-surface stations. Stage 2 ran five evacuation exercises on station users, at about mid-day on weekdays, in one complex station (Monument). The paper does not say whether users were warned beforehand; the two staff in drill 2 knew a drill was coming. A fire scenario was set on one escalator, and uniformed fire officers blocked it. Each drill used a different communication condition:
 
 1. Alarm bell only.
 2. Bell plus two station staff with a local public-address (PA) system.
@@ -68,7 +69,7 @@ All numbers from Table 1 and the results text of the full PDF. Times are minutes
 ## Replication and critique
 - No retraction flag on OpenAlex. An OpenAlex search of citing works for comment, reply, replication, critique and failed (2026-12-13) found no critique.
 - Limits, from the full text: one station, one run per condition, no statistical test. Interview percentages do not always match the stated number interviewed (results section, drills 1, 2 and 5), so treat them as approximate. Conditions differ in more than one feature (staff, PA content, PA timing: the control-room PA in drills 3 and 5 began more than a minute after the bell by design). Fire officers on the escalators may have lowered the sense of threat.
-- Consistent with later video coding: [[van-der-wal-2021-incident-videos]] (different team, different method). [[forssberg-2019-pre-movement-time]] adds 2,486 pre-movement times from unannounced drills.
+- Partly consistent with later video coding ([[van-der-wal-2021-incident-videos]], different team, different method). There, too, delay was more common in videos with an alarm sounding (48.8% against 28.2%) and less common with staff guidance (20.0% against 41.9%). Announcements showed no link with delay: prerecorded 35.0% against 34.9%, live 28.6% against 35.7%, not significant (Table 2 of that paper). [[forssberg-2019-pre-movement-time]] adds 2,486 pre-movement times from unannounced drills.
 - Fits [[drury-2013-disaster-myths]]: the fear that truthful warnings cause panic was not borne out here.
 
 ## What it changes in the map

@@ -14,12 +14,13 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: magh-mela-project
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+redteam_fix_r2: {date: 2026-12-30, changed: "the count of notes that share this project is now three, and names the third"}
 ---
 ## Thesis
 Taking part in a large collective event strengthens commitment to the group identity the event expresses. The idea goes back to Durkheim; this study tests it.
@@ -34,7 +35,7 @@ Longitudinal questionnaire study at the Magh Mela, a Hindu festival in north Ind
 - Numbers: not verified.
 
 ## Replication and critique
-No retraction on the record. Same project and overlapping authors as [[tewari-2012-mass-gatherings-wellbeing]]; treat the two as one source for grading. Attendance was self-selected and all measures are self-report. The theory it tests is described in [[durkheim-1912-elementary-forms]].
+No retraction on the record. Same project and overlapping authors as [[tewari-2012-mass-gatherings-wellbeing]] and [[hopkins-2015-explaining-effervescence]]; treat the three as one source for grading. Attendance was self-selected and all measures are self-report. The theory it tests is described in [[durkheim-1912-elementary-forms]].
 
 ## What it changes in the map
 Evidence for the bonding half of the claim, and for a mechanism: shared identity felt in the crowd, not mere presence.

@@ -14,31 +14,32 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: parkinson-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: OpenAlex record and abstract re-fetched; 41 participants, 3 weeks, volume, issue and pages confirmed; one finding was near the abstract's wording and was rewritten"
+redteam_fix_r2: {date: 2026-12-30, changed: "added the analysis that uses the other person's own private ratings (49 decisions, 19 participants) with its coefficients, nulls and limits, and the sample details, from the open accepted manuscript"}
 ---
 ## Thesis
 In daily decisions, another person's anxiety or excitement shifts one's own. Part of the shift runs through changed judgments of the situation, as social appraisal theory predicts. Part does not, which points to a more direct route as well.
 
 ## Method
-A diary study. 41 participants recorded decisions that involved other people over 3 weeks. For each decision they rated their own anxiety and excitement, the emotion they perceived in the other person present, and their appraisals of risk and importance. Mediation analysis tested whether appraisals carried the link. Record and abstract read at Crossref and OpenAlex.
+A diary study. 41 participants recorded decisions that involved other people over 3 weeks. For each decision they rated their own anxiety and excitement, the emotion they perceived in the other person present, and their appraisals of risk and importance. Mediation analysis tested whether appraisals carried the link. Record and abstract read at Crossref and OpenAlex. The open accepted manuscript was read too (https://ora.ox.ac.uk/objects/uuid:a00e6ea9-a671-4afd-9d83-4dfb895ddd9f; page numbers are the manuscript's). It gives 15 men and 26 women (p. 10) and 349 usable entries. The main analyses use the 232 decisions, from 39 participants, in which the participant was aware of the other person's feelings (p. 12).
 
 ## Key findings
 - Own anxiety and excitement tracked the other person's perceived anxiety and excitement.
 - For anxiety, part of the link ran through how risky and how important the participant judged the decision to be.
 - The other's emotion still predicted own emotion after appraisals were controlled.
 - Transfer remained after also controlling for the participant's perception of the other's emotion, so explicit noticing is not required.
-- The abstract gives no coefficients. Not verified.
+- The abstract gives no coefficients. Those under Replication and critique are from the accepted manuscript.
 
 ## Replication and critique
-No retraction on the record. No direct replication was found in this search. The sample is small and every measure is self-report from one person, so shared events and shared mood are not ruled out. The design is correlational: two people facing the same risky choice may both feel anxious with no transfer. The residual effect is labelled contagion by exclusion and may reflect appraisals that were not measured. Both authors share a lab with the review [[parkinson-2011-interpersonal-emotion-transfer]], so the two notes are one independence group.
+No retraction on the record. No direct replication was found in this search. The sample is small and most analyses rest on the participant's own ratings of both people. The manuscript adds a check (pp. 11, 13 and 18 to 20). For 49 decisions, from 19 participants, the other person rated their own anxiety and excitement in private. Those ratings went with the participant's own emotion: r = .42 for anxiety at the first time point, and r = .57, .44 and .44 for excitement. The links held with the three appraisals controlled. In a separate step they held with the participant's rating of the other person's emotion controlled (beta = .28 for anxiety; .57, .49 and .44 for excitement). The other person's anxiety did not go with the participant's anxiety at the second time point, and none of the other person's ratings went with the participant's appraisals. The subset is small, first-time-point ratings were given in retrospect, and both people still report on themselves, so shared events and shared mood are not ruled out. The design is correlational: two people facing the same risky choice may both feel anxious with no transfer. The residual effect is labelled contagion by exclusion and may reflect appraisals that were not measured. Both authors share a lab with the review [[parkinson-2011-interpersonal-emotion-transfer]], so the two notes are one independence group.
 
 ## What it changes in the map
 It is field evidence that both routes run together. A card should not treat mimicry and appraisal as exclusive rivals.
