@@ -2,10 +2,11 @@
 id: crowd-patterns-in-marketing
 type: note
 title: "Crowd patterns in marketing: a field manual"
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "first social-proof row: comparison with a plain request stated as unsettled, as on the card; the UK exposure study added to the Ice Bucket cell with its limits"}
 review:
   verdict: pass
   date: 2026-12-13
@@ -75,7 +76,7 @@ Playbook: [[design-a-social-proof-message]]. Ledger claim: [[social-proof-messag
 
 | Crowd pattern (what you observe) | Mechanism (card + grade) | Move | How it fails or backfires | Seen in (case) |
 |---|---|---|---|---|
-| Buyers face many options, cannot judge quality and ask what others chose. | [[social-proof]] (`contested`); [[conformist-transmission]] (`contested`) | Show true counts of what comparable customers do. State the group, the source and the date. Aim it at newcomers. Test it against a plain request, not against silence. | A true but low number advertises that the behaviour is rare. The lift is usually small and often no larger than a plain request. Experienced buyers and people who ignore frequencies barely move. | [[ice-bucket-challenge-2014]]: real proof was available (real people, real videos, a real cause). Whether the visible videos caused the giving is not tested. |
+| Buyers face many options, cannot judge quality and ask what others chose. | [[social-proof]] (`contested`); [[conformist-transmission]] (`contested`) | Show true counts of what comparable customers do. State the group, the source and the date. Aim it at newcomers. Test it against a plain request, not against silence. | A true but low number advertises that the behaviour is rare. The lift is usually small. Whether it beats a plain request is not settled: the original hotel towel test says yes, the one held replication, in two German hotels, says no, and a pooling of seven such studies is disputed. Experienced buyers and people who ignore frequencies barely move. | [[ice-bucket-challenge-2014]]: real proof was available (real people, real videos, a real cause). One UK study reports that exposure to the campaign raised the probability of donating, for less than a year ([[fazio-2023-ice-bucket-prosocial]], abstract: giving in general, exposure not defined there, design not read). No held source separates the visible videos from the rest of the campaign. |
 | Most customers already do the wanted thing. One group lags far behind. | [[descriptive-and-injunctive-norms]] (`contested`) | Tell the lagging group the true figure for comparable customers. Add a line of approval for those who already do better than the average. | Boomerang: people above the norm drift toward it, and the approval remedy is itself uncertain. Ceiling: little is gained when most already comply. Results from keen early sites do not transfer in full. | no case in repo |
 | The unwanted behaviour is common, and the draft says "so many people do X, please do not". | [[descriptive-and-injunctive-norms]] (`contested`); [[social-proof]] (`contested`) | Do not advertise the unwanted norm. Use a true approval norm, or drop social proof and make a plain request. | The message teaches that X is normal. The audience follows what is done, not what is asked. | no case in repo |
 | The product or habit is a minority choice, but the share is growing. | [[dynamic-norms]] (`contested`) | Report the true growth with real start and end figures in place of a small static share. Plan for a very small effect and test first. | The best-known result failed direct replication. The pooled evidence covers pro-environmental behaviour only, so transfer to a product is untested. People may not believe the trend will continue. An audience that identifies with the majority can treat the trend as a threat. A false trend claim damages the sender. | no case in repo |

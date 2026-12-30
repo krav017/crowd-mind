@@ -7,10 +7,11 @@ event_date: 1964
 mechanisms: [resource-mobilization, collective-action-framing, simple-versus-complex-contagion, clustering-and-weak-ties]
 sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process, opp-1993-dissident-groups-networks, mateo-2022-belarus-pre-existing-networks, larson-2019-networks-protest, aral-2017-exercise-contagion]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "recruitment line scoped with its search; the Andrews abstract described without a result it does not report; local spokespeople speculated"}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, 1964, first sentence). Compared with the old sentence and with the cached PDF text of the federal report, located by PDF page: on p. 5 the report places COFO among the state's most active civil rights groups, dates its voter registration drive to the summer of 1964 and gives the Freedom Summer name as the promotional label. The new sentence keeps the attribution to the federal report, COFO, the summer of 1964, the name and p. 5; the ranking of COFO is given as the report's own, which it is. The 720 and 241 of the 1986 abstract and both McAdam locators are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
@@ -66,7 +67,7 @@ The thing to explain: among people who had applied to a dangerous project, why d
 - 21 June 1964. The three visit the church's parishioners. At about 3 p.m., per the report, a Neshoba County deputy who is a Klan member stops them, recognizes the organizer, and jails them ([[us-doj-2016-neshoba-murders-report]], p. 6). At about 6 p.m., per the report, a local Klan leader asks Meridian Klansmen to come and attack the men on release ([[us-doj-2016-neshoba-murders-report]], p. 7). At about 10:30 p.m., per the report, the deputy releases them; Klansmen and the deputy chase them down, shoot them, and bury them in an earthen dam on a farm ([[us-doj-2016-neshoba-murders-report]], pp. 7-8).
 - Night of 21-22 June 1964. Between about 1:00 and 1:30 a.m. on 22 June, per the report, the killers leave the farm, and their victims' car is set on fire in a swamp ([[us-doj-2016-neshoba-murders-report]], p. 8). When the three fail to return as scheduled, a COFO representative reports them missing to a Justice Department attorney, who alerts the FBI; the report gives no hour for the call (searched: [[us-doj-2016-neshoba-murders-report]], pp. 8-9). The FBI questions the deputy on 22 June ([[us-doj-2016-neshoba-murders-report]], pp. 8-9).
 - 23 June 1964. The burned car is found. The FBI sends in large resources ([[us-doj-2016-neshoba-murders-report]], p. 9).
-- Summer and fall 1964. The FBI conducts about 1,000 interviews, per the report, and builds a network of informants inside the Klan. Local spokespeople claim the three vanished on purpose to draw attention ([[us-doj-2016-neshoba-murders-report]], p. 9).
+- Summer and fall 1964. The FBI conducts about 1,000 interviews, per the report, and builds a network of informants inside the Klan. Local spokespeople speculate that the three vanished on purpose to draw attention ([[us-doj-2016-neshoba-murders-report]], p. 9).
 - Late July to 4 August 1964. An informant gives the location of the bodies; the FBI obtains a warrant on 3 August and finds the bodies on 4 August ([[us-doj-2016-neshoba-murders-report]], p. 10).
 - 1967. Eight men are convicted in federal court ([[us-doj-2016-neshoba-murders-report]], pp. 3-4). The report's note 3 says 22 people were charged in all ([[us-doj-2016-neshoba-murders-report]], p. 4). No state or local charges are brought in the 1960s ([[us-doj-2016-neshoba-murders-report]], p. 10).
 - 1983-84. A follow-up survey reaches 212 volunteers and 118 no-shows, per the 1989 abstract ([[mcadam-1989-biographical-consequences]], abstract).
@@ -100,7 +101,7 @@ Evidence warning: the three McAdam papers share one dataset and one first author
 
 ## Strongest counter-account
 
-The official account is the Justice Department's cold-case report. It rests mainly, though not only, on the 1967 and 2005 trial records and two confessions ([[us-doj-2016-neshoba-murders-report]], p. 5). It says nothing about recruitment, so it neither supports nor contradicts the ties reading. It disagrees with this case's earlier reading of the violence.
+The official account is the Justice Department's cold-case report. It rests mainly, though not only, on the 1967 and 2005 trial records and two confessions ([[us-doj-2016-neshoba-murders-report]], p. 5). It says nothing about how the summer's volunteers were recruited, so it neither supports nor contradicts the ties reading (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 read; keyword search of all 48 pages for recruit, applica, volunteer, training and student: the only recruiting described is of Klansmen, pp. 7, 17, 47). It disagrees with this case's earlier reading of the violence.
 
 Where it disagrees:
 - The victim was not a matter of chance. The case had listed the victims of the killing as unpredictable. The report says killing the COFO organizer was a routine topic at Klan meetings, that the state leader approved it several weeks before ([[us-doj-2016-neshoba-murders-report]], p. 5), and that some Klansmen speculated afterwards that the church attack might lure him back ([[us-doj-2016-neshoba-murders-report]], p. 6). For Klan insiders, the target was chosen. What stayed open was the day: the arrest came when a deputy stopped the car and recognized him ([[us-doj-2016-neshoba-murders-report]], p. 6).
@@ -135,7 +136,7 @@ No independent critique or re-analysis of the Freedom Summer data is in the libr
 - The day and place of the killing. The arrest that delivered the three came from a traffic stop on 21 June ([[us-doj-2016-neshoba-murders-report]], p. 6).
 - That the bodies would be found. Searches failed through the summer until an informant's tip in late July ([[us-doj-2016-neshoba-murders-report]], p. 10).
 - The long-run effects on volunteers. More political activity, fewer marriages and lower incomes were measured in 1983-84 ([[mcadam-1989-biographical-consequences]], abstract). Part of that gap may be selection.
-- The state's political path. Opponents' moves shaped it ([[andrews-1997-movements-political-process]], abstract).
+- The state's political path. The Andrews abstract treats white counter-strategies as critical to its analysis and reports no separate result for them ([[andrews-1997-movements-political-process]], abstract).
 
 ## Lessons
 
