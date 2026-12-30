@@ -6,10 +6,11 @@ branch: 5
 grade: contested
 sources: [henrich-1998-conformist-transmission, efferson-2008-conformists-mavericks, muthukrishna-2016-conformist-transmission, deffner-2020-dynamic-social-learning, toyokawa-2019-wisdom-madness-crowds, morgan-2012-social-learning, eriksson-2007-conformist-critique, acerbi-2016-conformity-signatures, mcelreath-2008-payoff-frequency-strategies, molleman-2014-learning-strategy-differences]
 related: [informational-conformity, normative-conformity, social-proof, informational-cascades, payoff-biased-learning, prestige-bias, wisdom-of-crowds, descriptive-and-injunctive-norms, threshold-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, last bullet: the result of the 2007 re-examination given from its abstract, agreement on social learning and contradiction on the strength of the bias"}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f. Sign-5 fail cured. Abstracts of McElreath 2008 (OpenAlex), Molleman 2014 and Toyokawa 2019 (Europe PMC) opened today and compared with the two new bullets, the Real example, the payoff rival and question 3. Author overlap behind the cluster count checked in the notes' author lists (McElreath, Morgan, Laland). acerbi-2016 line matches its note. Carryback at score 3 and the claim conformist-and-prestige-biased-learning (contested) read. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["Evidence, count paragraph: 'it did not test copying above the majority's share' now reads 'its abstract reports no test of' it; only the Molleman abstract was read."]}
 glossary:
   conformist transmission: Copying the most common behaviour with a probability higher than its share of the population.
@@ -62,7 +63,7 @@ None of these is a replication, a meta-analysis or a large preregistered study. 
 - [[acerbi-2016-conformity-signatures]]: the S-shaped curve used as the fingerprint of conformity appears in simulations where no agent has a conformist bias.
 - An empirical null. In an online social dilemma experiment, contributions fitted payoff-biased copying better than conformity (Watson and colleagues 2021, recorded in the replication section of [[deffner-2020-dynamic-social-learning]]; no source note yet). The effect may not carry over to cooperation tasks.
 - Measurement. A 2019 model shows the majority can be counted by people or by instances of a behaviour, and the two counts can disagree. It is recorded in the replication section of [[henrich-1998-conformist-transmission]]. A test must say which count it used.
-- The founding paper was confirmed by record only. Its model details were not read, so the card cites it for definition and origin. The same note records a 2007 theory paper by Wakano and Aoki that revisits the model; only its record was opened, so its verdict is not known here.
+- The founding paper was confirmed by record only. Its model details were not read, so the card cites it for definition and origin. The same note records a 2007 theory paper by Wakano and Aoki, which has no note of its own and was read in abstract only. With a modified version of the model it agrees that reliance on social learning rises as the environment changes less often. It contradicts the 1998 result on the strength of the bias: conformist bias does not grow stronger as changes become rarer.
 
 ## Rival explanations
 - Independent people responding to the same signal. Everyone sees the same price, weather or review and picks the same option. No copying occurs.

@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [cialdini-1976-basking-reflected-glory, sigelman-1986-birg-replication, kwon-2022-team-identification-meta-analysis, leitner-2022-ghost-games-home-advantage, card-2011-family-violence-football, ivandic-2024-football-alcohol-domestic-abuse, newson-2018-football-warriors, stott-2008-tackling-hooliganism, stott-1998-how-conflict-escalates, edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report]
 related: [social-identity-theory, identity-fusion, fandoms, collective-effervescence, elaborated-social-identity-model, policing-legitimacy, riot-escalation, normative-conformity, loss-aversion-model, crowd-crush, festival-crowds, pilgrimage-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, Euro 2004 bullet: a design role given as not confirmed, with the co-authorship and funder that the note does record; grade untouched"}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note. The red-team fail is cured: the boundary line, the Cialdini bullet and the yard-sign bullet equal the sigelman-1986 and cialdini-1976 notes as they stand today (one null, two teams with the effect, the 2016 re-creation for clothing and not pronouns). The two other pooled estimates match kwon-2022, the World Cup study matches card-2011, and the policing design role is attributed to the stott-2008 note. carryback.py at score 3 and the critique sections of all cited notes read for missing items. Two ledger labels equal the linked grades. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [stott-1998-how-conflict-escalates, edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report], thin_lines_changed: 1, note: "red-team C2 fail fixed from the sigelman-1986 and kwon-2022 notes as they stand today; edmans-2007 and the 2012 panel report were already linked in the body and are now in sources", r2_handon: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "2016 re-creation of the football studies added from the cialdini-1976 note (clothing yes, pronouns no)"}}
 glossary:
@@ -58,7 +59,7 @@ A sport crowd is a recurring ritual crowd in which fans treat the team's result 
 - [[sigelman-1986-birg-replication]] looked for the basking effect in political yard signs and found none. Later sign studies went the other way. In Flanders, 482 posters and 180 lawn signs were checked before and after a general election, and the better a party did, the more of its houses kept the display (Boen and colleagues 2002). The same team saw this again in 388 houses at local elections in October 2000. Another author found that signs for the winner of the 2008 U.S. presidential election stayed up longer than those for his opponent (Miller 2009). All are recorded in the Sigelman note; none has a source note. The null may reflect low-profile races, for county and state attorney, but that reason was offered afterward (Bernhardt, Calhoun and Creegan 2014, same note). So the effect does travel to some contests, and its limits are not settled.
 - [[ivandic-2024-football-alcohol-domestic-abuse]] used eight years of police calls from Greater Manchester. Surprise results changed nothing. Alcohol and early kick-off times drove the rise. This conflicts with the emotional-shock account of Card and Dahl. A study of one English police area over three World Cups found reports up on match days after wins and draws as well as losses, which fits the match day more than the upset (Kirby, Francis and O'Flaherty 2013, recorded in the Card and Dahl note; no source note).
 - The ghost-game period also changed travel, fitness and schedules. The crowd was not the only thing removed.
-- The Euro 2004 study had no randomised comparison. Its source note says the authors helped design the policing they assessed; the abstract does not say so.
+- The Euro 2004 study had no randomised comparison. Whether its authors helped design the policing they assessed is not confirmed: the abstract is silent and the full text was not opened. The note does record that they were not neutral. Two of them co-wrote both guideline papers of this approach, and the UK Home Office is one of the study's two listed funders ([[stott-2008-tackling-hooliganism]], Replication and critique).
 - The ledger grades [[collective-effervescence-bonds-ritual-crowds]] as contested. The bonding step is association, not shown cause.
 
 ## Rival explanations

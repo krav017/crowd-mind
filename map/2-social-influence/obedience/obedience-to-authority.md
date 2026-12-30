@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [milgram-1963-behavioral-study, milgram-1974-obedience, haslam-2014-meta-milgram, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience, caspar-2016-coercion-agency, haslam-2014-nothing-by-mere-authority, hollander-2017-normalizing-trust]
 related: [engaged-followership, identity-leadership-model, source-credibility, cialdini-principles, normative-conformity, informational-conformity, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Boundary conditions, first bullet: the direction of each of the eight predictors given from the note's full-text reading, with the unstable legitimacy result and the confounding limit; grade untouched"}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the haslam-2014-nothing-by-mere-authority, hollander-2017 and caspar-2016 notes; abstracts of Hollander, Haslam 2014 (josi.12072), Perry, Packer and Goetz 2023 opened. Thin line on full voltage tried by grep: four notes, all on Milgram's own records. Suzuki 2019 and Goetz 2023 have no note, as the card says. Candidates haslam-2012 and reicher-2012 state the rival account, which the card carries through haslam-2014 and the link to engaged-followership. Grade contested, level with claim automatic-obedience.", fix: "Hollander bullet: mostly changed to often (the abstract says often), and the remark on the agentic state separated from the authors' own reading, which concerns identification with science only.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Boundary conditions first bullet reworded (the eight predictors) and Evidence, Haslam bullet changed from meta-analysis to pooled reanalysis. Compared with the Method, Key findings and Replication and critique of the haslam-2014-meta-milgram note (verified; evidence_type primary-study; group milgram-yale-data): 21 conditions, N = 740, 43.6% unchanged; eight factors, three on the experimenter, one on peer pressure to disobey, three on the teacher and learner relation, one on distance from the experimenter; the abstract gives no direction or size; a pooled reanalysis of one laboratory's records and not independent of the original. The grade paragraph does not count it as a leg: one original and two independent partial replications, grade contested, level with ledger claim automatic-obedience. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
@@ -54,7 +55,7 @@ Milgram's account, described as history. The behaviour is supported; steps 4 and
 See [[engaged-followership]] for the main rival.
 
 ## Boundary conditions
-- The pooled analysis in [[haslam-2014-meta-milgram]] found eight features of the set-up that predict going to the maximum. Three concern the experimenter: how directive, legitimate and consistent he is. One is pressure from peers to disobey. Three concern how indirect, close and intimate the teacher's relation to the learner is. One is how far the teacher is from the experimenter. The abstract gives no direction or size for each.
+- The pooled analysis in [[haslam-2014-meta-milgram]] found eight features of the set-up that predict going to the maximum. Obedience was lower with a non-directive experimenter, with inconsistent experimenters, under group pressure to disobey, when the experimenter left during the session, when teacher and learner were friends or relatives, and when they were physically closer. It was higher when the teacher only read the words and someone else gave the shock. Legitimacy ran against expectation: obedience was higher where a peer held the authority role, but the simple comparison shows no difference, and the authors say the result may be unreliable. The conditions were small and not randomly assigned across the series, so the factors are confounded with one another.
 - Rates across conditions ran from none to nearly all ([[milgram-1974-obedience]]).
 - The modern replications cited here stop at 150 volts. Behaviour above that point is inferred from the 1960s data.
 - The task is short, novel and staged. Transfer to state violence is an inference that several authors reject.

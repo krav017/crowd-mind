@@ -6,10 +6,11 @@ branch: 1
 grade: contested
 sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects, straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta, dechene-2010-truth-effect-meta]
 related: [lippmann-pseudo-environment, bernays-engineering-consent, arendt-mass-atomization, hoffer-true-believer, propaganda, preference-falsification, spiral-of-silence-model, pluralistic-ignorance, descriptive-and-injunctive-norms, epistemic-vigilance, obedience-to-authority, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Claim and Boundary conditions: the German exposure given as school, youth organisation and state media together, from the study's abstract; only the Chinese one was schooling; grade untouched"}
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
   agitation propaganda: "Ellul's term for short, intense messaging that pushes people toward revolt or attack."
@@ -31,7 +32,7 @@ carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, shen-2025-force
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the added notes: straus-2007 (disputes radio as a main cause), shen-2025 (six experiments, 5,165 people), coppock-2020 (59 experiments), pfander-2025, dechene-2010, and the rewritten huang-2018 bullet (598 crowdsourced volunteers, 0.069 on a 0 to 1 scale, later extensions). All match. The red-team C1 line on Voigtlander and the two twin lines are cured. carryback.py at min-score 5: no lead left that changes the narrow or the strong version of the claim. Grade contested unchanged. Fix in place: the Boundary list (childhood, years of schooling, state monopoly) was headed as if it covered all supporting evidence, but the radio studies and the Chinese experiments under Evidence concern adults; the heading now names the schooling evidence only. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
-Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling shift attitudes, and crude propaganda can deter dissent without persuading.
+Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling, in one case together with a youth organisation and state media, shift attitudes, and crude propaganda can deter dissent without persuading.
 
 ## Mechanism
 The steps are Ellul's claims in [[ellul-1965-propaganda]], as secondary descriptions report them. The book was not opened and it contains no measurements.
@@ -46,7 +47,7 @@ The steps are Ellul's claims in [[ellul-1965-propaganda]], as secondary descript
 Ellul's categories have no agreed measure and cannot fail a test as stated. The model is a lens.
 
 ## Boundary conditions
-The schooling evidence comes from a narrow set of conditions:
+The long-exposure evidence comes from a narrow set of conditions. The Chinese exposure was years of schooling ([[cantoni-2017-curriculum-ideology]]). The German one mixed school, the Hitler Youth, and radio, print and film ([[voigtlander-2015-nazi-indoctrination]]), so it cannot be put down to schooling alone. The conditions are:
 - Childhood and adolescence, not adulthood.
 - Years of exposure, not single messages.
 - A state monopoly over school and media.

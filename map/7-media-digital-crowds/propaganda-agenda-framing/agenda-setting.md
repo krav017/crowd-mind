@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, lippmann-1922-public-opinion, guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, kalla-2018-minimal-persuasive-effects, wu-2007-novelty-collective-attention, lorenz-spreen-2019-accelerating-attention, dellavigna-2007-fox-news, peisakhin-2018-russian-television-ukraine]
 related: [lippmann-pseudo-environment, framing-effects, propaganda, attention-economy, engagement-ranking, attention-driven-trading, narrative-economics]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Best counter-evidence, direction bullet: the study's 36 news outlets and their lead over legislators and public samples added, with the authors' descriptive limit; the upward reading kept to politicians"}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f read in full. Failed points cured. King 2017 read in the article PDF (p. 4) and the supplement (sections 2.3 and 2.4, printed pp. 12-13) at gking.harvard.edu: 2.3 points toward the articles, a test the study was not powered for, significant only when five or six days are tested jointly, and not necessarily a change in any one person. The card says so. peisakhin-2018 and dellavigna-2007 lines match their notes. The absence line on obtrusive issues was tried by grep and holds. Grade kept. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   agenda setting: the transfer of issue prominence from news coverage to what the public treats as important
@@ -53,7 +54,7 @@ News coverage raises how much the public attends to an issue more surely than it
 - Grade. The correlation between media and public agendas is well replicated. The causal effect of news coverage rests on one experiment with no independent replication, and its outcome is posting, not survey importance. The X experiment measures priorities, but it varied ranking, not coverage. A meta-analysis plus independent studies meets the formal bar for solid, but the causal claim is the one that matters, so the card takes the lower grade: contested. No ledger claim exists yet.
 
 ## Best counter-evidence
-- Direction. A time-series study of tweets by United States legislators and citizens in the 113th Congress found that legislators followed public attention more often than they led it, with media coverage controlled ([[barbera-2019-who-leads-who-follows]]). It tests politicians, not newsrooms, but it shows the agenda can run from the crowd upward. A study of 29 political issues in 2012 also found attention running both ways between traditional and social media (Neuman and colleagues 2014, recorded in the luo-2018 note; no source note of its own).
+- Direction. A time-series study of tweets by United States legislators and citizens in the 113th Congress found that legislators followed public attention more often than they led it, with media coverage controlled ([[barbera-2019-who-leads-who-follows]]). So attention can run from the crowd up to politicians. The same models do not show that for newsrooms: they also cover 36 national news outlets, and shifts in media attention predicted the later attention of legislators and of every public sample more strongly than the reverse. The authors call their analysis descriptive, not causal. A study of 29 political issues in 2012 also found attention running both ways between traditional and social media (Neuman and colleagues 2014, recorded in the luo-2018 note; no source note of its own).
 - Aggregation. The meta-analysis itself found that the unit of analysis was the main moderator. High correlations over a handful of issues say little about individuals.
 - Narrow outcome. The experiment measured Twitter posts for one week. That is what people say in public. It is not survey importance and not private opinion.
 - Salience and opinion are not cleanly separate. In the X experiment the switch that moved priorities by 0.11 standard deviations also moved views on two current events, by 0.08 and 0.12. Affective polarization did not move ([[gauthier-2026-x-feed-algorithm]]). So on that feed opinion shifted about as much as priorities. The test varied ranking and not coverage, so it strains the claim without testing it.
