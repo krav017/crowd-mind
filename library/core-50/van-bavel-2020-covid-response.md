@@ -14,9 +14,9 @@ access: open
 tier: G
 evidence_type: review
 independence_group: van-bavel-covid-claims
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "red-team 2026-12-13: record re-fetched at Crossref and OpenAlex (42 authors, volume 4, issue 5, pages 460-471, online 30 April 2020, no retraction); abstract re-opened on PubMed. The list of section topics repeated a 10-word run from the abstract; reworded. The 19 claims and the shared authorship with the 2024 synthesis confirmed in the Crossref record of 10.1038/s41586-023-06840-9."
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the 2026 field-level critique graso-2026 added; the IJzerman paper now called the main early critique"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Crossref reference list of 10.1038/s41562-026-02506-4 re-opened: reference 1 is this paper; the Perspective described as its note has it, abstract only", verdict: pass}
 ---
 ## Thesis
 A pandemic demands mass behavior change. Existing social and behavioral science can help bring public behavior in line with what epidemiologists recommend. The paper collects that knowledge and flags where it is thin.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: talk2ai-trento
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: minor
@@ -29,6 +29,7 @@ review:
   fixes:
     - "Quotes cut to one (the title phrase): 'over 60,000 turns' and 'quip' are now paraphrased."
 redteam_fix_r2: {date: 2026-12-30, changed: "What it changes in the map: the study is now one of four multi-week chatbot panels held, with the other three named and what sets this one apart"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "the changed paragraph against the velez-2026, kirk-2025, fang-2025 and carrillo-2026 dataset notes; library/ searched again for chatbot use over four weeks or more, no fifth study found. Fixed in place: the stock methods phrase on mixed models in Method is reworded", verdict: minor}
 ---
 ## Thesis
 Across four weekly chats with a language model, most people's stated conviction stayed where it began. Who reported being swayed was predictable from stable traits, above all trust in language models, more than from anything in the chats. The authors read their opinion-change item as a felt sense of being influenced, not as durable belief change.
@@ -38,7 +39,7 @@ Analysis of the Talk2AI panel described in [[carrillo-2026-talk2ai-dataset]]: sa
 
 - Users knew their topic but not which model they faced (section 2.3, p. 5). They opened by stating their own view in at least 50 words; in the first three rounds they were offered canned challenges to the model (p. 5). The paper describes the assistant as built around metacognition, that is, prompting reflection on reasoning flaws (p. 5).
 - Outcomes after each chat, on sliders: conviction in initial arguments (Q0), self-rated opinion change (Q1), perceived humanness (Q2), euros kept from a hypothetical 100-euro donation (Q3) (section 2.3).
-- Analyses: transitions between binned feedback states compared with a shuffled null (section 2.6); fallacy detection on machine-translated text with a fine-tuned DistilBERT classifier (section 2.4); random-forest prediction with SHAP and Monte Carlo feature selection from 58 features (sections 2.7-2.8); linear mixed models with a random intercept per person (section 2.9).
+- Analyses: transitions between binned feedback states compared with a shuffled null (section 2.6); fallacy detection on machine-translated text with a fine-tuned DistilBERT classifier (section 2.4); random-forest prediction with SHAP and Monte Carlo feature selection from 58 features (sections 2.7-2.8); mixed models that let each person have their own baseline level (section 2.9).
 - No group without an AI, no human persuader, and no attitude item measured before the first chat on the same scale.
 
 ## Key findings

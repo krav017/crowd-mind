@@ -14,13 +14,14 @@ access: open
 tier: G
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: what Crossref and OpenAlex each show for the letter and the authors' reply"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Crossref and OpenAlex records of 10.1073/pnas.2113678118 and 10.1073/pnas.2114477118 re-opened: no Crossref abstract on either; OpenAlex shows the opening paragraph of the reply, and for the letter an abstract on doctoral students and patents", verdict: pass}
 ---
 ## Thesis
 Human collective behavior now runs on communication technology that nobody designed for the health of the whole system. The authors say the functional effects of this change are poorly understood. They argue the field should work as a "crisis discipline", like medicine, conservation and climate science: give regulators usable guidance before the science is complete.

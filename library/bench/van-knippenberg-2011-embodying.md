@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: social-identity-leadership
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "flagged that the 'review' label is inferred from the title; note is record-verified only and must not be cited for findings"
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the authorship overlap with haslam-2020-leadership corrected to two of its three authors, from the OpenAlex author list of steffens-2021"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex author list of 10.1177/2041386620962569 re-opened: Steffens, Munt, van Knippenberg, Platow, Haslam; against the author field of haslam-2020-leadership, two of three overlap and Reicher does not", verdict: pass}
 ---
 ## Thesis
 From the title and record: the article reviews the idea that a leader's effectiveness depends on how far the leader is seen to embody the identity of the group, here called leader group prototypicality.

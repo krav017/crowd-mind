@@ -14,9 +14,9 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_fix_p8:
   date: '2026-12-20'
@@ -28,6 +28,7 @@ librarian_fix_p8:
   - 'Studies named by DOI or record address are now links to their notes: garber-1989-tulipmania, goldgar-2007-tulipmania. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1086/261615 and 10.7208/chicago/9780226301303.001.0001. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique and What it changes: the lines that no modern source is held on the South Sea and Mississippi chapters replaced by hoppit-2002 and garber-2000; mcclure-2017 and goetzmann-2015 added"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "each new sentence against the mcclure-2017, hoppit-2002, garber-2000 and goetzmann-2015 notes; abstract-only reading and the dispute over Garber are stated", verdict: pass}
 ---
 ## Thesis
 Whole communities fix on one object and lose their judgment together. They recover slowly and singly. Mackay presents this as a pattern that repeats in money, belief and fashion.

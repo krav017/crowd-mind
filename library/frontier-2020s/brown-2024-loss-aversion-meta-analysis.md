@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'Replication and critique: the Walasek 2024 meta-analysis is now linked to its note; the stale no-note clause is cut. Figures re-read on the abstract; unchanged.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Walasek link: DOI equals doi_or_url of walasek-2024-loss-aversion-meta; abstract re-fetched at OpenAlex today: 1.31, 95% interval 1.10 to 1.53; few usable datasets; much of the data poor.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the 2025 re-analysis of this dataset by Yechiam and Zeif added from its abstract; What it changes: the role in the claim's grade brought up to its contested status"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "IDEAS abstract of 10.1016/j.joep.2025.102801 re-opened: 84 papers, 163 estimates, n = 149,218, about 1.07 and not significantly above 1.0 for symmetric unordered tasks; grade history of the claim loss-aversion: solid 2026-12-13, contested 2026-12-20", verdict: pass}
 ---
 ## Thesis
 Across the published literature, estimated loss aversion coefficients centre close to 2. On average, a loss counts roughly twice as much as an equal gain in the studies that have tried to measure it.

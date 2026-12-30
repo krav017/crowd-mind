@@ -14,9 +14,9 @@ access: paywalled
 tier: C
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_fix_p8:
   date: '2026-12-20'
@@ -28,6 +28,7 @@ librarian_fix_p8:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: franzen-2023-asch-replication, perrin-1981-asch-child-of-time, friend-1990-asch-misinterpretation.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: lalancette-1990 (second failed replication) and mori-2010 added; the dissenter result now worded as Asch's own, with the held study that did not find it"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "the two added bullets and the dissenter sentence against the lalancette-1990 and mori-2010 notes: no conformity with more ambiguous stimuli; 104 students, women yes, men no, unanimity almost no difference; the ledger claim conformity-under-ambiguity-and-unanimity says the same", verdict: pass}
 ---
 ## Thesis
 A lone person facing a unanimous group that gives an obviously wrong answer is under real pressure. Some people give in on some trials. Most answers stay correct. Asch framed the work as a study of independence as much as of yielding.

@@ -14,11 +14,12 @@ access: book
 tier: F
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: the five stages now listed as in the Saqib abstract; Garber's argument stated and linked; goetzmann-2015-bubble-investing and gorton-2020-good-booms-bad-booms added"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "OpenAlex abstract of 10.1590/0101-31572001-1462 re-opened: the five stages and the model label match; the Garber, Goetzmann and Gorton sentences against their notes, scope and dispute stated", verdict: pass}
 ---
 ## Thesis
 Financial crises recur in a recognisable sequence. Easy credit feeds a speculative mania. Prices detach from what assets can earn. Some event breaks confidence, holders rush for cash, and the crash spreads across markets and borders. A lender of last resort can shorten the panic, at the cost of encouraging the next boom.

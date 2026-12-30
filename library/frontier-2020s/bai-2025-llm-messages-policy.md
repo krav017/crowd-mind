@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 review:
   verdict: pass
@@ -40,6 +40,7 @@ skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by li
 redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the Hölbling fix: the sentence on the pooled estimate now says this paper is inside that pool, from the meta-analysis table opened today."}
 skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. The included-studies table of the meta-analysis opened at Europe PMC (PMC12705996): this paper is S_7, two of 12 effect sizes, n = 600 and n = 1,008, as the note now says; the abstract of this paper re-read. No run of 7 or more words shared with either.", verdict: pass}
 redteam_fix_r2: {date: 2026-12-30, changed: "Method: the arms, sample sizes and topics of each study corrected from the open full text (PMC12215518); Key findings: the parity result scoped to Studies 1 and 2"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC12215518 re-opened: four arms in Studies 1 and 2, two in Study 3; N = 1,203, 2,016 and 1,610; message picked from a set of five; topics of all three studies; all match", verdict: pass}
 ---
 ## Thesis
 Openly available language models can write policy messages that change attitudes about as much as messages written by ordinary people.

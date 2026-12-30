@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 librarian_fix_2026_12_19:
   date: 2026-12-19
@@ -99,6 +99,7 @@ review_2026_12_19g:
   body_recheck: "No other body line changed since review_2026_12_19f. No run of 7 words is shared with the abstract."
   note_for_readers: "One fact found while checking a sibling note bears on the pool sentence. The Chan paper's open full text (https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/) shows that its own pool includes the Johnson and Seifert paper. Whether this paper pooled it is still not known, so the sentence that the overlap of the two pools is not known stands as written."
 redteam_fix_r2: {date: 2026-12-30, changed: "Cards that depend on it: the sentence that only one card cites this note is cut; source-credibility cites it too"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "the cut sentence was false: source-credibility cites this note; nothing else changed", verdict: pass}
 ---
 ## Thesis
 A correction does not fully remove the effect of misinformation. The leftover effect is small on average and grows or shrinks with known features of the message, the source and the timing.

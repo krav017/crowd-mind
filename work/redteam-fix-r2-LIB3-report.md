@@ -43,3 +43,24 @@ The Europe PMC full-text XML for PMC12215518 answered HTTP 500 twice; the PMC pa
 ## Checks
 
 `tools/validate.py`: 0 errors. `tools/wording_check.py --offline --cross`: one prose hit, a stock methods phrase ("linear mixed models with a random intercept") on line 41 of `carrillo-2026-talk2ai-llm-persuasion`, which this fix did not touch; no long quotes. An own 7-word check of the added lines against the pages opened today found only a DOI and a URL.
+
+## Second key (skeptic, 2026-12-30)
+
+15 files checked. The two full texts, the Saqib, Brady 2019, Wang and Inbar 2022 and Yechiam and Zeif abstracts, the OpenAlex author list for `steffens-2021-leader-prototypicality`, both PNAS letter records and the Crossref reference list for `graso-2026-behavioural-science-pandemic-response` were opened again. Every other new sentence was checked against the held note it cites. Result: 13 pass, 2 minor, 0 fail. The owner's narrowings are upheld.
+
+| note | verdict | finding |
+|---|---|---|
+| `van-de-rijt-2014`, `van-knippenberg-2011`, `walter-2019`, `wermers-1999`, `yamagishi-2008`, `aliber-2023`, `asch-1956`, `bak-coleman-2021`, `bernays-1928`, `mackay-1841`, `van-bavel-2020`, `bai-2025`, `brown-2024` | pass | every new sentence matches its source |
+| `brady-2017-moral-contagion` | minor, fixed in place | "More such words do not keep adding shares" was flat. The held study is one correlational test of density, not of word counts. It now reads as a possible ceiling |
+| `carrillo-2026-talk2ai-llm-persuasion` | minor, fixed in place | the methods phrase on mixed models (Method, analyses bullet) is reworded; the changed paragraph matches its notes |
+
+**Twins.** The owner's are confirmed at their lines. Two more repeat the Bai error:
+
+- `frontier/review.md:761`: model and lay messages "equal in 4,829 people". The human arm was in Studies 1 and 2 only (N = 1,203 and 2,016, all arms).
+- `frontier/frontier-generative-ai-and-synthetic-crowds.md:341`: three experiments, N = 4,829, given as the base for parity. Same correction.
+
+**Doubt, not a confirmed error.** `library/frontier-2020s/carrillo-2026-talk2ai-dataset.md:63` calls its corpus the only multi-week open dataset of such conversations found so far. The `fang-2025-chatbot-psychosocial-rct` note names a public data and code record (10.5281/zenodo.24873973). Zenodo answered 429 twice, so whether it holds conversations was not read.
+
+**Grades.** No grade is touched by these changes.
+
+**Checks.** `wording_check.py --offline --cross` on the 15 files, the two fixed files after their fix: 0 prose hits, 0 long quotes. `validate.py`: 0 errors.

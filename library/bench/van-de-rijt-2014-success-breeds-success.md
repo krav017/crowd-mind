@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: van-de-rijt-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "access set to open; Method names the four platforms and their sample sizes from the open full text (PMC4024896); the line that no effect sizes were read is replaced by the success rates of the control and treated groups in each experiment"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "full text PMC4024896 re-opened: 200 projects (100 treated), 305 reviews, 521 editors from the top 1% by edit count, 200 petitions with 12 signatures added to 100; the eight success rates (39 and 70, 77 and 90, 31 and 40, 52 and 66%) and their order; all match", verdict: pass}
 ---
 ## Thesis
 Early success handed out at random causes later success. Part of the gap between similar people or projects is therefore arbitrary. But the effect has a ceiling.
