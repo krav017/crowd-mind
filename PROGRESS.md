@@ -17,10 +17,10 @@
 > | SYNFRONT | 13 | yes | yes |
 > | CASES | 10 | yes | yes |
 > | CLAIMS | 15 | yes | yes |
-> | MINDEX | 8 | yes | no |
+> | MINDEX | 8 | yes | yes |
 > | METH | 3 | no | no |
 > | CARD3 | 23 | yes | yes |
-> | LIB5 | 14 | yes | no |
+> | LIB5 | 17 | yes | no |
 > | TAIL | 8 | yes | no |
 >
 > Earlier order, kept for the record:

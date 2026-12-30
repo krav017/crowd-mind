@@ -40,3 +40,23 @@ Eight files changed. All are `status: draft`, `reviewer_agent` cleared, with one
 - The Gregory essay text was not opened; Q32 rests on the note and the case.
 
 No outside finds.
+
+## Second key (skeptic, 2026-12-30)
+
+All eight files read as `git show 1230f89` and signed. Five pass, three minor, none fail. `wording_check.py --offline --cross` on the eight: 0 hits. `validate.py`: 0 errors. Every grade word in a changed answer matches its card or claim today.
+
+- `mind/06-intervention-design.md`: pass. Both phrases compared with the arXiv PDF; no copied run left.
+- `mind/playbooks/detect-a-late-stage-mania.md`: pass. 53 managers and 688 firms, both from Thomson Financial 13F data; clearing records only in the second study. The Griffin text was read from the copy saved on 2026-12-28.
+- `mind/playbooks/detect-synthetic-consensus.md`: pass, from the PLOS ONE full text.
+- `mind/playbooks/design-a-social-proof-message.md`: pass, from the `social-proof` card.
+- `exams/exam-predict-and-forecast.md`: pass, from the San Francisco Fed letter.
+- `exams/exam-explain-physical-and-movements.md`: minor. Q5 said both Iranian papers give 2,431 "as official". Only the Mehrvarz abstract does; the editorial gives the number with no label (Mina case, rival 4; OpenAlex abstract of 10.5812/traumamon.43253). Fixed.
+- `exams/exam-intervene-ethically.md`: minor. Q76, power clause: "drop" could be read as the fall in belief; now a loss of the effect. Fixed.
+- `exams/exam-explain-markets-and-digital.md`: minor. Q36, the 8-token run on the 1% and 70% figures is reworded from the `eady-2023-ira-exposure-2016` note. Fixed.
+
+Corrections the owner did not apply as written (Q14, synthetic consensus, mania step 11): the owner is right on all three.
+
+Twins not in the owner's report or in part TAIL:
+
+- `map/6-markets/sentiment/limits-to-arbitrage.md:65`: "with other data" and "Two data sets, one episode". On hedge fund buying both studies read Thomson Financial 13F filings (53 managers; 688 firms). Only the Nasdaq clearing records around the March 2000 peak are separate.
+- `map/4-collective-dynamics/networks/simple-versus-complex-contagion.md:74`: "Coordinated bots controlled how many sources reached a user". 39 bots pushed the same items; the number that reached a user was not assigned and followed from which bots the user had followed. The TAIL report names this card as unchecked, not as wrong.

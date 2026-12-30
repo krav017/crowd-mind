@@ -2,11 +2,12 @@
 id: exam-predict-and-forecast
 type: note
 title: "Exam: predict and forecast"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Q51, stem: the length of the rise at the scenario date, counted from 22 February 2017"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "git show 1230f89 read: one clause in the Q51 stem. The San Francisco Fed letter opened today dates the rise from 22 February to 17 December 2017 at about ten months, so late November is about nine; its statement that no derivatives market existed before December 2017 supports the rest of the stem. The case agrees; the model answer uses no month count.", verdict: pass}
 skeptic_r6t_p8: {date: 2026-12-27, checked: "git diff HEAD read: two sentences and one link added to the Q48 answer. Compared with the PubMed abstract fetched again (PMID 34620497, 200): 1,958 people in groups of 22 to 212, mean 59; on factual problems the pooled answer improved or did not change. Compared with the mercier-2022 note (Key findings: error of the group mean down in all six groups on one numeric question, two up and two down on the other; a different team from Navajas; large rooms) and with the claim exchange-after-first-estimates-helps (Why contested; What would change the grade): the claim says in terms that the study is not counted as support, for the two reasons the answer gives. The split by question rests on the note; the author manuscript at HAL answered 503 today and was not opened. The link resolves to a verified note. Leads: the held large-room study is now carried; the extremizing sentence rightly unchanged, since section 7 of the forecasting guide still grades that step a hypothesis and no note for Baron 2014 is held (OpenAlex record of 10.1287/deca.2014.0293 opened, five authors, not retracted). Neighbours read: the one-study line, the claim label contested and the 144-participant line still hold. No other copy of the one-study line in exams. wording_check --offline --cross: 0 prose hits; 7-word run test of the added lines against the abstract: 0 hits.", verdict: pass}
 r6t_p8: {date: 2026-12-27, changed: "Q48: the held large-room discussion test added beside the one-study line (rooms of 22 to 212 people, error of the group mean down on one numeric question and not on the other, not counted as support by the claim), with its link. Extremizing sentence checked against the forecasting guide, unchanged."}
 review:
