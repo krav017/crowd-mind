@@ -43,3 +43,21 @@ None. The Parler study leans toward the substitution hypothesis and the Facebook
 - `review`, section 2 keeps "Four teams": it does not cite the Levy experiment, so its count fits the studies it names.
 - The status cells of the hypothesis table in `review` still read `verified`; the line above the table says which five files were corrected today.
 - Section 9 of `unified-model` says to expect about one unit in six outside the sample to carry a defect. That is this file's inference from a random sample at 17.6%, not a figure in `DECISIONS.md`.
+
+## Second key (skeptic, 2026-12-30)
+
+13 of 13 files signed: 9 pass, 4 minor (fixed in place), 0 fail. No grade moves.
+
+| file | verdict | note |
+|---|---|---|
+| `synthesis/unified-model.md` | minor | Section 9 agrees with `DECISIONS.md` (347 units, 61 fails, 17.6%, 29 firm, 32 judgement calls; three units raised by a second look stay outside the rate). The one-in-six line stated the sample rate as a forecast; it now gives the sample rate first and the inference after it. "Most often a missing study" was too strong for 32 of 61 and now reads "more often". Two older copied runs (link 7, section 8) reworded. All 103 linked source notes are `verified: true` |
+| `frontier/review.md` | pass | Both greps re-run: 16 note bodies on short video, 10 notes on group mind, two dated after 2020 |
+| `frontier/frontier-feeds-and-polarization.md` | pass | The owner is right on the figure number: the caption with 268,532 and 129,790 is Fig. 3 (PMC13061628, NCBI efetch) |
+| `frontier/frontier-collective-intelligence-and-forecasting.md` | minor | "Only at long memory" tied to memory 10. The arXiv PDF v2 shows the reversal already at memory 5 (284 against 482 rounds), so it now reads "with longer memory" |
+| `frontier/frontier-generative-ai-and-synthetic-crowds.md` | minor | Same fix |
+| `frontier/hypothesis-protest-news-not-calls.md` | minor | Current grade said the parent claim records the Russian coordination channel. The claim's body does not. The statement now cites the note `enikolopov-2020-social-media-protest` |
+| `frontier/frontier-crowd-safety-and-dynamics.md`, `frontier/frontier-retail-investors-and-social-finance.md`, `frontier/frontier-pandemic-collective-behaviour.md`, `frontier/hypothesis-superspreader-supply-substitution.md`, `frontier/hypothesis-science-trust-fall-is-partisan.md`, `frontier/hypothesis-synthetic-majority-perception.md`, `frontier/hypothesis-staff-guidance-cuts-delay.md` | pass | Every changed sentence matches its note |
+
+Declined corrections: all four are rightly declined (the group-mind record, the force counts, the movements wording, the figure number).
+
+Twins: none beyond the owner's list. `methods/fieldwork.md:127` (metro drills) and `library/bench/ruck-2019-ira-twitter-polls.md:102` (posting behaviour) were met and are already on the METH and LIB5 lists.

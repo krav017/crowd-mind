@@ -2,11 +2,12 @@
 id: frontier-retail-investors-and-social-finance
 type: note
 title: "Frontier review: retail investors and social finance after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Who bought: the brokerage study's abstract summarised through the lucchini-2022 note"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Who bought: the brokerage-study summary against the lucchini-2022 note, Replication and critique; direction, hedge and not-cited status match", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [boehmer-2021-tracking-retail, da-2011-in-search-of-attention], thin_lines_changed: 3, changed: "Shown 1 carries the pooled US retail-flow result and its re-run, and says what the re-run did and did not test; Shown 3 retitled and rewritten from the open Lucchini full text (thin lead over the first price jump, three papers counted as one line); app buys gain two attention studies; echo-chamber item gives the returns after calls and what stays unshown; crypto users follow price; Tether and bank-app items name recorded outside tests without weight; library coverage and finfluencer window worded exactly; no grade changed", r8_twins: {date: 2026-12-27, changed: "Unknown, run speed: the five 2022 crypto runs are runs on platforms, one of them the exchange FTX (kelly-2025 note, pp. 30-31); no grade changed"}}
 skeptic_twin_r8: {date: 2026-12-27, checked: "git diff HEAD: one sentence against the kelly-2025 note, pp. 30-31 (five platforms, FTX among them, 10 days on average). wording_check offline: 0 prose hits", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note (boehmer-2021, ardia-2025, da-2011, cookson-2024, cookson-2023, cornelli-2023, griffin, koont, desiderio, mancini, lucchini-2022). Shown 3 compared with the open full text of the Lucchini study (Europe PMC PMC8984357, section 2.1): small daily counts before, a tenfold rise on 14 January 2021, 11 days without gains, attention after price; one line of evidence, as the file now says. Echo-chamber figures 1.88 and 2.33 match Table 11. Absence lines tried by grep over library/. Grades beside links match the cards and claims today.", fixes: ["Crowded app buys lose: gargano-2018 added as the one held study on attention that points the other way, as the ledger claim and two cards already carry it; the change had added attention studies on one side only"], verdict: minor}

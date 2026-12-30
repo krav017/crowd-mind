@@ -2,11 +2,12 @@
 id: frontier-pandemic-collective-behaviour
 type: note
 title: "Frontier review: collective behaviour in the COVID-19 pandemic"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "The three Pew reports tied by panel, question and one common author"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Author fields of the three Pew notes: Brian Kennedy is on all three; panel and question shared", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [buecker-2021-loneliness-covid-review, dahlke-2026-ai-untrustworthy-websites-2024, moore-2023-untrustworthy-websites-2020, altay-2026-misinformation-prevalence-review, maier-2022-nudging-publication-bias, foxcroft-2015-social-norms-alcohol, dezecache-2015-contagion-limits, bentall-2021-pandemic-buying, kaniasty-1993-support-deterioration, fatfouta-2021-collective-narcissism-replication], thin_lines_changed: 4}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read in full, and the whole body. Every changed sentence compared with its note, among them buecker-2021, ernst-2022, mueller-vahl-2022, hull-2021, martino-2022, jack-2023, dahlke-2026 (1.7%), moore-2023 (26.2%), altay-2026 (1.3%, 443 studies), bentall-2021, oconnell-2021 (44% to 34%), nagy-2025, madigan-2023, loomba-2021, sutin-2022 and ireland-2026 (88 countries, 1.4, -0.1 to 2.9). All match. The Hannover sex split and May 2019 start are stated. Absence lines on vaccine uptake and on causal tests of identity and adherence tried by grep: they hold. The theme agrees with its three hypothesis files and with the ledger grades today", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter only; the body is byte-identical to ebc3b01 (compared by script). In the redteam record, the result clauses of the Ireland 2026 entry were replaced by a pointer. The ireland-2026-science-versus-scientists-trust note exists, is verified, and its Key findings hold the figures the pointer names (95 mode-stable countries, strong trust in science 34% to 30%, scientists up 1.8 points, telephone mode about 5.6 to 6 points). The entry still ends 'Preprint, no note': that is the dated record of 2026-12-13, and the pointer beside it now names the note. validate.py: no grade-label warning. wording_check --offline --cross: 4 hits, none on a changed line, classed generic or fact-string in work/cross-triage-rest.md.", verdict: pass}

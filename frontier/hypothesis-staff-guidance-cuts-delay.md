@@ -2,11 +2,12 @@
 id: hypothesis-staff-guidance-cuts-delay
 type: note
 title: "Hypothesis: staff giving directive guidance in person shorten evacuation delay more than the same directive announcement"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "The metro drills: the paper is silent on whether passengers were warned, and two staff knew"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Drill sentence against the proulx-1991 note, Method: the paper is silent on warning, the two staff in drill 2 knew. Hypothesis stands", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [national-commission-2004-911-report], thin_lines_changed: 1}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read in full, and the whole body. Changed lines match van-der-wal-2021 (0.68, 0.87, 1.68 and 27.97 minutes, some at second hand) and national-commission-2004 (p. 289: 20 people, 19 went back, 18 died, the advice also given in person). No held study separates staff from message content, tried by grep. Still a hypothesis with a dated, checkable rule", verdict: pass}
 review:

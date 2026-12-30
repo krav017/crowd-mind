@@ -2,11 +2,12 @@
 id: hypothesis-science-trust-fall-is-partisan
 type: note
 title: "Hypothesis: from 2018 to 2025, strong trust in scientists fell where pandemic measures split the parties, and not where they did not"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "The three Pew reports tied by panel, question and one common author; the January 2026 chapter marked as now having a note"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Author fields of the three Pew notes; kennedy-2026 note, Method and Replication and critique; the log addition matches the note cited in the tested section. Hypothesis stands", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [brady-2022-declining-confidence-institutions], thin_lines_changed: 2}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read in full, and the whole body. Changed lines match brady-2022 (abstract only: science among the five institutions Democrats trust more, and an exception to the fall) and ireland-2026 (88 countries, 1.4 points, -0.1 to 2.9). The new power remark is right in direction: a lower average makes condition 2 easier and condition 3 harder. Pew figures match tyson-2024 and kennedy-2026. Grep for party, partisan, polarisation and confidence in institutions: no held study regresses the 2018 to 2025 change on a party gap. Still a hypothesis", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter only; the body is byte-identical to ebc3b01 (compared by script). Two stored records changed. (1) redteam, bar a: the result clauses of the Ireland 2026 entry were replaced by a pointer. The ireland-2026-science-versus-scientists-trust note exists, is verified, and its Key findings hold the figures the pointer names (95 mode-stable countries, strong trust in science 34% to 30%, scientists up 1.8 points, telephone mode about 5.6 to 6 points). (2) skeptic_fix_r7: one page sentence reworded. Compared with the tyson-2024-trust-scientists-policymaking note, Key findings: Democrats 88%, similar to before the pandemic; Republicans 66%, 85% in April 2020. Numbers unchanged. validate.py: no grade-label warning. wording_check --offline --cross: 1 hit, a survey item label in an older record, classed generic in work/cross-triage-rest.md.", verdict: pass}

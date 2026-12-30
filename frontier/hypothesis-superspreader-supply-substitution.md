@@ -2,11 +2,12 @@
 id: hypothesis-superspreader-supply-substitution
 type: note
 title: "Hypothesis: heavy consumers on X replace hidden top-originator supply from other low-credibility accounts"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "What is already tested: the Gab rise described as outside interest after a wider wave of bans, the Parler shutdown study added as a seventh near-test, the short Facebook measuring window stated. Why it is plausible and Current grade follow"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Gab lines against the mccabe-2024 note; Parler bullet against the horta-ribeiro-2023 note (996 matched, 135 and 209 treated, 10.9 and 15.9 points, net change not significant, about six weeks, nothing randomized); measuring window against the bergeron-boutin-2026 note. Seven bullets counted. Claim still untested; hypothesis stands", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 1}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read sentence by sentence and the whole body. jaidka-2026, thomas-2023, bergeron-boutin-2026, mccabe-2024, horta-ribeiro-2023 (Buntain and Snegovaya record), mitts-2022 (Broniatowski record), deverna-2024 and rathje-2025 notes compared; the count of six studies redone. No held study hides ranked originators and counts views of the accounts left visible, so it is still a hypothesis; precondition, decision rule and time are checkable. Absence lines tried by grep; carryback at min-score 3 read; OpenAlex from 2026: none. The theme file's summary agrees.", verdict: pass}
 review:
