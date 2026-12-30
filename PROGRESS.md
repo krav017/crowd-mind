@@ -1,41 +1,18 @@
 # Progress
 
-**Phases 0 to 7 closed. Phase 8 resumed 2026-12-27 on the owner's order to finish it in one session: steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 to R5 are done and signed; step 0 (the 14 O3 notes) is done; R6 and the twins batch R6t are done and signed; red-team round 2 (the last round) is complete and FAILED its bar at 17.6%; the fixes are RUNNING, then the close.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
+**All phases (0 to 8) closed. The build is finished.** Gates 0, 1, 2, 3, 4, 6 and 7 passed. Gate 5 (2026-12-20) and gate 8 (2026-12-30) are closed by owner decision with residual defects.
 
 ## Next action
 
-> **RESUMED 2026-12-27 (owner order, DECISIONS 2026-12-27). Step 0 (the 14 O3 notes and every file they touch) is DONE and pushed. R6 (steps 1 to 4 below) is DONE and pushed: synthesis (two-skeptic attack, 26 defects applied), 5 exam files, 6 methods guides, 20 of 21 mind files changed, all 32 signed by a skeptic. R6t (the twins R6 handed on: 86 files changed and signed, 2026-12-28) is DONE and pushed, and `tools/dependents.py` now generates every note's dependents line (class W42 closed). Red-team round 2 is DONE: 61 of 347 failed (17.6%; DECISIONS 2026-12-30). **Running now: the round 2 fixes**, 14 parts (CARD3, LIB5 and TAIL hold only twins of corrected wrong facts), brief `work/brief-redteam-fix-r2.md`, lists `work/redteam-fix-r2-<part>.md`, state in the table below. At most 4 agents at once; commit and push after every part. When all 14 are signed: gate 8 is "closed by owner decision with residual defects", then step 6 (finish `work/FINAL.draft.md` as `FINAL.md`, HANDOFF, delete `work/`, push, stop). No round 3, no sweeps, no new notes.**
->
-> | fix part | files | fixed | signed |
-> |---|---|---|---|
-> | LIB1 | 15 | yes | yes |
-> | LIB2 | 15 | yes | yes |
-> | LIB3 | 15 | yes | yes |
-> | LIB4 | 15 | yes | yes |
-> | CARD1 | 6 | yes | yes |
-> | CARD2 | 6 | yes | yes |
-> | SYNFRONT | 13 | yes | yes |
-> | CASES | 10 | yes | yes |
-> | CLAIMS | 15 | yes | yes |
-> | MINDEX | 8 | yes | yes |
-> | METH | 4 | yes | yes |
-> | CARD3 | 23 | yes | yes |
-> | LIB5 | 17 | yes | yes |
-> | TAIL | 10 | yes | yes |
->
-> Earlier order, kept for the record:
-> 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.
-> 2. **R6b, mind (theorist).** `mind/00` to `08` and the 12 playbooks: findings in `work/redteam-r1-M1.md`, their lines in `work/r6-leads.md`, then a read against the corrected cards, `frontier/review.md` and the synthesis (`work/brief-mind-final.md`). `assess-a-claim-of-mass-panic` and `explain-a-market-move` were already corrected in R5.
-> 3. **R6c, methods (modeler).** The 6 guides: `work/redteam-r1-M1.md` and `work/r6-leads.md` (known stale: `evidence-literacy` L60, 0.45 is now 0.43; `computational-social-science` L93 and `networks` L94, the 2018 false-news study did test stories no fact-checker chose).
-> 4. **R6 second key.** A skeptic signs every changed file; fails go back once. Look in the four places of `work/brief-r5-frontier.md`, section "Added 2026-12-27".
-> 5. **Red-team round 2**: seed 20261225, 20%, gate at 10%, details below. It is the last round.
-> 6. **Step 6, the close**, details below.
->
-> **Step 0 is done (2026-12-27):** 14 notes written and signed, 80 touched files updated and signed, one new claim, no grade moved (see O3 below).
+**None is owed.** Read `FINAL.md` first, then `HANDOFF.md` for weak spots and open requests. What comes next, in order:
 
-Owner rules (DECISIONS 2026-12-20 and 2026-12-27): at most 4 agents in parallel (owner, 2026-12-30), never two on one file; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written) and the 14 O3 papers; a fix that needs another new source narrows the sentence and records the search; skeptics write their own sign-offs.
+1. From 2027-06-30: resolve the 12 forecasts (`forecasts/log.csv`), score them with `python3 tools/score_forecasts.py`, read `forecasts/calibration.md`.
+2. When the owner lifts the freeze on new notes: HANDOFF section 5c, one note at a time, each followed by `python3 tools/carryback.py --unit <slug>`.
+3. Before any commit: `python3 tools/dependents.py && python3 tools/build_index.py && python3 tools/validate.py`, then `python3 -m pytest tools simulations -q`.
 
-### Where things stand (2026-12-27)
+Owner rules in force: at most 4 agents in parallel, never two on one file (2026-12-30); no new library notes, no new sweeps, no round 3; the two-key rule. The `work/` folder of phase 8 is deleted; its files are in git at commit c3d1a2c.
+
+### Phase 8, how it went
 
 | step | what | state |
 |---|---|---|
@@ -43,8 +20,8 @@ Owner rules (DECISIONS 2026-12-20 and 2026-12-27): at most 4 agents in parallel 
 | 2 | Whole-repo sweep | **done** |
 | 3 | Ledger gaps W3, W4 | **done**: 83 of 83 claims verified before the red-team |
 | 4 | `synthesis/unified-model.md` and final `mind/` pass | **done**: synthesis and all 21 mind files verified before the red-team |
-| 5 | Full-repo red-team, at most 2 rounds | **round 1 failed** (see below); fixes R1 to R5 done and signed, R6 and round 2 owed |
-| 6 | Validator, tests, build_index, stats, README, PROGRESS, `FINAL.md`; delete `work/`; push | **not started** |
+| 5 | Full-repo red-team, at most 2 rounds | **done**: round 1 failed (70 of 345, 20.3%), round 2 failed (61 of 347, 17.6%; 29 firm); every failed unit fixed and signed (14 fix parts, 168 files) |
+| 6 | Validator, tests, build_index, stats, README, PROGRESS, `FINAL.md`; delete `work/`; push | **done 2026-12-30** |
 
 ### Red-team round 1 (seed 20261224, 345 of 1,697 units; results in `work/redteam-r1-<part>.md`)
 
@@ -70,15 +47,15 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 - **R3. Claims: DONE 2026-12-27.** All 83 claims swept by the skeptic and countersigned by a librarian (65 at first countersign, 16 after a fix). Every grade doubt decided; no grade moved. Results: `work/r3-claims-sweep.md`, `work/r3-countersign.md`, `work/r3-close.md`. Validator: 0 errors, 0 warnings.
 - **R4. Cases and applications: DONE 2026-12-27.** All 40 cases swept, every changed Timeline line checked at its source location, 40 signed (2 after a fix). All 90 application rows read against their cards; 34 corrected, 3 manuals signed. Results: `work/r4-second-key.md`; hand-on list: `work/r4-notes-for-r5.md`. Validator: 0 errors, 0 warnings.
 - **R5. Frontier: DONE 2026-12-27.** All 33 files signed: 30 of 32 theme and hypothesis files at first check, 2 after a fix, then `frontier/review.md` (11 defects cured). With it, two batches cleared the library, card, claim, case and playbook lines that R4 and R5 had shown to be stale (98 and 40 files checked, 0 fails). No grade moved. Results: `work/r5-frontier-sign.md`, `work/r5-close.md`, `work/r5-last-twins.md`. Validator: 0 errors, 0 warnings; 297 tests pass.
-- **R6. Synthesis, mind, methods, exams: NOT STARTED** (theorist; modeler for methods; 124 leads collected by file in `work/r6-leads.md`): synthesis (10 defects in F1), the M1 and A1 findings, twins from R1 to R5; then skeptic re-sign. Last, because they are written from the cards.
-- **Round 2**: `python3 tools/redteam_sample.py --seed 20261225 --frac 0.2 --out work/redteam-r2`, split as in `work/redteam-r1-parts.md`, audited under `work/brief-redteam.md`. If it fails: fix every failed unit, mark gate 8 "closed by owner decision with residual defects", list rates and defect classes in HANDOFF.md.
+- **R6. Synthesis, mind, methods, exams: DONE 2026-12-28**, with the twins batch R6t (86 files) and `tools/dependents.py` (theorist; modeler for methods; 124 leads collected by file in `work/r6-leads.md`): synthesis (10 defects in F1), the M1 and A1 findings, twins from R1 to R5; then skeptic re-sign. Last, because they are written from the cards.
+- **Round 2: DONE 2026-12-30.** `python3 tools/redteam_sample.py --seed 20261225 --frac 0.2 --out work/redteam-r2`, split as in `work/redteam-r1-parts.md`, audited under `work/brief-redteam.md`. If it fails: fix every failed unit, mark gate 8 "closed by owner decision with residual defects", list rates and defect classes in HANDOFF.md.
 
 ### Open items
 
 - **O1. Closed 2026-12-27.** The owner approved writing the skeptic's recorded verdicts into g-k notes that passed or were minor and had not changed since: 89 notes signed (`7ecb512`). The other 34 were reviewed afresh in R1.
 - **O2. For the hand-off.** `mellers-2014-forecasting-tournament`: the 2014 full text answers with a bot check, and the permission system refused a search for other copies. The note rests on the abstract and the same team's 2012 report. A copy supplied by the owner would settle it.
 - **O3. DONE 2026-12-27.** The 14 approved notes are written (9 from full text, 5 from the abstract, none skipped) and signed; 80 files they touch were updated and signed by a second key (batches N1 to N3; `work/o3-impact-<topic>.md`, `work/o3-apply-*.md`). No existing grade moved. `ego-depletion` stays `dead` and its behavioural half is the new claim `mental-effort-lowers-later-self-control` (`contested`); `network-contagion-of-obesity-and-happiness` was not split (both halves `contested`); `nonviolent-campaigns-succeed-more-often` stays `contested` at the low end. Open checks for the hand-off: the pooled registered figure of Dang 2025 (supplement and OSF answered 403); the full texts of Goetzmann 2026, Tannenberg 2021, Yakusheva 2011, Crabtree 2026 and the Chenoweth reply; outside finds named by the second keys (Calvo 2019, Yakusheva 2014, Becker 2025).
-- **Step 6**: build_index, validate, tests, stats; README and PROGRESS counts; `FINAL.md`; move the open librarian requests into HANDOFF.md (206 note gaps, 18 unopened figures, the Kramer locator and effect sizes, 158 notes with no text to compare, the guess-2023 errata, the Ferguson erratum and p. 205, the 2018 trial's 15-minute screen, the stale "allcott-2020: only the abstract was read" line, class W42 dependents lines that name topics, `cases/README.md` count 41 against 40, outside finds with no note: Bellando 2010, Fujiwara 2023, Topic 2021, Usto 2019, Le and Caspar 2026, Prager 2011, Baron 2014, Khiani addendum 2; missing cards: endings, risk compensation, the attitude-to-behaviour step); O1; delete `work/`; push.
+- **Step 6: DONE 2026-12-30**; the list below is now in HANDOFF sections 4b and 5c: build_index, validate, tests, stats; README and PROGRESS counts; `FINAL.md`; move the open librarian requests into HANDOFF.md (206 note gaps, 18 unopened figures, the Kramer locator and effect sizes, 158 notes with no text to compare, the guess-2023 errata, the Ferguson erratum and p. 205, the 2018 trial's 15-minute screen, the stale "allcott-2020: only the abstract was read" line, class W42 dependents lines that name topics, `cases/README.md` count 41 against 40, outside finds with no note: Bellando 2010, Fujiwara 2023, Topic 2021, Usto 2019, Le and Caspar 2026, Prager 2011, Baron 2014, Khiani addendum 2; missing cards: endings, risk compensation, the attitude-to-behaviour step); O1; delete `work/`; push.
 
 ## Gates
 
@@ -92,7 +69,7 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 | 5 frontier | 60 verified frontier studies; review passes red-team | closed 2026-12-20 by owner decision with residual defects: 452 verified frontier-2020s notes, 32 frontier files and `review.md` verified; 7 red-team rounds, fail rates 11%, 11%, 11%, 17%, 17%, 22%, 13.3%; every failed unit fixed; no round 8 (DECISIONS 2026-12-20) |
 | 6 models and methods | tests pass; each simulation documents one result | passed 2026-12-13: 85 tests pass, three simulations each with a reviewed surprising result, six methods guides, scoring script, 12 forecasts logged |
 | 7 applications and exams | every application row traces to verified cards; 100 questions | passed 2026-12-13: 3 manuals (90 rows) and 5 exam files (100 questions) skeptic-verified; manuals rechecked against procedure-2 cases (15 fixes, 0 fails); red-team (`random.seed(20261218)`, 38 of 190 units = 20%) 0 fails, 8 mechanical fixes |
-| 8 synthesis | full red-team pass, validator clean, README stats accurate | open: steps 1 to 4 done; red-team round 1 failed; R1 to R5 done and signed; R6, round 2 and the close owed (paused by the owner 2026-12-27) |
+| 8 synthesis | full red-team pass, validator clean, README stats accurate | **closed 2026-12-30 by owner decision with residual defects**: red-team fail rates 20.3% (round 1, 70 of 345) and 17.6% (round 2, 61 of 347; 29 firm, 8.4%) against a 10% bar; every failed unit fixed and signed; validator 0 errors |
 
 ## Counts
 
@@ -100,9 +77,9 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 | type | total | draft | reviewed | verified | target |
 |---|---|---|---|---|---|
 | model-card | 136 | 0 | 0 | 136 | 80 |
-| source-note (core-50 + bench) | 733 | 0 | 0 | 733 | 66 |
-| source-note (frontier-2020s) | 453 | 0 | 0 | 453 | 60 |
-| claim | 83 | 0 | 0 | 83 | 60 |
+| source-note (core-50 + bench) | 736 | 0 | 0 | 736 | 66 |
+| source-note (frontier-2020s) | 464 | 0 | 0 | 464 | 60 |
+| claim | 84 | 0 | 0 | 84 | 60 |
 | case | 40 | 0 | 0 | 40 | 40 |
 | mind file | 9 | 0 | 0 | 9 | 9 |
 | playbook | 12 | 0 | 0 | 12 | 12 |
@@ -114,14 +91,14 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 | simulation | 3 | 0 | 0 | 3 | 3 |
 | synthesis | 1 | 0 | 0 | 1 | 1 |
 
-source-note (core-50 + bench): 733 with the source itself confirmed (`verified: true`).
+source-note (core-50 + bench): 736 with the source itself confirmed (`verified: true`).
 
-source-note (frontier-2020s): 453 with the source itself confirmed (`verified: true`).
+source-note (frontier-2020s): 464 with the source itself confirmed (`verified: true`).
 
 Exam questions and application rows take the status of the file that holds them (5 exam files, 3 manuals).
 Simulations: cascade: verified, contagion: verified, threshold: verified (status from each simulation README).
 Cards per branch: 1: 17, 2: 19, 3: 18, 4: 18, 5: 12, 6: 18, 7: 20, 8: 14
-Claim grades: contested: 56, dead: 14, hypothesis: 6, solid: 7
+Claim grades: contested: 57, dead: 14, hypothesis: 6, solid: 7
 Forecasts: 12 logged, 0 resolved
 <!-- STATS:END -->
 
@@ -150,3 +127,5 @@ None. (A first push was rejected for missing GitHub access; fixed by the owner t
 - 2026-12-20: Owner decisions logged: scope freeze, a final round 7 and step 5. Sweep g4 run as report only. Every owed fix applied: r6-fixlist, the g1 to g4 findings and the yang-2024 reversal. Round 7 (`random.seed(20261223)`, 30 units) failed 4 of 30 (13.3%). The four units and their twins were fixed; the rechecks turned up three more twin errors, which were fixed and re-signed. 0 files below verified. Gate 5 closed by owner decision with residual defects. HANDOFF.md written from `work/HANDOFF-draft.md`. `work/` deleted; its contents stay in git at commit b775415.
 - 2026-12-20 (phase 8, first session): Owner rules and order logged. Step 1 done: three sweep tools, the W1 and W2 fixes and the red-team sampler, 267 tests. Step 2: the copied-run check found 609 runs in 406 notes (all reworded; 0 hits left; 158 notes unchecked for lack of text); the absence check found 119 failing statements of 486 triaged (all fixed); the twin sweep found 1 defect in 606 hits. Dutta 2021 note written. `loss-aversion` fell from solid to contested; three new ledger claims drafted for W3 and W4. Rechecks started: library notes l to z re-signed (190 of 191). Paused at the owner's request with 268 library notes, 27 cards, 33 claims, 8 frontier files, 4 cases, 1 manual and 1 methods guide at `draft`, all listed under Next action. Validator: 0 errors, 1,848 warnings (verified files that link a draft file). No agent was running at the pause; nothing is uncommitted.
 - 2026-12-27 (phase 8): R1 to R5 closed after the failed red-team round 1. Signed today: 112 library notes from sources, 136 cards, 83 claims, 40 cases, 3 manuals, 33 frontier files, plus three batches of handed-on lines. 686 files changed since round 1; no grade moved. Stopped before R6 at the owner's request.
+- 2026-12-27 to 2026-12-28 (phase 8): 14 approved notes, R6 and R6t signed; red-team round 2 drawn (seed 20261225) and all 32 parts audited before a usage limit stopped the session. Nothing was lost.
+- 2026-12-30 (phase 8, close): new owner rule of at most 4 agents. Round 2 scored: 61 of 347 failed (17.6%). 64 failed units, 39 minors with a wrong fact and the files found to repeat a corrected fact were fixed by their owners and signed by a second key, in 14 parts (168 files). No grade moved. 54 minors and the open leads went to HANDOFF. `FINAL.md` written, `work/` deleted, gate 8 closed by owner decision with residual defects.

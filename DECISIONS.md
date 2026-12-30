@@ -187,3 +187,10 @@ Every judgment call, dated, newest last.
 - The leads in `work/r6t-twins.md` are not acted on (no new sweeps); they go to HANDOFF.
 - A second place that repeats the same wrong fact is corrected once, at the end; nothing else is hunted.
 - 11 parts (`work/redteam-fix-r2-<part>.md`), each fixed by its owner role and signed by another agent.
+
+**How it closed (2026-12-30, orchestrator).**
+- 14 fix parts, not 11, 168 files in all. CARD3, LIB5 and TAIL, and lines added to other parts, hold places found to repeat a fact corrected that day. Call: correct them, because a corrected note with a wrong copy beside it is the defect class that failed both rounds (W49). The chain was cut after TAIL; later finds go to HANDOFF.
+- The orchestrator made seven one-sentence repairs itself (`mimetic-desire`, `frontier/review.md`, `golec-de-zavala-2009`, `freedom-summer-1964`, `hypothesis-protest-news-not-calls`, `limits-to-arbitrage`, `benjamin-2023`). A skeptic checked and signed each. The orchestrator signed nothing.
+- No grade moved in round 2 or in its fixes.
+- **Gate 8 is closed by owner decision with residual defects.** Rates: 20.3% (70 of 345), then 17.6% (61 of 347; 29 firm, 8.4%). No round 3.
+- `work/` is deleted. Its last state is in git at commit c3d1a2c.

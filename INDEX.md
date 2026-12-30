@@ -1313,7 +1313,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[corcoran-2020-goal-contagion-null]] · When your goals inspire my goals: the role of effort, personal value, and inference in goal contagion
 - [[cornelli-2023-crypto-shocks-retail-losses]] · Crypto shocks and retail losses
 - [[costello-2025-just-the-facts]] · Just the facts: How dialogues with AI reduce conspiracy beliefs
-- [[costello-2026-llm-bunking-conspiracies]] · Large language models can effectively convince people to believe conspiracies
+- [[costello-2026-llm-bunking-conspiracies]] · AI can effectively promote belief in conspiracies unless truth constrained
 - [[costello-2026-unfolding-conspiracies]] · Reducing belief in conspiracy theories as they unfold using large language models
 - [[crabtree-2026-peaceful-resistance-evidence]] · How Strong Is the Evidence for Peaceful Resistance? Not Very.
 - [[da-2020-harnessing-wisdom-crowds]] · Harnessing the Wisdom of Crowds

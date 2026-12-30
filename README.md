@@ -12,6 +12,7 @@ Every factual claim carries an evidence grade (`solid`, `contested`, `dead`, `hy
 
 ## How to use it
 
+- Owner summary: [FINAL.md](FINAL.md). What the mind knows, where it is weakest, how to use it for trading, marketing and sales.
 - Start with [mind/01-reasoning-protocol.md](mind/01-reasoning-protocol.md): the fixed sequence for any question.
 - Find mechanisms in [INDEX.md](INDEX.md) and terms in [GLOSSARY.md](GLOSSARY.md).
 - Check what is true in [ledger/LEDGER.md](ledger/LEDGER.md).
@@ -35,26 +36,33 @@ Every factual claim carries an evidence grade (`solid`, `contested`, `dead`, `hy
 ## Current stats
 
 <!-- STATS:START -->
-Phases 0 to 7 are closed as of 2026-12-20. Gates 0 to 4, 6 and 7 passed. Gate 5 was closed by owner decision with residual defects: the last red-team round failed 4 of 30 units, against a 10% bar. All failed units were fixed. Weak spots are listed in [HANDOFF.md](HANDOFF.md). Phase 8 (synthesis) has not been started.
+All nine phases (0 to 8) are closed as of 2026-12-30. Gates 0 to 4, 6 and 7 passed. Gates 5 and 8 were closed by owner decision with residual defects: the last full-repo red-team round failed 61 of 347 units (17.6%), against a 10% bar. Every failed unit was fixed and signed. Start with [FINAL.md](FINAL.md): what the mind knows, where it is weakest, how to use it. Weak spots and open requests are in [HANDOFF.md](HANDOFF.md).
 
 | type | total | draft | reviewed | verified | target |
 |---|---|---|---|---|---|
 | model-card | 136 | 0 | 0 | 136 | 80 |
-| source-note (core-50 + bench) | 735 | 0 | 0 | 735 | 66 |
-| source-note (frontier-2020s) | 452 | 0 | 0 | 452 | 60 |
-| claim | 80 | 0 | 0 | 80 | 60 |
+| source-note (core-50 + bench) | 736 | 0 | 0 | 736 | 66 |
+| source-note (frontier-2020s) | 464 | 0 | 0 | 464 | 60 |
+| claim | 84 | 0 | 0 | 84 | 60 |
 | case | 40 | 0 | 0 | 40 | 40 |
+| mind file | 9 | 0 | 0 | 9 | 9 |
 | playbook | 12 | 0 | 0 | 12 | 12 |
-| simulation | 4 | 0 | 0 | 0 | 3 |
-| exam question | 100 | 0 | 0 | 0 | 100 |
-| synthesis | 0 | 0 | 0 | 0 | 1 |
+| frontier file | 33 | 0 | 0 | 33 | - |
+| methods guide | 6 | 0 | 0 | 6 | 6 |
+| application manual | 3 | 0 | 0 | 3 | 3 |
+| application row | 90 | 0 | 0 | 90 | - |
+| exam question | 100 | 0 | 0 | 100 | 100 |
+| simulation | 3 | 0 | 0 | 3 | 3 |
+| synthesis | 1 | 0 | 0 | 1 | 1 |
 
-source-note (core-50 + bench): 735 with the source itself confirmed (`verified: true`).
+source-note (core-50 + bench): 736 with the source itself confirmed (`verified: true`).
 
-source-note (frontier-2020s): 452 with the source itself confirmed (`verified: true`).
+source-note (frontier-2020s): 464 with the source itself confirmed (`verified: true`).
 
+Exam questions and application rows take the status of the file that holds them (5 exam files, 3 manuals).
+Simulations: cascade: verified, contagion: verified, threshold: verified (status from each simulation README).
 Cards per branch: 1: 17, 2: 19, 3: 18, 4: 18, 5: 12, 6: 18, 7: 20, 8: 14
-Claim grades: contested: 52, dead: 14, hypothesis: 6, solid: 8
+Claim grades: contested: 57, dead: 14, hypothesis: 6, solid: 7
 Forecasts: 12 logged, 0 resolved
 <!-- STATS:END -->
 

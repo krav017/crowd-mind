@@ -17,11 +17,11 @@
 | [[analysts-herd-for-career-reasons]] | Security analysts herd toward consensus for career reasons | contested | 7 | 4 | verified | 2026-12-28 |
 | [[anomaly-returns-persist-where-arbitrage-is-costly]] | Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short | contested | 5 | 3 | verified | 2026-12-27 |
 | [[anonymity-makes-crowds-antisocial]] | Anonymity in a crowd makes people antisocial | contested | 3 | 6 | verified | 2026-12-27 |
-| [[automatic-obedience]] | People obey authority automatically | contested | 4 | 6 | verified | 2026-12-27 |
-| [[bubbles-are-identifiable-in-advance]] | Asset bubbles can be identified before they burst | contested | 8 | 7 | verified | 2026-12-27 |
-| [[bystander-apathy]] | Bystanders in groups do not help | contested | 4 | 7 | verified | 2026-12-27 |
-| [[collective-effervescence-bonds-ritual-crowds]] | Synchronized ritual gatherings raise bonding and wellbeing among participants | contested | 10 | 1 | verified | 2026-12-27 |
-| [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 4 | 4 | verified | 2026-12-27 |
+| [[automatic-obedience]] | People obey authority automatically | contested | 4 | 6 | verified | 2026-12-30 |
+| [[bubbles-are-identifiable-in-advance]] | Asset bubbles can be identified before they burst | contested | 8 | 7 | verified | 2026-12-30 |
+| [[bystander-apathy]] | Bystanders in groups do not help | contested | 4 | 7 | verified | 2026-12-30 |
+| [[collective-effervescence-bonds-ritual-crowds]] | Synchronized ritual gatherings raise bonding and wellbeing among participants | contested | 10 | 1 | verified | 2026-12-30 |
+| [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 4 | 4 | verified | 2026-12-30 |
 | [[complex-contagion]] | Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better | contested | 8 | 7 | verified | 2026-12-28 |
 | [[conformist-and-prestige-biased-learning]] | People copy the majority and the prestigious more than chance or payoff alone would predict | contested | 13 | 3 | verified | 2026-12-27 |
 | [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 6 | 4 | verified | 2026-12-28 |
@@ -35,24 +35,24 @@
 | [[fake-news-exposure-is-concentrated]] | Fake news exposure and sharing are concentrated in a small share of users | contested | 9 | 1 | verified | 2026-12-27 |
 | [[false-news-spreads-faster-than-true]] | False news spreads farther and faster than true news | contested | 2 | 4 | verified | 2026-12-27 |
 | [[forecasting-skill-is-real-and-trainable]] | Some people forecast world events with consistent, trainable accuracy | contested | 7 | 1 | verified | 2026-12-27 |
-| [[group-polarization-in-deliberation]] | Like-minded groups move to more extreme positions after discussion | contested | 5 | 4 | verified | 2026-12-27 |
+| [[group-polarization-in-deliberation]] | Like-minded groups move to more extreme positions after discussion | contested | 5 | 4 | verified | 2026-12-30 |
 | [[groupthink-causes-fiascos]] | Cohesive groups fall into groupthink and this causes policy fiascos | contested | 2 | 5 | verified | 2026-12-27 |
 | [[identity-leadership]] | Leaders gain influence by being seen as prototypical of the group and advancing its interests | contested | 4 | 0 | verified | 2026-12-27 |
-| [[indiscriminate-policing-escalates-crowd-conflict]] | Policing that treats a whole crowd as dangerous escalates conflict | contested | 14 | 5 | verified | 2026-12-27 |
+| [[indiscriminate-policing-escalates-crowd-conflict]] | Policing that treats a whole crowd as dangerous escalates conflict | contested | 14 | 5 | verified | 2026-12-30 |
 | [[influencers-start-cascades]] | A few special influencers start most cascades | contested | 4 | 5 | verified | 2026-12-27 |
 | [[institutional-herding-is-modest]] | Institutional investors herd, but the measured effect is modest | contested | 2 | 3 | verified | 2026-12-27 |
-| [[investor-sentiment-predicts-returns]] | High investor sentiment predicts low subsequent returns for hard-to-value stocks | contested | 7 | 1 | verified | 2026-12-27 |
+| [[investor-sentiment-predicts-returns]] | High investor sentiment predicts low subsequent returns for hard-to-value stocks | contested | 7 | 1 | verified | 2026-12-30 |
 | [[limits-to-arbitrage-let-mispricing-persist]] | Noise-trader risk and limits to arbitrage let mispricing persist | contested | 22 | 4 | verified | 2026-12-27 |
-| [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 9 | 5 | verified | 2026-12-27 |
+| [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 9 | 5 | verified | 2026-12-30 |
 | [[loss-aversion]] | Losses weigh more than equal gains | contested | 4 | 3 | verified | 2026-12-27 |
-| [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 18 | 4 | verified | 2026-12-27 |
+| [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 18 | 4 | verified | 2026-12-30 |
 | [[mass-social-media-induced-illness]] | Tic-like behaviours spread through social media as a new form of mass sociogenic illness | contested | 6 | 3 | verified | 2026-12-27 |
 | [[mental-effort-lowers-later-self-control]] | Hard mental effort lowers self-control on the task that follows | contested | 2 | 3 | verified | 2026-12-27 |
 | [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 7 | 8 | verified | 2026-12-27 |
 | [[network-contagion-of-obesity-and-happiness]] | Obesity and happiness spread through friendship networks | contested | 4 | 8 | verified | 2026-12-27 |
 | [[nonviolent-campaigns-succeed-more-often]] | Nonviolent resistance campaigns succeed about twice as often as violent ones | contested | 5 | 8 | verified | 2026-12-27 |
 | [[nudges-reliably-change-behaviour]] | Nudges reliably change behaviour | contested | 5 | 5 | verified | 2026-12-27 |
-| [[outrage-is-socially-reinforced-online]] | Likes and shares teach users to express more moral outrage over time | contested | 2 | 5 | verified | 2026-12-27 |
+| [[outrage-is-socially-reinforced-online]] | Likes and shares teach users to express more moral outrage over time | contested | 2 | 5 | verified | 2026-12-30 |
 | [[pluralistic-ignorance-is-common-and-correctable]] | People often misjudge what their peers privately think, and correcting the misperception changes behaviour | contested | 7 | 2 | verified | 2026-12-27 |
 | [[prebunking-durability]] | Prebunking protects crowds from misinformation durably | contested | 5 | 6 | verified | 2026-12-27 |
 | [[preference-falsification-and-sudden-cascades]] | Hidden private preferences make regimes look stable until a sudden cascade | contested | 7 | 4 | verified | 2026-12-27 |
@@ -65,7 +65,7 @@
 | [[spiral-of-silence]] | People who think they hold a minority view fall silent, which makes the view look rarer | contested | 3 | 2 | verified | 2026-12-27 |
 | [[time-ordered-feed-leaves-affective-polarization-unchanged]] | In two US field experiments (Facebook and Instagram in 2020, X in 2023), moving users from the platform's ranked feed to a time-ordered feed for 7 weeks to 3 months produced no statistically significant change in affective polarization | contested | 2 | 5 | verified | 2026-12-27 |
 | [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-28 |
-| [[two-systems-fast-and-slow]] | The mind runs on two systems: a fast, automatic one that produces errors and a slow, deliberate one that corrects them | contested | 3 | 2 | verified | 2026-12-27 |
+| [[two-systems-fast-and-slow]] | The mind runs on two systems: a fast, automatic one that produces errors and a slow, deliberate one that corrects them | contested | 3 | 2 | verified | 2026-12-30 |
 | [[unstructured-like-minded-talk-polarizes]] | Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules | contested | 3 | 1 | verified | 2026-12-27 |
 | [[us-elite-outparty-posts-draw-more-engagement]] | Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises | contested | 3 | 3 | verified | 2026-12-27 |
 | [[weak-ties-carry-novel-opportunities]] | Weak ties deliver more novel information and job opportunities than strong ties | contested | 4 | 6 | verified | 2026-12-27 |
@@ -73,7 +73,7 @@
 | [[behavioural-priming]] | Subtle primes such as age-related words change complex social behaviour | dead | 2 | 5 | verified | 2026-12-27 |
 | [[ego-depletion]] | Self-control is a limited resource that is depleted by use | dead | 4 | 3 | verified | 2026-12-27 |
 | [[mass-formation-psychosis]] | Populations fall into a mass formation psychosis | dead | 1 | 8 | verified | 2026-12-27 |
-| [[mass-persuasion-is-easy]] | Mass audiences are easily persuaded by propaganda and advertising | dead | 11 | 15 | verified | 2026-12-27 |
+| [[mass-persuasion-is-easy]] | Mass audiences are easily persuaded by propaganda and advertising | dead | 11 | 15 | verified | 2026-12-30 |
 | [[power-posing]] | Expansive postures raise testosterone, lower cortisol and increase risk taking | dead | 2 | 4 | verified | 2026-12-27 |
 | [[stanford-prison-experiment-roles-create-cruelty]] | The Stanford Prison Experiment proves that roles alone create cruelty | dead | 2 | 6 | verified | 2026-12-27 |
 | [[subliminal-advertising-controls-buyers]] | Subliminal advertising controls what people buy | dead | 1 | 5 | verified | 2026-12-27 |
@@ -83,9 +83,9 @@
 | [[the-group-mind]] | A crowd has a primitive group mind that replaces individual minds | dead | 3 | 11 | verified | 2026-12-27 |
 | [[tulip-mania-as-economic-catastrophe]] | Tulip mania ruined the Dutch economy | dead | 1 | 1 | verified | 2026-12-27 |
 | [[war-of-the-worlds-mass-panic]] | The 1938 War of the Worlds broadcast caused nationwide mass panic | dead | 1 | 7 | verified | 2026-12-27 |
-| [[identity-first-sorting-by-feeds]] | Recommendation feeds sort people by identity first and information second | hypothesis | 12 | 5 | verified | 2026-12-28 |
-| [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 6 | 3 | verified | 2026-12-27 |
+| [[identity-first-sorting-by-feeds]] | Recommendation feeds sort people by identity first and information second | hypothesis | 12 | 5 | verified | 2026-12-30 |
+| [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 6 | 3 | verified | 2026-12-30 |
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 5 | 4 | verified | 2026-12-27 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 2 | verified | 2026-12-27 |
 | [[shorter-attention-wave-half-life]] | Collective attention waves have a shorter half-life than a decade ago | hypothesis | 1 | 1 | verified | 2026-12-26 |
-| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 3 | verified | 2026-12-27 |
+| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 3 | verified | 2026-12-30 |
