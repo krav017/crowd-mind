@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Method: the fixed set of bots, exposure that came from who followed back, and retweets as the outcome, from the open full text; What it changes: the evidence described as a model fit on exposure that was not assigned"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Method and What it changes against the PLOS ONE full text, opened today (39 bots; all bots followed any account that followed one back; attempted, not actual, exposures; retweets as outcome): match; no random assignment of the number of sources is described; the weaker wording is right", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

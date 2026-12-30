@@ -7,11 +7,12 @@ event_date: 2013-05-27
 mechanisms: [elaborated-social-identity-model, policing-legitimacy, networked-protest, homophily]
 sources: [echr-2019-kavala-v-turkey, demirel-pegg-2018-gezi-escalation, budak-2015-spirit-of-gezi, varol-2014-gezi-online-behavior, tufekci-2017-twitter-tear-gas, castro-2022-deterrence-or-defiance, onursal-2026-arrests-delay-protest]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Mechanisms, social identity paragraph: what the card says about one event and which studies of spread it cites"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "changed sentences in the social identity paragraph against the card (Mechanism; Boundary conditions; Evidence) and the notes drury-2020-riot-diffusion and stott-2020-patterns-disorder-hong-kong: match. The diff touches no timeline entry and no who-moved-first claim, so 0 of these were re-checked; procedure 2 is set", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: the body is identical line for line (a script diffed everything after the frontmatter: 0 lines changed). One frontmatter record changed: in recheck_r6 > fixes, the absence-claim item now points to Demirel-Pegg p. 16 by subject. The pointer was compared with the old record and with the cached open copy of the paper: the passage dates the clearing of the park only by reference to the first standing-man protest, two days apart, and its one date can attach to either event, so the record's reading (15 or 17 June) and its conclusion (the case cannot state the date) stand. No number, date or locator in the record moved. Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, line 110, a sample size with its object (the Budak panel), on an unchanged line.", verdict: pass}
 review:
   verdict: minor

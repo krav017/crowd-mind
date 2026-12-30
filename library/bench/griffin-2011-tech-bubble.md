@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Method: the two data sources and the number of hedge fund firms, from the data section of the manuscript; Replication and critique: agreement with the earlier hedge fund study described as a second team on the same kind of holdings record"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "Method and the agreement bullet against Brunnermeier and Nagel, section I.B, opened today at the author's page (CDA/Spectrum database of Thomson Financial, 13F filings, 53 managers), and Griffin and colleagues, section I, saved copy of 2026-12-28 (Thomson Financial 13f database, 688 hedge fund firms; Nasdaq clearing records): match. Fixed in place: the clearing records were called the only added source, but section I also lists mutual fund holdings and flows, insider trades, news and lockup data", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -45,7 +46,7 @@ From the abstract:
 ## Replication and critique
 - No retraction (OpenAlex record).
 - The finding contests the popular account that naive day traders inflated the bubble.
-- It agrees with [[brunnermeier-2004-hedge-funds-bubble]], a separate team. The data on hedge fund holdings are not separate: that study also reads 13F filings from a Thomson Financial database, for 53 managers (its section I.B, opened 2026-12-30 at https://www.princeton.edu/~markus/research/papers/hedgefunds_bubble.pdf). So this is a second team with a larger sample from one kind of record. Only the Nasdaq clearing records are a source the earlier study did not use.
+- It agrees with [[brunnermeier-2004-hedge-funds-bubble]], a separate team. The data on hedge fund holdings are not separate: that study also reads 13F filings from a Thomson Financial database, for 53 managers (its section I.B, opened 2026-12-30 at https://www.princeton.edu/~markus/research/papers/hedgefunds_bubble.pdf). So this is a second team with a larger sample from one kind of record. The Nasdaq clearing records are a source the earlier study did not use.
 - [[ofek-2003-dotcom-mania]] puts the trigger in lockup expirations and insider selling, a different seller.
 - Who traded does not settle whether prices were wrong. See [[pastor-2006-nasdaq-bubble]].
 

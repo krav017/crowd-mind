@@ -18,10 +18,10 @@
 > | CASES | 10 | yes | yes |
 > | CLAIMS | 15 | yes | yes |
 > | MINDEX | 8 | yes | yes |
-> | METH | 3 | yes | no |
+> | METH | 4 | yes | no |
 > | CARD3 | 23 | yes | yes |
 > | LIB5 | 17 | yes | no |
-> | TAIL | 10 | yes | no |
+> | TAIL | 10 | yes | yes |
 >
 > Earlier order, kept for the record:
 > 1. **R6a, synthesis and exams (theorist).** `synthesis/unified-model.md`: the 10 defects S1 to S10 in `work/redteam-r1-F1.md`, then its lines in `work/r6-leads.md`. The 5 exam files: findings in `work/redteam-r1-A1.md`, then their lines in `work/r6-leads.md`.

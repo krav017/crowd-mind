@@ -6,11 +6,12 @@ branch: 6
 grade: contested
 sources: [stein-2009-sophisticated-investors, brown-2022-crowded-trades, barroso-2022-crowding-momentum, brunnermeier-2004-hedge-funds-bubble, brunnermeier-2005-predatory-trading, coval-2007-asset-fire-sales, sias-2004-institutional-herding, dasgupta-2011-trade-persistence, griffin-2011-tech-bubble, wardlaw-2020-flow-pressure]
 related: [forced-selling, liquidity-cascades, short-squeezes, limits-to-arbitrage, institutional-herding, reputational-herding, informational-cascades, sentiment-measures, homophily, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-30
 redteam_fix_r2: {date: 2026-12-30, changed: "Evidence, hedge fund bullet: the second hedge fund study is described as a separate team on the same kind of holdings record, with both sample sizes, and the clearing records named as its only separate source"}
+skeptic_redteam_r2: {date: 2026-12-30, checked: "hedge fund bullet against Brunnermeier and Nagel, section I.B, opened today at the author's page (CDA/Spectrum database of Thomson Financial, 13F filings, 53 managers), and Griffin and colleagues, section I, saved copy of 2026-12-28 (Thomson Financial 13f database, 688 hedge fund firms; Nasdaq clearing records): match; the grade paragraph (second team, not a replication) still agrees; grade contested untouched", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: griffin-2011 (separate team and data on the technology bubble) and wardlaw-2020 (the flow-pressure measure behind coval-2007 is mechanically tied to returns), beside the older brown-2022 and barroso-2022 pair, which the card states as a conflict. Replication and critique sections of all 10 notes, carryback at score 3, the sibling microstructure and institutional-herding cards and the linked ledger claim (contested today) read. Absence line on meta-analysis tried by library grep for crowding and crowded trade. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   crowded trade: A position held by many similar investors who would exit under the same conditions.
