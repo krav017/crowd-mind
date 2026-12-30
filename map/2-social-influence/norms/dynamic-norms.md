@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [sparkman-2017-dynamic-norms, aldoh-2021-dynamic-norms-replication, reintgen-kamphuisen-2026-dynamic-norms-meta, andreoni-2021-social-tipping, cialdini-1990-focus-theory]
 related: [descriptive-and-injunctive-norms, social-proof, threshold-models, critical-mass, committed-minorities, diffusion-of-innovations, pluralistic-ignorance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Evidence, theory-base bullet: the preregistered replication of the focus-theory littering studies added, with its reversed result and its follow-up on salience (abstract opened at OpenAlex); Rival explanations, publication bias: the meta-analysis's own bias tests and its published-only pool added from its open full text (sections 4.2.1 and 5.7); grade untouched"}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, every changed sentence, against the sparkman-2017, aldoh-2021 and reintgen-kamphuisen-2026 notes; abstracts opened for Sparkman and Walton 2017, Aldoh 2024 (N = 1,294), Weikertova and Urban 2023 (d = 0.07) and Reintgen Kamphuisen 2026. All numbers match; the two studies without a note are worded as recorded in the notes and not counted. Thin line on transfer to other domains holds: the four library notes that mention dynamic norms are pro-environmental or theory. Candidates bergquist-2019, rhodes-2020 and foxcroft-2015 concern static norms.", verdict: pass}
 review:
   verdict: pass
@@ -45,7 +46,7 @@ Telling people that a minority behaviour is growing can move them toward it even
 ## Evidence
 - Founding paper: five experiments, three online and two in the field. A message that Americans were starting to eat less meat raised stated interest in eating less. In a cafe, the abstract reports that meatless orders doubled. Sample sizes were not verified. [[sparkman-2017-dynamic-norms]]
 - Meta-analysis: 49 articles supplied 79 studies. The overall effect on pro-environmental behaviour is r = .03 to .10. Wording choices moderate it. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
-- Theory base: a norm guides action only when attention is on it. A trend message is one way to direct that attention. [[cialdini-1990-focus-theory]]
+- Theory base: a norm guides action only when attention is on it. A trend message is one way to direct that attention. [[cialdini-1990-focus-theory]] The attention step is in doubt. The note records a preregistered replication of the littering studies behind the theory (total n = 1,798, no note of its own). People again littered less in clean settings. But one piece of litter in a clean setting, meant to draw attention to the norm, went with as much littering as a fully littered one, the reverse of the original result. The replication's abstract (opened 2026-12-30) adds a follow-up experiment in which the single piece did make the norm more salient. Our reading: noticing a norm may not be enough to move behaviour.
 
 Grade: contested. One positive founding paper, one null direct replication, and a meta-analysis that finds an effect close to zero. No ledger claim exists for dynamic norms yet.
 
@@ -58,7 +59,7 @@ Grade: contested. One positive founding paper, one null direct replication, and 
 - Independent people responding to the same signal. If meat eating really is falling, the same prices, health news and menus that drive the trend also reach the message receivers. They may change for those reasons, not because of the trend message.
 - Selection, not influence. A field site such as a single cafe draws customers already open to the behaviour. The effect may describe them only.
 - Implied approval. The message may work as a plain injunctive cue ("people now think this matters"), with no forecasting step.
-- Publication bias. Small early positive studies are published more easily than nulls. Whether the meta-analysis corrected for this was not verified.
+- Publication bias. Small early positive studies are published more easily than nulls. The meta-analysis tested its pool for this and found no strong sign of it: the funnel plot had no marked asymmetry, Egger's test was not significant (t(74) = .51, p = .607), and trim-and-fill added no studies (section 4.2.1 of the open full text at pure.rug.nl, opened 2026-12-30). It pooled published studies only (section 5.7), so nulls that never reached print would not be in it. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
 
 ## Real example
 In the founding paper's cafe experiment, customers were told that people were starting to eat less meat, and meatless orders were counted. The abstract reports that meatless orders doubled. It does not name the comparison condition. A later British online replication of the survey version found no effect on any outcome.

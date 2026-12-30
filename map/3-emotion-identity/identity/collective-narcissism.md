@@ -6,10 +6,11 @@ branch: 3
 grade: contested
 sources: [golec-de-zavala-2009-collective-narcissism, sternisko-2021-national-narcissism, fatfouta-2021-collective-narcissism-replication, brewer-1999-ingroup-love, balliet-2014-ingroup-favoritism-meta]
 related: [ingroup-and-outgroup, identity-fusion, social-identity-theory, conspiracy-belief, misinformation-spread, moral-outrage, demagoguery, affective-polarization, significance-quest, status-seeking, propaganda]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Real example and the matching Evidence bullet: readiness to share conspiracy theories is tied to the two national surveys that measured it, and the 56-country data to belief only (full text of Sternisko 2021, Study 3 Measures and General Discussion); grade untouched"}
 carryback_p8: {date: 2026-12-26, added: [balliet-2014-ingroup-favoritism-meta], thin_lines_changed: 1}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the balliet-2014 sentence matches its note (favouring the in-group, not harming the out-group); the 2022 review by the founding author is worded as the golec-de-zavala-2009 note records it, in-house and with no pooled number (abstract re-opened on OpenAlex). Absence lines tried by library grep for narcissism: no independent meta-analysis is held and the only replication is the failed one. Two outside meta-analyses of conspiracy belief (Psychological Bulletin 2023 and 2025, abstracts opened on OpenAlex) do not name collective narcissism in the abstract, so they do not change the line. Same-network line holds: one author sits on both supporting papers. Sources all verified and cited; wording check clean.", verdict: pass}
 glossary:
@@ -45,7 +46,7 @@ The founding paper added a deeper step: the pride compensates for a low automati
 
 ## Evidence
 - Founding paper: five studies that build and validate a scale. Collective narcissism predicted intergroup aggressiveness, and individual narcissism did not. It predicted perceived threat, unwillingness to forgive and preference for military aggression beyond three related traits. No sample or effect sizes in the abstract. [[golec-de-zavala-2009-collective-narcissism]]
-- Large correlational test: two national surveys in the United States and United Kingdom with a combined N of 950, and a secondary analysis of a 56-country dataset with N = 50,757. National narcissism was positively linked to belief in COVID-19 conspiracy theories and to readiness to spread them. No effect sizes in the abstract. [[sternisko-2021-national-narcissism]]
+- Large correlational test: two national surveys in the United States and United Kingdom with a combined N of 950, and a secondary analysis of a 56-country dataset with N = 50,757. National narcissism was positively linked to belief in COVID-19 conspiracy theories in all three samples, and to readiness to spread them in the two national surveys, the only ones that measured it. No effect sizes in the abstract. [[sternisko-2021-national-narcissism]]
 - Preregistered replication, N = 481, by an independent team: the low implicit group esteem result of the founding paper did not replicate. [[fatfouta-2021-collective-narcissism-replication]]
 
 Grade: contested. The two supporting papers share an author and count as one network. The only replication in the library is a failed one, on a sub-claim. No independent meta-analysis is in the library. The founding note records a 2022 review led by the founding author that reports meta-analytic support for the conspiracy link and says the link varies with the content of the theory; it is in-house, has no source note, and its abstract gives no pooled number. The link to hostile and conspiratorial beliefs is contested. The hidden-insecurity mechanism is unsupported. No ledger claim exists yet.
@@ -62,7 +63,7 @@ Grade: contested. The two supporting papers share an author and count as one net
 - A known trait relabelled. The founding paper controlled for three related traits. No independent pooled test of that is in the library.
 
 ## Real example
-The COVID-19 pandemic. In survey data from 56 countries, people who scored higher on national narcissism reported more belief in conspiracy theories about the virus and more readiness to share them. Belief in those theories went with fewer health behaviours. The outcome is what people said, not what they did. [[sternisko-2021-national-narcissism]]
+The COVID-19 pandemic. In survey answers from 50,757 people in 56 countries, those who scored higher on national narcissism reported more belief in conspiracy theories about the virus. That dataset did not ask about sharing them (open full text, Study 3, Measures). Readiness to share was measured only in the two national surveys, one American and one British (combined N = 950), where it also rose with national narcissism. Belief in those theories went with fewer health behaviours. The outcome is what people said, not what they did. [[sternisko-2021-national-narcissism]]
 
 ## How to use it
 - Detection: rhetoric that pairs "we are the greatest" with "they refuse to respect us" is the signature. See [[demagoguery]] and [[propaganda]].

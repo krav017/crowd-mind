@@ -6,16 +6,17 @@ branch: 4
 grade: contested
 sources: [merton-1968-matthew-effect, van-de-rijt-2014-success-breeds-success, salganik-2006-music-lab, bol-2018-matthew-effect-funding, van-de-rijt-2019-self-correcting, diprete-2006-cumulative-advantage-review, muchnik-2013-social-influence-bias, salganik-2008-leading-herd-astray, glenski-2017-rating-effects-reddit, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends, macy-2019-opinion-cascades, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop, fox-2021-academic-literature-market, abeliuk-2017-taming-unpredictability]
 related: [social-proof, informational-cascades, feedback-loops, network-degree-and-hubs, diffusion-of-innovations, bass-diffusion-model, status-seeking, prestige-bias, virality-drivers, engagement-ranking, attention-driven-trading, wisdom-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-28
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Mechanism step 6, the participation rival and the glossary: near-losers are said to apply less often, as the Bol 2018 abstract has it; Rival explanations, selection bullet: the widening-gap point marked as the library's own inference (diprete-2006 note); grade untouched"}
 r6t_p8: {date: 2026-12-28, changed: "Sources: the Fox 2021 preprint and the Abeliuk 2017 note added. Evidence, repeats of the Music Lab: the held outside reuse with academic papers added with its size, Gini figures and limits, and the count stated as three outside reuses, two of them small tests among products, with its search and the one held market study left uncounted; the typed-replications line now says the preprint is a primary study (OpenAlex abstract opened; Crossref and OpenAlex searched for a journal version)"}
 skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read. fox-2021 note (Method, Key findings, Replication and critique): 48 papers, psychologists, 215 users, one control world (71 users) and three influence worlds (56, 43 and 45), Gini 0.38 against 0.66, 0.66 and 0.60, no stated preregistration: all match. OpenAlex record and abstract of 10.31222/osf.io/w968j opened: direction of both results confirmed; the figures are not in the abstract and rest on the note, since the OSF download returned 403 and was not retried. Crossref and OpenAlex title searches today: the preprint only, no journal version. The count was tried: grep of library/ for Music Lab, multiple-worlds, multiple worlds, parallel worlds and cultural market gives 12 notes; the outside reuses of the design are epstein-2021, fox-2021 and macy-2019, and abeliuk-2017 is named and left out with a reason its OpenAlex abstract bears out (no separate worlds, no sample size). The line agrees with the ledger claim, still contested. The lead is cured. Own 7-word run test against the abstract: 0 hits. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the added sentences on glenski-2017 (11.02%, 5.15%, 37.4%), salganik-2009 (2,930 people, 48 songs), epstein-2021 (549 users, 16 worlds, planned 1,000), macy-2019 (4,581), godinho-de-matos-2016 and lederrey-2018, each compared with its note. Fixed in place: the count of independent groups said three and left out the Glenski team; it now names four. Ledger grade label matches. Sources verified and cited; wording_check 0 prose hits.", verdict: minor}
 carryback_p8: {date: 2026-12-26, added: [glenski-2017-rating-effects-reddit, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends, macy-2019-opinion-cascades, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Boundary conditions, quality bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified): quality mattered only in part; the top songs seldom did badly and the bottom songs seldom did well. The departure is right: the triage wording about ending near the bottom or top says more than the note holds. Both halves, the hedge (seldom) and the link are kept; the card paraphrases and does not repeat the note's one quotation. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
-glossary: {Matthew effect: "Merton's name for already-recognized people receiving extra credit and attention for comparable work", multiple-worlds design: "an experiment that runs the same items in separate parallel groups to see whether outcomes diverge", participation effect: "a gap that opens because early losers stop competing", self-correction: "the tendency of a popularity gap that does not match quality to close as more choices accumulate"}
+glossary: {Matthew effect: "Merton's name for already-recognized people receiving extra credit and attention for comparable work", multiple-worlds design: "an experiment that runs the same items in separate parallel groups to see whether outcomes diverge", participation effect: "a gap that opens partly because early losers compete less often", self-correction: "the tendency of a popularity gap that does not match quality to close as more choices accumulate"}
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,7 +44,7 @@ An early lead in success, even an arbitrary one, raises the chance of later succ
 3. The edge is visible. Others use it as a cheap signal of quality. See [[social-proof]].
 4. Attention and resources flow to the leader. Work by the already known is more visible ([[merton-1968-matthew-effect]]).
 5. The leader also gets more credit for the same work ([[merton-1968-matthew-effect]]).
-6. Near-losers lose heart and stop competing. The field thins ([[bol-2018-matthew-effect-funding]]).
+6. Near-losers apply less often. The field thins ([[bol-2018-matthew-effect-funding]]).
 7. The new success becomes the next round's signal. The loop repeats. See [[feedback-loops]].
 
 The term has several senses ([[diprete-2006-cumulative-advantage-review]]). This card means the causal one: advantage itself produces later advantage.
@@ -74,10 +75,10 @@ Field tests of lasting bias disagree. In a randomized experiment on a paid video
 A second limit concerns science funding. A study of a different funder, recorded in the critique section of [[bol-2018-matthew-effect-funding]], found that near-miss applicants who stayed in the system later outperformed narrow winners. An early win brought more money in one program; it did not bring better later work in the other.
 
 ## Rival explanations
-- Selection, not influence. Stable unobserved quality produces both the early win and the later wins. A widening gap is not proof that advantage causes advantage ([[diprete-2006-cumulative-advantage-review]]). Random assignment and threshold designs exist to rule this out.
+- Selection, not influence. Stable unobserved quality produces both the early win and the later wins. A widening gap is not proof that advantage causes advantage. This is the library's inference from the review's caution that the term has several meanings, not a statement of the review ([[diprete-2006-cumulative-advantage-review]], Replication and critique). Random assignment and threshold designs exist to rule this out.
 - Independent people responding to the same signal. Each chooser judges quality alone and many reach the same verdict. Popularity then tracks quality with no feedback.
 - Resources, not signal. An early grant buys time and equipment. Later success follows from the means, not from reputation.
-- Participation. Losers quit. The winner faces fewer rivals.
+- Participation. Narrow losers apply less often. The winner faces fewer rivals.
 
 ## Real example
 In a large academic grant program, applicants scored just above the funding cutoff were compared with those just below. Review scores were almost identical. Over the following 8 years the narrow winners gathered more than twice as much funding. Narrow losers applied for other grants less often ([[bol-2018-matthew-effect-funding]]). The verified note does not name the program.

@@ -4,12 +4,13 @@ type: model-card
 title: Agent-based models
 branch: 4
 grade: contested
-sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, bruch-2006-neighborhood-choice, windrum-2007-empirical-validation-abm, flache-2017-models-social-influence, helbing-2000-escape-panic, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, granovetter-1978-threshold, sobkowicz-2009-opinion-physics-reality, pastor-2015-faster-is-slower, card-2008-tipping-segregation, easterly-2009-racial-tipping-point]
+sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, bruch-2006-neighborhood-choice, windrum-2007-empirical-validation-abm, flache-2017-models-social-influence, helbing-2000-escape-panic, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, granovetter-1978-threshold, sobkowicz-2009-opinion-physics-reality, pastor-2015-faster-is-slower, card-2008-tipping-segregation, easterly-2009-racial-tipping-point, chacoma-2015-opinion-experiments, jayles-2017-social-information]
 related: [schelling-tipping, threshold-models, critical-mass, voter-model, bounded-confidence-models, feedback-loops, crowd-density-and-flow, panic-myth, informational-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-28
+reviewer_agent:
+last_checked: 2026-12-30
+redteam_fix_r2: {date: 2026-12-30, changed: "Boundary conditions, second bullet: the rule for opinions is said to be seldom measured, and the two held experiments that measured it on estimation questions are added with their results on distance and their limit (both abstracts opened at OpenAlex); both notes added to sources; grade untouched"}
 r6t_p8: {date: 2026-12-28, changed: "Best counter-evidence: the commenters' report on smooth against step rules now carries its condition, strong preferences, with the authors' answer that both rules end highly segregated and the smooth one only gets there faster (comment abstract at arXiv and the reply at PubMed Central opened); the 2015 exit paper is said to report the effect again, with the statement that no opened page shows its human runs to be separate from the 2014 ones (2015 preprint opened; 2014 full text not opened)"}
 skeptic_r6t_p8: {date: 2026-12-28, checked: "git diff HEAD read: two bullets of Best counter-evidence. Comment abstract opened at export.arxiv.org/abs/0801.0719v1: more segregation with linear than with threshold preferences when preferences are strong enough. Reply opened in full at PubMed Central (PMC4214614, eutils): with strong preferences both functions end highly segregated, the continuous one sooner, and the commenters' result is put down to too few time steps. arXiv PDF 1507.05110v1 opened: 95 volunteers, three instructed levels of competitiveness, the 2014 paper cited as preliminary tests; nothing on whether the human runs are shared. The card says exactly that and counts the two papers as one lab. Both advisories applied; the 2014 full text stays unopened and the line says so. The Mechanism line on mild and strong preferences still agrees. Grade unchanged. Own 7-word run test against the reply and the preprint: 0 hits. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the rewritten Bruch and Mare text against the bruch-2006 note and the authors' 2009 reply (PMC4214614, opened today), and the added text on helbing-2000, sobkowicz-2009, pastor-2015 (95 volunteers), card-2008 and easterly-2009 against their notes. Fixed in place: the card said a rebuild by others was needed to show the error; the reply says the authors found it while preparing the code for release. Known-line twin cured. Ledger grade label matches. Sources verified and cited; wording_check 0 prose hits.", verdict: minor}
@@ -39,7 +40,7 @@ The classic lesson is the micro-macro gap. The group pattern does not mirror ind
 
 ## Boundary conditions
 - The method earns trust when the micro rule is measured, not assumed.
-- It works best where physics limits behaviour, such as bodies at a bottleneck. It is weakest for opinions, where the rule is unobserved.
+- It works best where physics limits behaviour, such as bodies at a bottleneck. It is weakest for opinions, where the rule is seldom measured. Two held experiments did measure it, on estimation questions, and set a model's parameters from the data. Neither supports the rule in [[bounded-confidence-models]] that distant opinions carry less weight: in one, opinion change did not depend on the initial gap ([[chacoma-2015-opinion-experiments]]), and in the other, sensitivity to social influence rose with it ([[jayles-2017-social-information]]). Neither used political opinions.
 - Results can hinge on one functional form. In the corrected runs of one study, a step-shaped rule segregated more than a smooth one when preferences were mild; when they were strong, both segregated ([[bruch-2006-neighborhood-choice]], authors' 2009 reply).
 - Matching one aggregate pattern is weak support. Different rule sets can produce the same output ([[windrum-2007-empirical-validation-abm]]).
 
