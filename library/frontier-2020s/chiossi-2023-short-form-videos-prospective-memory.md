@@ -14,34 +14,37 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "marked the per-cell size as an inference, not a reported number"
     - "added a null experiment on sustained attention (Meng 2026, no note)"
+redteam_fix_r2: {date: 2026-12-30, changed: "full text opened (arXiv 2302.03714): Method now states that each person was randomized only between their own most-used app and rest; Thesis scoped to one small experiment; size of the drop and the TikTok group size added from pp. 7 and 9; Replication and critique and the map section say the platform contrast is confounded with habit"}
 ---
 ## Thesis
-A few minutes of a short-video feed makes people worse at remembering to carry out a planned action. Other media breaks do not.
+In one small laboratory experiment, people did worse at remembering to carry out a planned action after ten minutes on a short-video feed. People who used Twitter or YouTube, or who rested, showed no such drop.
 
 ## Method
-A between-subjects laboratory experiment with 60 participants. People worked on a prospective memory task, which requires holding an intention and acting on it later. The task was interrupted by one of four breaks: TikTok, Twitter, YouTube or no activity. Performance after the break was compared across groups. Record opened at Crossref; abstract read at OpenAlex. It is a peer-reviewed conference paper.
+A between-subjects laboratory experiment with 60 participants. People worked on a prospective memory task, which requires holding an intention and acting on it later. The task was interrupted by one of four breaks: TikTok, Twitter, YouTube or no activity. Performance after the break was compared across groups. Record opened at Crossref; abstract read at OpenAlex; full text opened on 2026-12-30 (https://arxiv.org/pdf/2302.03714). It is a peer-reviewed conference paper.
+
+Assignment was only partly random. For each person the draw was between two options: a break on the app they had used most in the week before, or a rest break (full text, p. 3, section 3.1). Who got TikTok, Twitter or YouTube therefore followed from the person's own habits. TikTok and Twitter users saw their own feed; YouTube users picked one of ten videos set by the researchers (p. 3).
 
 ## Key findings
 - The TikTok break significantly lowered performance on the prospective memory task.
 - Twitter, YouTube and the no-activity break did not have a similar effect.
 - The authors attribute the drop to short videos combined with rapid switching between contexts.
-- No effect size is given in the abstract. Not verified.
+- Size in the TikTok group: accuracy on the prospective memory task was 80% before the break and 49% after it (full text, Figure 6, p. 9).
 
 ## Replication and critique
-No retraction on the OpenAlex record. With 60 people over four groups, a cell holds about 15 participants if the groups were equal (cell sizes are not in the abstract). That is low power; a significant result in a study this small tends to overstate the true effect. A later study varied switching pace directly and reported a similar drop: [[barton-2025-context-switching-prospective-memory]]. That study is also small. The outcome is prospective memory measured minutes after viewing. It is not sustained attention and it is not a lasting change. A 2026 online experiment tested sustained attention directly (Meng, N = 91, short or long videos for 8 or 16 minutes, doi 10.70251/hyjr2348.4512981308, abstract read at OpenAlex). Its main hypotheses on attention-task errors were not supported. It appeared in a student research journal and has no note. The meta-analysis [[nguyen-2025-short-form-video]] pools mostly correlational work, so this experiment is one of few causal tests.
+No retraction on the OpenAlex record. The TikTok, Twitter and YouTube groups are different kinds of users, so the difference between platforms is not a randomized contrast, and the rest group mixes people with different favourite apps. Performance was measured before and after the break, which guards against a simple starting gap between groups, but not against the chance that habitual TikTok users react to a break in their own way. The sample is 60 people over four groups, 15 of them in the TikTok group (p. 7). That is low power; a significant result in a study this small tends to overstate the true effect. A later study varied switching pace directly and reported a similar drop: [[barton-2025-context-switching-prospective-memory]]. That study is also small. The outcome is prospective memory measured minutes after viewing. It is not sustained attention and it is not a lasting change. A 2026 online experiment tested sustained attention directly (Meng, N = 91, short or long videos for 8 or 16 minutes, doi 10.70251/hyjr2348.4512981308, abstract read at OpenAlex). Its main hypotheses on attention-task errors were not supported. It appeared in a student research journal and has no note. The meta-analysis [[nguyen-2025-short-form-video]] pools mostly correlational work, so this is one of few experiments, and its contrast between platforms is confounded with the user's own habits.
 
 ## What it changes in the map
-It gives the claim an experimental foothold, but only for an immediate after-effect on one memory function. It does not show that habitual use shortens attention span.
+It gives the claim an experimental foothold, but only for an immediate after-effect on one memory function, and with platform groups that were not formed at random. It does not show that habitual use shortens attention span.
 
 ## Cards that depend on it
 Cited by (generated by tools/dependents.py from the repo's links): claims: `[[short-form-video-shortens-attention]]`; other notes: `[[barton-2025-context-switching-prospective-memory]]`.

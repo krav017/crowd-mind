@@ -11,7 +11,7 @@
 > | LIB1 | 15 | yes | no |
 > | LIB2 | 15 | yes | no |
 > | LIB3 | 15 | yes | no |
-> | LIB4 | 14 | no | no |
+> | LIB4 | 15 | yes | no |
 > | CARD1 | 6 | no | no |
 > | CARD2 | 6 | no | no |
 > | SYNFRONT | 6 | no | no |

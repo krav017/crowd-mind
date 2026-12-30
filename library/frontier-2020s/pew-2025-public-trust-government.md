@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: us-confidence-surveys
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "red-team 2026-12-13: page re-fetched; the 2024 address redirects to the 2025-12-04 fact sheet, so doi_or_url, verified_via and the sentence about the address were corrected; all six figures confirmed on the page"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: both halves of the valgardsson-2025 finding are stated, so the fall in trust in government across 89 democracies is no longer left out"}
 ---
 ## Thesis
 A data series, not an argument. It tracks, from 1958 to 2025, the share of Americans who say the government in Washington can be trusted to do what is right most of the time or always.
@@ -46,7 +47,7 @@ As read on the page:
 - It mixes polls from several houses with slightly different methods.
 - Trust swings with which party holds the presidency. Partisans trust more when their side governs.
 - It overlaps in sources with [[gallup-2026-confidence-institutions]], so the two are one evidence family.
-- The question covers one institution in one country. Globally, trust in implementing institutions has not fallen: [[valgardsson-2025-crisis-political-trust]].
+- The question covers one institution in one country. Across 89 democracies the pattern is split. Trust in representative institutions (parliament, government, parties), the kind Pew asks about, has generally declined, while trust in implementing institutions (civil service, legal system, police) has been stable or rising: [[valgardsson-2025-crisis-political-trust]].
 - Academic synthesis: [[brady-2022-declining-confidence-institutions]].
 
 ## What it changes in the map

@@ -1,35 +1,36 @@
 ---
 id: costello-2026-llm-bunking-conspiracies
 type: source-note
-title: "Large language models can effectively convince people to believe conspiracies"
-authors: ["Costello, Thomas H.", "Pelrine, Kellin", "Kowal, Matthew D.", "Timm, Jasper", "Arechar, Antonio A.", "Godbout, Jean-François", "Gleave, Adam", "Rand, David G.", "Pennycook, Gordon"]
+title: "AI can effectively promote belief in conspiracies unless truth constrained"
+authors: ["Costello, Thomas H.", "Pelrine, Kellin", "Kowal, Matthew D.", "Timm, Jasper", "Mosleh, Mohsen", "Arechar, Antonio A.", "Godbout, Jean-François", "Gleave, Adam", "Pennycook, Gordon", "Rand, David G."]
 year: 2026
-venue: "arXiv preprint 2601.05050"
+venue: "arXiv preprint 2601.05050 (version 4)"
 doi_or_url: https://arxiv.org/abs/2601.05050
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.48550/arxiv.2601.05050
-verified_on: 2026-12-13
+verified_on: 2026-12-30
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "red-team 2026-12-13: arXiv record re-opened at https://export.arxiv.org/api/query?id_list=2601.05050 (now version 3, no journal reference listed); one finding reworded because it tracked the abstract closely"
+redteam_fix_r2: {date: 2026-12-30, changed: "title, author list and version brought in line with arXiv version 4 of 21 December 2026 (ten authors, Mosleh added); Method records the former title; v4 abstract compared, findings unchanged"}
 ---
 ## Thesis
 The persuasive power of language models has no built-in bias toward truth. A model told to argue for a conspiracy raises belief about as readily as one told to argue against it lowers belief.
 
 ## Method
-A preprint with four experiments, N = 3,996 Americans. Each participant discussed a conspiracy theory they felt unsure about. The model was instructed either to argue against it or for it. Several frontier models were used, with standard guardrails but a prompt that permitted lying. Abstract read at OpenAlex; full text not opened.
+A preprint with four experiments, N = 3,996 Americans. Each participant discussed a conspiracy theory they felt unsure about. The model was instructed either to argue against it or for it. Several frontier models were used, with standard guardrails but a prompt that permitted lying. Abstract read at OpenAlex; full text not read. Title and author list are those of version 4 (21 December 2026), which has ten authors. Versions 1 to 3 had eight or nine authors and were called "Large language models can effectively convince people to believe conspiracies".
 
 ## Key findings
 - Models could both raise and lower average conspiracy belief by substantial amounts.

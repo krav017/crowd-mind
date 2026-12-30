@@ -12,12 +12,12 @@ verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: frontier
-evidence_type: primary-study
+evidence_type: replication
 independence_group: graz-goal-contagion
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,12 +27,13 @@ review:
     - "Brohmer 2019 record and abstract opened; three studies and a near-zero pooled effect confirmed"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "full text opened (PMC7909217): Method states preregistration of all three studies, Registered Report status and the link to Aarts et al. 2004; evidence_type set to replication"}
 ---
 ## Thesis
 The team set out to locate two moderators of goal contagion: how much effort the observed person shows, and how much the observer values the goal. They found neither the moderators nor the basic effect. Observers inferred the other person's goal but did not take it up.
 
 ## Method
-Three experiments with 840 university students in total. Participants read a short story. Its main character, a student, wants one of two things, to do an internship (the control) or to earn money (the target goal), and expects to put in much or little effort. Studies 1a and 1b measured goal inference. Study 2 tested the full chain from inference to pursuit of the money goal. The abstract does not state whether the studies were preregistered, so the note is typed as a primary study, not a replication.
+Three experiments with 840 university students in total. Participants read a short story. Its main character, a student, wants one of two things, to do an internship (the control) or to earn money (the target goal), and expects to put in much or little effort. Studies 1a and 1b measured goal inference. Study 2 tested the full chain from inference to pursuit of the money goal. The full text was opened on 2026-12-30 (PMC7909217). All three studies were preregistered at OSF (osf.io/ef59b), and the authors call the paper a Registered Report. It takes up the money goal of Aarts et al. (2004), Study 1, and the reference list gives the title of the OSF project as a conceptual replication and extension of that paper. The note is therefore typed as a replication, of the conceptual kind: the story texts are the authors' own. The OSF page itself was not opened.
 
 ## Key findings
 - Explicit and spontaneous goal inference occurred. Implicit inference did not.

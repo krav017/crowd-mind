@@ -14,10 +14,10 @@ independence_group: bis-crypto-app-data
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-27
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -56,6 +56,7 @@ review_r6sign:
   fixes: []
 librarian_twin_r7: {date: 2026-12-27, changed: "Key findings: price range, daily users and the numbers of new users in late 2017 and early 2021 added from p. 2 of the bulletin; deps line regenerated"}
 skeptic_twin_r7: {date: 2026-12-27, checked: "BIS Bulletin 69 PDF opened, p. 2; the new sentences match. wording_check offline: 0 prose hits", verdict: pass}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: how the working-paper page words its loss figure, from the page; journal version of the working paper recorded from Crossref"}
 ---
 ## Thesis
 In the days after each of the two big crypto shocks of 2022, the largest bitcoin wallets shrank while small ones grew, and retail trading apps got busier. Over the longer run most retail app users probably lost money on bitcoin, yet the damage stayed inside the crypto sector.
@@ -79,15 +80,15 @@ A central-bank research bulletin, BIS Bulletin No 69, dated 20 February 2023; th
 - Losses: almost three quarters of users downloaded an app when bitcoin was above $20,000. In the monthly-purchase simulation the median investor was down $431 of $900 invested by December 2022, and more than 80% of users ended with a loss (p. 4; Graph 2.B). In nearly all economies a majority of users probably lost money.
 - Spillover: across countries, crypto app use showed at most a weak link with equity or financial-conditions changes after either shock (p. 4; Graph 3, p. 5).
 
-From the Working Paper 1049 page (opened in an earlier check):
-- An estimated 73% to 81% of retail investors likely lost money on their initial investment.
+From the Working Paper 1049 page (re-opened 2026-12-30, https://www.bis.org/publ/work1049.htm). The paper has since appeared in a journal: Auer, Cornelli, Doerr, Frost and Gambacorta, IMF Economic Review 74(2), 425-460, online 23 April 2025, DOI 10.1057/s41308-025-00275-0 (Crossref record only; its figures were not compared with these).
+- By the authors' estimate, 73% to 81% of retail investors have probably lost money on what they first put in.
 - About 40% of new users after a price rise are men under 35.
 
 ## Replication and critique
 - Not peer reviewed; the views are the authors', not the institution's (PDF p. 2).
 - The two results rest on two different data sets. The selling result uses ledger balances, which measure holdings directly at daily grain but cannot say who owns an address. The bulletin does not say whether exchange or custody wallets were removed from the large band. App data measure activity, not holdings.
 - The selling result concerns bitcoin in a ten-day window around each shock. It does not show who left UST, LUNA or FTX, and it has no post or news series.
-- The loss figures come from assumptions: a purchase on the day of download, or $100 a month. The working-paper page calls its loss figure a rough estimate.
+- The loss figures come from assumptions: a purchase on the day of download, or $100 a month. The working-paper page words its loss figure as an estimate and the losses as likely.
 - No independent replication was searched for in this pass.
 
 ## What it changes in the map

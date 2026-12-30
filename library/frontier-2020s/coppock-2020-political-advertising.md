@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -37,6 +37,7 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+redteam_fix_r2: {date: 2026-12-30, changed: "Limits: exposure described as one viewing session, with two ads in one arm of the primary weeks; point estimates for favourability and vote choice filled in from the full text (PMC7467695)"}
 ---
 ## Thesis
 Persuasive messages have small effects on average. A common defence is that averages hide big effects for the right ad, audience or moment. The authors test that defence and reject it.
@@ -49,10 +50,10 @@ A survey experiment repeated weekly during the 2016 United States presidential c
 - The small averages did not conceal substantial variation.
 - Effects were similarly small in primary and general elections, in battleground states, and for Democrats, Republicans and independents.
 - Large offsetting effects are not the reason the average is small.
-- No point estimates were read on the opened page.
+- Point estimates (full text, PMC7467695, opened 2026-12-30): 0.049 scale points on five-point favourability, which is statistically significant; 0.7 percentage points on vote choice, which is not.
 
 ## Replication and critique
-OpenAlex lists no retraction. The finding matches the field-experiment meta-analysis [[kalla-2018-minimal-persuasive-effects]] from a different team. Limits: these are survey experiments with a single forced exposure and immediate measurement. Real campaigns repeat ads many times, and the study does not test cumulative exposure. The 2016 race featured two very well-known candidates, where minds are hardest to move. The sample is large, but I found no statement on the opened page that the design was preregistered, so it is filed as a primary study. Commercial advertising shows the same pattern in [[shapiro-2021-tv-advertising]].
+OpenAlex lists no retraction. The finding matches the field-experiment meta-analysis [[kalla-2018-minimal-persuasive-effects]] from a different team. Limits: these are survey experiments with one forced viewing session and immediate measurement. A session held one ad, except that in the primary weeks (14 March to 6 June) one arm watched two (full text). Real campaigns repeat ads many times, and the study does not test cumulative exposure. The 2016 race featured two very well-known candidates, where minds are hardest to move. The sample is large, but I found no statement on the opened page that the design was preregistered, so it is filed as a primary study. Commercial advertising shows the same pattern in [[shapiro-2021-tv-advertising]].
 
 A conceptual replication outside the United States agrees: Déry, Dufresne and Ouellet (2026, Canadian Journal of Political Science, DOI 10.1017/s0008423926101309, abstract read on OpenAlex, no note yet) tested 15 advertisements on 3,346 respondents in the 2025 Canadian federal election and found very small, mostly homogeneous effects.
 

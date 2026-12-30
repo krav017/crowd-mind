@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-30
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "1311 estimates and 30 studies confirmed in the EconPapers abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; rewording only: every changed sentence and record line compared with the old one; numbers, units, names, dates, direction, comparison group and hedges unchanged; numbers also compared by script", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
+redteam_fix_r2: {date: 2026-12-30, changed: "Replication and critique: an earlier meta-analysis of 2021 is recorded from its abstract as an outside item without a note, and the absence line now carries its search"}
 ---
 ## Thesis
 Across the published literature, higher sentiment is followed by lower stock returns. The effect is real but smaller than the typical paper reports, because of publication bias.
@@ -44,7 +45,7 @@ A meta-analysis. The authors drew on 30 primary studies that relate survey-based
 ## Replication and critique
 - No retraction (OpenAlex record).
 - Scope limit: it covers survey measures of sentiment. It does not cover the market-based index of [[baker-2006-investor-sentiment]], and the abstract does not mention hard-to-value stocks. It supports the direction of the claim, not its cross-sectional form.
-- The authors describe it as the first meta-analysis on the topic. No second meta-analysis was found in the search for this note.
+- The authors describe it as the first meta-analysis on the topic. A plain search does not bear that out. An earlier one, with no note here, is Mohammadzadeh, Heirany and Taftiyan (2021), in a Persian-language quarterly published by Securities Exchange, Iran (ISSN 2228-5431), 14(55), 65-86, DOI 10.22034/jse.2020.11249.1460. By its English abstract, 72 of 134 studies qualified, theses were part of the pool, and the link between sentiment and returns was significant. The abstract gives no direction, no effect size and no sentiment measure, so it is not support for either sign (read at OpenAlex W4382499130 and DOAJ; full text not opened). No third meta-analysis turned up (searched: OpenAlex, "meta-analysis investor sentiment stock returns", first 25 results, and a title search on "meta-analysis sentiment returns", 2 results, 2026-12-30).
 
 ## What it changes in the map
 It is the only pooled estimate in the library for sentiment and returns. It supports a negative link and at the same time warns that published sizes are inflated. Use it to shrink any single-study estimate.
